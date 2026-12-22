@@ -1,0 +1,12 @@
+---
+title: "Text Field"
+summary: "Isian teks satu baris lengkap dengan label, bantuan, dan pesan error."
+aliases: ["Input", "Text Input", "Text Box", "Form Field"]
+keywords: ["kolom isian", "label", "placeholder", "pesan salah"]
+tags: ["ketik", "form"]
+use: ["Nama, email, atau jawaban singkat", "Isian yang formatnya bebas"]
+avoid: ["Jawaban panjang, pakai textarea", "Pilihan yang sudah diketahui"]
+a11y: ["Label selalu terlihat.", "Pesan error dihubungkan dengan aria-describedby.", "Teks minimal 16 px di HP agar iOS tidak memperbesar halaman."]
+libraries: ["shadcn/ui", "React Aria"]
+---
+Placeholder hilang saat pengguna mengetik, jadi tidak bisa menggantikan label. Error muncul setelah pengguna meninggalkan isian, bukan pada huruf pertama.

@@ -1,0 +1,227 @@
+- name: "Aceternity UI"
+  url: https://ui.aceternity.com
+  stack: [React]
+  description: "Efek kartu, latar, dan hero yang mencolok."
+  access: [gratis, berbayar]
+- name: "Animata"
+  url: https://animata.design
+  stack: [React]
+  description: "Animasi buatan tangan untuk disalin."
+  access: [open-source, gratis]
+- name: "Animate UI"
+  url: https://animate-ui.com
+  stack: [React]
+  description: "Komponen dan ikon beranimasi bergaya shadcn."
+- name: "Animate.css"
+  url: https://animate.style
+  stack: ["HTML & CSS"]
+  description: "Kumpulan kelas animasi CSS siap pakai."
+- name: "Anime.js"
+  url: https://animejs.com
+  stack: [JavaScript]
+  description: "Mesin animasi ringan untuk DOM, SVG, dan objek."
+  access: [gratis]
+- name: "Animista"
+  url: https://animista.net
+  stack: ["HTML & CSS"]
+  description: "Penyunting animasi CSS dengan pratinjau langsung."
+- name: "AOS"
+  url: https://michalsnik.github.io/aos
+  stack: ["HTML & CSS"]
+  description: "Animasi scroll lewat atribut HTML."
+- name: "AutoAnimate"
+  url: https://auto-animate.formkit.com
+  stack: [React, Vue, Svelte, Solid]
+  description: "Animasi otomatis saat elemen bertambah, hilang, atau pindah."
+  access: [open-source]
+- name: "Barba.js"
+  url: https://barba.js.org
+  stack: [JavaScript]
+  description: "Transisi halus antarhalaman."
+- name: "Canvas Confetti"
+  url: https://www.kirilv.com/canvas-confetti
+  stack: [JavaScript]
+  description: "Efek konfeti ringan."
+- name: "Cavalry"
+  url: https://cavalry.studio
+  stack: [Desain]
+  description: "Aplikasi motion design berbasis prosedur."
+  access: [gratis]
+- name: "CodePen"
+  url: https://codepen.io
+  stack: ["HTML & CSS", JavaScript]
+  description: "Tempat mencoba dan mencari potongan kode frontend."
+- name: "Codrops"
+  url: https://tympanus.net/codrops
+  stack: ["HTML & CSS", JavaScript]
+  description: "Tutorial dan demo efek web eksperimental."
+- name: "CSS Loaders"
+  url: https://css-loaders.com
+  stack: ["HTML & CSS"]
+  description: "Ratusan animasi loading dengan satu elemen."
+- name: "Fancy Components"
+  url: https://www.fancycomponents.dev
+  stack: [React]
+  description: "Efek teks, fisika, dan gambar yang tidak biasa."
+  access: [open-source, gratis]
+- name: "GSAP"
+  url: https://gsap.com
+  stack: [JavaScript]
+  description: "Mesin animasi untuk timeline dan efek scroll."
+  access: [gratis, berbayar]
+- name: "Hover.css"
+  url: https://ianlunn.github.io/Hover
+  stack: ["HTML & CSS"]
+  description: "Kumpulan efek hover CSS."
+  access: [open-source, gratis]
+- name: "Hover.dev"
+  url: https://www.hover.dev
+  stack: [React]
+  description: "Komponen dan bagian halaman beranimasi."
+  access: [gratis, berbayar]
+- name: "Indie UI"
+  url: https://ui.indie-starter.dev
+  stack: [React]
+  description: "Komponen beranimasi untuk produk kecil."
+- name: "Jitter"
+  url: https://jitter.video
+  stack: [Desain]
+  description: "Alat desain gerak di browser."
+  access: [gratis, berbayar]
+- name: "LDRS"
+  url: https://uiball.com/ldrs
+  stack: [Web Components, React]
+  description: "Indikator loading modern berupa web component."
+  access: [open-source, gratis]
+- name: "Lenis"
+  url: https://lenis.dev
+  stack: [JavaScript, React, Vue]
+  description: "Scroll halus yang tetap memakai scroll bawaan."
+  access: [open-source, gratis]
+- name: "Locomotive Scroll"
+  url: https://scroll.locomotive.ca
+  stack: [JavaScript]
+  description: "Scroll halus dengan parallax dan deteksi elemen."
+- name: "Lottie"
+  url: https://lottie.airbnb.tech
+  stack: [JavaScript, React Native]
+  description: "Memutar animasi After Effects sebagai JSON."
+- name: "LottieFiles"
+  url: https://lottiefiles.com
+  stack: [JavaScript, Figma]
+  description: "Pustaka dan alat untuk animasi Lottie."
+  access: [gratis, berbayar]
+- name: "Lukacho UI"
+  url: https://ui.lukacho.com
+  stack: [React]
+  description: "Kumpulan komponen dan efek bergerak."
+  access: [berbayar]
+- name: "Magic UI"
+  url: https://magicui.design
+  stack: [React]
+  description: "Komponen beranimasi untuk halaman promosi."
+  access: [open-source, gratis]
+- name: "Matter.js"
+  url: https://brm.io/matter-js
+  stack: [JavaScript]
+  description: "Mesin fisika 2D untuk web."
+- name: "Motion"
+  url: https://motion.dev
+  stack: [React, Vue, JavaScript]
+  description: "Library animasi dengan spring, layout, dan gestur."
+  access: [open-source, gratis, berbayar]
+- name: "Motion Canvas"
+  url: https://motioncanvas.io
+  stack: [TypeScript]
+  description: "Membuat animasi penjelasan dengan kode."
+- name: "Motion Primitives"
+  url: https://motion-primitives.com
+  stack: [React]
+  description: "Potongan animasi kecil yang mudah disusun."
+  access: [open-source, gratis]
+- name: "MotionSites"
+  url: https://motionsites.ai
+  stack: [AI]
+  description: "Prompt dan template situs bergerak untuk alat pembuat AI."
+  access: [gratis, berbayar]
+- name: "p5.js"
+  url: https://p5js.org
+  stack: [JavaScript]
+  description: "Library kreatif untuk gambar dan animasi."
+  access: [open-source, gratis]
+- name: "PixiJS"
+  url: https://pixijs.com
+  stack: [JavaScript]
+  description: "Mesin render 2D yang cepat."
+  access: [open-source, gratis]
+- name: "React Bits"
+  url: https://reactbits.dev
+  stack: [React]
+  description: "Efek teks, latar, dan komponen beranimasi yang bisa disesuaikan."
+  access: [gratis]
+- name: "React Spring"
+  url: https://www.react-spring.dev
+  stack: [React]
+  description: "Animasi berbasis pegas untuk React."
+- name: "Remotion"
+  url: https://www.remotion.dev
+  stack: [React]
+  description: "Membuat video dengan komponen React."
+  access: [gratis, berbayar]
+- name: "Rive"
+  url: https://rive.app
+  stack: [JavaScript, React, Flutter]
+  description: "Animasi interaktif dengan state machine."
+  access: [open-source, gratis, berbayar]
+- name: "ScrollReveal"
+  url: https://scrollrevealjs.org
+  stack: [JavaScript]
+  description: "Memunculkan elemen saat masuk layar."
+  access: [berbayar]
+- name: "Skiper UI"
+  url: https://skiper-ui.com
+  stack: [React]
+  description: "Interaksi tidak umum untuk shadcn/ui."
+  access: [gratis, berbayar]
+- name: "SmoothUI"
+  url: https://smoothui.dev
+  stack: [React]
+  description: "Komponen dengan gerakan halus berbasis Motion."
+  access: [gratis, berbayar]
+- name: "SpinKit"
+  url: https://tobiasahlin.com/spinkit
+  stack: ["HTML & CSS"]
+  description: "Indikator loading CSS sederhana."
+- name: "Splitting"
+  url: https://splitting.js.org
+  stack: [JavaScript]
+  description: "Memecah teks dan gambar untuk dianimasikan."
+  access: [open-source]
+- name: "Swup"
+  url: https://swup.js.org
+  stack: [JavaScript]
+  description: "Transisi halaman untuk situs multi-halaman."
+- name: "Syntax UI"
+  url: https://syntaxui.com
+  stack: [React]
+  description: "Komponen dan efek beranimasi dengan Tailwind."
+  access: [gratis, berbayar]
+- name: "Tailwind Animated"
+  url: https://www.tailwindcss-animated.com
+  stack: [Tailwind CSS]
+  description: "Kelas tambahan dan penyunting animasi Tailwind."
+- name: "tsParticles"
+  url: https://particles.js.org
+  stack: [JavaScript, React, Vue]
+  description: "Partikel, konfeti, dan kembang api."
+  access: [open-source]
+- name: "UI Layouts"
+  url: https://www.ui-layouts.com
+  stack: [React]
+  description: "Komponen, efek, dan alat desain kreatif."
+  access: [open-source, gratis]
+- name: "Uiverse"
+  url: https://uiverse.io
+  stack: ["HTML & CSS", Tailwind CSS]
+  description: "Elemen UI kiriman komunitas untuk disalin."
+  access: [open-source, gratis]

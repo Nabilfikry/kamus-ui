@@ -1,0 +1,12 @@
+---
+title: "Rich Text Editor"
+summary: "Editor yang menampilkan format teks langsung saat menulis."
+aliases: ["WYSIWYG Editor", "Block Editor", "Text Editor"]
+keywords: ["editor artikel", "tebal miring", "menu garis miring", "seperti notion"]
+tags: ["ketik", "form"]
+use: ["Artikel, catatan, dan email", "Penulis yang tidak memakai Markdown"]
+avoid: ["Komentar pendek"]
+a11y: ["Tombol format memakai aria-pressed.", "Pintasan umum seperti Ctrl+B berfungsi."]
+libraries: ["Tiptap", "Plate", "Lexical", "BlockNote"]
+---
+Contoh ini memakai contentEditable dan execCommand agar ringkas. Keduanya tidak konsisten antarbrowser, jadi untuk produk nyata pakai Tiptap, Lexical, atau Plate.

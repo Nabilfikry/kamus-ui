@@ -1,0 +1,260 @@
+- name: "60fps"
+  url: https://60fps.design
+  stack: [Aplikasi]
+  description: "Contoh animasi dari aplikasi nyata."
+  access: [berbayar]
+- name: "Admire The Web"
+  url: https://www.admiretheweb.com
+  stack: [Web]
+  description: "Galeri situs pilihan."
+- name: "Are.na"
+  url: https://www.are.na
+  stack: [Desain]
+  description: "Tempat menyusun koleksi ide dan referensi."
+  access: [gratis, berbayar]
+- name: "Awwwards"
+  url: https://www.awwwards.com
+  stack: [Web]
+  description: "Penghargaan harian untuk situs dengan desain kuat."
+- name: "Behance"
+  url: https://www.behance.net
+  stack: [Desain]
+  description: "Portofolio dan studi kasus desain."
+- name: "Bento Grids"
+  url: https://bentogrids.com
+  stack: [Web]
+  description: "Kumpulan contoh tata letak bento."
+- name: "Brand New"
+  url: https://www.underconsideration.com/brandnew
+  stack: [Merek]
+  description: "Ulasan identitas merek baru."
+  access: [gratis]
+- name: "Brutalist Websites"
+  url: https://brutalistwebsites.com
+  stack: [Web]
+  description: "Kumpulan situs bergaya brutalis."
+- name: "Checklist Design"
+  url: https://www.checklist.design
+  stack: [Desain]
+  description: "Daftar periksa untuk layar dan komponen umum."
+- name: "Collect UI"
+  url: https://collectui.com
+  stack: [Desain]
+  description: "Contoh UI yang dikelompokkan per tantangan harian."
+  access: [gratis]
+- name: "Cosmos"
+  url: https://www.cosmos.so
+  stack: [Desain]
+  description: "Koleksi visual untuk pekerja kreatif."
+  access: [gratis]
+- name: "CSS Design Awards"
+  url: https://www.cssdesignawards.com
+  stack: [Web]
+  description: "Penghargaan untuk desain dan pengembangan web."
+- name: "CSS Winner"
+  url: https://www.csswinner.com
+  stack: [Web]
+  description: "Penghargaan dan galeri situs."
+- name: "CTA Gallery"
+  url: https://www.cta.gallery
+  stack: [Web]
+  description: "Kumpulan contoh bagian ajakan bertindak."
+  access: [gratis, berbayar]
+- name: "Dark Design"
+  url: https://www.dark.design
+  stack: [Web]
+  description: "Galeri situs bertema gelap."
+- name: "Data Viz Project"
+  url: https://datavizproject.com
+  stack: [Data]
+  description: "Kumpulan jenis visualisasi dan contohnya."
+- name: "Deceptive Patterns"
+  url: https://www.deceptive.design
+  stack: [Prinsip]
+  description: "Jenis dan contoh pola desain yang menipu."
+- name: "Design Spells"
+  url: https://www.designspells.com
+  stack: [Web, Aplikasi]
+  description: "Detail kecil yang membuat produk terasa istimewa."
+- name: "Dribbble"
+  url: https://dribbble.com
+  stack: [Desain]
+  description: "Komunitas untuk memamerkan karya desain."
+- name: "Emptystat.es"
+  url: https://emptystat.es
+  stack: [Aplikasi]
+  description: "Contoh keadaan kosong di aplikasi."
+- name: "Fonts In Use"
+  url: https://fontsinuse.com
+  stack: [Tipografi]
+  description: "Arsip pemakaian huruf di berbagai media."
+- name: "Footer Design"
+  url: https://www.footer.design
+  stack: [Web]
+  description: "Kumpulan contoh footer."
+- name: "Game UI Database"
+  url: https://www.gameuidatabase.com
+  stack: [Game]
+  description: "Arsip antarmuka dari ribuan permainan."
+  access: [gratis]
+- name: "GoodUX"
+  url: https://goodux.appcues.com
+  stack: [Aplikasi]
+  description: "Ulasan contoh UX pada produk nyata."
+- name: "Hoverstat.es"
+  url: https://www.hoverstat.es
+  stack: [Web]
+  description: "Arsip situs eksperimental."
+- name: "Httpster"
+  url: https://httpster.net
+  stack: [Web]
+  description: "Kurasi situs yang sederhana dan tipografis."
+- name: "HUDS+GUIS"
+  url: https://www.hudsandguis.com
+  stack: [Game, Film]
+  description: "Antarmuka fiksi dari film dan permainan."
+- name: "Information is Beautiful"
+  url: https://informationisbeautiful.net
+  stack: [Data]
+  description: "Visualisasi data dan infografik."
+- name: "Interface In Game"
+  url: https://interfaceingame.com
+  stack: [Game]
+  description: "Koleksi antarmuka permainan."
+- name: "Klikkentheke"
+  url: https://klikkentheke.com
+  stack: [Web]
+  description: "Arsip situs dengan tipografi menarik."
+  access: [gratis]
+- name: "Land-book"
+  url: https://land-book.com
+  stack: [Web]
+  description: "Galeri landing page dan situs produk."
+  access: [gratis, berbayar]
+- name: "Landingfolio"
+  url: https://www.landingfolio.com
+  stack: [Web]
+  description: "Inspirasi dan komponen landing page."
+  access: [gratis, berbayar]
+- name: "Lapa Ninja"
+  url: https://www.lapa.ninja
+  stack: [Web]
+  description: "Kumpulan contoh landing page per kategori."
+  access: [gratis, berbayar]
+- name: "Little Big Details"
+  url: https://littlebigdetails.com
+  stack: [Web, Aplikasi]
+  description: "Arsip detail desain yang cermat."
+- name: "Milled"
+  url: https://milled.com
+  stack: [Email]
+  description: "Mesin pencari email promosi."
+  access: [gratis, berbayar]
+- name: "Minimal Gallery"
+  url: https://minimal.gallery
+  stack: [Web]
+  description: "Kurasi situs bergaya minimal."
+  access: [berbayar]
+- name: "Mobbin"
+  url: https://mobbin.com
+  stack: [Aplikasi, Web]
+  description: "Tangkapan layar dan alur dari aplikasi nyata."
+  access: [gratis, berbayar]
+- name: "Muzli"
+  url: https://muz.li
+  stack: [Desain]
+  description: "Kumpulan inspirasi desain harian."
+- name: "Navbar Gallery"
+  url: https://www.navbar.gallery
+  stack: [Web]
+  description: "Kumpulan contoh bilah navigasi."
+  access: [gratis]
+- name: "Nicelydone"
+  url: https://nicelydone.club
+  stack: [Web, Aplikasi]
+  description: "Pustaka layar dan alur produk SaaS."
+  access: [gratis, berbayar]
+- name: "One Page Love"
+  url: https://onepagelove.com
+  stack: [Web]
+  description: "Galeri dan template situs satu halaman."
+  access: [gratis, berbayar]
+- name: "Orpetron"
+  url: https://orpetron.com
+  stack: [Web]
+  description: "Penghargaan dan galeri desain web."
+- name: "Page Flows"
+  url: https://pageflows.com
+  stack: [Aplikasi, Web]
+  description: "Rekaman alur pengguna dari produk nyata."
+  access: [gratis, berbayar]
+- name: "Pinterest"
+  url: https://www.pinterest.com
+  stack: [Desain]
+  description: "Papan untuk mengumpulkan referensi visual."
+- name: "Product Hunt"
+  url: https://www.producthunt.com
+  stack: [Web]
+  description: "Peluncuran produk baru setiap hari."
+- name: "Really Good Emails"
+  url: https://reallygoodemails.com
+  stack: [Email]
+  description: "Galeri desain email."
+  access: [gratis, berbayar]
+- name: "Rebrand Gallery"
+  url: https://www.rebrand.gallery
+  stack: [Merek]
+  description: "Kumpulan contoh perubahan merek."
+  access: [gratis, berbayar]
+- name: "Recent Design"
+  url: https://recent.design
+  stack: [Web]
+  description: "Kurasi situs dengan desain terkini."
+- name: "Refero"
+  url: https://refero.design
+  stack: [Web, Aplikasi]
+  description: "Referensi layar dan alur produk yang bisa dicari."
+- name: "SaaS Landing Page"
+  url: https://saaslandingpage.com
+  stack: [Web]
+  description: "Contoh landing page untuk produk SaaS."
+  access: [berbayar]
+- name: "SaaSFrame"
+  url: https://www.saasframe.io
+  stack: [Web, Aplikasi]
+  description: "Contoh halaman dan layar produk SaaS."
+- name: "SaaSpo"
+  url: https://saaspo.com
+  stack: [Web]
+  description: "Galeri situs dan bagian halaman SaaS."
+- name: "Savee"
+  url: https://savee.com
+  stack: [Desain]
+  description: "Papan inspirasi visual untuk desainer."
+  access: [gratis, berbayar]
+- name: "ScreensDesign"
+  url: https://screensdesign.com
+  stack: [Aplikasi]
+  description: "Pustaka layar dan alur aplikasi mobile."
+  access: [gratis, berbayar]
+- name: "SiteInspire"
+  url: https://www.siteinspire.com
+  stack: [Web]
+  description: "Galeri situs dengan saringan gaya dan jenis."
+- name: "Spotted in Prod"
+  url: https://spottedinprod.com
+  stack: [Aplikasi]
+  description: "Detail interaksi menarik dari aplikasi."
+- name: "The FWA"
+  url: https://thefwa.com
+  stack: [Web]
+  description: "Penghargaan untuk karya digital inovatif."
+- name: "Typewolf"
+  url: https://www.typewolf.com
+  stack: [Tipografi]
+  description: "Contoh pemakaian font di situs nyata."
+  access: [gratis]
+- name: "UI Garage"
+  url: https://uigarage.net
+  stack: [Desain]
+  description: "Contoh pola UI per jenis."

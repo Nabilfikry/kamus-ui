@@ -1,0 +1,579 @@
+- name: "Cascade"
+  aliases: ["Kaskade"]
+  definition: "Cara browser memilih satu aturan ketika beberapa aturan mengenai elemen yang sama."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction"
+  homonym: true
+- name: "Specificity"
+  aliases: ["Kekhususan Selector"]
+  definition: "Bobot selector yang menentukan aturan mana yang menang. Id lebih kuat daripada class, dan class lebih kuat daripada elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity"
+- name: "Inheritance"
+  aliases: ["Pewarisan CSS"]
+  definition: "Sebagian properti, misalnya warna dan huruf, turun otomatis ke elemen anak."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Inheritance"
+- name: "Cascade Layers"
+  aliases: ["@layer"]
+  definition: "Lapisan aturan yang urutannya ditentukan sendiri, sehingga menang atau kalah tidak bergantung pada specificity."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@layer"
+- name: "!important"
+  aliases: ["Important Flag"]
+  definition: "Penanda yang membuat sebuah aturan mengalahkan aturan biasa. Pakai sebagai jalan terakhir."
+- name: "Box Model"
+  aliases: ["Model Kotak"]
+  definition: "Setiap elemen adalah kotak yang terdiri dari isi, padding, border, dan margin."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Introduction"
+- name: "box-sizing"
+  aliases: ["border-box"]
+  definition: "Menentukan apakah lebar elemen sudah mencakup padding dan border."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing"
+- name: "Margin Collapsing"
+  aliases: ["Margin Menyatu"]
+  definition: "Margin atas dan bawah dua blok yang bertemu digabung menjadi yang terbesar."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_model/Margin_collapsing"
+- name: "Padding"
+  aliases: ["Jarak Dalam"]
+  definition: "Ruang antara isi dan tepi elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding"
+- name: "Gap"
+  aliases: ["Gutter CSS"]
+  definition: "Jarak antar anak di dalam flexbox dan grid."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap"
+- name: "Flexbox"
+  aliases: ["Flexible Box Layout"]
+  definition: "Tata letak satu arah yang membagi ruang kosong di antara anak-anaknya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout"
+- name: "Main Axis dan Cross Axis"
+  aliases: ["Sumbu Utama"]
+  definition: "Arah susunan flexbox dan arah tegak lurusnya. justify mengatur yang pertama, align mengatur yang kedua."
+- name: "flex-grow"
+  aliases: ["flex: 1"]
+  definition: "Seberapa besar bagian ruang kosong yang diambil sebuah anak flexbox."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-grow"
+- name: "flex-shrink"
+  aliases: ["min-width: 0"]
+  definition: "Seberapa mudah anak flexbox mengecil saat ruangnya kurang."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-shrink"
+- name: "CSS Grid"
+  aliases: ["Grid Layout"]
+  definition: "Tata letak dua arah dengan baris dan kolom."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout"
+- name: "fr Unit"
+  aliases: ["Fraction"]
+  definition: "Satuan yang membagi sisa ruang di dalam grid."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/flex_value"
+- name: "minmax()"
+  aliases: ["Ukuran Grid"]
+  definition: "Fungsi grid untuk ukuran terkecil dan terbesar sebuah lajur."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/minmax"
+- name: "Grid Template Areas"
+  aliases: ["Named Grid Areas"]
+  definition: "Menyusun tata letak dengan memberi nama pada setiap wilayah grid."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-areas"
+- name: "Implicit Grid"
+  aliases: ["grid-auto-rows"]
+  definition: "Baris atau kolom yang dibuat otomatis ketika isinya melebihi yang ditulis."
+- name: "Logical Properties"
+  aliases: ["margin-inline", "inset-block"]
+  definition: "Properti yang mengikuti arah tulisan, bukan kiri dan kanan tetap."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values"
+- name: "Intrinsic Sizing"
+  aliases: ["min-content", "max-content", "fit-content"]
+  definition: "Ukuran yang ditentukan oleh isi, bukan oleh wadah."
+- name: "aspect-ratio"
+  aliases: ["Rasio Aspek"]
+  definition: "Menjaga perbandingan lebar dan tinggi elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio"
+- name: "object-fit"
+  aliases: ["cover", "contain"]
+  definition: "Mengatur cara gambar mengisi kotaknya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit"
+- name: "Positioning"
+  aliases: ["position"]
+  definition: "Cara mengeluarkan elemen dari aliran biasa: relative, absolute, fixed, atau sticky."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position"
+- name: "Containing Block"
+  aliases: ["Blok Acuan"]
+  definition: "Kotak yang menjadi patokan ukuran dan posisi sebuah elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Containing_block"
+- name: "Stacking Context"
+  aliases: ["Konteks Tumpukan"]
+  definition: "Kelompok lapisan yang mandiri. z-index di dalamnya tidak bisa keluar melewati kelompok itu."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Positioned_layout/Stacking_context"
+- name: "z-index"
+  aliases: ["Urutan Tumpukan"]
+  definition: "Urutan depan dan belakang elemen dalam satu stacking context."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/z-index"
+- name: "isolation"
+  aliases: ["isolate"]
+  definition: "Membuat stacking context baru tanpa efek lain."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/isolation"
+- name: "Block Formatting Context"
+  aliases: ["BFC", "flow-root"]
+  definition: "Wilayah tata letak mandiri yang menahan float dan margin di dalamnya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Block_formatting_context"
+- name: "Normal Flow"
+  aliases: ["Aliran Dokumen"]
+  definition: "Susunan bawaan elemen sebelum diubah oleh flexbox, grid, atau position."
+- name: "Float"
+  aliases: ["Clearfix"]
+  definition: "Cara lama membuat teks mengalir di samping benda. Untuk tata letak halaman, gunakan grid atau flexbox."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/float"
+  homonym: true
+- name: "display: contents"
+  aliases: ["Unwrap"]
+  definition: "Menghilangkan kotak sebuah elemen sehingga anaknya dianggap anak dari induknya."
+- name: "Overflow"
+  aliases: ["Isi Meluap"]
+  definition: "Isi yang lebih besar daripada kotaknya, dan cara menampilkannya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow"
+- name: "overscroll-behavior"
+  aliases: ["Scroll Chaining"]
+  definition: "Mencegah guliran di dalam kotak merambat ke halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior"
+- name: "scrollbar-gutter"
+  aliases: ["Ruang Scrollbar"]
+  definition: "Menyisakan ruang untuk scrollbar supaya halaman tidak bergeser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-gutter"
+- name: "scroll-behavior"
+  aliases: ["Smooth Anchor Scroll"]
+  definition: "Membuat lompatan ke bagian halaman menjadi gerakan halus."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-behavior"
+- name: "scroll-margin"
+  aliases: ["scroll-padding"]
+  definition: "Jarak yang disisakan saat halaman melompat ke suatu bagian, misalnya untuk header menempel."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-margin"
+- name: "Media Query"
+  aliases: ["@media"]
+  definition: "Aturan yang berlaku pada ukuran layar atau kemampuan perangkat tertentu."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using"
+- name: "Breakpoint"
+  aliases: ["Titik Henti"]
+  definition: "Lebar layar tempat tata letak berubah."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using"
+- name: "Mobile First"
+  aliases: ["min-width Strategy"]
+  definition: "Menulis gaya untuk layar kecil dulu, lalu menambahkannya untuk layar yang lebih lebar."
+- name: "Responsive Web Design"
+  aliases: ["RWD", "Desain Responsif"]
+  definition: "Satu halaman yang menyesuaikan diri dengan berbagai ukuran layar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Responsive_web_design"
+- name: "Adaptive Design"
+  aliases: ["Desain Adaptif"]
+  definition: "Beberapa tata letak tetap yang dipilih menurut lebar layar tertentu."
+- name: "Fluid Typography"
+  aliases: ["clamp() font"]
+  definition: "Ukuran huruf yang membesar halus mengikuti lebar layar."
+- name: "clamp()"
+  aliases: ["min()", "max()"]
+  definition: "Nilai yang bergerak di antara batas bawah dan batas atas."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp"
+- name: "calc()"
+  aliases: ["Perhitungan CSS"]
+  definition: "Menghitung nilai dengan satuan yang berbeda langsung di CSS."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/calc"
+- name: "Viewport Units"
+  aliases: ["vw", "vh", "dvh", "svh", "lvh"]
+  definition: "Satuan berdasarkan ukuran layar. dvh mengikuti bilah alamat ponsel yang muncul dan hilang."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/length"
+- name: "Container Query Units"
+  aliases: ["cqw", "cqh", "cqi"]
+  definition: "Satuan berdasarkan ukuran wadah, bukan ukuran layar."
+- name: "rem dan em"
+  aliases: ["Satuan Relatif"]
+  definition: "rem mengikuti ukuran huruf halaman, sedangkan em mengikuti ukuran huruf elemennya."
+- name: "ch dan lh"
+  aliases: ["Satuan Huruf"]
+  definition: "ch kira-kira selebar angka nol, sedangkan lh setinggi satu baris teks."
+- name: "Custom Properties"
+  aliases: ["CSS Variables", "--nama"]
+  definition: "Nilai bernama yang bisa dipakai ulang dan diubah lewat JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties"
+- name: "@property"
+  aliases: ["Registered Custom Property"]
+  definition: "Memberi tipe pada custom property sehingga nilainya bisa dianimasikan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@property"
+- name: "Style Query"
+  aliases: ["@container style()"]
+  definition: "Aturan yang berlaku bila wadah memiliki nilai custom property tertentu."
+- name: "Selector"
+  aliases: ["Pemilih"]
+  definition: "Pola untuk menentukan elemen mana yang diberi gaya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSS_Selector"
+- name: "Combinator"
+  aliases: ["Child", "Sibling Selector"]
+  definition: "Tanda penghubung antar selector, misalnya anak langsung atau saudara sesudahnya."
+- name: "Pseudo-class"
+  aliases: [":hover", ":nth-child"]
+  definition: "Kata kunci untuk keadaan atau posisi elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-classes"
+- name: "Pseudo-element"
+  aliases: ["::before", "::after"]
+  definition: "Bagian semu dari elemen yang bisa diberi gaya tanpa menambah HTML."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-elements"
+- name: ":has()"
+  aliases: ["Parent Selector"]
+  definition: "Memilih elemen berdasarkan isi atau saudara sesudahnya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:has"
+- name: ":is() dan :where()"
+  aliases: ["Selector List"]
+  definition: "Meringkas beberapa selector. :where tidak menambah specificity sama sekali."
+- name: ":not()"
+  aliases: ["Negation"]
+  definition: "Memilih elemen yang tidak cocok dengan selector tertentu."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:not"
+- name: ":focus-within"
+  aliases: ["Fokus di Dalam"]
+  definition: "Berlaku ketika elemen atau salah satu anaknya sedang difokus."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-within"
+- name: "CSS Nesting"
+  aliases: ["Native Nesting"]
+  definition: "Menulis selector di dalam selector lain langsung di CSS."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting"
+- name: "@scope"
+  aliases: ["Scoped Styles"]
+  definition: "Membatasi aturan hanya untuk satu bagian DOM."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@scope"
+- name: "@supports"
+  aliases: ["Feature Query"]
+  definition: "Menjalankan aturan hanya jika browser mendukung suatu fitur."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports"
+- name: "@import"
+  aliases: ["CSS Import"]
+  definition: "Memuat berkas CSS lain dari dalam CSS."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@import"
+- name: "Anchor Positioning"
+  aliases: ["position-anchor", "position-area"]
+  definition: "Menempelkan elemen melayang pada elemen lain dengan CSS saja."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Anchor_positioning"
+- name: "CSS Transition"
+  aliases: ["transition"]
+  definition: "Perubahan nilai yang berjalan halus dari satu keadaan ke keadaan lain."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions"
+- name: "transition-behavior"
+  aliases: ["allow-discrete"]
+  definition: "Mengizinkan transisi pada properti seperti display."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-behavior"
+- name: "@starting-style"
+  aliases: ["Entry Animation"]
+  definition: "Nilai awal untuk transisi saat elemen baru muncul."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style"
+- name: "CSS Animation"
+  aliases: ["animation", "@keyframes"]
+  definition: "Gerakan dengan beberapa titik kunci yang bisa berulang."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations"
+- name: "cubic-bezier()"
+  aliases: ["Bezier Curve"]
+  definition: "Kurva empat titik yang menentukan percepatan animasi."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function"
+- name: "linear()"
+  aliases: ["Custom Easing"]
+  definition: "Fungsi easing dari banyak titik, sehingga pantulan dan pegas bisa dibuat di CSS."
+- name: "steps()"
+  aliases: ["Stepped Easing"]
+  definition: "Easing yang melompat per tahap, cocok untuk sprite."
+- name: "animation-fill-mode"
+  aliases: ["forwards", "backwards"]
+  definition: "Menentukan nilai sebelum animasi mulai dan sesudah selesai."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-fill-mode"
+- name: "animation-timeline"
+  aliases: ["scroll()", "view()"]
+  definition: "Menghubungkan animasi CSS dengan guliran."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-timeline"
+- name: "interpolate-size"
+  aliases: ["calc-size", "height auto"]
+  definition: "Mengizinkan animasi menuju ukuran otomatis seperti height auto."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/interpolate-size"
+- name: "transform"
+  aliases: ["translate", "rotate", "scale"]
+  definition: "Menggeser, memutar, dan mengubah skala tanpa memengaruhi tata letak."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform"
+- name: "transform-origin"
+  aliases: ["Titik Poros"]
+  definition: "Titik pusat putaran dan skala."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-origin"
+- name: "perspective"
+  aliases: ["Perspektif CSS"]
+  definition: "Jarak khayal ke layar yang menentukan kuatnya kesan 3D."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/perspective"
+- name: "transform-style"
+  aliases: ["preserve-3d"]
+  definition: "Menjaga anak elemen tetap berada di ruang 3D yang sama."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-style"
+- name: "backface-visibility"
+  aliases: ["Sisi Belakang"]
+  definition: "Menyembunyikan sisi belakang elemen yang diputar."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backface-visibility"
+- name: "offset-path"
+  aliases: ["Motion Path CSS"]
+  definition: "Menggerakkan elemen mengikuti garis."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/offset-path"
+- name: "filter"
+  aliases: ["blur", "grayscale"]
+  definition: "Efek gambar seperti kabur, abu-abu, dan bayangan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/filter"
+- name: "backdrop-filter"
+  aliases: ["Background Blur"]
+  definition: "Efek filter pada apa yang ada di belakang elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"
+- name: "mix-blend-mode"
+  aliases: ["Blend Mode"]
+  definition: "Cara warna elemen bercampur dengan yang di belakangnya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mix-blend-mode"
+- name: "clip-path"
+  aliases: ["Masking Shape"]
+  definition: "Memotong elemen dengan bentuk tertentu."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/clip-path"
+- name: "CSS Mask"
+  aliases: ["mask-image"]
+  definition: "Menyembunyikan sebagian elemen dengan gambar atau gradasi."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mask"
+- name: "shape()"
+  aliases: ["CSS Shapes"]
+  definition: "Menulis bentuk melengkung dengan satuan CSS biasa."
+- name: "corner-shape"
+  aliases: ["squircle"]
+  definition: "Menentukan bentuk sudut, misalnya squircle, bukan hanya lengkung lingkaran."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/corner-shape"
+- name: "shape-outside"
+  aliases: ["Text Wrap Shape"]
+  definition: "Membuat teks mengalir mengikuti bentuk benda di sampingnya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/shape-outside"
+- name: "Gradient"
+  aliases: ["linear-gradient", "radial-gradient"]
+  definition: "Peralihan halus antara beberapa warna yang dibuat browser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient"
+- name: "Conic Gradient"
+  aliases: ["conic-gradient"]
+  definition: "Gradasi yang berputar mengelilingi satu titik."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/conic-gradient"
+- name: "box-shadow"
+  aliases: ["Bayangan Kotak"]
+  definition: "Bayangan di luar atau di dalam kotak elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow"
+- name: "text-shadow"
+  aliases: ["Bayangan Teks"]
+  definition: "Bayangan mengikuti bentuk huruf."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-shadow"
+- name: "outline"
+  aliases: ["Garis Luar"]
+  definition: "Garis di luar border yang tidak memengaruhi tata letak, biasa dipakai untuk fokus."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/outline"
+- name: "accent-color"
+  aliases: ["Warna Kontrol"]
+  definition: "Mengubah warna checkbox, radio, dan slider bawaan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/accent-color"
+- name: "color-scheme"
+  aliases: ["Light Dark Native"]
+  definition: "Memberi tahu browser tema halaman supaya kontrol bawaan ikut berubah."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color-scheme"
+- name: "light-dark()"
+  aliases: ["Theme Function"]
+  definition: "Memilih satu dari dua warna menurut tema."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/light-dark"
+- name: "prefers-color-scheme"
+  aliases: ["System Theme"]
+  definition: "Media query untuk tema gelap atau terang perangkat."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme"
+- name: "prefers-contrast"
+  aliases: ["Kontras Tinggi"]
+  definition: "Media query untuk pengguna yang meminta kontras lebih kuat."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-contrast"
+- name: "forced-colors"
+  aliases: ["Windows High Contrast"]
+  definition: "Mode ketika sistem mengganti warna halaman dengan palet pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors"
+- name: "OKLCH"
+  aliases: ["oklch()"]
+  definition: "Ruang warna dengan terang, kepekatan, dan rona yang sesuai penglihatan manusia."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch"
+- name: "OKLab"
+  aliases: ["oklab()"]
+  definition: "Ruang warna yang peralihannya terlihat merata bagi mata."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklab"
+- name: "color-mix()"
+  aliases: ["Mencampur Warna"]
+  definition: "Mencampur dua warna langsung di CSS."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/color-mix"
+- name: "Relative Color Syntax"
+  aliases: ["rgb(from ...)"]
+  definition: "Membuat warna baru dengan mengubah bagian dari warna lain."
+- name: "currentColor"
+  aliases: ["Warna Teks Saat Ini"]
+  definition: "Kata kunci yang mengambil nilai color elemen."
+- name: "Wide Gamut Color"
+  aliases: ["Display P3"]
+  definition: "Warna yang lebih luas daripada sRGB untuk layar modern."
+- name: "Alpha Channel"
+  aliases: ["Transparansi"]
+  definition: "Bagian dari warna yang menentukan tingkat tembus pandang."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Alpha"
+- name: "@font-face"
+  aliases: ["Web Font"]
+  definition: "Memuat font sendiri untuk halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face"
+- name: "font-display"
+  aliases: ["swap", "optional"]
+  definition: "Menentukan apa yang tampil selama font belum dimuat."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-display"
+- name: "size-adjust"
+  aliases: ["Font Metric Override"]
+  definition: "Menyesuaikan ukuran font cadangan supaya teks tidak bergeser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/size-adjust"
+- name: "font-feature-settings"
+  aliases: ["OpenType Features"]
+  definition: "Menyalakan fitur font seperti angka tabular dan ligatur."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-feature-settings"
+- name: "font-variant-numeric"
+  aliases: ["tabular-nums"]
+  definition: "Mengatur bentuk angka, misalnya lebar yang sama di setiap angka."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric"
+- name: "text-wrap"
+  aliases: ["balance", "pretty"]
+  definition: "Mengatur pemenggalan baris judul dan paragraf supaya lebih rapi."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-wrap"
+- name: "text-box-trim"
+  aliases: ["Leading Trim"]
+  definition: "Memotong ruang kosong di atas dan bawah huruf."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-box-trim"
+- name: "line-clamp"
+  aliases: ["-webkit-line-clamp"]
+  definition: "Memotong teks setelah sejumlah baris."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-clamp"
+- name: "text-overflow"
+  aliases: ["ellipsis"]
+  definition: "Menampilkan titik tiga pada teks satu baris yang terpotong."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow"
+- name: "hyphens"
+  aliases: ["Pemenggalan Kata"]
+  definition: "Memenggal kata di ujung baris menurut bahasa halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/hyphens"
+- name: "writing-mode"
+  aliases: ["Teks Vertikal"]
+  definition: "Arah penulisan mendatar atau tegak."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode"
+- name: "user-select"
+  aliases: ["Seleksi Teks"]
+  definition: "Mengizinkan atau mencegah teks dipilih."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/user-select"
+- name: "pointer-events CSS"
+  aliases: ["pointer-events: none"]
+  definition: "Membuat elemen tidak menangkap klik sehingga diteruskan ke belakangnya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/pointer-events"
+- name: "touch-action"
+  aliases: ["Gestur Sentuh"]
+  definition: "Menentukan gestur mana yang ditangani browser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action"
+- name: "will-change"
+  aliases: ["Compositing Hint"]
+  definition: "Petunjuk bahwa suatu properti akan segera berubah. Terlalu banyak malah memboroskan memori."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/will-change"
+- name: "contain"
+  aliases: ["CSS Containment"]
+  definition: "Memberi tahu browser bahwa isi elemen tidak memengaruhi luar, sehingga render lebih ringan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/contain"
+- name: "content-visibility"
+  aliases: ["Render on Demand"]
+  definition: "Menunda render bagian yang belum terlihat."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/content-visibility"
+- name: "CSS Reset"
+  aliases: ["Normalize", "Preflight"]
+  definition: "Aturan awal yang menyamakan gaya bawaan antar browser."
+- name: "BEM"
+  aliases: ["Block Element Modifier"]
+  definition: "Pola penamaan class seperti kartu__judul--besar supaya tidak bentrok."
+- name: "OOCSS"
+  aliases: ["Object-Oriented CSS"]
+  definition: "Memisahkan struktur dan tampilan menjadi class yang bisa digabung."
+- name: "Utility-first CSS"
+  aliases: ["Tailwind Style", "Atomic CSS"]
+  definition: "Menyusun tampilan dari banyak class kecil yang masing-masing mengatur satu hal."
+- name: "CSS Modules"
+  aliases: ["Scoped Class"]
+  definition: "Nama class dibuat unik otomatis untuk setiap berkas."
+- name: "CSS-in-JS"
+  aliases: ["styled-components", "Emotion"]
+  definition: "Menulis gaya di dalam JavaScript, dekat dengan komponennya."
+- name: "Zero-runtime CSS-in-JS"
+  aliases: ["vanilla-extract", "Panda CSS"]
+  definition: "CSS yang ditulis di JavaScript tetapi dikeluarkan menjadi berkas CSS saat build."
+- name: "Preprocessor"
+  aliases: ["Sass", "Less"]
+  definition: "Bahasa tambahan di atas CSS yang diubah menjadi CSS biasa."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSS_preprocessor"
+- name: "PostCSS"
+  aliases: ["CSS Transformer"]
+  definition: "Alat yang mengolah CSS lewat plugin, misalnya menambah awalan browser."
+- name: "Vendor Prefix"
+  aliases: ["-webkit-", "-moz-"]
+  definition: "Awalan untuk fitur yang masih khusus satu browser."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix"
+- name: "Critical CSS"
+  aliases: ["Above-the-fold CSS"]
+  definition: "CSS yang dibutuhkan bagian paling atas dan ditaruh langsung di HTML."
+- name: "Houdini"
+  aliases: ["CSS Houdini"]
+  definition: "Sekumpulan API yang membuka cara kerja mesin CSS untuk JavaScript."
+- name: "Baseline"
+  aliases: ["Web Platform Baseline"]
+  definition: "Penanda bahwa suatu fitur sudah didukung semua browser utama."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Baseline/Compatibility"
+  homonym: true
+- name: "Hairline Border"
+  aliases: ["Garis 1px"]
+  definition: "Garis setipis mungkin, sering dibuat transparan supaya menyatu dengan latar."
+- name: "Hack Padding-bottom"
+  aliases: ["Padding Hack"]
+  definition: "Cara lama menjaga rasio gambar dengan padding persen."
+  replacedBy: "aspect-ratio"
+- name: "Zoom Hack"
+  aliases: ["hasLayout"]
+  definition: "Trik untuk memperbaiki tata letak di Internet Explorer lama."
+  replacedBy: "display: flow-root"
+- name: "CSS Pixel"
+  aliases: ["px"]
+  definition: "Satuan ukuran di halaman, yang bisa terdiri dari beberapa piksel layar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSS_pixel"
+- name: "Device Pixel Ratio"
+  aliases: ["DPR", "Retina"]
+  definition: "Jumlah piksel layar untuk setiap satu piksel CSS."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio"
+- name: "Visual Viewport"
+  aliases: ["Layout Viewport"]
+  definition: "Bagian halaman yang benar-benar terlihat saat pengguna memperbesar layar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Visual_Viewport"
+- name: "Bounding Box"
+  aliases: ["getBoundingClientRect"]
+  definition: "Kotak terkecil yang membungkus sebuah elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Bounding_box"
+- name: "Scroll Container"
+  aliases: ["Wadah Gulir"]
+  definition: "Elemen yang isinya bisa digulir."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Scroll_container"
+- name: "Inset Properties"
+  aliases: ["top", "right", "bottom", "left"]
+  definition: "Properti yang menentukan jarak elemen dari tepi blok acuannya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Inset_properties"
+- name: "Flex Item"
+  aliases: ["Flex Container"]
+  definition: "Anak langsung dari wadah flexbox."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Flex_Item"
+- name: "Grid Track"
+  aliases: ["Grid Row", "Grid Column"]
+  definition: "Ruang di antara dua garis grid, yaitu baris atau kolom."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Grid_Tracks"
+- name: "Grid Line"
+  aliases: ["Garis Grid"]
+  definition: "Garis bernomor yang membatasi baris dan kolom."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Grid_Lines"
+- name: "Grid Cell"
+  aliases: ["Grid Area"]
+  definition: "Satu petak grid, atau gabungan beberapa petak."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Grid_Cell"
+- name: "User Agent Stylesheet"
+  aliases: ["Style Origin"]
+  definition: "Gaya bawaan browser sebelum CSS Anda berlaku."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Style_origin"
+- name: "Interpolation"
+  aliases: ["Tweening"]
+  definition: "Menghitung nilai di antara dua titik, dasar dari setiap transisi."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Interpolation"

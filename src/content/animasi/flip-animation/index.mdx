@@ -1,0 +1,12 @@
+---
+title: "FLIP Animation"
+summary: "Teknik menganimasikan perubahan tata letak dengan ringan."
+aliases: ["Layout Animation", "First Last Invert Play", "Magic Move", "AutoAnimate", "Isotope"]
+keywords: ["susunan berubah halus", "kotak pindah tempat", "urutkan animasi"]
+tags: ["klik", "kartu", "bergerak"]
+use: ["Mengurutkan, menyaring, dan mengubah ukuran"]
+avoid: ["Ratusan elemen sekaligus"]
+a11y: ["Fokus tetap pada elemen yang sama setelah pindah."]
+libraries: ["Motion", "GSAP Flip", "AutoAnimate"]
+---
+Catat posisi awal, terapkan tata letak baru, geser balik ke posisi awal, lalu lepaskan. Yang dianimasikan hanya transform, jadi browser tidak perlu menghitung ulang tata letak setiap frame.

@@ -1,0 +1,16 @@
+---
+title: Container Queries
+summary: Komponen menyesuaikan diri dengan lebar wadahnya, bukan lebar layar.
+aliases: [Element Queries, Component-level Responsive]
+keywords: [responsif, lebar wadah, adaptif, media query, kartu menyesuaikan]
+tags: [kartu, berubah-bentuk]
+use: [Kartu yang muncul di sidebar sekaligus konten utama, Komponen untuk design system]
+avoid: [Mengatur kerangka halaman secara keseluruhan]
+a11y: [Susunan boleh berubah tetapi urutan bacanya harus tetap sama.]
+libraries: [CSS, Tailwind CSS]
+related: [bento-grid, masonry, type-scale]
+refs: [{label: "MDN: CSS container queries", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries"}]
+---
+Beri wadahnya `container-type: inline-size`, lalu tulis aturan dengan `@container`. Di Tailwind cukup pakai kelas `@container` dan awalan seperti `@xs:`.
+
+Geser lebar wadah di playground. Kartu berubah susunan walau ukuran layarnya tetap.

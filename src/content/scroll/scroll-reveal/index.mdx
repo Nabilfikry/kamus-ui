@@ -1,0 +1,16 @@
+---
+title: Scroll Reveal
+summary: Elemen muncul dengan animasi ketika masuk ke area layar yang terlihat.
+aliases: [Reveal on Scroll, Fade In on Scroll, In-view Animation]
+keywords: [muncul saat digulir, scroll, masuk layar, tampil perlahan]
+tags: [scroll, kartu, memudar, bergerak]
+use: [Halaman promosi dengan sedikit bagian, Memberi irama pada cerita yang panjang]
+avoid: [Setiap bagian halaman tanpa pengecualian, Konten yang dicari pengguna dengan cepat]
+a11y: [Pastikan konten tetap terbaca bila JavaScript atau animasi mati.]
+libraries: [Motion, GSAP ScrollTrigger, Intersection Observer]
+related: [stagger, parallax, reduced-motion]
+refs: [{label: "MDN: Intersection Observer API", url: "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API"}]
+---
+`whileInView` memakai Intersection Observer, jadi browser yang memberi tahu ketika elemen terlihat. Opsi `amount` menentukan seberapa banyak bagian elemen yang harus tampak sebelum animasi dimulai.
+
+Aktifkan `once` pada halaman sungguhan supaya animasinya tidak terulang setiap kali pengguna menggulir balik.

@@ -1,0 +1,13 @@
+---
+title: "Focus Trap"
+summary: "Fokus keyboard ditahan di dalam dialog sampai dialog ditutup."
+aliases: ["Focus Management", "Modal Focus", "Inert"]
+keywords: ["tombol tab keluar dari dialog", "fokus hilang", "keyboard"]
+tags: ["klik", "ketik", "form"]
+use: ["Dialog, laci, dan menu layar penuh"]
+avoid: ["Tooltip dan panel yang tidak memblokir halaman"]
+a11y: ["Escape menutup dialog.", "Fokus kembali ke tombol pembuka."]
+libraries: ["Radix UI", "focus-trap", "elemen dialog"]
+refs: [{"label": "APG: Dialog", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"}]
+---
+Elemen dialog dengan showModal sudah menahan fokus dan membuat halaman di belakangnya tidak aktif. Matikan pilihan itu dan tekan Tab untuk melihat bedanya.

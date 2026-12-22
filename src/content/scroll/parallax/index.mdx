@@ -1,0 +1,16 @@
+---
+title: Parallax
+summary: Lapisan depan dan belakang bergerak dengan kecepatan berbeda saat digulir sehingga terasa berdimensi.
+aliases: [Parallax Scrolling, Depth Scroll]
+keywords: [gulir, scroll, kedalaman, latar bergerak lambat, lapisan]
+tags: [scroll, gambar, bergerak]
+use: [Halaman cerita atau kampanye, Memberi kedalaman pada gambar pembuka]
+avoid: [Halaman kerja dan dokumentasi, Teks panjang yang harus dibaca]
+a11y: [Termasuk pemicu pusing yang umum sehingga wajib mati pada reduced motion.]
+libraries: [Motion, GSAP ScrollTrigger, CSS scroll-driven animations]
+related: [scroll-reveal, reduced-motion, tilt-card]
+refs: [{label: "Motion: scroll animations", url: "https://motion.dev/docs/react-scroll-animations"}]
+---
+Posisi gulir diubah menjadi pergeseran lapisan. Lapisan jauh hampir mengikuti layar sehingga tampak lambat, sedangkan lapisan dekat bergerak normal.
+
+`useTransform` memperbarui `transform` langsung pada elemen tanpa merender ulang komponen React.

@@ -1,0 +1,244 @@
+- name: "HTTP"
+  aliases: ["Hypertext Transfer Protocol"]
+  definition: "Aturan pertukaran data antara browser dan server."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/HTTP"
+- name: "HTTPS"
+  aliases: ["HTTP Aman"]
+  definition: "HTTP yang dienkripsi dengan TLS."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/HTTPS"
+- name: "HTTP/2 dan HTTP/3"
+  aliases: ["QUIC"]
+  definition: "Versi baru HTTP yang mengirim banyak berkas bersamaan dengan lebih cepat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/HTTP_3"
+- name: "TLS"
+  aliases: ["SSL"]
+  definition: "Lapisan enkripsi untuk koneksi internet."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/TLS"
+- name: "DNS"
+  aliases: ["Domain Name System"]
+  definition: "Buku alamat yang mengubah nama domain menjadi alamat IP."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/DNS"
+- name: "HTTP Method"
+  aliases: ["GET", "POST", "PUT", "DELETE"]
+  definition: "Kata kerja yang menjelaskan maksud permintaan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods"
+- name: "Status Code"
+  aliases: ["200", "404", "500"]
+  definition: "Angka tiga digit yang menjelaskan hasil permintaan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+- name: "HTTP Header"
+  aliases: ["Header"]
+  definition: "Keterangan tambahan dalam permintaan dan jawaban."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/HTTP_header"
+  homonym: true
+- name: "Query String"
+  aliases: ["Query Parameter"]
+  definition: "Bagian alamat setelah tanda tanya yang membawa nilai."
+- name: "Payload"
+  aliases: ["Request Body"]
+  definition: "Isi data yang dikirim."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Payload_body"
+- name: "REST"
+  aliases: ["RESTful API"]
+  definition: "Gaya API yang memandang data sebagai sumber daya dengan alamat sendiri."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/REST"
+- name: "GraphQL"
+  aliases: ["Query Language"]
+  definition: "Bahasa untuk meminta tepat data yang dibutuhkan."
+- name: "tRPC"
+  aliases: ["Typesafe API"]
+  definition: "API yang tipenya langsung dikenali klien TypeScript."
+- name: "gRPC"
+  aliases: ["Protocol Buffers"]
+  definition: "Panggilan antar layanan dengan format biner."
+- name: "OpenAPI"
+  aliases: ["Swagger"]
+  definition: "Format standar untuk mendeskripsikan API."
+- name: "WebSocket"
+  aliases: ["WS"]
+  definition: "Koneksi dua arah yang tetap terbuka."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
+- name: "Server-Sent Events"
+  aliases: ["SSE", "EventSource"]
+  definition: "Aliran data satu arah dari server ke browser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events"
+- name: "Long Polling"
+  aliases: ["Permintaan Ditahan"]
+  definition: "Server menahan jawaban sampai ada data baru."
+- name: "Rate Limiting"
+  aliases: ["Batas Permintaan"]
+  definition: "Membatasi jumlah permintaan dalam waktu tertentu."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Rate_limit"
+- name: "Exponential Backoff"
+  aliases: ["Coba Ulang Bertahap"]
+  definition: "Jeda percobaan ulang yang makin lama makin panjang."
+- name: "Latency"
+  aliases: ["Latensi"]
+  definition: "Waktu tunggu sampai data mulai diterima."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Latency"
+- name: "Bandwidth"
+  aliases: ["Lebar Pita"]
+  definition: "Jumlah data yang bisa dikirim per detik."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Bandwidth"
+- name: "Cache-Control"
+  aliases: ["max-age", "immutable"]
+  definition: "Header yang mengatur lama penyimpanan cache."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control"
+- name: "ETag"
+  aliases: ["304 Not Modified"]
+  definition: "Penanda versi berkas untuk mengecek apakah isinya berubah."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag"
+- name: "Origin"
+  aliases: ["Asal"]
+  definition: "Gabungan protokol, domain, dan port."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Origin"
+- name: "Same-origin Policy"
+  aliases: ["SOP"]
+  definition: "Aturan browser yang membatasi akses antar asal yang berbeda."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Same-origin_policy"
+- name: "CORS"
+  aliases: ["Cross-Origin Resource Sharing"]
+  definition: "Cara server mengizinkan permintaan dari asal lain."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CORS"
+- name: "Preflight Request"
+  aliases: ["OPTIONS Request"]
+  definition: "Permintaan pemeriksaan sebelum permintaan lintas asal tertentu."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Preflight_request"
+- name: "XSS"
+  aliases: ["Cross-site Scripting"]
+  definition: "Serangan yang menyisipkan skrip ke halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Cross-site_scripting"
+- name: "CSRF"
+  aliases: ["Cross-site Request Forgery"]
+  definition: "Serangan yang membuat browser korban mengirim permintaan tanpa disadari."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSRF"
+- name: "CSP"
+  aliases: ["Content Security Policy"]
+  definition: "Daftar sumber yang boleh dimuat halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSP"
+- name: "Clickjacking"
+  aliases: ["UI Redressing"]
+  definition: "Halaman disembunyikan di atas halaman lain supaya korban salah klik."
+  url: "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Clickjacking"
+- name: "SRI"
+  aliases: ["Subresource Integrity"]
+  definition: "Pemeriksaan bahwa berkas dari server lain tidak berubah."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SRI"
+- name: "Sanitization"
+  aliases: ["Pembersihan Input"]
+  definition: "Membuang bagian berbahaya dari HTML pengguna."
+- name: "HttpOnly Cookie"
+  aliases: ["Secure", "SameSite"]
+  definition: "Cookie yang tidak bisa dibaca JavaScript."
+- name: "Authentication"
+  aliases: ["Autentikasi"]
+  definition: "Memastikan siapa pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Authentication"
+- name: "Authorization"
+  aliases: ["Otorisasi"]
+  definition: "Memastikan apa yang boleh dilakukan pengguna."
+- name: "Session"
+  aliases: ["Sesi"]
+  definition: "Keadaan masuk yang diingat server."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Session"
+- name: "JWT"
+  aliases: ["JSON Web Token"]
+  definition: "Token bertanda tangan yang memuat identitas pengguna."
+- name: "OAuth"
+  aliases: ["OpenID Connect"]
+  definition: "Standar memberi akses lewat akun lain tanpa membagikan sandi."
+- name: "Single Sign-on"
+  aliases: ["SSO"]
+  definition: "Satu kali masuk untuk banyak aplikasi."
+- name: "Multi-factor Authentication"
+  aliases: ["MFA", "2FA", "OTP"]
+  definition: "Masuk dengan lebih dari satu bukti."
+- name: "Passkey"
+  aliases: ["Kunci Sandi"]
+  definition: "Pengganti sandi yang tersimpan di perangkat dan tahan penipuan."
+- name: "HSTS"
+  aliases: ["Strict-Transport-Security"]
+  definition: "Memaksa browser selalu memakai HTTPS."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/HSTS"
+- name: "Man-in-the-middle"
+  aliases: ["MITM"]
+  definition: "Penyerang menyadap di antara dua pihak."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/MitM"
+- name: "Phishing"
+  aliases: ["Situs Palsu"]
+  definition: "Penipuan yang meniru situs asli untuk mencuri data."
+  url: "https://developer.mozilla.org/en-US/docs/Web/Security/Attacks/Phishing"
+- name: "CAPTCHA"
+  aliases: ["Uji Manusia"]
+  definition: "Pemeriksaan untuk membedakan manusia dan bot."
+- name: "Supply Chain Attack"
+  aliases: ["Paket Berbahaya"]
+  definition: "Serangan lewat paket atau alat yang dipakai proyek."
+- name: "Prompt Injection"
+  aliases: ["Injeksi Perintah"]
+  definition: "Teks yang menyelipkan perintah tersembunyi untuk model AI."
+- name: "Encryption"
+  aliases: ["Enkripsi"]
+  definition: "Mengacak data supaya hanya bisa dibaca pemilik kunci."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Encryption"
+- name: "Hashing"
+  aliases: ["Fungsi Hash"]
+  definition: "Mengubah data menjadi sidik pendek yang tidak bisa dikembalikan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Hash_function"
+- name: "URL"
+  aliases: ["URI", "Alamat Web"]
+  definition: "Alamat lengkap sebuah halaman atau berkas."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/URL"
+- name: "Domain Name"
+  aliases: ["TLD", "Subdomain"]
+  definition: "Nama situs yang mudah diingat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Domain_name"
+- name: "AJAX"
+  aliases: ["Permintaan Latar"]
+  definition: "Istilah lama untuk mengambil data tanpa memuat ulang halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/AJAX"
+  replacedBy: "Fetch API"
+- name: "API"
+  aliases: ["Application Programming Interface"]
+  definition: "Cara satu program meminta sesuatu dari program lain."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/API"
+- name: "CRUD"
+  aliases: ["Create", "Read", "Update", "Delete"]
+  definition: "Empat operasi dasar pada data."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CRUD"
+- name: "Nonce"
+  aliases: ["Number Used Once"]
+  definition: "Nilai acak sekali pakai, misalnya untuk mengizinkan skrip di CSP."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Nonce"
+- name: "Secure Context"
+  aliases: ["HTTPS Only API"]
+  definition: "Halaman aman yang boleh memakai API sensitif seperti kamera."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Secure_Context"
+- name: "Session Hijacking"
+  aliases: ["Pencurian Sesi"]
+  definition: "Penyerang memakai sesi milik pengguna lain."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Session_Hijacking"
+- name: "SQL Injection"
+  aliases: ["Injeksi SQL"]
+  definition: "Serangan yang menyisipkan perintah ke basis data."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SQL_Injection"
+- name: "OWASP"
+  aliases: ["OWASP Top 10"]
+  definition: "Organisasi yang menerbitkan daftar risiko keamanan web terbesar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/OWASP"
+- name: "Principle of Least Privilege"
+  aliases: ["Hak Seperlunya"]
+  definition: "Setiap bagian hanya diberi izin yang dibutuhkan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Principle_of_least_privilege"
+- name: "Browser Fingerprinting"
+  aliases: ["Sidik Browser"]
+  definition: "Mengenali pengguna dari kombinasi ciri perangkatnya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Fingerprinting"
+- name: "RSS"
+  aliases: ["Atom Feed"]
+  definition: "Format untuk mengikuti isi terbaru sebuah situs."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/RSS"
+- name: "WHATWG dan W3C"
+  aliases: ["Badan Standar Web"]
+  definition: "Organisasi yang menyusun standar HTML, CSS, dan web."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/WHATWG"

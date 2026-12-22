@@ -1,0 +1,434 @@
+- name: "Semantic HTML"
+  aliases: ["HTML Semantik"]
+  definition: "Memakai elemen sesuai arti isinya, misalnya nav untuk navigasi dan button untuk tombol. Browser dan pembaca layar jadi memahami struktur halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Semantics"
+- name: "DOM"
+  aliases: ["Document Object Model"]
+  definition: "Susunan halaman dalam bentuk pohon objek yang bisa dibaca dan diubah oleh JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
+- name: "Virtual DOM"
+  aliases: ["VDOM"]
+  definition: "Salinan ringan dari DOM di memori. Framework membandingkan versi lama dan baru lalu hanya mengubah bagian yang berbeda."
+- name: "Shadow DOM"
+  aliases: ["Shadow Tree"]
+  definition: "Pohon DOM terpisah di dalam sebuah elemen. Gaya dan strukturnya tidak bercampur dengan halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM"
+- name: "Web Components"
+  aliases: ["Custom Elements"]
+  definition: "Kumpulan standar browser untuk membuat elemen HTML sendiri yang bisa dipakai di framework apa pun."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_components"
+- name: "Custom Element"
+  aliases: ["Elemen Kustom"]
+  definition: "Elemen HTML buatan sendiri yang namanya mengandung tanda hubung, misalnya kartu-produk."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements"
+- name: "Template Element"
+  aliases: ["template"]
+  definition: "Elemen yang isinya tidak ditampilkan sampai disalin oleh JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template"
+- name: "Slot"
+  aliases: ["Named Slot"]
+  definition: "Tempat di dalam komponen yang diisi oleh pemakainya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot"
+- name: "Declarative Shadow DOM"
+  aliases: ["DSD"]
+  definition: "Cara menulis shadow DOM langsung di HTML, sehingga komponen bisa dirender dari server."
+- name: "Doctype"
+  aliases: ["<!DOCTYPE html>"]
+  definition: "Baris pertama dokumen yang meminta browser memakai mode standar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Doctype"
+- name: "Quirks Mode"
+  aliases: ["Mode Quirks"]
+  definition: "Mode browser yang meniru perilaku lama ketika doctype tidak ada."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Quirks_mode_and_standards_mode"
+- name: "Metadata"
+  aliases: ["meta tag"]
+  definition: "Data tentang halaman di dalam head, misalnya judul, deskripsi, dan pengaturan viewport."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Metadata"
+- name: "Viewport Meta Tag"
+  aliases: ["meta viewport"]
+  definition: "Tag yang membuat lebar halaman mengikuti lebar perangkat, bukan lebar desktop yang diperkecil."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Viewport"
+- name: "Open Graph"
+  aliases: ["OG Tags", "Social Preview"]
+  definition: "Metadata yang menentukan judul, gambar, dan deskripsi saat tautan dibagikan di media sosial."
+- name: "Structured Data"
+  aliases: ["Schema.org", "JSON-LD"]
+  definition: "Data terstruktur yang membantu mesin pencari memahami isi halaman, misalnya resep atau produk."
+- name: "Canonical URL"
+  aliases: ["rel canonical"]
+  definition: "Alamat utama dari halaman yang bisa dibuka lewat beberapa alamat."
+- name: "Favicon"
+  aliases: ["Ikon Tab"]
+  definition: "Ikon kecil situs di tab browser dan bookmark."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Favicon"
+- name: "Web App Manifest"
+  aliases: ["manifest.json"]
+  definition: "Berkas berisi nama, ikon, dan tampilan aplikasi web ketika dipasang di perangkat."
+- name: "PWA"
+  aliases: ["Progressive Web App"]
+  definition: "Aplikasi web yang bisa dipasang, bekerja saat luring, dan terasa seperti aplikasi asli."
+  url: "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"
+- name: "Service Worker"
+  aliases: ["SW"]
+  definition: "Skrip yang berjalan di belakang halaman untuk menyimpan cache, bekerja luring, dan menerima notifikasi."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API"
+- name: "Web Worker"
+  aliases: ["Worker Thread"]
+  definition: "Skrip di utas terpisah supaya pekerjaan berat tidak membekukan tampilan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API"
+- name: "Shared Worker"
+  aliases: ["SharedWorker"]
+  definition: "Worker yang bisa dipakai bersama oleh beberapa tab dari asal yang sama."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/SharedWorker"
+- name: "Worklet"
+  aliases: ["Paint Worklet", "Audio Worklet"]
+  definition: "Skrip kecil yang ikut dalam proses render atau audio browser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Worklet"
+- name: "Popover API"
+  aliases: ["popover attribute"]
+  definition: "Atribut bawaan untuk menampilkan elemen di lapisan teratas tanpa JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API"
+- name: "Dialog Element"
+  aliases: ["dialog", "showModal"]
+  definition: "Elemen bawaan untuk dialog, lengkap dengan penahan fokus dan latar gelap."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"
+- name: "Top Layer"
+  aliases: ["Lapisan Teratas"]
+  definition: "Lapisan khusus browser di atas semua z-index, dipakai oleh dialog, popover, dan layar penuh."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Top_layer"
+- name: "Details dan Summary"
+  aliases: ["details element"]
+  definition: "Pasangan elemen bawaan untuk isi yang bisa dibuka dan ditutup."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details"
+- name: "Inert"
+  aliases: ["inert attribute"]
+  definition: "Atribut yang membuat bagian halaman tidak bisa difokus, diklik, atau dibaca pembaca layar."
+- name: "Data Attribute"
+  aliases: ["data-*", "dataset"]
+  definition: "Atribut buatan sendiri yang diawali data- untuk menyimpan nilai kecil di elemen."
+- name: "Boolean Attribute"
+  aliases: ["Atribut Boolean"]
+  definition: "Atribut yang artinya aktif hanya dengan dituliskan, misalnya disabled atau checked."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Boolean/HTML"
+- name: "Void Element"
+  aliases: ["Self-closing Tag"]
+  definition: "Elemen yang tidak punya isi dan penutup, misalnya img, input, dan br."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Void_element"
+- name: "Block-level Content"
+  aliases: ["Elemen Blok"]
+  definition: "Elemen yang secara bawaan memakai satu baris penuh."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Block-level_content"
+- name: "Inline-level Content"
+  aliases: ["Elemen Inline"]
+  definition: "Elemen yang mengalir di dalam baris teks."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Inline-level_content"
+- name: "Landmark Element"
+  aliases: ["main", "nav", "header"]
+  definition: "Elemen yang menandai wilayah utama halaman sehingga mudah dilompati pembaca layar."
+  homonym: true
+- name: "Heading Hierarchy"
+  aliases: ["h1 sampai h6"]
+  definition: "Urutan tingkat judul yang membentuk kerangka halaman. Tingkatnya dipilih menurut struktur, bukan ukuran huruf."
+- name: "Fieldset"
+  aliases: ["legend"]
+  definition: "Elemen pengelompok beberapa kolom form dengan satu judul."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset"
+- name: "Constraint Validation"
+  aliases: ["Validasi Bawaan Browser"]
+  definition: "Pemeriksaan form bawaan lewat atribut seperti required, pattern, dan type."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation"
+- name: "Autocomplete Attribute"
+  aliases: ["autofill"]
+  definition: "Atribut yang memberi tahu browser jenis data sebuah kolom supaya bisa diisi otomatis."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete"
+- name: "Inputmode"
+  aliases: ["Keyboard Virtual"]
+  definition: "Atribut yang menentukan jenis papan ketik di ponsel, misalnya angka atau email."
+- name: "Responsive Images"
+  aliases: ["srcset", "sizes"]
+  definition: "Cara menyediakan beberapa ukuran gambar supaya browser memilih yang paling sesuai."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images"
+- name: "Picture Element"
+  aliases: ["picture", "art direction"]
+  definition: "Elemen untuk menyediakan potongan atau format gambar berbeda menurut layar."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture"
+- name: "Iframe"
+  aliases: ["Inline Frame"]
+  definition: "Elemen yang menampilkan halaman lain di dalam halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe"
+- name: "Sandbox Attribute"
+  aliases: ["iframe sandbox"]
+  definition: "Atribut yang membatasi hal yang boleh dilakukan isi sebuah iframe."
+- name: "Canvas API"
+  aliases: ["canvas 2D"]
+  definition: "Bidang gambar piksel yang dilukis lewat JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API"
+- name: "SVG"
+  aliases: ["Scalable Vector Graphics"]
+  definition: "Format gambar dari garis dan bentuk yang tetap tajam di ukuran apa pun."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SVG"
+- name: "viewBox"
+  aliases: ["SVG Coordinate System"]
+  definition: "Atribut yang menentukan sistem koordinat SVG, sehingga gambarnya bisa diskalakan."
+- name: "WebGL"
+  aliases: ["OpenGL ES di Web"]
+  definition: "API untuk menggambar 2D dan 3D memakai kartu grafis."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API"
+- name: "WebGPU"
+  aliases: ["GPU API"]
+  definition: "Penerus WebGL yang lebih dekat dengan kartu grafis modern dan mendukung komputasi umum."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API"
+- name: "Intersection Observer"
+  aliases: ["IntersectionObserver"]
+  definition: "API untuk mengetahui kapan sebuah elemen masuk atau keluar dari layar."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API"
+- name: "Resize Observer"
+  aliases: ["ResizeObserver"]
+  definition: "API untuk mengetahui perubahan ukuran sebuah elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver"
+- name: "Mutation Observer"
+  aliases: ["MutationObserver"]
+  definition: "API untuk mengetahui perubahan pada DOM."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver"
+- name: "Performance Observer"
+  aliases: ["PerformanceObserver"]
+  definition: "API untuk menerima catatan kinerja halaman saat terjadi."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/PerformanceObserver"
+- name: "requestAnimationFrame"
+  aliases: ["rAF"]
+  definition: "Meminta browser menjalankan fungsi tepat sebelum gambar berikutnya dilukis."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame"
+- name: "requestIdleCallback"
+  aliases: ["rIC"]
+  definition: "Menjalankan pekerjaan ringan ketika browser sedang senggang."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestIdleCallback"
+- name: "Event Bubbling"
+  aliases: ["Bubbling"]
+  definition: "Peristiwa merambat dari elemen yang disentuh ke semua induknya."
+  url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling"
+- name: "Event Capturing"
+  aliases: ["Capture Phase"]
+  definition: "Tahap sebelum bubbling, ketika peristiwa turun dari dokumen menuju elemen tujuan."
+- name: "Event Delegation"
+  aliases: ["Delegasi Event"]
+  definition: "Memasang satu pendengar di induk untuk menangani banyak anak."
+- name: "Passive Event Listener"
+  aliases: ["passive: true"]
+  definition: "Janji bahwa pendengar tidak akan membatalkan guliran, sehingga guliran tetap lancar."
+- name: "Pointer Events"
+  aliases: ["pointerdown", "pointermove"]
+  definition: "Satu jenis peristiwa untuk mouse, sentuhan, dan pena."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events"
+- name: "Pointer Capture"
+  aliases: ["setPointerCapture"]
+  definition: "Mengunci semua gerakan penunjuk ke satu elemen selama diseret."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Element/setPointerCapture"
+- name: "Drag and Drop API"
+  aliases: ["HTML5 DnD"]
+  definition: "API bawaan untuk menyeret elemen dan file."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API"
+- name: "Clipboard API"
+  aliases: ["navigator.clipboard"]
+  definition: "API untuk membaca dan menulis papan klip dengan izin pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API"
+- name: "Web Share API"
+  aliases: ["navigator.share"]
+  definition: "Membuka lembar berbagi bawaan perangkat."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Share_API"
+- name: "Fullscreen API"
+  aliases: ["requestFullscreen"]
+  definition: "Menampilkan elemen memenuhi seluruh layar."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API"
+- name: "History API"
+  aliases: ["pushState"]
+  definition: "Mengubah alamat di browser tanpa memuat ulang halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/History_API"
+- name: "Navigation API"
+  aliases: ["navigation.navigate"]
+  definition: "API baru untuk menangani perpindahan halaman di aplikasi satu halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Navigation_API"
+- name: "Fetch API"
+  aliases: ["fetch"]
+  definition: "Cara standar mengambil data dari server dengan promise."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API"
+- name: "XMLHttpRequest"
+  aliases: ["XHR"]
+  definition: "Cara lama mengambil data tanpa memuat ulang halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest"
+  replacedBy: "Fetch API"
+- name: "AbortController"
+  aliases: ["AbortSignal"]
+  definition: "Objek untuk membatalkan permintaan atau pekerjaan asinkron."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/AbortController"
+- name: "Streams API"
+  aliases: ["ReadableStream"]
+  definition: "Mengolah data sedikit demi sedikit saat datang, tanpa menunggu semuanya."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Streams_API"
+- name: "FormData"
+  aliases: ["multipart/form-data"]
+  definition: "Objek yang mengumpulkan isi form dan file untuk dikirim."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/FormData"
+- name: "File API"
+  aliases: ["FileReader", "Blob"]
+  definition: "API untuk membaca file yang dipilih pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/File_API"
+- name: "Blob"
+  aliases: ["Binary Large Object"]
+  definition: "Objek berisi data mentah seperti gambar atau audio."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Blob"
+- name: "Local Storage"
+  aliases: ["localStorage"]
+  definition: "Penyimpanan kecil di browser yang tetap ada setelah ditutup."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+- name: "Session Storage"
+  aliases: ["sessionStorage"]
+  definition: "Penyimpanan kecil yang hilang ketika tab ditutup."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage"
+- name: "IndexedDB"
+  aliases: ["IDB"]
+  definition: "Basis data di dalam browser untuk data besar dan terstruktur."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API"
+- name: "Cache API"
+  aliases: ["CacheStorage"]
+  definition: "Tempat menyimpan pasangan permintaan dan jawaban, biasanya dipakai service worker."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Cache"
+- name: "Cookie"
+  aliases: ["HTTP Cookie"]
+  definition: "Data kecil yang disimpan browser dan ikut dikirim ke server."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Cookie"
+- name: "BroadcastChannel"
+  aliases: ["Cross-tab Messaging"]
+  definition: "Saluran pesan antar tab dari asal yang sama."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/BroadcastChannel"
+- name: "postMessage"
+  aliases: ["Window Messaging"]
+  definition: "Mengirim pesan antar jendela atau iframe, termasuk yang berbeda asal."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage"
+- name: "Geolocation API"
+  aliases: ["Lokasi Pengguna"]
+  definition: "API untuk meminta posisi perangkat dengan izin pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API"
+- name: "Notifications API"
+  aliases: ["Notifikasi Browser"]
+  definition: "API untuk menampilkan notifikasi sistem."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API"
+- name: "Push API"
+  aliases: ["Web Push"]
+  definition: "Menerima pesan dari server walaupun halaman tidak terbuka."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Push_API"
+- name: "Permissions API"
+  aliases: ["navigator.permissions"]
+  definition: "Memeriksa izin yang sudah atau belum diberikan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API"
+- name: "Web Audio API"
+  aliases: ["AudioContext"]
+  definition: "API untuk membuat, mengolah, dan memutar suara."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
+- name: "Web Speech API"
+  aliases: ["Speech Recognition"]
+  definition: "API untuk mengenali suara dan membacakan teks."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API"
+- name: "WebRTC"
+  aliases: ["Real-Time Communication"]
+  definition: "Teknologi untuk panggilan suara, video, dan data langsung antar browser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API"
+- name: "Vibration API"
+  aliases: ["navigator.vibrate"]
+  definition: "Menggetarkan perangkat yang mendukung."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API"
+- name: "Web Animations API"
+  aliases: ["WAAPI", "element.animate"]
+  definition: "Menjalankan animasi setara CSS lewat JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API"
+- name: "View Transition API"
+  aliases: ["startViewTransition"]
+  definition: "API untuk menganimasikan perubahan tampilan atau perpindahan halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"
+- name: "Speculation Rules"
+  aliases: ["Prerender"]
+  definition: "Aturan yang meminta browser menyiapkan halaman berikutnya lebih awal."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Speculation_Rules_API"
+- name: "WebAssembly"
+  aliases: ["Wasm"]
+  definition: "Format biner yang menjalankan kode dari bahasa lain hampir secepat kode asli."
+  url: "https://developer.mozilla.org/en-US/docs/WebAssembly"
+- name: "Trusted Types"
+  aliases: ["DOM XSS Protection"]
+  definition: "Aturan browser yang menolak teks mentah pada fungsi rawan seperti innerHTML."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Trusted_Types_API"
+- name: "WebAuthn"
+  aliases: ["Passkey", "Web Authentication"]
+  definition: "API untuk masuk dengan sidik jari, wajah, atau kunci keamanan tanpa sandi."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API"
+- name: "Payment Request API"
+  aliases: ["Pembayaran Browser"]
+  definition: "API untuk memakai data pembayaran yang tersimpan di browser."
+  url: "https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API"
+- name: "Contenteditable"
+  aliases: ["Editable Region"]
+  definition: "Atribut yang membuat isi elemen bisa diketik langsung."
+- name: "Entity"
+  aliases: ["HTML Entity"]
+  definition: "Penulisan karakter khusus di HTML, misalnya &amp; untuk tanda dan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Character_reference"
+- name: "Marquee Element"
+  aliases: ["<marquee>"]
+  definition: "Elemen lama untuk teks berjalan."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/marquee"
+  replacedBy: "Animasi CSS atau topik Marquee"
+- name: "CSSOM"
+  aliases: ["CSS Object Model"]
+  definition: "Pohon objek dari semua aturan CSS yang bisa dibaca JavaScript."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSSOM"
+- name: "Browser Engine"
+  aliases: ["Blink", "Gecko", "WebKit"]
+  definition: "Mesin yang mengubah HTML dan CSS menjadi tampilan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Engine/Rendering"
+- name: "User Agent"
+  aliases: ["UA String"]
+  definition: "Teks identitas yang dikirim browser ke server."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/User_agent"
+- name: "Progressive Enhancement"
+  aliases: ["Peningkatan Bertahap"]
+  definition: "Mulai dari isi yang bekerja di mana saja, lalu tambahkan kemampuan untuk browser yang lebih baru."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement"
+- name: "Graceful Degradation"
+  aliases: ["Turun dengan Anggun"]
+  definition: "Fitur modern tetap punya versi sederhana di browser lama."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Graceful_degradation"
+- name: "Replaced Element"
+  aliases: ["img", "video", "iframe"]
+  definition: "Elemen yang isinya berasal dari luar dan tidak diatur CSS halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Replaced_element_properties"
+- name: "Soft Navigation"
+  aliases: ["SPA Navigation"]
+  definition: "Perpindahan halaman di aplikasi tanpa memuat dokumen baru."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Soft_navigation"
+- name: "Robots.txt"
+  aliases: ["Crawler Rules"]
+  definition: "Berkas yang memberi tahu mesin pencari bagian mana yang boleh dibaca."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Robots.txt"
+- name: "WebVTT"
+  aliases: [".vtt"]
+  definition: "Format berkas untuk takarir video."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/WebVTT"
+- name: "MathML"
+  aliases: ["Rumus Matematika"]
+  definition: "Bahasa untuk menampilkan rumus di halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/MathML"
+- name: "MIME Type"
+  aliases: ["Content-Type"]
+  definition: "Penanda jenis berkas, misalnya text/html atau image/png."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/MIME_type"
+- name: "Data URL"
+  aliases: ["Base64 Image"]
+  definition: "Isi berkas yang ditulis langsung di dalam alamat."
+  url: "https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Schemes/data"
+- name: "Raster Image"
+  aliases: ["PNG", "JPEG", "GIF"]
+  definition: "Gambar yang tersusun dari piksel dan pecah saat diperbesar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Raster_image"
+- name: "Lossy dan Lossless"
+  aliases: ["Kompresi Gambar"]
+  definition: "Lossy membuang sebagian detail supaya kecil, sedangkan lossless tidak membuang apa pun."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Lossy_compression"

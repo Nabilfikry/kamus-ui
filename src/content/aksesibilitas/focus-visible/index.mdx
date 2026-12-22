@@ -1,0 +1,16 @@
+---
+title: Focus Visible
+summary: Garis penanda yang menunjukkan elemen mana yang aktif saat memakai keyboard.
+aliases: [Focus Ring, Focus Indicator]
+keywords: [keyboard, tab, garis fokus, outline, navigasi keyboard]
+tags: [tombol]
+use: [Semua elemen yang bisa ditekan atau diisi]
+avoid: [Menghapus outline tanpa pengganti]
+a11y: [Kontras penanda minimal 3 banding 1 terhadap sekitarnya., Jangan sampai penanda tertutup header yang menempel.]
+libraries: [CSS]
+related: [color-contrast, reduced-motion, tooltip]
+refs: [{label: "MDN: :focus-visible", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-visible"}]
+---
+`:focus` aktif juga saat tombol diklik dengan mouse, sehingga banyak orang tergoda menghapusnya. `:focus-visible` hanya aktif ketika browser menilai penandanya dibutuhkan, terutama saat memakai keyboard.
+
+Klik di dalam demo, lalu tekan Tab untuk melihat penandanya berpindah.

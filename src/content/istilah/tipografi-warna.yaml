@@ -1,0 +1,249 @@
+- name: "Typography"
+  aliases: ["Tipografi"]
+  definition: "Seni menyusun huruf supaya terbaca dan punya karakter."
+- name: "Typeface dan Font"
+  aliases: ["Keluarga Huruf"]
+  definition: "Typeface adalah rancangan hurufnya, font adalah berkas atau gaya tertentu di dalamnya."
+- name: "Serif"
+  aliases: ["Huruf Berkait"]
+  definition: "Huruf dengan kait kecil di ujung garisnya."
+- name: "Sans Serif"
+  aliases: ["Huruf Tanpa Kait"]
+  definition: "Huruf tanpa kait, umum dipakai di antarmuka."
+- name: "Slab Serif"
+  aliases: ["Egyptian"]
+  definition: "Huruf dengan kait tebal dan persegi."
+- name: "Monospace"
+  aliases: ["Fixed Width"]
+  definition: "Huruf dengan lebar yang sama, biasa dipakai untuk kode."
+- name: "Display Type"
+  aliases: ["Huruf Judul"]
+  definition: "Huruf yang dirancang untuk ukuran besar."
+- name: "Script Type"
+  aliases: ["Huruf Sambung"]
+  definition: "Huruf yang meniru tulisan tangan."
+- name: "Blackletter"
+  aliases: ["Gothic Type"]
+  definition: "Huruf tebal bersudut dari naskah Eropa abad pertengahan."
+- name: "Grotesque"
+  aliases: ["Neo-grotesque"]
+  definition: "Sans serif awal yang netral, misalnya Helvetica."
+- name: "Geometric Sans"
+  aliases: ["Sans Geometris"]
+  definition: "Sans serif yang dibangun dari lingkaran dan garis lurus."
+- name: "Humanist Sans"
+  aliases: ["Sans Humanis"]
+  definition: "Sans serif yang bentuknya mengikuti goresan tangan."
+- name: "Font Weight"
+  aliases: ["Ketebalan Huruf"]
+  definition: "Tingkat tebal huruf, dari 100 sampai 900."
+- name: "Italic dan Oblique"
+  aliases: ["Huruf Miring"]
+  definition: "Italic digambar khusus, sedangkan oblique hanya dimiringkan."
+- name: "Variable Font"
+  aliases: ["Font Variabel"]
+  definition: "Satu berkas font yang ketebalan dan lebarnya bisa diatur bebas."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts"
+- name: "Optical Size"
+  aliases: ["opsz"]
+  definition: "Bentuk huruf yang disesuaikan untuk ukuran kecil atau besar."
+- name: "System Font Stack"
+  aliases: ["system-ui"]
+  definition: "Memakai font bawaan perangkat tanpa mengunduh."
+- name: "Fallback Font"
+  aliases: ["Font Cadangan"]
+  definition: "Font yang dipakai ketika font utama tidak tersedia."
+- name: "Font Pairing"
+  aliases: ["Pasangan Font"]
+  definition: "Memadukan dua font yang saling melengkapi."
+- name: "Kerning"
+  aliases: ["Jarak Pasangan Huruf"]
+  definition: "Menyesuaikan jarak antara dua huruf tertentu."
+- name: "Tracking"
+  aliases: ["Letter Spacing"]
+  definition: "Jarak seragam di antara semua huruf."
+- name: "Leading"
+  aliases: ["Line Height"]
+  definition: "Jarak antar baris teks."
+- name: "Measure"
+  aliases: ["Panjang Baris Teks"]
+  definition: "Lebar kolom teks, biasanya dihitung dalam jumlah huruf."
+- name: "Baseline Typography"
+  aliases: ["Garis Dasar"]
+  definition: "Garis khayal tempat huruf berdiri."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Baseline/Typography"
+- name: "x-height"
+  aliases: ["Tinggi Huruf x"]
+  definition: "Tinggi huruf kecil tanpa ekor. Font dengan x-height besar lebih mudah dibaca di ukuran kecil."
+- name: "Cap Height"
+  aliases: ["Tinggi Huruf Besar"]
+  definition: "Tinggi huruf besar dari garis dasar."
+- name: "Ascender dan Descender"
+  aliases: ["Ekor Huruf"]
+  definition: "Bagian huruf yang naik di atas x-height atau turun di bawah garis dasar."
+- name: "Counter"
+  aliases: ["Ruang Dalam Huruf"]
+  definition: "Ruang kosong di dalam huruf seperti o dan e."
+  homonym: true
+- name: "Terminal"
+  aliases: ["Ujung Huruf"]
+  definition: "Bentuk ujung goresan huruf."
+  homonym: true
+- name: "Stem"
+  aliases: ["Batang Huruf"]
+  definition: "Garis tegak utama pada huruf."
+- name: "Glyph"
+  aliases: ["Bentuk Karakter"]
+  definition: "Gambar satu karakter di dalam font."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Glyph"
+- name: "Ligature"
+  aliases: ["Ligatur"]
+  definition: "Dua huruf atau lebih yang digabung menjadi satu bentuk."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Ligature"
+- name: "Tabular Figures"
+  aliases: ["Angka Tabular"]
+  definition: "Angka dengan lebar sama supaya lurus di tabel."
+- name: "Old-style Figures"
+  aliases: ["Angka Gaya Lama"]
+  definition: "Angka yang tingginya naik turun seperti huruf kecil."
+- name: "Small Caps"
+  aliases: ["Huruf Besar Kecil"]
+  definition: "Huruf besar berukuran setinggi huruf kecil."
+- name: "Drop Cap"
+  aliases: ["Initial Letter"]
+  definition: "Huruf pertama paragraf yang dibuat sangat besar."
+- name: "Pull Quote"
+  aliases: ["Kutipan Tarik"]
+  definition: "Kutipan dari isi yang ditampilkan besar."
+- name: "Eyebrow"
+  aliases: ["Kicker", "Overline"]
+  definition: "Teks kecil di atas judul."
+- name: "Widow dan Orphan"
+  aliases: ["Kata Terpencil"]
+  definition: "Satu kata atau baris yang tertinggal sendiri di awal atau akhir."
+- name: "Text Rag"
+  aliases: ["Tepi Bergerigi"]
+  definition: "Bentuk tepi kanan pada teks rata kiri."
+- name: "Justification"
+  aliases: ["Rata Kiri Kanan"]
+  definition: "Teks yang kedua tepinya lurus."
+- name: "Vertical Rhythm"
+  aliases: ["Baseline Grid"]
+  definition: "Jarak vertikal yang mengikuti kelipatan yang sama."
+- name: "Modular Scale"
+  aliases: ["Skala Modular"]
+  definition: "Ukuran huruf yang naik dengan perbandingan tetap."
+- name: "Legibility"
+  aliases: ["Kejelasan Huruf"]
+  definition: "Seberapa mudah huruf dibedakan satu sama lain."
+- name: "Readability Score"
+  aliases: ["Keterbacaan"]
+  definition: "Seberapa mudah isi teks dipahami."
+- name: "Em Dash dan En Dash"
+  aliases: ["Tanda Pisah"]
+  definition: "Garis panjang untuk sisipan, dan garis sedang untuk rentang angka."
+- name: "Smart Quotes"
+  aliases: ["Tanda Kutip Lengkung"]
+  definition: "Tanda kutip yang melengkung ke arah teks."
+- name: "Lorem Ipsum"
+  aliases: ["Teks Contoh"]
+  definition: "Teks tanpa arti untuk mengisi rancangan. Isi asli lebih baik untuk menguji tata letak."
+- name: "Color Wheel"
+  aliases: ["Roda Warna"]
+  definition: "Susunan warna melingkar untuk melihat hubungannya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Color_wheel"
+- name: "Hue"
+  aliases: ["Rona"]
+  definition: "Jenis warnanya, misalnya merah atau hijau."
+- name: "Saturation"
+  aliases: ["Kejenuhan"]
+  definition: "Seberapa pekat warna dibanding abu-abu."
+- name: "Lightness"
+  aliases: ["Terang Warna"]
+  definition: "Seberapa dekat warna dengan putih atau hitam."
+- name: "Chroma"
+  aliases: ["Kroma"]
+  definition: "Kekuatan warna di ruang warna seperti OKLCH."
+- name: "HSL"
+  aliases: ["hsl()"]
+  definition: "Cara menulis warna dengan rona, kejenuhan, dan terang."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl"
+- name: "Hex Color"
+  aliases: ["#RRGGBB"]
+  definition: "Penulisan warna dengan angka heksadesimal."
+  url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/hex-color"
+- name: "RGB"
+  aliases: ["Merah Hijau Biru"]
+  definition: "Model warna untuk layar."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/RGB"
+- name: "CMYK"
+  aliases: ["Warna Cetak"]
+  definition: "Model warna tinta untuk percetakan."
+- name: "Pantone"
+  aliases: ["Spot Color"]
+  definition: "Sistem warna standar untuk cetak dan merek."
+- name: "Color Space"
+  aliases: ["Ruang Warna"]
+  definition: "Aturan yang menentukan arti nilai warna."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Color_space"
+- name: "Gamut"
+  aliases: ["Jangkauan Warna"]
+  definition: "Semua warna yang bisa ditampilkan suatu perangkat."
+- name: "Tint, Shade, Tone"
+  aliases: ["Variasi Warna"]
+  definition: "Warna ditambah putih, hitam, atau abu-abu."
+- name: "Monochromatic Palette"
+  aliases: ["Palet Satu Rona"]
+  definition: "Palet dari satu rona dengan terang yang berbeda."
+- name: "Analogous Colors"
+  aliases: ["Warna Analogus"]
+  definition: "Warna yang bersebelahan di roda warna."
+- name: "Complementary Colors"
+  aliases: ["Warna Komplementer"]
+  definition: "Warna yang berseberangan di roda warna."
+- name: "Triadic Colors"
+  aliases: ["Warna Triadik"]
+  definition: "Tiga warna berjarak sama di roda warna."
+- name: "Neutral Color"
+  aliases: ["Warna Netral"]
+  definition: "Hitam, putih, dan abu-abu, sering diberi sedikit rona."
+- name: "Accent Hue"
+  aliases: ["Accent Color", "Warna Aksen"]
+  definition: "Warna yang dipakai sedikit untuk menarik perhatian."
+- name: "Semantic Color"
+  aliases: ["Warna Bermakna"]
+  definition: "Warna yang dinamai menurut fungsi, misalnya bahaya atau berhasil."
+- name: "Color Ramp"
+  aliases: ["Skala Warna"]
+  definition: "Deretan satu warna dari terang ke gelap."
+- name: "Duotone"
+  aliases: ["Dua Warna"]
+  definition: "Gambar yang hanya memakai dua warna."
+- name: "Color Temperature"
+  aliases: ["Suhu Warna"]
+  definition: "Kesan hangat atau dingin dari warna."
+- name: "Contrast Ratio"
+  aliases: ["Rasio Kontras"]
+  definition: "Perbandingan terang teks dan latar, dari 1 sampai 21."
+- name: "APCA"
+  aliases: ["Kontras Perseptual"]
+  definition: "Cara menghitung kontras yang mempertimbangkan ukuran dan tebal huruf."
+- name: "Dark Mode Palette"
+  aliases: ["Palet Gelap"]
+  definition: "Warna khusus tema gelap, bukan sekadar warna terang yang dibalik."
+- name: "Iconography"
+  aliases: ["Ikonografi"]
+  definition: "Sistem ikon dengan gaya, ukuran, dan ketebalan yang seragam."
+- name: "Pictogram"
+  aliases: ["Piktogram"]
+  definition: "Gambar sederhana yang mewakili benda atau tindakan."
+- name: "Icon Grid"
+  aliases: ["Keyline Ikon"]
+  definition: "Kisi untuk menjaga ukuran visual semua ikon."
+- name: "Stroke Width"
+  aliases: ["Tebal Garis Ikon"]
+  definition: "Ketebalan garis yang seragam dalam satu set ikon."
+- name: "Icon Font"
+  aliases: ["Font Awesome Classic"]
+  definition: "Ikon yang disimpan sebagai font."
+  replacedBy: "Ikon SVG"

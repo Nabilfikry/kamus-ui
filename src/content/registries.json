@@ -1,0 +1,3075 @@
+{
+ "fetchedAt": "23 Desember 2026",
+ "items": [
+  {
+   "name": "@000h-cojeev",
+   "homepage": "https://cojeev.com/ui",
+   "description": "Expressive React components with organic shapes, purposeful motion, and source you can make your own."
+  },
+  {
+   "name": "@01orbital",
+   "homepage": "https://01orbital.dev",
+   "description": "Components, blocks and original art for shadcn: rich surfaces, quiet motion, and orbs. A free library under MIT, with full access to the rest."
+  },
+  {
+   "name": "@0nlytype",
+   "homepage": "https://thedirectors.agency/ui",
+   "description": "A component library made of type and nothing else: every control, sign and ornament is set in words. Two typefaces, one accent and a great deal of space."
+  },
+  {
+   "name": "@1st-pouf",
+   "homepage": "https://1st-pouf.worksonmy.dev",
+   "description": "Puffy, pastel claymorphism components and app blocks for React, built with Tailwind CSS v4 and Radix UI."
+  },
+  {
+   "name": "@23rd",
+   "homepage": "https://23rd.dev",
+   "description": "Opinionated components for shippers."
+  },
+  {
+   "name": "@7ovr",
+   "homepage": "https://7ovr.com",
+   "description": "A collection of shadcn/ui blocks and page templates for building modern, fast, and beautiful websites. Built on Base UI. Works with CLI and presets."
+  },
+  {
+   "name": "@8bitcn",
+   "homepage": "https://www.8bitcn.com",
+   "description": "A set of 8-bit styled retro components. Works with your favorite frameworks. Open Source. Open Code."
+  },
+  {
+   "name": "@8starlabs-ui",
+   "homepage": "https://ui.8starlabs.com",
+   "description": "A set of beautifully designed components designed for developers who want niche, high-utility UI elements that you won't find in standard libraries."
+  },
+  {
+   "name": "@aayurt",
+   "homepage": "https://8848.aayurtshrestha.com.np",
+   "description": "Minimal, precise Himalayan-inspired React components on Radix primitives and Tailwind CSS. Buttons, overlays, tables, forms and agentic patterns you can own."
+  },
+  {
+   "name": "@abui",
+   "homepage": "https://abui.io",
+   "description": "A shadcn-compatible registry of reusable components, blocks, and utilities conforming to Vercel's components.build specification"
+  },
+  {
+   "name": "@abushaidislam",
+   "homepage": "https://syed.flinkeo.online",
+   "description": "Personal portfolio and interactive UI component registry by Abu Shaid (Syed)."
+  },
+  {
+   "name": "@aceternity",
+   "homepage": "https://ui.aceternity.com",
+   "description": "A modern component library built with Tailwind CSS and Motion for React, Aceternity UI contains unique and interactive components that can make your landing pages look 100x better."
+  },
+  {
+   "name": "@aevr",
+   "homepage": "https://ui.aevr.online",
+   "description": "A small collection of focused, production‑ready components and primitives for React/Next.js projects—built on shadcn/ui and complementary libraries."
+  },
+  {
+   "name": "@affectui",
+   "homepage": "https://www.affectui.com",
+   "description": "Agent-ready React components for AI products – tool calls, thinking states, approvals, chat and inputs. One file each, no dependencies."
+  },
+  {
+   "name": "@afterglowui",
+   "homepage": "https://afterglowui.vercel.app",
+   "description": "Glass sidebars, liquid controls and animated icons for React, built with Tailwind CSS and shadcn/ui."
+  },
+  {
+   "name": "@agentcn",
+   "homepage": "https://agentcn.vercel.app",
+   "description": "Production-ready agents, made simple. Ready to use, customizable AI agent recipes. Built on Eve and Flue."
+  },
+  {
+   "name": "@agentfaces",
+   "homepage": "https://ajibadedapo.github.io/agentfaces/",
+   "description": "Animated faces for AI agents that show thinking, working, needs you, done, listening and speaking, with voice lip sync."
+  },
+  {
+   "name": "@agents-ui",
+   "homepage": "https://livekit.com/ui",
+   "description": "This is a shadcn/ui component registry that distributes copy-paste React components for building LiveKit AI Agent interfaces."
+  },
+  {
+   "name": "@ai-elements",
+   "homepage": "https://ai-sdk.dev/elements",
+   "description": "Pre-built components like conversations, messages and more to help you build AI-native applications faster."
+  },
+  {
+   "name": "@aicanvas",
+   "homepage": "https://aicanvas.me",
+   "description": "Animated React components with AI reproduction prompts, alongside full design systems and templates. Install via CLI or aicanvas MCP, compatible with Claude Code, Codex, and Cursor."
+  },
+  {
+   "name": "@akoder",
+   "homepage": "https://akoder.xyz",
+   "description": "Motion-rich React components and data visualizations — dotted world maps, GitHub activity maps, sliders, carousels, and terminal-style blocks built on Tailwind CSS v4 and Radix UI."
+  },
+  {
+   "name": "@akssoraui",
+   "homepage": "https://ui.akssora.com",
+   "description": "An agent-native React component library with silk and edge variants, tactile obsidian surfaces, and liquid interactions."
+  },
+  {
+   "name": "@al-edrisy",
+   "homepage": "https://al-edrisy.com/components",
+   "description": "Al-Edrisy UI components, AI interfaces, and templates."
+  },
+  {
+   "name": "@alexandrejoly",
+   "homepage": "https://alexandrejoly.me",
+   "description": "Composable shadcn components that cover the details: a notification badge, an onboarding flow, a hint, infinite scroll and a CSS-only marquee."
+  },
+  {
+   "name": "@algolia",
+   "homepage": "https://sitesearch.algolia.com",
+   "description": "Enterprises and developers use Algolia's AI search infrastructure to understand users and show them what they're looking for."
+  },
+  {
+   "name": "@alphenex",
+   "homepage": "https://alphenex.com/lab",
+   "description": "Free motion components for marketing sites: magnetic buttons, stacking cards, odometer pricing, velocity marquees and 3D reels. Plain React and CSS, MIT."
+  },
+  {
+   "name": "@amap",
+   "homepage": "https://map.ling.pub",
+   "description": "Beautiful map components with amap. 100% Free, Zero config, one command setup."
+  },
+  {
+   "name": "@amarjay-ui",
+   "homepage": "https://ui.amarjay.com",
+   "description": "Customizable UI components and interactive blocks built with React, Tailwind CSS, and shadcn/ui."
+  },
+  {
+   "name": "@animateicons",
+   "homepage": "https://animateicons.in",
+   "description": "Animated Lucide and Huge style icons for React, built with motion/react. Each icon installs as a single editable file."
+  },
+  {
+   "name": "@ashutoshdm1",
+   "homepage": "https://www.ashutoshtiwari.is-a.dev/labs",
+   "description": "Tactile UI experiments, crafted micro-interactions, canvas particle physics, command palettes, and design engineering primitives by Ashutosh Tiwari."
+  },
+  {
+   "name": "@astryx",
+   "homepage": "https://astryx.atmeta.com",
+   "description": "Meta's open source design system: accessible React components, hooks, examples, and page templates. Components install as re-exports of the Astryx package; examples and pages copy editable source."
+  },
+  {
+   "name": "@audio-ui",
+   "homepage": "https://www.audio-ui.dev",
+   "description": "Accessible audio controls for React: knobs, faders, XY pads, meters, waveforms, timelines, sequencers and piano rolls, on headless primitives from @audio-ui/react."
+  },
+  {
+   "name": "@audiocn",
+   "homepage": "https://audiocn.dev",
+   "description": "Audio components for React, built the shadcn way. Level meters, visualizers, faders, knobs, channel strips, a complete mixer, players and sound pads."
+  },
+  {
+   "name": "@audiocn-solid",
+   "homepage": "https://audiocn-solid.jhonra121.workers.dev",
+   "description": "Audio components for Solid, distributed as source through shadcn."
+  },
+  {
+   "name": "@avara-ui",
+   "homepage": "https://avaraui.com",
+   "description": "Animated React components and website sections you install as source, themed with CSS variables for Next.js and Vite."
+  },
+  {
+   "name": "@axpatterns",
+   "homepage": "https://axpatterns.design/components",
+   "description": "AI interaction patterns as React components - approval gate, citations, thinking steps, streaming, suggested prompts and AI errors - with every state, the wording and the accessibility rules built in. Plus build specs for 50 AI UX patterns."
+  },
+  {
+   "name": "@babelize",
+   "homepage": "https://elements.babelize.co",
+   "description": "Open-source localization components for shadcn/ui: language switchers, a phone input with country search, a localized navbar, and a translation widget."
+  },
+  {
+   "name": "@bash",
+   "homepage": "https://bash-ui-registry.vercel.app",
+   "description": "Animated components and charts, plus themes for whole design systems, built on one shared set of tokens so every component works in any theme."
+  },
+  {
+   "name": "@beamline",
+   "homepage": "https://beamline.io",
+   "description": "Free MIT React components from Beamline UI, with the base styles and looks they need. The complete system of components and app screens for coding agents is at beamline.io."
+  },
+  {
+   "name": "@bevel",
+   "homepage": "https://bevel-ui.vercel.app",
+   "description": "Tactile, skeuomorphic React components for real product work: guarded switches, annunciators, motorized faders, split-flap boards. Base UI and Tailwind CSS v4."
+  },
+  {
+   "name": "@blobz",
+   "homepage": "https://blobz.lirena.in",
+   "description": "Playful, deterministic blob avatars for React."
+  },
+  {
+   "name": "@bollard",
+   "homepage": "https://bollard-ui.vercel.app",
+   "description": "React components that catch costly user mistakes: amount readbacks, email typo checks, type-to-confirm, duplicate-submit and AI agent approval guards."
+  },
+  {
+   "name": "@bricked",
+   "homepage": "https://bricked-ui.vercel.app",
+   "description": "A chunky pixel-art kit for React and Svelte apps. Pick any of the 91 pieces."
+  },
+  {
+   "name": "@brio",
+   "homepage": "https://brioui.com",
+   "description": "Everyday React components with the edge cases handled: FAQ, pricing toggle, code input and more. One file each."
+  },
+  {
+   "name": "@c15t",
+   "homepage": "https://c15t.com",
+   "description": "Cookie banners and consent preferences for Next.js, React, and TanStack Start, built with shadcn/ui and c15t."
+  },
+  {
+   "name": "@calendarcn",
+   "homepage": "https://calendarcn.xyz",
+   "description": "A calendar for React inspired by Notion Calendar. Day, week, month and agenda views with drag and resize, keyboard shortcuts, and ICS import and export."
+  },
+  {
+   "name": "@calmui",
+   "homepage": "https://calmui.dev",
+   "description": "Free, open source shadcn/ui blocks and components built on Base UI. Hero sections, pricing, features, testimonials, footers and more, ready to copy or install."
+  },
+  {
+   "name": "@chartory",
+   "homepage": "https://usechartory.com",
+   "description": "100 free, MIT-licensed chart types for React, laid out from your data at four sizes: sankey, gantt, calendar heatmap, ridgeline and more, in SVG with no chart library. Pro types, widgets and templates with a token."
+  },
+  {
+   "name": "@chartslibraryui",
+   "homepage": "https://chartslibraryui.com",
+   "description": "React chart components for finance, SaaS and analytics dashboards. 71 charts, one dependency-free file each on a small shared core; 39 free under MIT."
+  },
+  {
+   "name": "@chewypixel",
+   "homepage": "https://chewypixel.io/components",
+   "description": "Animated components from the Chewypixel templates, built with Motion."
+  },
+  {
+   "name": "@cloudlet",
+   "homepage": "https://cloudlet.dev/toaster",
+   "description": "A React toaster whose stack collapses to a pill and morphs into the Island, with operations, forms and spring motion, themed by your shadcn tokens."
+  },
+  {
+   "name": "@clover-ui",
+   "homepage": "https://cloverui.xyz",
+   "description": "Modern React components for thoughtful interfaces. Built with Motion and Tailwind CSS."
+  },
+  {
+   "name": "@cnippet-blocks",
+   "homepage": "https://blocks.cnippet.dev/",
+   "description": "Cnippet Blocks: 110+ free, production-ready website sections (heroes, pricing, features, FAQs, testimonials, footers and more) built with Base UI and Tailwind CSS on top of Cnippet UI. Copy, paste, and ship landing pages faster."
+  },
+  {
+   "name": "@constella",
+   "homepage": "https://constella.aayush.cv",
+   "description": "Base UI and StyleX components built to one design system: forms, overlays, data tables, charts and AI chat."
+  },
+  {
+   "name": "@coolicons",
+   "homepage": "https://coolicons.cool",
+   "description": "1,200+ free icons in five styles and three corner radii, on a 24 by 24 grid. Each one installs as a React component without dependencies."
+  },
+  {
+   "name": "@copybook",
+   "homepage": "https://copybook.dev/docs/components",
+   "description": "Components that show code snippets, shell commands, and coding-agent prompts in your product, with copy buttons, package manager tabs, editable params, and open-in-agent links, rendered from typed Copybook definitions."
+  },
+  {
+   "name": "@cortexcn",
+   "homepage": "https://www.cortexcn.dev",
+   "description": "The shadcn/ui components on the Cortexcn design tokens, page blocks for heroes, features, services, and loaders, and an agent kit with skills and a DESIGN.md. Built with React, Tailwind CSS v4, and Motion."
+  },
+  {
+   "name": "@creance",
+   "homepage": "https://creance.pages.dev",
+   "description": "React components for supervising AI agents: approvals, tool calls, run timelines, diff review and handoffs. 109 components, light and dark."
+  },
+  {
+   "name": "@creative-ui",
+   "homepage": "https://ui.krutikraut.com",
+   "description": "Creative components and Claude Code skills by Krutik Raut. Install UI blocks or drop a full design skill into .claude/skills with one shadcn command."
+  },
+  {
+   "name": "@crd-ui",
+   "homepage": "https://crd-ui.juanda.co",
+   "description": "Credit and debit card preview for React payment forms, with live brand detection, a 3D flip to the CVC and themeable variants."
+  },
+  {
+   "name": "@critui",
+   "homepage": "https://critui.com",
+   "description": "React components for game interfaces: HUD bars, inventory slots, player and server rows, each in five switchable game styles. MIT licensed, built for shadcn/ui."
+  },
+  {
+   "name": "@crucible",
+   "homepage": "https://crucibleui.com",
+   "description": "Animated React components with real heat: 100+ free, MIT-licensed WebGL and canvas backgrounds, text effects, cards, data viz, and AI chat UI. TypeScript, Tailwind v4, reduced-motion safe."
+  },
+  {
+   "name": "@csvjetty",
+   "homepage": "https://www.csvjetty.com",
+   "description": "CSV import for React with column mapping, validation, inline correction, and an account-free demo. MIT integration code for the hosted CSVJetty service."
+  },
+  {
+   "name": "@cuelark",
+   "homepage": "https://ui.cuelark.com",
+   "description": "Accessible React components with an AI agent UI kit (prompt input, reasoning, tool calls, plans with approval, citations, traces), GSAP motion and live theming."
+  },
+  {
+   "name": "@cupertinoui",
+   "homepage": "https://www.cupertino-ui.com",
+   "description": "macOS-style components for shadcn/ui with a free MIT-licensed core, CSS-variable theming, and light and dark appearance."
+  },
+  {
+   "name": "@dashral",
+   "homepage": "https://dashral.com",
+   "description": "Accessible React components with motion editions, plus free blocks for dashboards and landing pages. MIT."
+  },
+  {
+   "name": "@davinciui",
+   "homepage": "https://davinciui.com",
+   "description": "140+ interactive React and Tailwind CSS components with motion, WebGL and cursor-driven effects. Copy, paste, and own the code."
+  },
+  {
+   "name": "@delta-ui",
+   "homepage": "https://deltaui.vercel.app",
+   "description": "Complex UI components and behavior-driven hooks to build faster with less effort."
+  },
+  {
+   "name": "@dentil",
+   "homepage": "https://www.dentil.dev",
+   "description": "Dashboard primitives: a server-driven data table with Linear-style filters, promise-based modals and sheets, a date picker, and phone, currency, address and country inputs."
+  },
+  {
+   "name": "@designali",
+   "homepage": "https://designali.com",
+   "description": "Where thoughtful design meets production-ready code. I design and build digital experiences that look great, feel intuitive, and work beautifully."
+  },
+  {
+   "name": "@amplo",
+   "homepage": "https://amplo.ale.design",
+   "description": "OKLCH-native, Display-P3-aware composable fill picker with WCAG/APCA contrast metrics, gamut detection, and full keyboard accessibility."
+  },
+  {
+   "name": "@animate-ui",
+   "homepage": "https://animate-ui.com",
+   "description": "A fully animated, open-source React component distribution. Browse a list of animated primitives, components and icons you can install and use in your projects."
+  },
+  {
+   "name": "@approvals-ui",
+   "homepage": "https://approvals-ui.vercel.app",
+   "description": "Approval workflow components for React Flow: quorum gates, amount thresholds, a policy lint (segregation of duties, single approver on high value), and plain-language editing behind a human review gate."
+  },
+  {
+   "name": "@ark-cn",
+   "homepage": "https://ark-cn.vercel.app",
+   "description": "Accessible shadcn/ui components built with React, TypeScript, and Tailwind CSS. Copy-paste ready, and customizable. Built by ARK UI."
+  },
+  {
+   "name": "@asanshay",
+   "homepage": "https://ds.asanshay.com",
+   "description": "Clean, beautiful, and simple UI primitives and AI elements."
+  },
+  {
+   "name": "@assistant-ui",
+   "homepage": "https://www.assistant-ui.com",
+   "description": "Radix-style React primitives for AI chat with adapters for AI SDK, LangGraph, Mastra, and custom backends."
+  },
+  {
+   "name": "@auth0",
+   "homepage": "https://auth0.com",
+   "description": "Official Auth0 Universal Components for Web. Accelerate development with pre-built, embeddable UI for enterprise SSO, MFA, and organization management"
+  },
+  {
+   "name": "@avertra-ui",
+   "homepage": "https://micomponents.micustomer.io",
+   "description": "A collection of React components built with Tailwind CSS, designed to help you create beautiful and responsive user interfaces with ease."
+  },
+  {
+   "name": "@awwwardedui",
+   "homepage": "https://awwwardedui.vercel.app",
+   "description": "A curated registry of production-ready creative components and motion effects for React."
+  },
+  {
+   "name": "@axicharts",
+   "homepage": "https://axidify.github.io/axicharts/shadcn/registry",
+   "description": "MIT React chart blocks for dashboards — composable ChartContainer + shadcn-compatible chartConfig, live uPlot canvas, and ECharts adapters. Six installable registry items."
+  },
+  {
+   "name": "@ballmac",
+   "homepage": "https://ui.ballmac.com",
+   "description": "Accessible React and Tailwind v4 components, blocks and templates with native-app motion, built-in keyboard, RTL and translation support, and an MCP server for AI agents."
+  },
+  {
+   "name": "@baraile-loader",
+   "homepage": "https://shadcn-braille-loader.vercel.app",
+   "description": "A simple braille-inspired loader components for shadcn/ui."
+  },
+  {
+   "name": "@basecn",
+   "homepage": "https://basecn.dev",
+   "description": "Beautifully crafted shadcn/ui components powered by Base UI"
+  },
+  {
+   "name": "@baselayer",
+   "homepage": "https://www.baselayer.dev",
+   "description": "A collection of components built on React Aria, Tailwind CSS, and tailwind-variants."
+  },
+  {
+   "name": "@beadkit",
+   "homepage": "https://beadkit.dev",
+   "description": "Learning primitives for AI-native interfaces: inline quizzes, flashcards, sequences, and mastery meters with streaming support and xAPI telemetry."
+  },
+  {
+   "name": "@benday",
+   "homepage": "https://benday.kacemmathlouthi.dev",
+   "description": "Turn any logo into an animated Ben-Day dot field: a thinking indicator for AI and agent interfaces, baked from your own mark."
+  },
+  {
+   "name": "@beste-ui",
+   "homepage": "https://ui.beste.co",
+   "description": "Production-ready UI blocks for landing pages, dashboards, and web apps."
+  },
+  {
+   "name": "@better-auth-ui",
+   "homepage": "https://better-auth-ui.com",
+   "description": "Drop-in authentication components for Better Auth applications."
+  },
+  {
+   "name": "@better-upload",
+   "homepage": "https://better-upload.com",
+   "description": "Simple and easy file uploads for React. Upload directly to any S3-compatible service with minimal setup."
+  },
+  {
+   "name": "@beui",
+   "homepage": "https://beui.dev",
+   "description": "Bespoke motion components for React. Copy-paste components with shadcn-compatible installs, Tailwind CSS v4, and Motion."
+  },
+  {
+   "name": "@billingsdk",
+   "homepage": "https://billingsdk.com",
+   "description": "BillingSDK is an open-source React and Next.js component library for SaaS billing and payments. It offers ready-to-use, customizable components for subscriptions, invoices, usage-based pricing and billing - fully compatible with Dodo Payments and Stripe."
+  },
+  {
+   "name": "@bits-ui",
+   "homepage": "https://bits-ui.netlify.app",
+   "description": "Bits UI — a curated, open-source registry of reusable React & Next.js components, hooks, and utilities (shadcn-compatible). Focused on accessibility, composability, and production-ready primitives to accelerate design systems and developer workflows."
+  },
+  {
+   "name": "@bjork-ui",
+   "homepage": "https://ui.isaiahbjork.com",
+   "description": "Production-ready animated interface components, primitives, and WebGL shader studies for React and Tailwind CSS."
+  },
+  {
+   "name": "@bklit",
+   "homepage": "https://ui.bklit.com",
+   "description": "Open-source composable chart components for React — line, area, bar, pie, radar, maps, and more. Built with Visx, Motion, and shadcn/ui."
+  },
+  {
+   "name": "@blobatar",
+   "homepage": "https://blobatar.dev",
+   "description": "Deterministic geometric avatars generated from any string — an Avatar that falls back to a blobatar when a user has no picture."
+  },
+  {
+   "name": "@blocks-so",
+   "homepage": "https://blocks.so",
+   "description": "A set of clean, modern application building blocks for you in your applications. Free and Open Source"
+  },
+  {
+   "name": "@blockforge",
+   "homepage": "https://blockforge.terravidhal.me",
+   "description": "170+ production-grade shadcn/ui blocks, forged to ship. Full source in TypeScript + Tailwind CSS, plus a page builder and starter pages. Copy, paste, ship."
+  },
+  {
+   "name": "@blode",
+   "homepage": "https://blode.co/ui",
+   "description": "An open-source registry of accessible React components built on Base UI and Tailwind CSS v4. Install with one command, then own the source."
+  },
+  {
+   "name": "@boldkit",
+   "homepage": "https://boldkit.dev",
+   "description": "Neubrutalism component library with 43 components, 42 SVG shapes, thick borders, and hard shadows. Supports React, Vue, and Nuxt. Built on shadcn/ui."
+  },
+  {
+   "name": "@brainless",
+   "homepage": "https://brainless.swerdlow.dev",
+   "description": "Claude Code, Codex, and Grok interfaces as shadcn components — accessible React terminal-agent UI for docs, demos, and product surfaces."
+  },
+  {
+   "name": "@brut-ui",
+   "homepage": "https://www.brut-ui.site",
+   "description": "Production-minded neo-brutalist shadcn components with three configurable flavours, strengths, and radius modes."
+  },
+  {
+   "name": "@bundui",
+   "homepage": "https://bundui.io",
+   "description": "A collection of 150+ handcrafted UI components built with Tailwind CSS and shadcn/ui, covering marketing, e-commerce, dashboards, real estate, and more."
+  },
+  {
+   "name": "@buzzform",
+   "homepage": "https://form.buildnbuzz.com",
+   "description": "Type-safe, schema-based forms for shadcn/ui apps. Auto-generate UI with validation and state out-of-the-box with minimal boilerplate."
+  },
+  {
+   "name": "@caliper",
+   "homepage": "https://caliperui.site",
+   "description": "React components, blocks and complete product screens drawn to one specification. Accessible by default, with every state designed. Free parts are MIT and install as source you own."
+  },
+  {
+   "name": "@canvas-ui",
+   "homepage": "https://canvasui.dev/",
+   "description": "Creative html-in-canvas components. React, Vue, Svelte, TS."
+  },
+  {
+   "name": "@cardcn",
+   "homepage": "https://cardcn.dev",
+   "description": "A set of beautifully-designed shadcn card components"
+  },
+  {
+   "name": "@chamaac",
+   "homepage": "https://chamaac.com",
+   "description": "A collection of beautiful, animated components to elevate your web projects instantly."
+  },
+  {
+   "name": "@channel3",
+   "homepage": "https://trychannel3.com/developers/ui",
+   "description": "Open-source React components for building shopping experiences on the Channel3 product API: search, filters, product detail, offer comparison, and price history."
+  },
+  {
+   "name": "@clerk",
+   "homepage": "https://clerk.com/docs/guides/development/shadcn-cli",
+   "description": "The easiest way to add authentication and user management to your application. Purpose-built for React, Next.js, Remix, and The Modern Web."
+  },
+  {
+   "name": "@cligentic",
+   "homepage": "https://cligentic.railly.dev",
+   "description": "Copy-paste TypeScript primitives for agent-first CLIs: trust ladders, killswitches, JSON mode, audit logs, and cross-platform utilities."
+  },
+  {
+   "name": "@cnippet",
+   "homepage": "https://ui.cnippet.dev/",
+   "description": "Cnippet UI is a production-ready, curated set of accessible and composable React components—built with Base UI and Tailwind CSS. Copy, paste, and ship stunning interfaces faster."
+  },
+  {
+   "name": "@cognicatch",
+   "homepage": "https://cognicatch.dev",
+   "description": "Adaptive Error Boundaries and graceful fallback UIs (Banners, Modals, Toasts)."
+  },
+  {
+   "name": "@colorshot",
+   "homepage": "https://orshot.com/open-source/colorshot",
+   "description": "Color and gradient picker for React with linear, radial and conic gradients, OKLCH, an eyedropper and swatch groups, themed with your shadcn/ui tokens."
+  },
+  {
+   "name": "@commercn",
+   "homepage": "https://commercn.com",
+   "description": "Shadcn UI Blocks for Ecommerce websites"
+  },
+  {
+   "name": "@componentry",
+   "homepage": "https://componentry.fun",
+   "description": "Beautiful, interactive React + Tailwind components for modern product UIs."
+  },
+  {
+   "name": "@contentbit",
+   "homepage": "https://contentbit.dev",
+   "description": "React components that render Content Blocks: plain Markdown with schema-validated directive blocks. Built for content written by humans, CMSes, and LLMs."
+  },
+  {
+   "name": "@corecn",
+   "homepage": "https://corecn.vercel.app",
+   "description": "A collection of shadcn-based React components, charts, animated components, and blocks built by corecn."
+  },
+  {
+   "name": "@corr",
+   "homepage": "https://ui.corr.sh",
+   "description": "A collection of shadcn-based React components, charts, animated components, and blocks built over time."
+  },
+  {
+   "name": "@coss",
+   "homepage": "https://coss.com/ui",
+   "description": "A new, modern UI component library built on top of Base UI. Built for developers and AI."
+  },
+  {
+   "name": "@crafterui",
+   "homepage": "https://crafterui.com",
+   "description": "Motion and interaction components for React and Tailwind. 3D carousels, scroll letter reveals, a Dynamic Island, cursor hit-testing and rolling countdowns, installed with the CLI and owned as source."
+  },
+  {
+   "name": "@craftui",
+   "homepage": "https://www.craftui.space",
+   "description": "Animated, interaction-first components for React: 70+ loaders, interactive SVG icons, plus blocks, sections and UI primitives. Built with Tailwind CSS v4 and Motion, with every animation hand-tuned rather than generated."
+  },
+  {
+   "name": "@cubby-ui",
+   "homepage": "https://www.cubby-ui.dev",
+   "description": "An opinionated component library with curated styling and simplified patterns for common use cases. Built on Base UI and Tailwind CSS 4."
+  },
+  {
+   "name": "@cult-ui",
+   "homepage": "https://www.cult-ui.com",
+   "description": "Cult UI is a rare, curated set of shadcn-compatible, headless and composable components—tastefully animated with Framer Motion."
+  },
+  {
+   "name": "@d2",
+   "homepage": "https://ui.d2studio.dev",
+   "description": "Ultra modern monospace component library for React and Tailwind CSS v4 — AI cards, bento grids, dashboards, hero sections and animated pixel spinners."
+  },
+  {
+   "name": "@dashboardblocks",
+   "homepage": "https://www.dashboardblocks.com",
+   "description": "Dashboard blocks for shadcn/ui: KPIs, charts, tables, funnels, heatmaps and full dashboards. Works with Base UI, Radix UI and React Aria, and every style and icon library."
+  },
+  {
+   "name": "@dashboardcn",
+   "homepage": "https://dashboardcn.com",
+   "description": "Dashboard and analytics components for shadcn/ui. KPI cards, charts, funnels, ranked lists, heatmaps, data tables, and the cards that combine them. Free and MIT licensed."
+  },
+  {
+   "name": "@data-table-filters",
+   "homepage": "https://data-table.openstatus.dev",
+   "description": "Data tables for React and shadcn/ui: faceted filters, sorting, infinite scroll, row detail sheet, and server-side filtering with Drizzle. Built on TanStack Table. Powered by openstatus."
+  },
+  {
+   "name": "@delego",
+   "homepage": "https://github.com/Delego-Dev/registry",
+   "description": "Design-system registry for Delego — intent-bound action authorization for AI agents. Theme (OKLCH) plus signature components: decision pill, signed receipt, status badge, field."
+  },
+  {
+   "name": "@deliverwebsite",
+   "homepage": "https://ui.deliverwebsite.com",
+   "description": "Landing page templates and sections for real industries, from logistics to clinics, in Next.js and Tailwind."
+  },
+  {
+   "name": "@delta",
+   "homepage": "https://deltacomponents.dev",
+   "description": "A shadcn registry for AI and media-rich interfaces — streaming LLM chat, zoomable images, swipeable card decks, interactive maps, plus dashboard and landing-page blocks."
+  },
+  {
+   "name": "@detent",
+   "homepage": "https://detentui.com",
+   "description": "React components and blocks for AI apps and dashboards: AI diff review, prompt box, model picker, inline rewrite, forecast and baseline charts, an AI calendar and landing sections. Real states, considered motion, source you own."
+  },
+  {
+   "name": "@devl",
+   "homepage": "https://devl.dev",
+   "description": "Hand-crafted layouts and UI primitives for shipping fast."
+  },
+  {
+   "name": "@devsloka",
+   "homepage": "https://ui.devsloka.in",
+   "description": "Animated React components, blocks, backgrounds and hooks built with Tailwind CSS and Motion. Copy the source and make it yours."
+  },
+  {
+   "name": "@dgit",
+   "homepage": "https://ui.dgit.co",
+   "description": "Quiet, sharp React components for dashboards and sign-in screens: a neutral light and dark theme, pill buttons, menus, an account menu, an app header, a sidebar layout, and a sign-in page."
+  },
+  {
+   "name": "@diarmuradi",
+   "homepage": "https://diarmuradi.com",
+   "description": "A shadcn/ui registry for blocks & templates."
+  },
+  {
+   "name": "@diceui",
+   "homepage": "https://www.diceui.com/",
+   "description": "Accessible shadcn/ui components built with React, TypeScript, and Tailwind CSS. Copy-paste ready, and customizable."
+  },
+  {
+   "name": "@diklein",
+   "homepage": "https://diklein.com/components",
+   "description": "A growing collection of design-forward React components by Dave Klein, extracted from the components powering diklein.com."
+  },
+  {
+   "name": "@dimaac",
+   "homepage": "https://ui.dimaac.com",
+   "description": "Animated React components from the DiMaac builds: GSAP, WebGL and physics, light and dark, with live previews and a prompt for your AI agent."
+  },
+  {
+   "name": "@dimah-s3",
+   "homepage": "https://s3.dimah.dev",
+   "description": "File upload components for your own S3-compatible bucket: dropzone, upload field, avatar upload, attachments, file browser, and share links, on headless React hooks. Free and MIT licensed."
+  },
+  {
+   "name": "@ding",
+   "homepage": "https://ding.yusufcengiz.dev",
+   "description": "A toast with spring physics for React. Only one toast is on screen, and a new call morphs it in place instead of stacking."
+  },
+  {
+   "name": "@docscn",
+   "homepage": "https://docscn.dev",
+   "description": "Documentation components built on Fumadocs Core: docs layouts, sidebars, tables of contents, search and MDX components. A drop-in replacement for Fumadocs UI."
+  },
+  {
+   "name": "@dominik-ui",
+   "homepage": "https://dominikkoch.dev/ui",
+   "description": "Opinionated components and tools for building modern AI interfaces."
+  },
+  {
+   "name": "@doodle-icons",
+   "homepage": "https://doodle.oreoui.com",
+   "description": "200+ free hand-drawn React icons that draw themselves in and wiggle, each installed as its own source file. MIT licensed; a paid Pro set is sold separately."
+  },
+  {
+   "name": "@dot",
+   "homepage": "https://bydot.co",
+   "description": "Motion-first React components built with Framer Motion."
+  },
+  {
+   "name": "@dotgrain",
+   "homepage": "https://dotgrain.space",
+   "description": "React components rendered as dither and ASCII: backgrounds, media, text effects, controls, charts and a hero block, with real DOM text and one tiny WebGL2 engine."
+  },
+  {
+   "name": "@dotmatrix",
+   "homepage": "https://dotmatrix.zzzzshawn.cloud",
+   "description": "Production-ready dot-matrix loading components for React, featuring square, circular, and triangle animations with polished motion."
+  },
+  {
+   "name": "@doto-ui",
+   "homepage": "https://doto-ui.ahmadraza.cv",
+   "description": "Dot-matrix React components inspired by Nothing OS"
+  },
+  {
+   "name": "@dotquilt",
+   "homepage": "https://dotquilt.dev",
+   "description": "Skeleton loaders that hold the shape of your content, then hand over to it: stat, chart, member, table and chat blocks built on Card and Table, server-rendered and accessible."
+  },
+  {
+   "name": "@dots-engine",
+   "homepage": "https://dotsengine.dev",
+   "description": "Free dot matrix loaders for React and AI interfaces: 34 patterns, 7 layouts and 9 dot shapes on one engine, with canvas, SVG, DOM and WebGL renderers."
+  },
+  {
+   "name": "@dresscode",
+   "homepage": "https://dresscodeui.com",
+   "description": "Nine ready-made themes for shadcn/ui, each with its own colors, fonts and corners in light and dark, and a landing page and a dashboard template that wear them."
+  },
+  {
+   "name": "@drift-ui",
+   "homepage": "https://drift-ui.dev",
+   "description": "The hard components shadcn/ui doesn't ship: a cron input that reads back in plain English, a filter builder with AND/OR groups and a recurrence editor for RRULE. Radix and Base UI builds."
+  },
+  {
+   "name": "@dsikeres1",
+   "homepage": "https://dsikeres1.github.io/react-date-range-picker/",
+   "description": "A headless, composable date & date range picker for React. 5 picker types, 15 locales, dark mode, accessible. Zero dependencies."
+  },
+  {
+   "name": "@dualkit",
+   "homepage": "https://dualkit.dev",
+   "description": "Bilingual Arabic and English components for Gulf products: RTL-aware buttons, sheets, tabs and toasts, Gulf money, Hijri dates and Arabic digit input."
+  },
+  {
+   "name": "@eased",
+   "homepage": "https://eased.dev",
+   "description": "Motion-first React components and blocks for shadcn, with tuned springs, light and dark themes, and an MCP server for AI agents."
+  },
+  {
+   "name": "@easeout",
+   "homepage": "https://www.easeoutstudio.com",
+   "description": "Interaction components tuned by hand: a curved image wall, an OTP input that talks back, a magnetic dock, flip buttons and a spring slider. Motion and Tailwind, MIT."
+  },
+  {
+   "name": "@easeui",
+   "homepage": "https://easeui.dev",
+   "description": "Open-source React components with natural motion, installable as source."
+  },
+  {
+   "name": "@ecommerceui",
+   "homepage": "https://ecommerceui.com",
+   "description": "Direct-response ecommerce components for shadcn/ui — bundle and tier selectors, subscribe-and-save, offer and upsell blocks, sticky add-to-cart, trust badges and checkout pieces built to convert."
+  },
+  {
+   "name": "@effectcn",
+   "homepage": "https://www.effectcn.com",
+   "description": "Tailwind CSS components for Effect UI (@effect/ui-kit), not React: one TypeScript file per component that you install and own."
+  },
+  {
+   "name": "@efferd",
+   "homepage": "https://efferd.com/",
+   "description": "A collection of beautifully crafted Shadcn/UI blocks, designed to help developers build modern websites with ease."
+  },
+  {
+   "name": "@einui",
+   "homepage": "https://ui.eindev.ir",
+   "description": "Beautiful, responsive Shadcn components with frosted glass morphism. Built for modern web applications with full dark mode support."
+  },
+  {
+   "name": "@eldoraui",
+   "homepage": "https://eldoraui.site",
+   "description": "An open-source, modern UI component library for React, built with TypeScript, Tailwind CSS, and Framer Motion. Eldora UI offers beautifully crafted, reusable components designed for performance and elegance."
+  },
+  {
+   "name": "@elements",
+   "homepage": "https://www.tryelements.dev",
+   "description": "Full-stack shadcn/ui components that go beyond UI. Add auth, monetization, uploads, and AI to your app in seconds."
+  },
+  {
+   "name": "@elsecase",
+   "homepage": "https://elsecase.vercel.app",
+   "description": "Production React workflows for loading, empty, error, responsive data, form validation, retry, and recovery."
+  },
+  {
+   "name": "@emend",
+   "homepage": "https://getemend.vercel.app",
+   "description": "AI editing components for Tiptap. Add reviewable AI edits to an existing editor or start with a full editor."
+  },
+  {
+   "name": "@emoji-components",
+   "homepage": "https://emoji.brianhung.me",
+   "description": "Emoji picker, shortcode suggestions, and reactions for React."
+  },
+  {
+   "name": "@emstein-ui",
+   "homepage": "https://ui.emstein.com",
+   "description": "Virtualized table components for shadcn/ui with sorting, resizing, and row selection."
+  },
+  {
+   "name": "@ephemera",
+   "homepage": "https://ephemera.kerrshift.com",
+   "description": "A paper UI design system: shadcn/ui-compatible components styled as stationery, with six paper themes, fonts and theme CSS that install in one step."
+  },
+  {
+   "name": "@ericts",
+   "homepage": "https://ui.ericts.com",
+   "description": "Motion-focused shadcn-compatible components, hooks, and blocks for polished React interfaces."
+  },
+  {
+   "name": "@esuiss",
+   "homepage": "https://suiss.app/ui",
+   "description": "Copy-paste components, patterns, interactions, charts and blocks for React with Next.js and Vite, React Native with Expo, SwiftUI and Jetpack Compose."
+  },
+  {
+   "name": "@evilcharts",
+   "homepage": "https://evilcharts.com",
+   "description": "EvilCharts is an open-source chart UI website built with shadcn and Recharts, beautifully designed and handcrafted."
+  },
+  {
+   "name": "@exabase",
+   "homepage": "https://exawizards.com/exabase/design/",
+   "description": "A collection of UI components based on the exaBase Design System, built with React and Tailwind CSS."
+  },
+  {
+   "name": "@extend",
+   "homepage": "https://ui.extend.ai",
+   "description": "A collection of UI components for building document agents and human-in-the-loop review workflows."
+  },
+  {
+   "name": "@fab-ui",
+   "homepage": "https://fab-ui.com",
+   "description": "A collection of beautifully designed UI components for building modern web applications."
+  },
+  {
+   "name": "@fable-ui",
+   "homepage": "https://fable-ui.shobky.com",
+   "description": "Copy-and-own registry of AI-intent-aware UI. The model calls one render_ui tool with a bounded, validated block catalog instead of writing code."
+  },
+  {
+   "name": "@facade",
+   "homepage": "https://facadeui.dev",
+   "description": "Accessible sections and page templates for marketing websites: heroes, feature grids, pricing tables, FAQs and footers. Built with Base UI and Tailwind CSS v4."
+  },
+  {
+   "name": "@facadeui",
+   "homepage": "https://facadeui.com",
+   "description": "Animated components and page blocks for local business, real estate and agency websites: booking slots, opening hours, listing grids, valuation funnels, review walls."
+  },
+  {
+   "name": "@fancy",
+   "homepage": "https://fancycomponents.dev",
+   "description": "Ready to use, fancy React components to make the web fun again. Free & Open Source."
+  },
+  {
+   "name": "@fancy-ui",
+   "homepage": "https://fancy-ui.rama.app",
+   "description": "145 animated React components with motion, glow and sound effects, built with Tailwind CSS v4."
+  },
+  {
+   "name": "@fewtone",
+   "homepage": "https://ui.fewtone.com",
+   "description": "Accessible, customizable React components for Next.js and Tailwind CSS, built on Radix with smooth motion."
+  },
+  {
+   "name": "@fibo",
+   "homepage": "https://fibo.toribryan.com",
+   "description": "An achromatic design system on Base UI: the standard parts plus playful niche components, with semantic tokens that match Figma variables one to one."
+  },
+  {
+   "name": "@filtersui",
+   "homepage": "https://filtersui.com",
+   "description": "Filter components for search pages: price range with a histogram, date range, chips, colour swatches, sentence search, filter pills, a filter panel and more. Free and MIT licensed."
+  },
+  {
+   "name": "@flagcn",
+   "homepage": "https://flagcn.dev",
+   "description": "Accessible, source-owned flag components for shadcn/ui with 306 flags in SVG, PNG, WebP, and JPEG plus 4:3, 1:1, and original ratios."
+  },
+  {
+   "name": "@flick",
+   "homepage": "https://flick-ui.vercel.app",
+   "description": "Animated React components and blocks built with Tailwind CSS and Motion."
+  },
+  {
+   "name": "@flightcn",
+   "homepage": "https://flightcn.yencheng.dev",
+   "description": "Flight routes on interactive maps with great-circle arcs, airport markers, multi-leg journeys, and optional animation, built for mapcn."
+  },
+  {
+   "name": "@flowui",
+   "homepage": "https://flowui-registry.vercel.app",
+   "description": "Everyday use react components to make the development flow easier for the devs."
+  },
+  {
+   "name": "@fluent2-react-kit",
+   "homepage": "https://fluent2-react-kit.graund.io",
+   "description": "Fluent 2-inspired React components with shadcn-style APIs. Design tokens with light, dark, and high-contrast themes, Base UI primitives, Tailwind CSS v4. Independent open-source project, not affiliated with Microsoft."
+  },
+  {
+   "name": "@flowkit-ui",
+   "homepage": "https://flowkit-ui.vzkiss.com",
+   "description": "Opinionated, accessible components on Base UI and shadcn-style primitives — starting with a Creatable Combobox."
+  },
+  {
+   "name": "@fluid",
+   "homepage": "https://www.fluidfunctionalism.com",
+   "description": "Fluid components used exclusively in service of functional clarity. Proximity hover, spring animations, font-weight transitions, and animated focus rings."
+  },
+  {
+   "name": "@flx",
+   "homepage": "https://ui.flexnative.com",
+   "description": "A collection of customizable UI blocks with interactive live previews"
+  },
+  {
+   "name": "@forgeui",
+   "homepage": "https://forgeui.in/",
+   "description": "Beautifully designed components that you can copy and paste into your apps. Accessible. Customizable. Open Source."
+  },
+  {
+   "name": "@formcn",
+   "homepage": "https://formcn.dev",
+   "description": "Build production-ready forms with a few clicks using shadcn components and modern tools."
+  },
+  {
+   "name": "@formetry",
+   "homepage": "https://formetry.dev",
+   "description": "React components and blocks for Tailwind CSS: forms, overlays, motion, animated text and backgrounds. Install with the shadcn CLI."
+  },
+  {
+   "name": "@formscn",
+   "homepage": "https://www.formscn.space",
+   "description": "Production-ready shadcn/ui forms visually with drag-and-drop."
+  },
+  {
+   "name": "@frame",
+   "homepage": "https://system.beibeidesign.com",
+   "description": "React components for AI agent and conversational interfaces, including chat, messages, confirmations, and workflow states."
+  },
+  {
+   "name": "@frame12",
+   "homepage": "https://frame12.dev",
+   "description": "Comic-inspired React UI with ink-framed panels, screentone charts, 12fps stepped motion, accessible components, application blocks, and an enforceable design grammar."
+  },
+  {
+   "name": "@framecn",
+   "homepage": "https://framecn.vercel.app",
+   "description": "Beautiful videos, made simple. Ready to use, customizable video components for React."
+  },
+  {
+   "name": "@furin",
+   "homepage": "https://furin.dev",
+   "description": "Animated React components with zero dependencies: text effects, living backgrounds, tilt cards, cursors and loaders."
+  },
+  {
+   "name": "@gaia",
+   "homepage": "https://ui.heygaia.io",
+   "description": "Production-ready UI components designed for building beautiful AI assistants and conversational interfaces, from the team behind GAIA."
+  },
+  {
+   "name": "@gamekitui",
+   "homepage": "https://gamekitui.com",
+   "description": "Drop-in, themeable browser games for shadcn — Snake, 2048, Minesweeper, and more. Each is a single self-contained file with zero dependencies."
+  },
+  {
+   "name": "@gamifykit",
+   "homepage": "https://gamifykit.com",
+   "description": "A collection of fully composable components that extend shadcn/ui with a focus on common gamification UI patterns."
+  },
+  {
+   "name": "@gammaui",
+   "homepage": "https://www.gammaui.com",
+   "description": "Beautifully designed landing page components built with React & Tailwind CSS & Motion."
+  },
+  {
+   "name": "@garage",
+   "homepage": "https://ui.bryangarage.dev",
+   "description": "One-file React charts for AI answers: the value asked about in the accent, the limit it is near, the gap drawn. MIT, zero dependencies."
+  },
+  {
+   "name": "@gauge-ui",
+   "homepage": "https://www.gauge-ui.dev",
+   "description": "Composable SVG gauge primitives for React: arcs, zones, ticks, needles and nested gauges, with spring or tween animation."
+  },
+  {
+   "name": "@gc-solid",
+   "homepage": "https://binnodon.github.io/gc-solid-ui",
+   "description": "SolidJS port of shadcn-ui components built with Kobalte primitives. 57+ components with full TypeScript support and Vega theme."
+  },
+  {
+   "name": "@getitdone",
+   "homepage": "https://github.com/getitdone-gmbh/kette-design-community",
+   "description": "React primitives for complex business software from the Get IT Done design system. Radix UI based, Tailwind CSS 3, light and dark theme included."
+  },
+  {
+   "name": "@geturui",
+   "homepage": "https://geturui.com",
+   "description": "Animated React components, blocks, charts and AI-chat UI built with Tailwind CSS v4 and Motion. Free MIT library with an MCP server so coding agents can install them."
+  },
+  {
+   "name": "@ghost-ui",
+   "homepage": "https://ghost-ui.com",
+   "description": "Ghost UI offers 100+ React components for calm, welcoming interfaces. The design gives people room to think and makes important actions easy to spot. Recurring patterns such as file uploads, signature fields, and editable grids come as complete components you can reuse."
+  },
+  {
+   "name": "@glass-ui",
+   "homepage": "https://glass-ui.crenspire.com",
+   "description": "A shadcn-ui compatible registry distributing 40+ glassmorphic React/TypeScript components with Apple-inspired design. Components include enhanced visual effects (glow, shimmer, ripple), theme support, and customizable glassmorphism styling."
+  },
+  {
+   "name": "@glasscn",
+   "homepage": "https://glasscn-components.vercel.app/",
+   "description": "A shadcn-compatible registry of glassmorphism components inspired by Apple"
+  },
+  {
+   "name": "@glassyui",
+   "homepage": "https://glassyui.com",
+   "description": "Glassy UI for React and Next.js: 37 glass components, a CSS glass theme, and drop-in component sets."
+  },
+  {
+   "name": "@glassyui-native",
+   "homepage": "https://glassyui.com/mobile",
+   "description": "Glassy UI for Expo: 29 React Native components, drawing the system's own glass on iOS 26 and blur elsewhere."
+  },
+  {
+   "name": "@gliakit",
+   "homepage": "https://www.gliakit.com",
+   "description": "Fifty SaaS components on Radix and Tailwind v4, from a date range picker to dependency-free charts. They keep your theme; the GliaKit palette is optional."
+  },
+  {
+   "name": "@glint-ui",
+   "homepage": "https://glint-ui-seven.vercel.app",
+   "description": "354 animated React components you copy, paste and own: text effects, cursors, WebGL backgrounds, micro-interactions, UI primitives and mascots. Built with Tailwind CSS v4 and shadcn tokens."
+  },
+  {
+   "name": "@goodui",
+   "homepage": "https://goodui.dev",
+   "description": "Animated components and app blocks for shadcn: scheduling, dashboards, AI chat and more. 132 components and 39 blocks free under MIT, with an optional Pro tier."
+  },
+  {
+   "name": "@gooseui",
+   "homepage": "https://gooseui.pro",
+   "description": "shadcn/ui components on native HTML and CSS: Popover API, <dialog>, CSS anchor positioning. No Radix, minimal client JavaScript."
+  },
+  {
+   "name": "@gotipe",
+   "homepage": "https://gotipe.com",
+   "description": "A Notion-style block editor for React: the / menu, a drag handle, a formatting bubble, tables, to-do lists, callouts and code, built on GoTipe's own engine with lossless Markdown."
+  },
+  {
+   "name": "@gpt-vis",
+   "homepage": "https://gpt-vis.antv.vision",
+   "description": "AI-native visualization components for LLM projects. Render 26 chart types from vis syntax strings or config objects."
+  },
+  {
+   "name": "@gridcn",
+   "homepage": "https://gridcn.vercel.app",
+   "description": "An editable, composable data grid for the shadcn/ui ecosystem: range selection, spreadsheet clipboard, fill handle, pinning, undo/redo, and streaming updates. Real DOM cells, shadcn styling."
+  },
+  {
+   "name": "@gtm",
+   "homepage": "https://pumpgtm.com",
+   "description": "Stripe billing components by PumpGTM: an in-app cancel flow with save offers, and one subscription state for every access check."
+  },
+  {
+   "name": "@gymnopedies",
+   "homepage": "https://gymnopedies.shoota.work",
+   "description": "A dark, serif, glow-leaning shadcn registry of read-only components for blogs, essays, and long-form reading experiences — inspired by the quiet, candlelit cabaret of Erik Satie's Gymnopédies."
+  },
+  {
+   "name": "@grootstudio",
+   "homepage": "https://grootstudio.vercel.app",
+   "description": "A premium, open source component registry for SEO-friendly, high-performance React applications"
+  },
+  {
+   "name": "@ha-components",
+   "homepage": "https://hacomponents.keshuac.com",
+   "description": "A collection of customisable components to build Home Assistant dashboards."
+  },
+  {
+   "name": "@hairline",
+   "homepage": "https://hairlineui.com/ui",
+   "description": "Interaction-first React components where every change of state morphs: one file each, no animation library, hairline borders."
+  },
+  {
+   "name": "@harshj",
+   "homepage": "https://shadcn-transfer-list-d4gb-two.vercel.app",
+   "description": "Transfer List (dual-listbox) for moving items between two lists, with search, check-all and keyboard support. Works with Radix and Base UI."
+  },
+  {
+   "name": "@hazeglow",
+   "homepage": "https://hazeglow.dev",
+   "description": "Animated, grainy gradient blocks for React: a hero, a call to action and a card, themed by your CSS variables. WebGL2, zero dependencies."
+  },
+  {
+   "name": "@herocn",
+   "homepage": "https://herocn.dev/",
+   "description": "HeroUI's design system, shadcn's abstraction."
+  },
+  {
+   "name": "@heroicons-animated",
+   "homepage": "https://www.heroicons-animated.com/",
+   "description": "An open-source collection of 316 beautifully animated heroicons for your projects."
+  },
+  {
+   "name": "@heyompatil",
+   "homepage": "https://heyompatil.me/components",
+   "description": "Crafted UI components, micro-interactions, and visual effects for React and Next.js."
+  },
+  {
+   "name": "@hextaui",
+   "homepage": "https://hextaui.com",
+   "description": "shadcn/ui components, hooks and AI blocks built on Base UI, with loading, error, empty and other hard states handled."
+  },
+  {
+   "name": "@hexui",
+   "homepage": "https://hexui.sh",
+   "description": "A shadcn/ui registry of high-quality React blocks and templates."
+  },
+  {
+   "name": "@hirael",
+   "homepage": "https://hirael.com",
+   "description": "A collection of shadcn/ui components, blocks and page templates for building modern, fast and beautiful websites. Built on Radix UI and Base UI. Works with the shadcn CLI and any preset, in light, dark and RTL"
+  },
+  {
+   "name": "@honestui",
+   "homepage": "https://www.honestui.com",
+   "description": "React UI components, animated interactions, shaders, and charts distributed as editable source."
+  },
+  {
+   "name": "@hugeicons-animated",
+   "homepage": "https://hugeicons-animated.com",
+   "description": "An open-source collection of animated Hugeicons for React."
+  },
+  {
+   "name": "@hugeicons-animated-vue",
+   "homepage": "https://hugeicons-animated-vue.rebeaumickael.fr",
+   "description": "An open-source collection of animated Hugeicons for Vue 3."
+  },
+  {
+   "name": "@hyperblur",
+   "homepage": "https://hyperblur.dev",
+   "description": "Copy-paste React visual effects, components and page blocks. One shadcn command to install, MCP server for coding agents."
+  },
+  {
+   "name": "@iandefined",
+   "homepage": "https://ui.iandefined.com",
+   "description": "Thoughtful React components, blocks, hooks, and utilities for product engineers, built with Base UI and Tailwind CSS v4."
+  },
+  {
+   "name": "@ibiui",
+   "homepage": "https://ui.ibidi.dev",
+   "description": "Motion-first React, Tailwind CSS, and AI UI components with MCP connectors and spring physics."
+  },
+  {
+   "name": "@iconaut",
+   "homepage": "https://iconaut.design",
+   "description": "Free, MIT-licensed icons in line, solid and duotone on one 24 by 24 grid, each drawn natively at 16, 20 and 24px. Each one installs as a React component without dependencies."
+  },
+  {
+   "name": "@icongraphik",
+   "homepage": "https://icongraphik.com",
+   "description": "2,700 free Outline icons on a 24 by 24 grid. Each one installs as a dependency-free React component."
+  },
+  {
+   "name": "@iconiq",
+   "homepage": "https://iconiqui.com",
+   "description": "Iconiq is a collection of icons designed for web applications. It is a modern, clean, and minimalistic icon set that is perfect for web applications."
+  },
+  {
+   "name": "@ikada",
+   "homepage": "https://sproutboat.com/ikada",
+   "description": "The Sproutboat design system: calm, dense dashboard components on Base UI and Tailwind v4 with OKLCH tokens, toasts with undo, and charts."
+  },
+  {
+   "name": "@ikas",
+   "homepage": "https://builders.ikas.com/docs/app-development/ui-kit",
+   "description": "UI components and screen patterns for building apps on ikas."
+  },
+  {
+   "name": "@ilinxa",
+   "homepage": "https://ui.ilinxa.com",
+   "description": "High-level composed components for shadcn/ui — kanban, gantt, calendar, media editors, story viewers, flow canvas, forms, and more, each with optional demo fixtures."
+  },
+  {
+   "name": "@illos",
+   "homepage": "https://illos.dev",
+   "description": "Animated SVG illustrations for product sites and apps in four styles (Shader, HUD, Isometric, Interface), each in light and dark. Free ones install without a key; Pro ones need an Illos Pro key."
+  },
+  {
+   "name": "@indiacn",
+   "homepage": "https://indiacn.in",
+   "description": "UX4G 2.0 design system for India — many accessible React components and an 8-color theme preset for native apps."
+  },
+  {
+   "name": "@initium",
+   "homepage": "https://initium.sh",
+   "description": "Conversion-focused marketing blocks and landing page sections for shadcn/ui, with a visual style editor, agent skills, and the first block of every category free to install."
+  },
+  {
+   "name": "@intentui",
+   "homepage": "https://intentui.com",
+   "description": "Accessible React component library to copy, customize, and own your UI."
+  },
+  {
+   "name": "@interior",
+   "homepage": "https://www.interior.dev",
+   "description": "Copy-paste React micro-interactions: a headless hook plus a styled example in one self-contained file, with motion as the only dependency."
+  },
+  {
+   "name": "@isometric",
+   "homepage": "https://isometric.buildlab.in",
+   "description": "Isometric line figures and UI primitives for React. SVG drawings that answer the pointer, and buttons, cards and tabs that stand on their own depth."
+  },
+  {
+   "name": "@joinery",
+   "homepage": "https://joineryui.com",
+   "description": "In-app SaaS components and screens for shadcn: billing, members, settings, audit log, dashboards and AI agent views. 24 starter components install with no account; other items need a free or Pro account token."
+  },
+  {
+   "name": "@joyco",
+   "homepage": "https://registry.joyco.studio",
+   "description": "Components including MobileMenu, ScrollArea with gradients, Chat UI, HLSVideoPlayer, and Marquee."
+  },
+  {
+   "name": "@jpmarques",
+   "homepage": "https://piemenu.jpmarqu.es",
+   "description": "A radial pie menu for React. Press, drag toward an item, and release. Full keyboard support, ARIA menu roles, and animations."
+  },
+  {
+   "name": "@json-view-cn",
+   "homepage": "https://json-view-cn.vercel.app",
+   "description": "A collapsible, syntax-highlighted JSON tree viewer component for React, built with Base UI"
+  },
+  {
+   "name": "@jyotirmoydas",
+   "homepage": "https://jyotimoydas.in/components",
+   "description": "A Collection of iOS Inspired Liquid Glass Components and Much More with Fluid Animations and Refractions"
+  },
+  {
+   "name": "@kanpeki",
+   "homepage": "https://kanpeki.vercel.app",
+   "description": "A set of perfect-designed components built on top of React Aria and Motion."
+  },
+  {
+   "name": "@kapwa",
+   "homepage": "https://kapwa-two.vercel.app",
+   "description": "Cleanly designed components purposely built for open-source government portals."
+  },
+  {
+   "name": "@karaui",
+   "homepage": "https://karaui.kamisama-v0.my.id",
+   "description": "Animated React components, AI agent interfaces and app blocks built with Motion and Tailwind CSS, with ten switchable design styles."
+  },
+  {
+   "name": "@kashi",
+   "homepage": "https://kashi.sepantapouya.com/docs/installation/",
+   "description": "A Persian, RTL-first design system: Jalali date pickers, Iranian national ID, bank card and IBAN inputs, an Iran provinces map and 70+ accessible React components."
+  },
+  {
+   "name": "@katok-ui",
+   "homepage": "https://katok-ui.jeongmin.dev",
+   "description": "Unofficial KakaoTalk (카카오톡) chat UI for React: chat bubbles, chat list, message input, and Kakao AlimTalk (알림톡) / Brand Message previews with API-shaped props. Tailwind CSS v4, light and dark."
+  },
+  {
+   "name": "@kavynui",
+   "homepage": "https://www.kavynui.com",
+   "description": "Monochrome animated React components and page sections that follow your theme: buttons, navigation, maps, scroll scenes and shader backgrounds. Each one is a single file you own."
+  },
+  {
+   "name": "@keyframery",
+   "homepage": "https://keyframery.com",
+   "description": "The animated component library for Vercel's UI SDK: React components with motion in plain CSS, plus theme presets and landing page templates."
+  },
+  {
+   "name": "@keyframeui",
+   "homepage": "https://keyframeui.com",
+   "description": "Animated React components built with Tailwind CSS, Motion and GSAP, installable with the shadcn CLI."
+  },
+  {
+   "name": "@keyline",
+   "homepage": "https://keylineicons.com",
+   "description": "1,000 icons on one 24×24 grid as React components, in stroke, two-tone, duotone and fill, each with rounded or sharp corners. Free under MIT."
+  },
+  {
+   "name": "@keyline-ui",
+   "homepage": "https://keyline-ui.dev",
+   "description": "React components for dense, work-heavy interfaces: toolbars, data tables, menus, inspectors and app shells. Built on Base UI, installed as source. Free under MIT."
+  },
+  {
+   "name": "@kibo-ui",
+   "homepage": "https://www.kibo-ui.com/",
+   "description": "Kibo UI is a custom registry of composable, accessible and open source components designed for use with shadcn/ui."
+  },
+  {
+   "name": "@kick-ui",
+   "homepage": "https://www.kickui.xyz",
+   "description": "Animated React components for Web3 apps: order books, trading charts, swaps, vaults and wallet UI, plus full trading page templates. Free and MIT licensed."
+  },
+  {
+   "name": "@kind-ui",
+   "homepage": "https://kindui.dev/charts/",
+   "description": "Editable React chart compositions backed by Kind UI Core, with explicit data, accessible interactions, and consumer-controlled animation."
+  },
+  {
+   "name": "@kinematic",
+   "homepage": "https://kinematic.design",
+   "description": "An activity component for React: one live surface for uploads, agents, music, calls and timers that morphs between them instead of stacking toasts."
+  },
+  {
+   "name": "@kinetic",
+   "homepage": "https://kinetic.itsjay.in",
+   "description": "A Figma-like scrub number field for shadcn/ui (base-nova). Digit animation by Calligraph."
+  },
+  {
+   "name": "@kino",
+   "homepage": "https://kinoui.com",
+   "description": "Motion-first React components built on ui-sdk, with docs your coding agent can read and controls an agent in your app can use."
+  },
+  {
+   "name": "@klar",
+   "homepage": "https://klar.run",
+   "description": "110 hand-drawn React charts in plain SVG with no chart library underneath: candlestick, Kaplan–Meier, flame graph, Sankey, vol surface and the everyday ones, light and dark. Plus 12 complete example dashboards, an npm package and an MCP server for AI coding tools."
+  },
+  {
+   "name": "@klarhimmel",
+   "homepage": "https://ui.klarhimmel.com",
+   "description": "Free landing page blocks and sections for marketing sites: heroes, pricing, features, FAQs, testimonials and CTAs for React 19 and Tailwind 4 on one design system, plus page templates, app screens, a design skill and an MCP server for agents."
+  },
+  {
+   "name": "@knowns-ui",
+   "homepage": "https://ui.knowns.dev",
+   "description": "The UI kit for AI products: live agent views, chat, app screens and marketing blocks for React, installed as source you own."
+  },
+  {
+   "name": "@kobra",
+   "homepage": "https://kobra.systems",
+   "description": "Polished components for teams building exceptional products and experiences."
+  },
+  {
+   "name": "@kokonutui",
+   "homepage": "https://kokonutui.com",
+   "description": "Collection of stunning components built with Tailwind CSS, shadcn/ui and Motion to use on your websites."
+  },
+  {
+   "name": "@kosh",
+   "homepage": "https://koshui.dev",
+   "description": "Expressive data components for React: numbers, chips, rings, rankings, gauges and charts that animate from the old value to the new one, with a motion switch on every component."
+  },
+  {
+   "name": "@krave-docs",
+   "homepage": "https://computer-vision-mediapipe.vercel.app",
+   "description": "A professional collection of reusable, real-time computer vision components powered by MediaPipe"
+  },
+  {
+   "name": "@kumo-shadcn",
+   "homepage": "https://kumo-shadcn.thomasricci.dev",
+   "description": "Unofficial ShadCN port for Kumo, Cloudflare's React component library."
+  },
+  {
+   "name": "@kura",
+   "homepage": "https://kura.design/components",
+   "description": "React components with motion and optional sound effects. Built with TypeScript and Tailwind CSS."
+  },
+  {
+   "name": "@launchui",
+   "homepage": "https://www.launchuicomponents.com/",
+   "description": "Carefully crafted landing page components and templates built with React, Shadcn/ui and Tailwind."
+  },
+  {
+   "name": "@layish",
+   "homepage": "https://layish.vercel.app",
+   "description": "Composed shadcn blocks. Ask wraps Questionnaire with review, cancel, auto-advance, and HITL results for AI SDK addToolOutput."
+  },
+  {
+   "name": "@layout-kit",
+   "homepage": "https://layout.csikie.com",
+   "description": "Typed React layout primitives for shadcn: Stack, Row, Col, Grid, GridItem, and Page, with responsive gap, alignment, and column props."
+  },
+  {
+   "name": "@lema-ds",
+   "homepage": "https://ds.lema.ufpb.br",
+   "description": "Enterprise-grade design system and component library for LEMA-UFPB"
+  },
+  {
+   "name": "@lens-blocks",
+   "homepage": "https://lensblocks.com",
+   "description": "A collection of social media components for use with Lens Social Protocol."
+  },
+  {
+   "name": "@limeplay",
+   "homepage": "https://limeplay.winoffrg.dev",
+   "description": "Modern UI Library for building media players in React. Powered by Shaka Player."
+  },
+  {
+   "name": "@liquefy-ui",
+   "homepage": "https://liquefy-ui.com",
+   "description": "Liquid Glass components for React: WebGL edge refraction and pointer-driven springs over accessible Base UI primitives. TypeScript, RSC-ready, with an MCP server."
+  },
+  {
+   "name": "@liquid-charts",
+   "homepage": "https://liquid.ojieame.design",
+   "description": "React charts drawn in glass, liquid and light: 17 families and 58 charts, installed as source you own. Free for any use, with a small credit; keyboard and screen-reader ready."
+  },
+  {
+   "name": "@liquid-glass",
+   "homepage": "https://liquid-glass-interface.pages.dev",
+   "description": "Glass components for React, drawn by one zero-dependency WebGL2 shader: buttons, tabs, sliders, switches, selects and a slide to confirm, each named for the one thing it does. MIT."
+  },
+  {
+   "name": "@liquikit",
+   "homepage": "https://liquikit.dev",
+   "description": "Liquid glass components for React with physically based refraction that works in Chrome, Safari and Firefox. Built on Base UI."
+  },
+  {
+   "name": "@litt",
+   "homepage": "https://littmd.vercel.app",
+   "description": "Technical precision, lit from above. Controls, overlays, data and agent components on warm stone neutrals, with glass only on what floats. Every token is prefixed litt-, so your app's theme stays untouched."
+  },
+  {
+   "name": "@lmscn",
+   "homepage": "https://lmscn.vercel.app",
+   "description": "LMS components for building interactive learning experiences — quiz, flashcards, matching, fill-in-the-blank, word scramble, sequencing, reading comprehension, spaced repetition and more."
+  },
+  {
+   "name": "@loading-ui",
+   "homepage": "https://loading-ui.com",
+   "description": "Spinners, loaders, and loading animations for modern web apps. Free and open-source."
+  },
+  {
+   "name": "@localmode",
+   "homepage": "https://localmode.ai",
+   "description": "Local-first, offline AI UI primitives + blocks - run ML models (chat, RAG, vision, audio) entirely in the browser. No servers, no API keys."
+  },
+  {
+   "name": "@logoforge",
+   "homepage": "https://logoforge.terravidhal.me",
+   "description": "900+ brand logos for developers as typed React components with automatic dark mode and mono variants. Includes logo cloud sections and African brands. Free and open source."
+  },
+  {
+   "name": "@lucide-animated",
+   "homepage": "https://lucide-animated.com",
+   "description": "An open-source collection of smooth animated lucide icons for your projects"
+  },
+  {
+   "name": "@lumiui",
+   "homepage": "https://www.lumiui.dev",
+   "description": "Composable React components powered by Base UI and Tailwind CSS — Build fast, customize everything."
+  },
+  {
+   "name": "@lytenyte",
+   "homepage": "https://www.1771technologies.com",
+   "description": "LyteNyte Grid is a high performance, light weight, headless, React data grid. Our registry provides LyteNyte Grid themed using Tailwind and the Shadcn theme variables."
+  },
+  {
+   "name": "@magicui",
+   "homepage": "https://magicui.design",
+   "description": "UI Library for Design Engineers. 150+ free and open-source animated components and effects built with React, Typescript, Tailwind CSS, and Motion. Perfect companion for shadcn/ui."
+  },
+  {
+   "name": "@mangacn",
+   "homepage": "https://mangacn.romain-sonnet.fr/",
+   "description": "shadcn/ui, inked like a manga. The whole set redrawn in ink and screentone, manga pieces (speech bubbles, panels, speed lines, SFX) and 14 full interfaces. Radix or Base UI."
+  },
+  {
+   "name": "@manifest",
+   "homepage": "https://ui.manifest.build",
+   "description": "Agentic UI toolkit for building MCP Apps. Open-source components and blocks ready to use within your chat app."
+  },
+  {
+   "name": "@mapcn",
+   "homepage": "https://mapcn.dev",
+   "description": "Beautiful maps, made simple. Ready to use, customizable map components for React. Built on MapLibre. Styled with Tailwind CSS."
+  },
+  {
+   "name": "@materialcn",
+   "homepage": "https://github.com/guillermo-rebolledo/materialcn",
+   "description": "Material 3 Expressive for shadcn/ui. Base UI primitives restyled with M3 tokens extracted from the official Figma kit, so stock shadcn markup renders as Material — retheme an existing project with a single item."
+  },
+  {
+   "name": "@mcpblocks",
+   "homepage": "https://mcpblocks.dev",
+   "description": "Claude-native React UI components and host tokens for MCP Apps, built on Tailwind CSS v4 with mobile safe areas and conformance checks."
+  },
+  {
+   "name": "@mebius",
+   "homepage": "https://www.mebius.design",
+   "description": "Animated chart cards and forms for React 19 and Tailwind CSS v4, each designed in Figma first. A starter pack of 10 charts and 10 forms is MIT and open to everyone; the other free items need a free account."
+  },
+  {
+   "name": "@medium-zoom",
+   "homepage": "https://medium-zoom.francoischalifour.com",
+   "description": "Accessible React image zoom powered by medium-zoom, with keyboard controls and theme-aware styling."
+  },
+  {
+   "name": "@mekai-ui",
+   "homepage": "https://ui.mekaigames.com",
+   "description": "Animated React components for apps, landing pages and games: text effects, backgrounds, app UI, forms and game UI like XP bars and health bars."
+  },
+  {
+   "name": "@mewo",
+   "homepage": "https://www.mewo-ui.com",
+   "description": "Animated React components and page sections built on Tailwind CSS v4, powered by Motion and GSAP. Every item respects prefers-reduced-motion and installs only the dependency it needs."
+  },
+  {
+   "name": "@microinteractions",
+   "homepage": "https://microinteractions.dev",
+   "description": "Small interaction studies, each with a live demo, its timing, and a React component that themes itself with your shadcn tokens."
+  },
+  {
+   "name": "@microkit",
+   "homepage": "https://microkit.co",
+   "description": "Copy-paste microinteractions for React: animated buttons, hover effects, tabs and inputs. Each one installs as a single self-contained TypeScript and Tailwind file. MIT licensed."
+  },
+  {
+   "name": "@minidev",
+   "homepage": "https://ui.minidev.pro",
+   "description": "500+ free components, blocks and motion pieces for product UI: data tables, billing, settings, command palettes and AI chat. Built on Base UI, Tailwind CSS v4 and motion."
+  },
+  {
+   "name": "@mischief",
+   "homepage": "https://ui.tinkererslabs.com",
+   "description": "A playful, high-utility shadcn registry: PDF, DOCX and JSON viewers, redaction and bounding boxes, agent chat with tool calls, data tables, command palettes, OTP inputs, and shader fields."
+  },
+  {
+   "name": "@miseui",
+   "homepage": "https://miseui.junsu4621.workers.dev",
+   "description": "Whole screens, palettes and living effects for developers who do not design, each with the psychology behind its shape and a rule for when not to use it."
+  },
+  {
+   "name": "@mizzle",
+   "homepage": "https://mizzle.saddy.me",
+   "description": "Animated React components installed as source. Text Reveal, Number Roll, Link, Field and Input are free; the rest comes with a one-time license."
+  },
+  {
+   "name": "@mksingh",
+   "homepage": "https://mksingh.dev/docs",
+   "description": "A personal registry of production-ready ShadCN components and utilities. Everything is built to drop into your existing ShadCN project with no extra setup."
+  },
+  {
+   "name": "@moduix-react",
+   "homepage": "https://moduix.dev",
+   "description": "Ark-first React components, blocks, and themes with native CSS, available as a package or a shadcn-compatible copy-owned registry."
+  },
+  {
+   "name": "@morphiq",
+   "homepage": "https://morphiq.prathampatel.design",
+   "description": "Interfaces that move. Refractive glass, motion and depth for React — a GPU-accelerated prism lens and a cursor-reactive ASCII field, with every setting exposed as a prop."
+  },
+  {
+   "name": "@motion-lexicon",
+   "homepage": "https://motion-lexicon.pages.dev",
+   "description": "Copy-ready React page blocks and motion components with bilingual previews, reduced-motion paths, and shadcn Registry delivery."
+  },
+  {
+   "name": "@motion-primitives",
+   "homepage": "https://www.motion-primitives.com",
+   "description": "Beautifully designed motions components. Easy copy-paste. Customizable. Open Source. Built for engineers and designers."
+  },
+  {
+   "name": "@motion3d",
+   "homepage": "https://motion3d.dev/free/",
+   "description": "Free MIT Three.js, WebGL2 & GLSL shader blocks and tactile UI components with clamped DPR and zero external CDN dependencies."
+  },
+  {
+   "name": "@motionkit",
+   "homepage": "https://reactmotionkit.com",
+   "description": "Animated components for product UI: forms, tables, overlays, effects and sections that read your shadcn theme. 39 free components under MIT; Pro with a license."
+  },
+  {
+   "name": "@motiq",
+   "homepage": "https://motiq.dev",
+   "description": "Production-ready animated React and Next.js components — accessible, reduced-motion-safe and RSC-safe — installable as editable source with the shadcn CLI. Free and open source."
+  },
+  {
+   "name": "@movin",
+   "homepage": "https://movin.design/components/",
+   "description": "288 animated UI components: buttons, toggles, checkboxes, inputs, loaders, radios and cards. Zero dependencies for most, Framer Motion for a few, with a plain HTML/CSS version of each. MIT-0."
+  },
+  {
+   "name": "@mozaika",
+   "homepage": "https://mozaika.design",
+   "description": "Design systems measured from real product UIs — color roles, typography and spacing as themes installable with the shadcn CLI. Free open shelf; companion MCP server for AI coding agents."
+  },
+  {
+   "name": "@mui-treasury",
+   "homepage": "https://www.mui-treasury.com",
+   "description": "A collection of hand-crafted interfaces built on top of MUI components"
+  },
+  {
+   "name": "@motokoui",
+   "homepage": "https://motokoui.com",
+   "description": "Components, application blocks, templates, and starter kits for modern React applications."
+  },
+  {
+   "name": "@moumenlab",
+   "homepage": "https://lab.moumen.dev",
+   "description": "A small lab of the components we build every day, rethought for better feel."
+  },
+  {
+   "name": "@n3wth",
+   "homepage": "https://kit.n3wth.com",
+   "description": "Flat, minimal, iOS-inspired design system. 49 components, hooks, and blocks installable with the shadcn CLI."
+  },
+  {
+   "name": "@navui",
+   "homepage": "https://navui.dev",
+   "description": "shadcn-compatible React components and blocks with thoughtful motion."
+  },
+  {
+   "name": "@ncdai",
+   "homepage": "https://chanhdai.com/components",
+   "description": "Pixel-perfect, uniquely crafted."
+  },
+  {
+   "name": "@ndeko",
+   "homepage": "https://ui.ndekocode.dev",
+   "description": "React components, blocks and templates that animate every change of state, built on Base UI, motion and Tailwind CSS 4, with an MCP server."
+  },
+  {
+   "name": "@nekode",
+   "homepage": "https://ui.nekode.id",
+   "description": "Composed ready to use shadcn components, just plug and play."
+  },
+  {
+   "name": "@neobrutal-ui",
+   "homepage": "https://neobrutal-ui.andongmin.com",
+   "description": "Neobrutalist React UI with staged press feedback, shared themes, and editable Next.js page templates, built with Base UI."
+  },
+  {
+   "name": "@neon-ui",
+   "homepage": "https://ui.neon.com",
+   "description": "Production-ready components for agent platforms built on Neon. Database branching, connection strings, usage metering and project management UI, built with Base UI and Tailwind v4."
+  },
+  {
+   "name": "@nested-motion",
+   "homepage": "https://nested-motion.vercel.app",
+   "description": "Beautiful, composable React animation components built with Motion."
+  },
+  {
+   "name": "@neumorphism-ui",
+   "homepage": "https://neumorphism-ui.andongmin.com",
+   "description": "Source-owned neumorphic React UI with Base UI primitives, editable templates, operational charts, Fumapress documentation, and light/dark presets."
+  },
+  {
+   "name": "@newtui",
+   "homepage": "https://newtui.dev",
+   "description": "Discord-inspired components built on a shared --newt-* token system. Copy-paste React components, with Vue and plain HTML/CSS versions."
+  },
+  {
+   "name": "@nextui",
+   "homepage": "https://nextui.dev",
+   "description": "Agent UI components for React and Tailwind: chat, streaming, tool calls, approvals and artifacts, animated. Agent primitives are free under MIT; the rest install with a free account."
+  },
+  {
+   "name": "@nexus-labs",
+   "homepage": "https://nexus-ui.com",
+   "description": "Motion-native animated components for Next.js — backgrounds, heroes, inputs, carousels, and more. Open source. Copy-ready TypeScript."
+  },
+  {
+   "name": "@nexus-ui",
+   "homepage": "https://nexus-ui.dev",
+   "description": "Open-source component library of composable, copy-paste primitives for building AI interfaces (chat, streaming, multimodal)"
+  },
+  {
+   "name": "@nightmarquee",
+   "homepage": "https://nightmarquee.com",
+   "description": "Cinematic Next.js page designs with real footage. Free designs install with no key; paid ones need a NightMarquee plan and a licence key."
+  },
+  {
+   "name": "@niko-table",
+   "homepage": "https://niko-table.com",
+   "description": "Composable, open-code data tables and an editable data grid built on TanStack Table: faceted and advanced filters, sorting, row and column drag-and-drop, virtualization, column resizing, and server-side pagination, installed a la carte."
+  },
+  {
+   "name": "@nordaun",
+   "homepage": "https://ui.nordaun.com",
+   "description": "Simple components for your extraordinary creations."
+  },
+  {
+   "name": "@nostalgia-ui",
+   "homepage": "https://nostalgia-ui.com",
+   "description": "Mac OS 9 styled components for React. 60 retro UI primitives with platinum bevels, system fonts, and pixel-perfect details. Pure CSS, zero images."
+  },
+  {
+   "name": "@notionic",
+   "homepage": "https://notionic.dev",
+   "description": "Render Notion pages in React Server Components: code blocks, callouts, tables, toggles, tabs, KaTeX equations and Mermaid diagrams for notionic."
+  },
+  {
+   "name": "@notra",
+   "homepage": "https://ui.usenotra.com",
+   "description": "Components and blocks for building modern dashboards, straight from the design system behind Notra."
+  },
+  {
+   "name": "@ns-ui",
+   "homepage": "https://design.helpmarq.com",
+   "description": "389 animated React components for Tailwind v4 and React 19, with a CLI and an MCP server."
+  },
+  {
+   "name": "@nteract",
+   "homepage": "https://nteract-elements.vercel.app/",
+   "description": "Components for interactive computing notebooks."
+  },
+  {
+   "name": "@nuqs",
+   "homepage": "https://nuqs.dev/registry",
+   "description": "Custom parsers, adapters and utilities from the community for type-safe URL state management."
+  },
+  {
+   "name": "@nusaiba",
+   "homepage": "https://nusaiba.dev",
+   "description": "Motion-first shadcn marketing blocks for landing pages — heroes, pricing, FAQs, footers, and more. Built on base-nova with intentional animation and CLI install."
+  },
+  {
+   "name": "@odysseyui",
+   "homepage": "https://www.odysseyui.com/docs",
+   "description": "A design focused component library for Next.js, built for speed, flexibility and developer experience."
+  },
+  {
+   "name": "@ogimagecn",
+   "homepage": "https://ogimagecn.vercel.app",
+   "description": "Beautiful OG images, made simple. Ready to use, customizable Open Graph image components for React."
+  },
+  {
+   "name": "@oidc",
+   "homepage": "https://ui.shadcn.com/oidc",
+   "description": "A component registry for OIDC policy forms. Pick identity providers, a form library, and a validation library, preview in the builder, then copy the code into your app."
+  },
+  {
+   "name": "@ombak",
+   "homepage": "https://ombakui.com",
+   "description": "Motion components, blocks and templates for React: scroll, GSAP and canvas effects that follow your shadcn theme."
+  },
+  {
+   "name": "@opaline",
+   "homepage": "https://opaline.buildlab.in",
+   "description": "Liquid glass components for React — real backdrop refraction, Apple-inspired, minimal and premium. Docks, sheets, command palette, knobs and more."
+  },
+  {
+   "name": "@openstatus",
+   "homepage": "https://openstatus.dev/registry",
+   "description": "Hand-crafted, accessible components for building beautiful status pages."
+  },
+  {
+   "name": "@openmirai",
+   "homepage": "https://www.openmirai.dev",
+   "description": "Open-source React and TypeScript tools from OpenMirai."
+  },
+  {
+   "name": "@optics",
+   "homepage": "https://optics.agusmayol.com.ar",
+   "description": "A design system that distributes re-styled components, utilities, and hooks ready to use."
+  },
+  {
+   "name": "@organui",
+   "homepage": "https://organui.com",
+   "description": "Healthcare and life sciences components: 3D organ viewers, anatomy trees, vital signs, lab results, ECG traces, medication schedules and molecule viewers."
+  },
+  {
+   "name": "@oui",
+   "homepage": "https://oui.mw10013.workers.dev",
+   "description": "React Aria Components with shadcn characteristics.Copy-and-paste react aria components that run side-by-side with shadcn components."
+  },
+  {
+   "name": "@ouro",
+   "homepage": "https://ui.ouroboros.bot",
+   "description": "Accessible React components on Base UI and Tailwind, with SwiftUI, WinUI and Compose kits, for agents building A2UI and MCP Apps."
+  },
+  {
+   "name": "@overtrue",
+   "homepage": "https://ui.overtrue.xyz",
+   "description": "Editable components and blocks for admin panels, dashboards, and consoles. Built with shadcn/ui and Tailwind CSS."
+  },
+  {
+   "name": "@paceui",
+   "homepage": "https://paceui.com",
+   "description": "Carefully built UI blocks for real apps and dashboards, designed to integrate smoothly from early ideas to production releases."
+  },
+  {
+   "name": "@pacekit",
+   "homepage": "https://ui.pacekit.dev",
+   "description": "Carefully built UI blocks for real apps and dashboards, designed to integrate smoothly from early ideas to production releases."
+  },
+  {
+   "name": "@paceui-gsap",
+   "homepage": "https://gsap.paceui.com",
+   "description": "Animated GSAP components crafted for smooth interaction and rich detail."
+  },
+  {
+   "name": "@paddle",
+   "homepage": "https://developer.paddle.com/",
+   "description": "Drop-in components for building checkouts, pricing pages, and subscription management screens using Paddle Billing."
+  },
+  {
+   "name": "@paletteui",
+   "homepage": "https://paletteui.xyz",
+   "description": "Curated OKLCH color themes for shadcn/ui + visual theme editor with CSS, Tailwind v4, and Figma export."
+  },
+  {
+   "name": "@pane",
+   "homepage": "https://pane.theui.company",
+   "description": "Liquid glass components for React."
+  },
+  {
+   "name": "@panelo",
+   "homepage": "https://www.paneloui.com",
+   "description": "Charts, dashboard pages, login and profile pages built on Vercel's UI SDK, plus an agent kit, so AI agents can operate the dashboards they render. Free items are MIT; Pro dashboard pages and calendars need a licence key."
+  },
+  {
+   "name": "@panelui",
+   "homepage": "https://panelui.dev/docs/web",
+   "description": "Tailwind CSS components for React: KPI tiles, a lane board, flow diagrams, an interactive globe and more, from the PanelUI design system."
+  },
+  {
+   "name": "@pantoken",
+   "homepage": "https://pantoken.app",
+   "description": "InstUI design tokens, themes, components, and interactions."
+  },
+  {
+   "name": "@pastaui",
+   "homepage": "https://pastaui.com",
+   "description": "Open-source React components for AI agent interfaces: conversations, tool calls, approvals, background runs, and rich outputs."
+  },
+  {
+   "name": "@payload-components",
+   "homepage": "https://www.payload-components.xyz",
+   "description": "MIT registry of typed Payload CMS blocks for Payload v3 + Next.js. Each block installs as reviewable source; the companion CLI also wires collection config, RenderBlocks, types, and the admin import map."
+  },
+  {
+   "name": "@pastecn",
+   "homepage": "https://pastecn.com",
+   "description": "pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly."
+  },
+  {
+   "name": "@paykit-sdk",
+   "homepage": "https://www.usepaykit.dev",
+   "description": "Unified payments SDK for builders — handle checkout, billing, and webhooks across Stripe, PayPal, Adyen, and regional gateways with a single integration."
+  },
+  {
+   "name": "@pestoui",
+   "homepage": "https://pestoui.vercel.app",
+   "description": "Free, open-source React components for agent and dashboard products, built on Radix and Tailwind CSS v4."
+  },
+  {
+   "name": "@photocn",
+   "homepage": "https://photocn.dev",
+   "description": "The photo editor for shadcn/ui. Typed React components on a WebGL engine: adjustments, curves, filters, crop and transform, export. Add the whole editor with one command, or compose your own."
+  },
+  {
+   "name": "@phucbm",
+   "homepage": "https://phucbm.com/components",
+   "description": "A collection of modern React UI components with GSAP animations."
+  },
+  {
+   "name": "@pinfold",
+   "homepage": "https://pinfold.indranildev.in",
+   "description": "Accessible React components from one typed config: data grid, date picker, command palette and more."
+  },
+  {
+   "name": "@pipecat",
+   "homepage": "https://ui.pipecat.ai",
+   "description": "Components, hooks, visualizers, and composable blocks for Pipecat and voice AI."
+  },
+  {
+   "name": "@pixel-openspace",
+   "homepage": "https://pixel-openspace.vercel.app",
+   "description": "A pixel-art open space where your scheduled jobs and AI agents come to work: running jobs sit and type, failed ones smoke."
+  },
+  {
+   "name": "@pixelact-ui",
+   "homepage": "https://pixelactui.com",
+   "description": "Playful pixel art style components library built on top of shadcn. Perfect for retro style projects and games."
+  },
+  {
+   "name": "@pixikit",
+   "homepage": "https://pixikit.com",
+   "description": "Animated components, effects and blocks for shadcn/ui, light and dark, styled with Tailwind CSS or plain CSS."
+  },
+  {
+   "name": "@plate",
+   "homepage": "https://platejs.org",
+   "description": "AI-powered rich text editor for React."
+  },
+  {
+   "name": "@plopui",
+   "homepage": "https://plopui.com",
+   "description": "Hand-drawn React UI, imperfect on purpose: sticker buttons, washi-tape tags and a marker font, built on accessible native elements (WCAG AA). Installs the @plop-ui/react npm package plus editable examples and blocks."
+  },
+  {
+   "name": "@plotcn",
+   "homepage": "https://plotcn.vercel.app",
+   "description": "Source-first React visualization components for Recharts, D3.js, and Google Charts"
+  },
+  {
+   "name": "@pluginui",
+   "homepage": "https://pluginui.com",
+   "description": "Design modern interfaces for instruments and effects, on the web or in native DAWs. Customizable controls and themes powered by the Maru Audio platform."
+  },
+  {
+   "name": "@pmndrs",
+   "homepage": "https://pmndrs.github.io/design-system",
+   "description": "The Poimandres design system: Material Design 3 colours, fonts, a shadcn preset, logos, Figma tokens and brand guidelines for pmndrs apps."
+  },
+  {
+   "name": "@predict",
+   "homepage": "https://predict.designali.com",
+   "description": "The shared building blocks behind PREDICT dashboards, reports, and clinical tools. Every component below is live. Try it, then open its docs."
+  },
+  {
+   "name": "@prequelui",
+   "homepage": "https://prequelui.terravidhal.me",
+   "description": "Animated, open-source blocks for shadcn/ui: charts, metrics, tables and feeds with purposeful motion, reduced-motion support and light/dark themes. MIT, with an MCP server for AI editors."
+  },
+  {
+   "name": "@prequelui-animate",
+   "homepage": "https://prequeluianimate.terravidhal.me",
+   "description": "Animated components for shadcn/ui in React, Vue, Svelte, Solid and JavaScript: Base UI primitives, buttons, texts, numbers, effects and backgrounds with reduced-motion support. MIT, with a CLI and an MCP server."
+  },
+  {
+   "name": "@preskok",
+   "homepage": "https://ui-three-mu.vercel.app",
+   "description": "Accessible, production-ready React components built with React Aria Components and Tailwind CSS."
+  },
+  {
+   "name": "@persianlabsui",
+   "homepage": "https://ui.persian-labs.ir",
+   "description": "RTL-first, copy-paste React components and UI blocks for Persian interfaces, built on Base UI and Tailwind CSS. Includes unique Persian-focused patterns with full LTR support."
+  },
+  {
+   "name": "@prestige",
+   "homepage": "https://prestigeui.com",
+   "description": "Animated React components and full-page blocks built with Tailwind CSS and Motion. Free components, with Pro blocks and templates unlocked by a license key."
+  },
+  {
+   "name": "@prompt-kit",
+   "homepage": "https://www.prompt-kit.com",
+   "description": "Core building blocks for AI apps. High-quality, accessible, and customizable components for AI interfaces."
+  },
+  {
+   "name": "@prosekit",
+   "homepage": "https://prosekit.dev",
+   "description": "Powerful and flexible rich text editor for React, Vue, Preact, Svelte, and SolidJS."
+  },
+  {
+   "name": "@pulld",
+   "homepage": "https://pulld.pages.dev",
+   "description": "Typed, accessible, theme-aware React/Tailwind components installable by the shadcn CLI or your AI coding agent. Free atoms plus composed Pro blocks."
+  },
+  {
+   "name": "@qrdx",
+   "homepage": "https://qrdx.dev/docs/developers/shadcn",
+   "description": "QR code components built on the qrdx library: a styled QR code with download buttons, a card, a share dialog, a generator, a scanner, and Wi-Fi and vCard codes."
+  },
+  {
+   "name": "@quill",
+   "homepage": "https://www.quilldesignsystem.com",
+   "description": "An editorial design system for digital products — warm neutral grounds, ink-toned type, five themes and four accents, 51 blocks, WCAG 2.1 AA, and agent-ready docs (llms.txt, usage guides, Claude Code rules)."
+  },
+  {
+   "name": "@radix-shadcn",
+   "homepage": "https://radix-shadcn.dev/#create",
+   "description": "Radix Themes' visual language and 12-step Radix Colors rebuilt on official shadcn/ui Base UI (@base-ui/react) and Tailwind CSS v4, with zero @radix-ui/react-* dependencies."
+  },
+  {
+   "name": "@ramonclaudio-coderabbit",
+   "homepage": "https://ramonclaudio.com/registries/coderabbit",
+   "description": "A framework-agnostic API client, pluggable storage adapters (LocalStorage, Convex, Supabase, PostgreSQL, MySQL), and React components for generating developer activity reports."
+  },
+  {
+   "name": "@ratneshc",
+   "homepage": "https://ratneshc.com/components",
+   "description": "A curated component registry built on shadcn/ui."
+  },
+  {
+   "name": "@rawkitui",
+   "homepage": "https://rawkitui.zerodegree.tech",
+   "description": "Pop-Brutalist UI primitives for React: 30 components with hard shadows, high-contrast borders, motion spring physics, and Lucide icons. MIT."
+  },
+  {
+   "name": "@react-aria",
+   "homepage": "https://react-aria.adobe.com",
+   "description": "Customizable Tailwind and Vanilla CSS components with adaptive interactions, top-tier accessibility, and internationalization."
+  },
+  {
+   "name": "@react-bits",
+   "homepage": "https://reactbits.dev",
+   "description": "A large collection of animated, interactive & fully customizable React components for building memorable websites. From smooth text animations all the way to eye-catching backgrounds, you can find it here."
+  },
+  {
+   "name": "@react-slot",
+   "homepage": "https://react-slot.vercel.app/",
+   "description": "Vue-style slot composition for React - Fine-grained control over component composition"
+  },
+  {
+   "name": "@react95-ui",
+   "homepage": "https://react95-ui.hjjam100.workers.dev/",
+   "description": "Windows 95 components for Tailwind CSS v4: a port of React95 plus the rest of shadcn/ui in the same look, for Radix UI or Base UI. Bevel utilities, 59 themes and optional pixel fonts."
+  },
+  {
+   "name": "@reactframe",
+   "homepage": "https://reactframe.com",
+   "description": "Animated React components, blocks and elements built with Tailwind CSS and Motion. 150+ free, open-source items install with the shadcn CLI; premium components are sold separately."
+  },
+  {
+   "name": "@reacthive",
+   "homepage": "https://reacthive.dev/components",
+   "description": "Interactions that make people stop scrolling. WebGL fabric, scroll galleries, sliders and cursor effects for Next.js and Tailwind CSS v4. Free, MIT."
+  },
+  {
+   "name": "@registrydirectory",
+   "homepage": "https://registry.directory",
+   "description": "The explorer for the shadcn registry ecosystem."
+  },
+  {
+   "name": "@relic-ui",
+   "homepage": "https://relic-ui.vercel.app",
+   "description": "Original, animated React components with a purpose: lock-dial codes, crumple-to-delete, live visitor maps, heatmaps, profile decks and more. MIT."
+  },
+  {
+   "name": "@remixcn",
+   "homepage": "https://remixcn.com/",
+   "description": "shadcn components for Remix 3.3: the shadcn/ui catalog, recipes, AI Elements patterns and Sidebar blocks. Source you own that needs only remix, with no React or Tailwind."
+  },
+  {
+   "name": "@remocn",
+   "homepage": "https://www.remocn.dev/",
+   "description": "Production-ready components for Remotion - text animations, backgrounds, transitions, UI blocks, and full scene compositions"
+  },
+  {
+   "name": "@republic",
+   "homepage": "https://www.republicmarketing.co.uk/ui/",
+   "description": "Free React components with motion: scroll heroes, photo galleries, testimonials and feature blocks with original photography. Built with Tailwind CSS and Motion."
+  },
+  {
+   "name": "@rescript-shadcn",
+   "homepage": "https://rescript-shadcn.miriad.studio",
+   "description": "Shadcn components rewritten in Rescript, compatible with shadcn CLI."
+  },
+  {
+   "name": "@retab",
+   "homepage": "https://ui.retab.com",
+   "description": "Document-processing UI components for Retab — file, OCR, and data viewers, schema builders, dropzones, and extraction blocks, built on shadcn/ui."
+  },
+  {
+   "name": "@retroui",
+   "homepage": "https://retroui.dev",
+   "description": "A Neobrutalism styled React + TailwindCSS UI library for building bold, modern web apps. Perfect for any project using Shadcn/ui."
+  },
+  {
+   "name": "@reui",
+   "homepage": "https://reui.io",
+   "description": "Free shadcn/ui components and copy-paste examples, plus custom ReUI primitives, forever."
+  },
+  {
+   "name": "@rhoe",
+   "homepage": "https://rhoe.syadah.my.id",
+   "description": "Rhoe UI is a React component library that uses spatial morphing: the smallest element — a button, an input, a trigger — morphs and expands into the full panel, dialog, menu, or overlay it opens, instead of appearing out of nowhere, with 66 free MIT components installable with the shadcn CLI."
+  },
+  {
+   "name": "@riff",
+   "homepage": "https://sarthakmishra.com/riff-ui",
+   "description": "Standalone React 19 components with native CSS and microinteractions: a dock, video player, file tree, diagrams and more. Copy the source into your project and own it. MIT."
+  },
+  {
+   "name": "@roiui",
+   "homepage": "https://roiui.com",
+   "description": "Roi UI is a library that offers UI components and blocks built with Base UI primitives. Some blocks and components use motion (framer). Everything is open-source and will be forever."
+  },
+  {
+   "name": "@rowpine",
+   "homepage": "https://rowpine.com",
+   "description": "Pivot tables, a pivot designer, and Excel and PDF export for TanStack Table. Exports match the screen: groups as Excel outlines with SUBTOTAL formulas, filters, pinned columns and formats."
+  },
+  {
+   "name": "@s7ui",
+   "homepage": "https://s7ui.nijland.cc",
+   "description": "Apple System 7-style components for shadcn/ui: windows, menus, file browser views, desk accessories and control panels in 1-bit, with original pixel art and bitmap fonts."
+  },
+  {
+   "name": "@sans",
+   "homepage": "https://sans.sansorigin.com",
+   "description": "UI components and effects from sans's personal site, including a reverse-engineered Claude Code CLI terminal spinner."
+  },
+  {
+   "name": "@satin",
+   "homepage": "https://uisatin.dev",
+   "description": "MIT-licensed React 19 design system on Radix: 94 components, 21 AI agent patterns and a shadcn-style registry. Light/dark mode, RTL, WCAG 2.2 AA support."
+  },
+  {
+   "name": "@satoriui",
+   "homepage": "https://satoriui.site",
+   "description": "A comprehensive suite of high-fidelity interaction components. It offers motion-driven components that designed with motion-react and tailwindcss, that blends seamlessly."
+  },
+  {
+   "name": "@sc1m",
+   "homepage": "https://sc1m.vercel.app",
+   "description": "Multi-brand design system components built on Base UI and Tailwind CSS v4 — semantic tokens, swappable brand layers, dark mode out of the box."
+  },
+  {
+   "name": "@scrimui",
+   "homepage": "https://scrimui.dev",
+   "description": "Free, open-source React components and patterns for AI interfaces, including prompts, streaming messages, reasoning, tool calls, citations, agents, memory, voice, and safety."
+  },
+  {
+   "name": "@scrollfx",
+   "homepage": "https://scrollfx-ui.vercel.app",
+   "description": "Scroll-drawn sections for React and Tailwind: a hero, chart, features, steps, changelog and pricing, each with a pen-plotter drawing that draws itself as the reader scrolls."
+  },
+  {
+   "name": "@seamui",
+   "homepage": "https://seamui.dev",
+   "description": "Own-your-code components rebuilt on Base UI with a motion.dev feel layer — springs, touch feedback, and depth — plus an agent-workbench tier (composer, voice, status, connectors) for AI-era interfaces."
+  },
+  {
+   "name": "@sekei",
+   "homepage": "https://www.sekei.design/shad-fx",
+   "description": "Canvas effects for React, copied into your project as source. Starts with ordered dither: fire, lightning, sonar rings, a light beam, a sloshing fluid, rain and snow."
+  },
+  {
+   "name": "@sentry",
+   "homepage": "https://github.com/getsentry/sentry/tree/master/static/packages/scraps",
+   "description": "Sentry's Scraps design system for shadcn/ui."
+  },
+  {
+   "name": "@sevenui",
+   "homepage": "https://sevenui.dev",
+   "description": "Base UI powered components, distributed through the shadcn registry."
+  },
+  {
+   "name": "@sf-fleet-hud",
+   "homepage": "https://sf-fleet-hud.vercel.app",
+   "description": "A dark sci-fi fleet-ops UI kit. Restyled primitives plus HUD widgets: radar, gauges, telemetry bars, an interactive dot globe and dependency-free charts. Dark-only, radius 0."
+  },
+  {
+   "name": "@shadcn-editor",
+   "homepage": "https://shadcn-editor.vercel.app",
+   "description": "Accessible, Customizable, Rich Text Editor. Made with Lexical and Shadcn/UI. Open Source. Open Code."
+  },
+  {
+   "name": "@shadcn-map",
+   "homepage": "https://shadcn-map.vercel.app",
+   "description": "A map component for shadcn/ui. Built with Leaflet and React Leaflet."
+  },
+  {
+   "name": "@shadcn-opentui",
+   "homepage": "https://opentui.canadian-ai.app",
+   "description": "Terminal components for shadcn/ui: an interactive terminal with commands, history and themes, plus a CLI plugin framework for Ink apps."
+  },
+  {
+   "name": "@shadcn-space",
+   "homepage": "https://shadcnspace.com",
+   "description": "ShadcnSpace is a collection of extra-ordinary, highly customizable shadcn/ui components, blocks, and themes to build modern UIs with speed and clarity."
+  },
+  {
+   "name": "@shadcn-studio",
+   "homepage": "https://shadcnstudio.com",
+   "description": "An open-source set of shadcn/ui components, blocks, and templates with a powerful theme generator."
+  },
+  {
+   "name": "@shadcn-table",
+   "homepage": "https://www.shadcn-table.com",
+   "description": "Open-source React data table for shadcn/ui, built on TanStack Table. Sorting, filtering, pagination, grouping, pinning. Installs as source via shadcn CLI."
+  },
+  {
+   "name": "@shadcn-ui-blocks",
+   "homepage": "https://www.shadcn-ui-blocks.com",
+   "description": "Shadcn blocks across standard collections and handcrafted premium collections, plus a beautiful templates. Start free, then unlock more with Pro."
+  },
+  {
+   "name": "@shadcnblocks",
+   "homepage": "https://shadcnblocks.com",
+   "description": "A shadcn/ui registry with 1429 blocks, 1189 component variants, 14 templates, themes, and admin dashboard patterns."
+  },
+  {
+   "name": "@shadcncraft",
+   "homepage": "https://shadcncraft.com",
+   "description": "A starter collection of polished shadcn/ui components and blocks built to production standards. Part of a larger Figma + React system designed to scale with your product."
+  },
+  {
+   "name": "@shadcndesign",
+   "homepage": "https://www.shadcndesign.com",
+   "description": "437 shadcn/ui blocks for landing pages, apps, e-commerce and AI, with matching Figma files. 60 are free."
+  },
+  {
+   "name": "@shadcnhooks",
+   "homepage": "https://shadcn-hooks.com",
+   "description": "A comprehensive React Hooks Collection built with Shadcn."
+  },
+  {
+   "name": "@shadcnmaps",
+   "homepage": "https://shadcnmaps.com",
+   "description": "Beautiful map components powered by pure SVG."
+  },
+  {
+   "name": "@shadcnstore",
+   "homepage": "https://www.shadcnstore.com",
+   "description": "A growing collection of shadcn/ui components, blocks, and templates for building modern web apps."
+  },
+  {
+   "name": "@shadcnui-blocks",
+   "homepage": "https://shadcnui-blocks.com",
+   "description": "A collection of premium, production-ready shadcn/ui blocks, components and templates."
+  },
+  {
+   "name": "@shadcnuikit",
+   "homepage": "https://shadcnuikit.com",
+   "description": "Launch your projects faster with admin dashboards, website templates, components, blocks, and pre-built real-world examples."
+  },
+  {
+   "name": "@shaderscn",
+   "homepage": "https://www.shaderscn.com",
+   "description": "Copy-paste shader sections and components for shadcn/ui, built on Paper Shaders."
+  },
+  {
+   "name": "@shipbits",
+   "homepage": "https://shipbits.dev",
+   "description": "Animated React components and SVG icons with customizable live previews, including a leather wallet, reorderable cards, and a draggable route map."
+  },
+  {
+   "name": "@shipwithamir",
+   "homepage": "https://shipwithamir.com",
+   "description": "Interactive GitHub contribution activity graph with theme customization, tooltip inspection, and zero hydration mismatch."
+  },
+  {
+   "name": "@shitui",
+   "homepage": "https://shitui.in",
+   "description": "An open-source React component library crafted with Tailwind CSS and Motion — interactive by nature, beautiful by default."
+  },
+  {
+   "name": "@shivraj-roy",
+   "homepage": "https://www.shivrajroy.in",
+   "description": "Playful on the surface. Precise underneath."
+  },
+  {
+   "name": "@shoogle",
+   "homepage": "https://shoogle.dev",
+   "description": "Search shadcn blocks and components across community registries from the CLI"
+  },
+  {
+   "name": "@shover",
+   "homepage": "https://shover-ui.vercel.app",
+   "description": "A collection of customizable and tasteful components for shadcn/ui."
+  },
+  {
+   "name": "@sicily",
+   "homepage": "https://sicily-rose.vercel.app",
+   "description": "An elegant restaurant website for Next.js: home, menu, booking, gallery and blog pages, installable whole or block by block. MIT licensed."
+  },
+  {
+   "name": "@signoff-ui",
+   "homepage": "https://signoff-ui.vercel.app",
+   "description": "Review what your agent changed and approve what it may do: multi-file diff review, tool approvals with rules, tool call timeline and run telemetry, for AI SDK and AG-UI agents."
+  },
+  {
+   "name": "@silicon-ui",
+   "homepage": "https://ui.teamofsilicons.com",
+   "description": "Free, open source React components and blocks with calm, physical motion. Live previews with editable props, Markdown docs and llms.txt for AI tools."
+  },
+  {
+   "name": "@simple-ai",
+   "homepage": "https://www.simple-ai.dev",
+   "description": "Curated agent examples you can copy into your app. Chat page, input, tools, and a worked fold."
+  },
+  {
+   "name": "@siteplane",
+   "homepage": "https://ui.siteplane.io",
+   "description": "Finished React components with every state and micro-interaction built in, plus a skill for your coding agent. Free with full source."
+  },
+  {
+   "name": "@skecher-ui",
+   "homepage": "https://skecher-ui.com",
+   "description": "React animated components that contains life, built with Tailwind CSS v4 and motion."
+  },
+  {
+   "name": "@skins",
+   "homepage": "https://skinsui.dev",
+   "description": "React components for Tailwind CSS v4, each drawn in many skins such as glass, brutal, clay and pixel. Every skin of a component shares the same props, and one colour themes them all."
+  },
+  {
+   "name": "@skiper-ui",
+   "homepage": "https://skiper-ui.com/",
+   "description": "Brand new uncommon components for your Next.js project. Use with ease through shadcn CLI 3.0, featuring fast-growing components and collections that are easy to edit and use."
+  },
+  {
+   "name": "@skrewww",
+   "homepage": "https://skrewww.com",
+   "description": "Open-source React and TypeScript design system with a token-driven foundation, live documentation, and machine-readable component contracts for coding agents."
+  },
+  {
+   "name": "@slide-cn",
+   "homepage": "https://slide-cn.com",
+   "description": "A component library to build slide decks using code."
+  },
+  {
+   "name": "@smoothui",
+   "homepage": "https://smoothui.dev",
+   "description": "A collection of beautifully crafted motion components built with React, Framer Motion, and TailwindCSS. Designed to elevate microinteractions, each component focuses on smooth animations, subtle feedback, and delightful UX. Perfect for designers and developers who want to add refined motion to their interfaces — copy, paste, and make your UI come alive."
+  },
+  {
+   "name": "@snapcn",
+   "homepage": "https://snapcn.dev",
+   "description": "Remotion video components for React: animation and motion graphics for product demo videos. Text reveals, karaoke captions, device mockups, logo stings and full scenes, owned as source."
+  },
+  {
+   "name": "@snow-ui",
+   "homepage": "https://snow-ui.holakirr.com",
+   "description": "React 19 components with Tailwind CSS v4 theme tokens, dark mode and editable TypeScript source."
+  },
+  {
+   "name": "@sodium",
+   "homepage": "https://sodium-ui.dev",
+   "description": "Copy-in React and Solid components, application blocks and motion effects on UI SDK. Monochrome, CSS-token styled, and operable by AI agents."
+  },
+  {
+   "name": "@solaceui",
+   "homepage": "https://www.solaceui.com",
+   "description": "Production-ready and tastefully crafted sections, animated components, and full-page templates for Next.js, Tailwind CSS & Motion"
+  },
+  {
+   "name": "@soldevelo",
+   "homepage": "https://registry.soldevelo.com",
+   "description": "Components, blocks and templates from the open-source projects SolDevelo builds, starting with OpenLMIS. Built on Base UI."
+  },
+  {
+   "name": "@somnus",
+   "homepage": "https://somnus.mako-code.dev",
+   "description": "Animated React components, icons and desktop interfaces for web, Electron and Tauri. Visible attribution required."
+  },
+  {
+   "name": "@sona-ui",
+   "homepage": "https://sonaui.com",
+   "description": "A modern UI component library built with React and TailwindCSS to help you build beautiful and accessible web applications faster."
+  },
+  {
+   "name": "@soonish",
+   "homepage": "https://soonish.rushikeshmahajan.com",
+   "description": "91 loading animations for React, each on a 5×5 grid of dots, animated with plain CSS. Server Component-ready."
+  },
+  {
+   "name": "@soralabs",
+   "homepage": "https://ui.soralabs.studio",
+   "description": "Motion-first React primitives and animated UI components for shadcn/ui. Copy, customize, and ship fluid interfaces."
+  },
+  {
+   "name": "@sortui",
+   "homepage": "https://sortui.dev",
+   "description": "A design system built on shadcn/ui: every component restyled on one token set, plus AI chat, diff and usage components and ready-made blocks."
+  },
+  {
+   "name": "@soundcn",
+   "homepage": "https://soundcn.xyz",
+   "description": "Large collection of game, interface, retro, and voice sound effects for web applications"
+  },
+  {
+   "name": "@soundza",
+   "homepage": "https://soundza.com/soundkit",
+   "description": "Library of CC0 video & UI sound effects and music beds, each with metadata for frame-accurate sync."
+  },
+  {
+   "name": "@spimi",
+   "homepage": "https://ui.spimi.me",
+   "description": "Free React components with liquid glass, WebGL shaders, 3D galleries, text animations and physics. Live previews and a props playground."
+  },
+  {
+   "name": "@spotcheck",
+   "homepage": "https://spotcheckui.com",
+   "description": "React components for checking what AI did: diffs you accept hunk by hunk, a trace waterfall, a model race and a sign-off stamp, with motion and some 3D."
+  },
+  {
+   "name": "@spaceui",
+   "homepage": "https://www.spaceui.one",
+   "description": "An open-source design library built for humans and AI to create expressive, polished, and high-quality interfaces, helping you build better products, faster"
+  },
+  {
+   "name": "@spark-ui",
+   "homepage": "https://spark-ui-olive.vercel.app",
+   "description": "Open-source React components and animated UI building blocks, installable as source with the shadcn CLI."
+  },
+  {
+   "name": "@spectrumui",
+   "homepage": "https://ui.spectrumhq.in",
+   "description": "A modern component library built with shadcn/ui and Tailwind CSS. Spectrum UI offers elegant, responsive components and smooth animations designed for high-quality interfaces."
+  },
+  {
+   "name": "@spell",
+   "homepage": "https://spell.sh",
+   "description": "Beautiful, sophisticated UI components designed for modern React and Tailwind CSS applications."
+  },
+  {
+   "name": "@ssych",
+   "homepage": "https://ui.ssych.com",
+   "description": "Dark, data-dense React components for high-stakes decision surfaces: trading books, screeners, agent screens. Hand-drawn SVG charts, no chart runtime."
+  },
+  {
+   "name": "@starck",
+   "homepage": "https://ui.starck.studio",
+   "description": "Product-proven React components from STARCK, built on shadcn with polished motion, responsive behavior, and accessible defaults."
+  },
+  {
+   "name": "@starseam",
+   "homepage": "https://starseam.astroicers.link",
+   "description": "A registry modelled on the star-riveted helmet: plates on a lacquer ground, rivets only on real seams, console/report as two materials, ink-only code highlighting, and first-class CJK typography."
+  },
+  {
+   "name": "@stealth",
+   "homepage": "https://www.stealth.pm/ui",
+   "description": "Components that feel alive. A micro-interaction-rich React library: rich motion on every interaction, production-ready with full keyboard, screen reader and reduced-motion support."
+  },
+  {
+   "name": "@stickies",
+   "homepage": "https://stickies.live/docs",
+   "description": "Sticky notes: a composable note, a board with drag, resize and pan, and hooks to copy and paste notes between apps in the open Stickies format."
+  },
+  {
+   "name": "@studio-blocks",
+   "homepage": "https://studio-blocks.arhamkhnz.com",
+   "description": "A collection of minimal, reusable UI blocks built with React, Tailwind CSS, and shadcn/ui."
+  },
+  {
+   "name": "@styleui",
+   "homepage": "https://www.styleui.dev/",
+   "description": "Expertly crafted layouts and components for your next big idea"
+  },
+  {
+   "name": "@stylexui",
+   "homepage": "https://stylexui.dev",
+   "description": "High-performance StyleX & Base UI toolkit for modern dashboards. Modular blocks and production templates, built with zero runtime CSS overhead."
+  },
+  {
+   "name": "@sudokw",
+   "homepage": "https://gpuixui.sudokw.com",
+   "description": "Native React components for GPUix, in shadcn's API and shipped as source you own, rendered by a GPU runtime instead of the DOM."
+  },
+  {
+   "name": "@sunui",
+   "homepage": "https://sunui.synvize.com",
+   "description": "Animated React and Tailwind blocks built with craft: real springs, a pressed state on everything, quiet layered shadows. Product pages, campaigns, feedback, navigation and free motion libraries under MIT, with Pro scenes behind a license key."
+  },
+  {
+   "name": "@supabase",
+   "homepage": "https://supabase.com/ui",
+   "description": "A collection of React components and blocks built on the shadcn/ui library that connect your front-end to your Supabase back-end via a single command."
+  },
+  {
+   "name": "@sureui",
+   "homepage": "https://sureui.com",
+   "description": "Open source confirmation components for shadcn/ui: undo, hold to confirm, type to confirm and more. Built on Base UI."
+  },
+  {
+   "name": "@shuip",
+   "homepage": "https://shuip.plvo.dev",
+   "description": "Business-focused React components, blocks and form fields for Next.js, built on shadcn/ui with React Hook Form, TanStack Form and TanStack Query."
+  },
+  {
+   "name": "@svg-scroll-draw",
+   "homepage": "https://svg-scroll-draw.vercel.app/blocks",
+   "description": "Scroll animation blocks for React and Tailwind: a signature that draws itself, reveal cards, counters, sticky and pinned features, text reveals, a horizontal strip, video scrubbing and reading progress. Built on svg-scroll-draw, a scroll animation library with no dependencies."
+  },
+  {
+   "name": "@svgl",
+   "homepage": "https://svgl.app",
+   "description": "A beautiful library with SVG logos."
+  },
+  {
+   "name": "@swiftui-flx",
+   "homepage": "https://swiftui.flexnative.com",
+   "description": "SwiftUI components for iPhone, iPad and Mac, the shadcn/ui way. Native controls, design tokens, themes and dark mode. Install with the shadcn CLI and own the Swift code."
+  },
+  {
+   "name": "@synccn",
+   "homepage": "https://synccn.com",
+   "description": "Free, open-source React components and blocks built with Tailwind CSS. Install them with the shadcn CLI and customize the source directly in your project."
+  },
+  {
+   "name": "@synthkit",
+   "homepage": "https://synthkit.dev",
+   "description": "Hardware-grade synth controls for React: keys, knobs, faders, pads and screens that look, move and sound like real gear, for building synths, drum machines and samplers in the browser."
+  },
+  {
+   "name": "@systaliko-ui",
+   "homepage": "https://systaliko-ui.vercel.app",
+   "description": "UI component library, Designed for flexibility, built for customization, and crafted to scale across variants and use cases."
+  },
+  {
+   "name": "@t0",
+   "homepage": "https://t0-ui.dev",
+   "description": "Angular components in the shadcn style, built on ui-sdk. 62 components, blocks, themes and motion, as source you own."
+  },
+  {
+   "name": "@tablecn",
+   "homepage": "https://table-cn.vercel.app",
+   "description": "Data table and filter builder blocks with search, sorting, pagination and URL-synced filters. Built for Radix UI, Base UI and React Aria."
+  },
+  {
+   "name": "@tactile",
+   "homepage": "https://tactileui.dev",
+   "description": "Interface pieces that behave like hardware: an odometer that carries, a liquid-damped compass, a pull-cord lamp, engraved plates and a machined footer. Vanilla JS and CSS with React, Vue and Svelte wrappers. MIT."
+  },
+  {
+   "name": "@tailark",
+   "homepage": "https://tailark.com",
+   "description": "Shadcn blocks designed for building modern marketing websites."
+  },
+  {
+   "name": "@tailgrids",
+   "homepage": "https://tailgrids.com",
+   "description": "React UI Components, Powered by Tailwind CSS"
+  },
+  {
+   "name": "@tailwind-admin",
+   "homepage": "https://tailwind-admin.com/",
+   "description": "Tailwind Builder provides free tailwind admin dashboard templates, components and ui-blocks built with React, Next.js, Tailwind CSS, and shadcn/ui to help you build admin panels quickly and efficiently."
+  },
+  {
+   "name": "@taut-ui",
+   "homepage": "https://taut-ui.com",
+   "description": "A modern, tactile UI component library built on top of Base UI. Built for developers and AI to craft interfaces that feel alive."
+  },
+  {
+   "name": "@tealmac",
+   "homepage": "https://ui.tealmac.com",
+   "description": "Accessible React and Tailwind CSS v4 components, blocks, templates, charts and themes for shadcn/ui, with keyboard, screen reader, reduced motion and dark mode support on every item, and an MCP server for AI coding agents."
+  },
+  {
+   "name": "@tentui",
+   "homepage": "https://tentui.com",
+   "description": "Animated React components and copy-paste blocks for shadcn/ui: pricing, CTA, FAQ, footer and 404 sections, plus interactive pieces like OTP fields, wheel pickers and star ratings."
+  },
+  {
+   "name": "@tenvell",
+   "homepage": "https://tenvell.space",
+   "description": "Minimal React components with thin liquid-glass surfaces, subtle hover depth, four glass finishes, and light and dark themes. Editable source, original typography, and CSS tokens."
+  },
+  {
+   "name": "@termcn",
+   "homepage": "https://termcn.vercel.app",
+   "description": "Beautiful terminal UIs, made simple. Ready to use, customizable terminal UI components for React."
+  },
+  {
+   "name": "@tessli",
+   "homepage": "https://tessli.vercel.app/library",
+   "description": "Sections, pages and components on shadcn/ui primitives, each with notes on when to use it, when not to, the UI rules it follows and the generic default it replaces. Also installs a compact rules file, TESSLI.md."
+  },
+  {
+   "name": "@themesdev",
+   "homepage": "https://www.themes.dev/ui/",
+   "description": "166 free shadcn/ui blocks and components for Tailwind CSS v4: heroes, pricing, forms, FAQs, tables, footers and more, light and dark. MIT licensed, installs with no account."
+  },
+  {
+   "name": "@toggles",
+   "homepage": "https://toggles.dev",
+   "description": "Animated dark/light mode toggles"
+  },
+  {
+   "name": "@tuffui",
+   "homepage": "https://tuffui.com",
+   "description": "Free, open-source React components for AI-agent interfaces: chats, tool calls, approvals, plans, traces, memory and usage."
+  },
+  {
+   "name": "@tuiparts",
+   "homepage": "https://tuiparts.sh",
+   "description": "OpenTUI recipes, made simple. Ready to use, customizable terminal UI recipes for Core, React, and Solid."
+  },
+  {
+   "name": "@terrae",
+   "homepage": "https://www.terrae.dev",
+   "description": "Composable, animated map components for React. Built with TypeScript, Tailwind CSS, Mapbox GL JS, and MapLibre GL. Perfect companion for shadcn/ui."
+  },
+  {
+   "name": "@tetra-ui",
+   "homepage": "https://tetra-ui.com",
+   "description": "Delightful components for a clean, accessible and modern component library for React Native."
+  },
+  {
+   "name": "@text-ui",
+   "homepage": "https://joelachance.github.io/text-ui/docs",
+   "description": "A shadcn/ui registry with EchoText (`echo-text`): layered stroke text that follows the pointer—minimal setup, drop-in component."
+  },
+  {
+   "name": "@thegridcn",
+   "homepage": "https://thegridcn.com",
+   "description": "A Tron-inspired shadcn/ui theme system with Greek god color schemes, glow intensity levels, and sci-fi components like DataCard, HUD, Radar, and more."
+  },
+  {
+   "name": "@toc-cn",
+   "homepage": "https://tocn.vercel.app",
+   "description": "Documentation-style in-page table of contents with scroll spy, animated SVG tree indicator, and mobile sticky collapsible."
+  },
+  {
+   "name": "@tomei",
+   "homepage": "https://tomei.zubeyr.dev",
+   "description": "Award-level components, sections and pages for landing pages and dashboards."
+  },
+  {
+   "name": "@tokenui",
+   "homepage": "https://www.tokenui.dev",
+   "description": "Beautiful, interactive documentation components for your design tokens following industry standards."
+  },
+  {
+   "name": "@tonic",
+   "homepage": "https://tonic-ui-alpha.vercel.app",
+   "description": "Tonic UI. Chat composer and thinking indicator adapted from Pearl."
+  },
+  {
+   "name": "@tool-ui",
+   "homepage": "https://www.tool-ui.com",
+   "description": "Open source React components for rendering AI tool call widgets and rich assistant outputs."
+  },
+  {
+   "name": "@tour",
+   "homepage": "https://onboarding-tour.vercel.app",
+   "description": "A component for building onboarding tours. Designed to integrate with shadcn/ui."
+  },
+  {
+   "name": "@trophy-ui",
+   "homepage": "https://ui.trophy.so",
+   "description": "Open-source gamification UI components for streaks, achievements, leaderboards, points, and more. Built on shadcn/ui and Tailwind CSS."
+  },
+  {
+   "name": "@turbopills-ui",
+   "homepage": "https://www.turbopills.com/ui/docs",
+   "description": "Beautiful, accessible, and customizable React components for your telehealth applications."
+  },
+  {
+   "name": "@turn",
+   "homepage": "https://turnui.xyz",
+   "description": "Minimal, accessible components for AI apps: chat, agents and tool use. Streaming-first, built on Base UI and Tailwind."
+  },
+  {
+   "name": "@twe",
+   "homepage": "https://techwithemma.com/ui",
+   "description": "Blocks, pages and templates for SaaS and AI products, built on shadcn/ui. Free and Pro."
+  },
+  {
+   "name": "@tween-ui",
+   "homepage": "https://tween-ui.staticmania.com",
+   "description": "GSAP & CSS animated React components and blocks. One file each, no shared runtime, reduced-motion handled."
+  },
+  {
+   "name": "@tweenly",
+   "homepage": "https://trytweenly.vercel.app",
+   "description": "Animated React components built on Motion and GSAP. Tweak every prop live, copy the code, and own it."
+  },
+  {
+   "name": "@twelfth",
+   "homepage": "https://ui.twelfth.ai",
+   "description": "Components for category managers and retail buying teams: price position, sales vs forecast with P10–P90 bands, weeks of cover, pricing scoreboards and micro charts. Built by Twelfth."
+  },
+  {
+   "name": "@typedora-ui",
+   "homepage": "https://typedora-ui.netlify.app",
+   "description": "Typedora UI is a next-generation extension layer for shadcn/ui, designed to bring full type-safety to your UI components."
+  },
+  {
+   "name": "@uai",
+   "homepage": "https://uaiblocks.dev",
+   "description": "Compound React components and page blocks with motion and micro-interactions built in, including AI agent UI (prompt composer, thinking, approvals) and Brazilian commerce (Pix, CEP, installments)."
+  },
+  {
+   "name": "@ui-layouts",
+   "homepage": "https://ui-layouts.com/",
+   "description": "UI Layouts offers components, effects, design tools, and ready-made blocks that make building modern interfaces more efficient—built with React, Next.js, Tailwind CSS, and shadcn/ui."
+  },
+  {
+   "name": "@ui-patterns",
+   "homepage": "https://ui-patterns.stereobooster.com",
+   "description": "Components and hooks focused on UX and interaction: the small details that make an interface feel right, not just work."
+  },
+  {
+   "name": "@ui-shrushank",
+   "homepage": "https://www.shrutishankarnarayanan.com/components",
+   "description": "Free React and Tailwind components with Framer Motion interaction states and Tailwind CSS styling: buttons, badge, text field, toggle switch and breadcrumbs."
+  },
+  {
+   "name": "@ui95",
+   "homepage": "https://ui95.dev",
+   "description": "Retro Windows 95 style components for shadcn. Square corners, four-ink palettes, ordered dither, stepped motion and synthesized click sounds."
+  },
+  {
+   "name": "@uiarc",
+   "homepage": "https://uiarc.dev",
+   "description": "React components and blocks with motion built in. Source you own, with Markdown docs and llms.txt so AI tools install them correctly."
+  },
+  {
+   "name": "@uibrik",
+   "homepage": "https://uibrik.com",
+   "description": "Animated React components built with Tailwind CSS and Motion: text effects, buttons, inputs, overlays, charts and shader backgrounds."
+  },
+  {
+   "name": "@uicapsule",
+   "homepage": "https://uicapsule.com",
+   "description": "A curated collection of components that spark joy. Featuring interactive concepts, design experiments, and components in the intersection of AI/UI."
+  },
+  {
+   "name": "@uiception",
+   "homepage": "https://uiception.com",
+   "description": "Launch with everything built. Just make it yours."
+  },
+  {
+   "name": "@uiloft",
+   "homepage": "https://uiloft.dev",
+   "description": "Animated React + Tailwind components, page sections and templates, each previewed live. Free items install with no key; paid ones need a UI Loft license key."
+  },
+  {
+   "name": "@uiset",
+   "homepage": "https://uiset.dev",
+   "description": "Components, kits, templates and themes for Vercel's UI SDK: its 55 components styled, plus a data grid, chat, rich text, charts and five skins."
+  },
+  {
+   "name": "@uitripled",
+   "homepage": "https://ui.tripled.work",
+   "description": "An open-source, Production-ready UI components and blocks powered by shadcn/ui and Framer Motion"
+  },
+  {
+   "name": "@uniquel",
+   "homepage": "https://uniquel.io",
+   "description": "Minimalist components for React / Next.js: animated backgrounds, galleries, badges, and conversion blocks. Built with Tailwind CSS and Motion, installable with the shadcn CLI."
+  },
+  {
+   "name": "@unlumen-ui",
+   "homepage": "https://ui.unlumen.com",
+   "description": "Primitives and components with serious attention to animation and design. Copy, own, ship."
+  },
+  {
+   "name": "@upfork",
+   "homepage": "https://upfork.dev",
+   "description": "React + Tailwind CSS components and landing pages. The free ones install with no setup; the rest with an UpFork token."
+  },
+  {
+   "name": "@uploadcn",
+   "homepage": "https://uploadcn.dev",
+   "description": "Production-ready file uploads: dropzones, queues, resumable S3 and R2 uploads, and 58 blocks for every style."
+  },
+  {
+   "name": "@uselayouts",
+   "homepage": "https://uselayouts.com",
+   "description": "A collection of premium animated React components and micro-interactions built with Motion for building fluid, professional interfaces."
+  },
+  {
+   "name": "@uui",
+   "homepage": "https://uui.app",
+   "description": "Inspiration for UI Interfaces. Discover UI ideas, micro-interactions, and components drawn from real products."
+  },
+  {
+   "name": "@vadivam",
+   "homepage": "https://vadivam.praveenjuge.com",
+   "description": "Pixel-perfect 24px outline icons as copy-in React components, with shared size, color, and stroke props."
+  },
+  {
+   "name": "@vector-ui",
+   "homepage": "https://vector-ui.com",
+   "description": "Motion-driven React components and animated SVG icons for shadcn/ui."
+  },
+  {
+   "name": "@vectorstudio-ir",
+   "homepage": "https://github.com/vectorstudio-ir/ui",
+   "description": "Vectorstudio UI design system: 60 shadcn-compatible primitives on @base-ui/react, RTL/Persian first, 578-icon pixel-icon library, Tailwind v4 + orange brand palette."
+  },
+  {
+   "name": "@utilcn",
+   "homepage": "https://utilcn.dev",
+   "description": "Fullstack registry items to start those big features. Utilcn has ChatGPT Apps, file uploading (with progress bars) and downloading, and a way to make your env vars typesafe on the backend."
+  },
+  {
+   "name": "@videojs",
+   "homepage": "https://videojs.org/docs/guides/installation/shadcn",
+   "description": "Video, audio, and live player skins from Video.js, the open source web video player. Add a full skin or individual controls as editable React and Tailwind CSS source."
+  },
+  {
+   "name": "@vilqor",
+   "homepage": "https://midnight-lite.vilqor.com",
+   "description": "Midnight: a dark landing page theme and blocks for AI and SaaS products. A night sky, a guilloche rosette, a serif hero, product tiles with cited sources, a call to action and a footer."
+  },
+  {
+   "name": "@vip-ui",
+   "homepage": "https://vip-ui.dev",
+   "description": "Accessible, motion-rich React components, blocks, and charts built on React Aria and Tailwind CSS v4."
+  },
+  {
+   "name": "@visant",
+   "homepage": "https://ui.visantlabs.com",
+   "description": "Brand-aware React components, blocks and app kits from Visant Labs: tokens, motion and analog-sound feedback that dress in your brand."
+  },
+  {
+   "name": "@wa-ui",
+   "homepage": "https://ui.meta-cloud-api.site",
+   "description": "Production-ready WhatsApp Web UI components built on WDS design tokens with Tailwind CSS v4 and @base-ui/react."
+  },
+  {
+   "name": "@washiveil",
+   "homepage": "https://washiveil.alexchih.com",
+   "description": "Washi at the ground, veils above, three lights beneath. A design system with Chinese & Japanese typography considered from the start."
+  },
+  {
+   "name": "@watermelon",
+   "homepage": "https://ui.watermelon.sh",
+   "description": "Free, open-source React components, animated interactions, blocks, dashboards, and templates for shadcn/ui projects. Install with the shadcn CLI and own the source."
+  },
+  {
+   "name": "@waves-cn",
+   "homepage": "https://waves-cn.vercel.app",
+   "description": "A collection of wave players and waveform components built with wavesurfer.js and shadcn/ui."
+  },
+  {
+   "name": "@wds",
+   "homepage": "https://wds-shadcn-registry.netlify.app/",
+   "description": "A collection of accessible components built for use with Shadcn."
+  },
+  {
+   "name": "@weinc",
+   "homepage": "https://we.inc/components",
+   "description": "Free MIT-licensed React + Tailwind components, sections and page blocks from WeInc, built for landing pages, SaaS and small business sites."
+  },
+  {
+   "name": "@wensity",
+   "homepage": "https://ui.wensity.com/components",
+   "description": "React and Next.js UI primitives, components, and motion, themeable end to end from one design token contract. Built on Base UI and Tailwind CSS v4. Free Wensity components."
+  },
+  {
+   "name": "@wick-charts",
+   "homepage": "https://wick-charts.eeff.io/integrations/shadcn/",
+   "description": "Realtime canvas charts for shadcn/ui that stay smooth while data streams in. Colors come from your theme tokens, in light and dark mode."
+  },
+  {
+   "name": "@wideset",
+   "homepage": "https://wideset.co",
+   "description": "Wideset, the Widelab design system: React components, tokens and stylesheets."
+  },
+  {
+   "name": "@wigggle-ui",
+   "homepage": "https://wigggle-ui.vercel.app",
+   "description": "A beautiful collection of copy-and-paste widgets for your next project."
+  },
+  {
+   "name": "@wingtics",
+   "homepage": "https://wingtics.com",
+   "description": "Provider-agnostic analytics dashboard widgets for shadcn/ui: charts, KPI cards and funnels that read from Plausible, GA4, Vercel, Umami or PostHog through one interface."
+  },
+  {
+   "name": "@wisty",
+   "homepage": "https://ui.wisty.ai",
+   "description": "Salesforce Lightning (SLDS 2) for shadcn/ui: the shadcn primitives restyled, plus lookups, data tables, charts and Salesforce app blocks. Radix and Base UI."
+  },
+  {
+   "name": "@wxcn",
+   "homepage": "https://wxcn.dev/react",
+   "description": "Theme-aware React weather, tide, and moon forecast components built with shadcn/ui."
+  },
+  {
+   "name": "@saastro",
+   "homepage": "https://ui.saastro.io",
+   "description": "Landing page blocks for Astro. Zero-JS .astro blocks with no dependencies — installable in an Astro project without React — plus interactive React blocks on Base UI."
+  },
+  {
+   "name": "@xevrion",
+   "homepage": "https://lab.xevrion.dev",
+   "description": "A lab of small, crafted interaction experiments for React, built with Tailwind CSS v4 and Motion. Buttons, inputs, cards and playful objects, each with a live demo."
+  },
+  {
+   "name": "@yiui",
+   "homepage": "https://yiui.dev",
+   "description": "Chinese-first React components in a line-grid style: bar controls, motion graphics, charts, an AI chat panel and an app shell template. Built on Base UI."
+  },
+  {
+   "name": "@yukihi",
+   "homepage": "https://github.com/yukihito-jokyu/design-system",
+   "description": "An accessible React design system with scoped themes, reusable application patterns, and character icons, built for Tailwind CSS v4."
+  },
+  {
+   "name": "@zenoadmin",
+   "homepage": "https://github.com/zeno-admin/shadcn-editor",
+   "description": "A bilingual Lexical rich text editor built with shadcn/ui, with extensible plugins, nodes, and toolbar controls."
+  },
+  {
+   "name": "@zippystarter",
+   "homepage": "https://zippystarter.com",
+   "description": "Expertly crafted blocks, components & themes for shadcn/ui."
+  },
+  {
+   "name": "@zriz",
+   "homepage": "https://zriz.dev",
+   "description": "An image cropper for React with the feel of the crop tool in iOS Photos."
+  },
+  {
+   "name": "@kaui",
+   "homepage": "https://kaui-shadcn-registry.vercel.app",
+   "description": "Personal well crafted components for Shadcn ui"
+  },
+  {
+   "name": "@uiable",
+   "homepage": "https://uiable.com",
+   "description": "Free, open-source UI component library built with Next.js, React 19, Tailwind CSS v4, and shadcn/ui — beautifully designed components you can copy, customize, and make your own."
+  },
+  {
+   "name": "@velobits",
+   "homepage": "https://ui.velobits.dev",
+   "description": "An open source collection of accessible, contrast-gated React components on a warm neutral palette and a two-tier glass material — the VeloBits design system, authored once and shipped both as an npm package and as this registry."
+  },
+  {
+   "name": "@velora",
+   "homepage": "https://velora.colorlib.com",
+   "description": "100 animated React components and 31 free section blocks for Tailwind CSS 4 — accessible, reduced-motion safe and MIT licensed."
+  },
+  {
+   "name": "@viberdy",
+   "homepage": "https://viberdy.dev",
+   "description": "Animated React and Tailwind components in 14 design styles, from glassmorphism and aurora to kinetic type and dither, each with an AI prompt. 161 are free with source at github.com/viberdy-dev/ui; Pro items need an API key."
+  },
+  {
+   "name": "@videocn",
+   "homepage": "https://videocn.dev",
+   "description": "A complete video player for shadcn/ui: HLS, DASH and live streams, quality switching, keyboard shortcuts, and your theme out of the box."
+  },
+  {
+   "name": "@visited-map",
+   "homepage": "https://visitedmap.vercel.app",
+   "description": "An SVG world map that highlights the countries you've visited, lived in or want to see, with city pins, stats and optional zoom. No tiles or API keys. Works in Server Components."
+  },
+  {
+   "name": "@vue-bits",
+   "homepage": "https://vue-bits.dev",
+   "description": "An open source collection of high quality, animated, interactive & fully customizable Vue components for building stunning, memorable user interfaces."
+  },
+  {
+   "name": "@svelte-bits",
+   "homepage": "https://sveltebits.xyz",
+   "description": "An open source collection of high quality, animated, interactive & fully customizable Svelte components for building stunning, memorable user interfaces."
+  },
+  {
+   "name": "@threecn",
+   "homepage": "https://threecn.dev",
+   "description": "3D scenes for shadcn/ui. Theme-aware React Three Fiber components, one command away."
+  },
+  {
+   "name": "@tile-ui",
+   "homepage": "https://github.com/zmide/tile-ui",
+   "description": "A lightweight React component library built around a shared SCSS design system and distributed as editable source through the shadcn CLI."
+  },
+  {
+   "name": "@vllnt-ui",
+   "homepage": "https://ui.vllnt.com",
+   "description": "VLLNT UI — agent-first React components for AI-native products, from UI primitives to finance and ops domains. Accessible, Radix + Tailwind, you own the code."
+  },
+  {
+   "name": "@voraui",
+   "homepage": "https://voraui.vercel.app",
+   "description": "Open source crypto market analytics components for shadcn/ui - candlestick trading charts, BTC rainbow chart, Fear & Greed and Altseason gauges, live from free public APIs."
+  },
+  {
+   "name": "@shadcnloaders",
+   "homepage": "https://shadcn-loaders.vercel.app",
+   "description": "A public registry of shadcn-inspired animated loaders and loading states."
+  },
+  {
+   "name": "@shadcn-dashboard",
+   "homepage": "https://shadcndashboard.dev",
+   "description": "Shadcn Dashboard is a collection of modern, production-ready dashboard layouts, components, and UI patterns built on top of shadcn/ui and Tailwind CSS. It’s designed to help developers build clean, scalable, and data-driven dashboards faster—without compromising on performance, accessibility, or customization."
+  },
+  {
+   "name": "@usva",
+   "homepage": "https://usva.build",
+   "description": "A React design language in three themes, where kajo is atmospheric and dark, sisu is dense and quick, and savi is the light ground. One token vocabulary underneath, including WebGL atmospheres that honour reduced-motion. Every component installs from npm or copies in from this registry."
+  },
+  {
+   "name": "@atelier",
+   "homepage": "https://www.atelier-ui.com",
+   "description": "A WebGL and Motion system for React that runs many effects on one shared canvas. Shader, cursor, scroll and text effects, 3D galleries, plus page transitions for Next.js. Built with Three.js, React Three Fiber, Motion, and Lenis smooth scroll."
+  },
+  {
+   "name": "@atomloader",
+   "homepage": "https://atomloader.roothq.tech",
+   "description": "Lightweight, customizable CSS-animated atoms loaders for React."
+  },
+  {
+   "name": "@mediadrop",
+   "homepage": "https://www.mediadrop.dev",
+   "description": "Drag-and-drop file upload blocks for React built on react-mediadrop — dropzone, avatar uploader, multi-file upload form, and direct-to-S3 upload."
+  },
+  {
+   "name": "@ai2",
+   "homepage": "https://ai2.design",
+   "description": "Agent-native design system for the shadcn CLI: 51 base components with a full variant, tone and size matrix on an OKLCH token layer, plus 307 styled variations. MIT."
+  },
+  {
+   "name": "@whiskeyjack",
+   "homepage": "https://whiskeyjack.net",
+   "description": "A Tauri-first design system: thumb-first components with Metro-style pivot navigation, frosted bottom nav, and tap-again confirmations, on a CSS-variable token pipeline. Hardened across nine shipping apps before extraction."
+  },
+  {
+   "name": "@atroui",
+   "homepage": "https://www.atroui.com",
+   "description": "Dark-first React / Next.js components and marketing blocks. Install with the shadcn CLI and own the source."
+  },
+  {
+   "name": "@knock-codes",
+   "homepage": "https://knock.codes",
+   "description": "Copy-paste, session-gated access blocks for React — PIN/Knock Code unlock screens, protected routes/layouts/modals, a headless useKnockCodes hook, and full-page templates."
+  },
+  {
+   "name": "@knot-ui",
+   "homepage": "https://knot-ui.trupal.me",
+   "description": "A registry of animated, cinematic React components and UI blocks for shadcn — buttons, cards, folders, navbars and more, built with Tailwind CSS v4 and Motion."
+  },
+  {
+   "name": "@vernostudio",
+   "homepage": "https://verno-studio.vercel.app/components",
+   "description": "The full OKLCH scale plus every variable shadcn components read, so anything you install lands on the same tokens instead of its own colors."
+  },
+  {
+   "name": "@onchain-ui",
+   "homepage": "https://onchain-ui.dev",
+   "description": "Web3 components for shadcn apps. Wallet identity, token logos, balances, and market UI primitives for EVM products."
+  },
+  {
+   "name": "@afterglow",
+   "homepage": "https://afterglow.thebuilder.dk",
+   "description": "A complete terminal UI system for shadcn with Base UI components, terminal-specific building blocks, and eight phosphor color themes."
+  },
+  {
+   "name": "@agentblog",
+   "homepage": "https://agentblog.dev",
+   "description": "A complete blog for Next.js, installed like a component. Built to be read and cited by AI search engines."
+  },
+  {
+   "name": "@quiz-ui",
+   "homepage": "https://quiz-ui-phi.vercel.app",
+   "description": "Headless, Radix-based components for building quiz funnels — shadcn-style distribution, style entirely via className."
+  },
+  {
+   "name": "@corsair-ui",
+   "homepage": "https://corsairui.vercel.app",
+   "description": "Copy-and-own React components for Tailwind CSS 3 and 4: forms, overlays, site chrome, motion, animated text and backgrounds."
+  },
+  {
+   "name": "@zyx1121",
+   "homepage": "https://ui.zyx.tw",
+   "description": "A terminal-style design system on Base UI: one monospace font, one soft white theme, five type sizes, one corner radius, page motion and a Next.js starter."
+  }
+ ]
+}

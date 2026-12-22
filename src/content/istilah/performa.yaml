@@ -1,0 +1,180 @@
+- name: "Core Web Vitals"
+  aliases: ["CWV"]
+  definition: "Tiga ukuran utama pengalaman halaman: LCP, INP, dan CLS."
+- name: "LCP"
+  aliases: ["Largest Contentful Paint"]
+  definition: "Waktu sampai isi terbesar di layar terlihat. Nilai yang baik paling lama 2,5 detik."
+- name: "INP"
+  aliases: ["Interaction to Next Paint"]
+  definition: "Lama jeda dari sentuhan pengguna sampai layar berubah. Nilai yang baik paling lama 200 milidetik."
+- name: "CLS"
+  aliases: ["Cumulative Layout Shift"]
+  definition: "Seberapa banyak isi halaman bergeser sendiri. Nilai yang baik paling besar 0,1."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CLS"
+- name: "FID"
+  aliases: ["First Input Delay"]
+  definition: "Jeda sebelum interaksi pertama diproses."
+  replacedBy: "INP"
+- name: "FCP"
+  aliases: ["First Contentful Paint"]
+  definition: "Waktu sampai teks atau gambar pertama terlihat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/First_contentful_paint"
+- name: "TTFB"
+  aliases: ["Time to First Byte"]
+  definition: "Waktu sampai byte pertama dari server diterima."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Time_to_first_byte"
+- name: "TBT"
+  aliases: ["Total Blocking Time"]
+  definition: "Total waktu utas utama terlalu sibuk untuk menanggapi pengguna."
+- name: "TTI"
+  aliases: ["Time to Interactive"]
+  definition: "Waktu sampai halaman benar-benar siap dipakai."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Time_to_interactive"
+- name: "Speed Index"
+  aliases: ["Indeks Kecepatan"]
+  definition: "Ukuran seberapa cepat isi layar terisi secara visual."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Speed_index"
+- name: "Long Task"
+  aliases: ["Tugas Panjang"]
+  definition: "Pekerjaan lebih dari 50 milidetik yang membuat halaman tersendat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Long_task"
+- name: "Lighthouse"
+  aliases: ["PageSpeed Audit"]
+  definition: "Alat pemeriksa kinerja, aksesibilitas, dan SEO dari Google."
+- name: "Lab Data dan Field Data"
+  aliases: ["Synthetic", "RUM"]
+  definition: "Data lab diukur di mesin uji, sedangkan data lapangan berasal dari pengguna asli."
+- name: "Real User Monitoring"
+  aliases: ["RUM"]
+  definition: "Mengukur kinerja dari kunjungan pengguna sebenarnya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Real_User_Monitoring"
+- name: "Performance Budget"
+  aliases: ["Anggaran Kinerja"]
+  definition: "Batas ukuran atau waktu yang tidak boleh dilewati."
+  url: "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Performance_budgets"
+- name: "Perceived Performance"
+  aliases: ["Kecepatan yang Dirasakan"]
+  definition: "Seberapa cepat halaman terasa, yang bisa berbeda dari angka sebenarnya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Perceived_performance"
+- name: "Critical Rendering Path"
+  aliases: ["Jalur Render"]
+  definition: "Langkah browser dari HTML dan CSS sampai menjadi gambar."
+  url: "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path"
+- name: "Render Blocking"
+  aliases: ["Penghambat Render"]
+  definition: "Berkas yang harus selesai dimuat sebelum halaman bisa tampil."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Render_blocking"
+- name: "Reflow"
+  aliases: ["Layout"]
+  definition: "Browser menghitung ulang ukuran dan posisi elemen."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Reflow"
+- name: "Repaint"
+  aliases: ["Paint"]
+  definition: "Browser menggambar ulang piksel tanpa menghitung posisi."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Repaint"
+- name: "Compositing"
+  aliases: ["Compositor Layer"]
+  definition: "Penggabungan lapisan oleh kartu grafis. transform dan opacity cukup dikerjakan di tahap ini."
+- name: "Layout Thrashing"
+  aliases: ["Forced Reflow"]
+  definition: "Membaca dan mengubah ukuran bergantian sehingga layout dihitung berulang kali."
+- name: "Jank"
+  aliases: ["Tersendat", "Patah-patah"]
+  definition: "Gerakan tidak mulus karena ada gambar yang terlewat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Jank"
+- name: "Frame Rate"
+  aliases: ["FPS"]
+  definition: "Jumlah gambar per detik. Pada 60 FPS, setiap gambar punya waktu sekitar 16,7 milidetik."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/FPS"
+- name: "Dropped Frame"
+  aliases: ["Frame Terlewat"]
+  definition: "Gambar yang tidak sempat dilukis tepat waktu."
+- name: "Code Splitting"
+  aliases: ["Pemecahan Kode"]
+  definition: "Membagi JavaScript menjadi berkas kecil yang dimuat saat dibutuhkan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Code_splitting"
+- name: "Tree Shaking"
+  aliases: ["Dead Code Elimination"]
+  definition: "Membuang kode yang tidak pernah dipakai saat build."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking"
+- name: "Minification"
+  aliases: ["Minify"]
+  definition: "Menghapus spasi dan memendekkan nama supaya berkas lebih kecil."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Minification"
+- name: "Compression"
+  aliases: ["Gzip", "Brotli", "Zstandard"]
+  definition: "Memampatkan berkas sebelum dikirim."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Brotli_compression"
+- name: "Bundle Size"
+  aliases: ["Ukuran Bundle"]
+  definition: "Total JavaScript yang harus diunduh dan dijalankan."
+- name: "Lazy Load"
+  aliases: ["Muat saat Perlu"]
+  definition: "Menunda pemuatan berkas sampai hampir terlihat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Lazy_load"
+- name: "Preload"
+  aliases: ["rel preload"]
+  definition: "Meminta berkas penting diunduh lebih awal."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/preload"
+- name: "Prefetch"
+  aliases: ["rel prefetch"]
+  definition: "Mengunduh berkas untuk halaman berikutnya saat senggang."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Prefetch"
+- name: "Preconnect"
+  aliases: ["dns-prefetch"]
+  definition: "Membuka koneksi ke server lain lebih dulu."
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/preconnect"
+- name: "Fetch Priority"
+  aliases: ["fetchpriority"]
+  definition: "Memberi tahu browser berkas mana yang harus didahulukan."
+- name: "defer dan async"
+  aliases: ["Script Loading"]
+  definition: "Memuat skrip tanpa menghentikan pembacaan HTML. defer menjaga urutan, async tidak."
+- name: "Virtualization"
+  aliases: ["Windowing"]
+  definition: "Hanya merender baris daftar yang terlihat di layar."
+- name: "Image Optimization"
+  aliases: ["AVIF", "WebP"]
+  definition: "Memilih format, ukuran, dan mutu gambar yang tepat."
+- name: "LQIP"
+  aliases: ["Low Quality Image Placeholder"]
+  definition: "Gambar sangat kecil sebagai pengganti sebelum gambar asli datang."
+- name: "FOUT"
+  aliases: ["Flash of Unstyled Text"]
+  definition: "Teks tampil sebentar dengan font cadangan sebelum font utama siap."
+- name: "FOIT"
+  aliases: ["Flash of Invisible Text"]
+  definition: "Teks tidak terlihat selama font belum dimuat."
+- name: "FOUC"
+  aliases: ["Flash of Unstyled Content"]
+  definition: "Halaman tampil sekejap tanpa gaya."
+- name: "Font Subsetting"
+  aliases: ["Potong Font"]
+  definition: "Hanya menyertakan huruf yang dipakai supaya font lebih kecil."
+- name: "bfcache"
+  aliases: ["Back-forward Cache"]
+  definition: "Browser menyimpan halaman utuh sehingga tombol kembali terasa seketika."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/bfcache"
+- name: "CDN"
+  aliases: ["Content Delivery Network"]
+  definition: "Jaringan server yang mengirim berkas dari lokasi terdekat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CDN"
+- name: "Edge Cache"
+  aliases: ["Cache di Ujung Jaringan"]
+  definition: "Salinan halaman yang disimpan di server dekat pengguna."
+- name: "RAIL"
+  aliases: ["Response", "Animation", "Idle", "Load"]
+  definition: "Model kinerja yang berpusat pada perasaan pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/RAIL"
+- name: "Transient Activation"
+  aliases: ["User Gesture"]
+  definition: "Izin sesaat setelah pengguna menyentuh halaman, misalnya untuk memutar suara."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Transient_activation"
+- name: "Network Throttling"
+  aliases: ["Simulasi Jaringan Lambat"]
+  definition: "Memperlambat koneksi di DevTools untuk pengujian."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Network_throttling"
+- name: "Round-trip Time"
+  aliases: ["RTT"]
+  definition: "Waktu bolak-balik sebuah pesan ke server."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Round_Trip_Time"

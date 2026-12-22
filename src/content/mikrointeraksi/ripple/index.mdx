@@ -1,0 +1,14 @@
+---
+title: Ripple
+summary: Lingkaran yang menyebar dari titik sentuhan untuk menandakan tekanan diterima.
+aliases: [Ink Ripple, Touch Ripple]
+keywords: [riak, gelombang, efek klik, material design, sentuhan]
+tags: [klik, tombol, membesar]
+use: [Aplikasi yang banyak dipakai di layar sentuh, Permukaan besar yang seluruhnya bisa ditekan]
+avoid: [Produk yang sudah punya gaya umpan balik lain, Elemen yang tidak bisa ditekan]
+a11y: [Hanya hiasan sehingga status tombol tetap harus jelas tanpanya.]
+libraries: [Material UI, Material Web, Motion]
+related: [magnetic-button, doherty-threshold, spotlight]
+refs: [{label: "Material Design 3: States", url: "https://m3.material.io/foundations/interaction/states/overview"}]
+---
+Posisi klik dihitung relatif terhadap tombol, lalu sebuah lingkaran diletakkan di titik itu dan diperbesar sambil memudar. Setelah animasinya selesai, elemennya dihapus agar tidak menumpuk di halaman.

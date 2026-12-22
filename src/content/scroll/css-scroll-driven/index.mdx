@@ -1,0 +1,14 @@
+---
+title: "CSS Scroll-driven Animation"
+summary: "Animasi yang mengikuti guliran hanya dengan CSS."
+aliases: ["animation-timeline", "View Timeline", "Scroll Timeline", "view()"]
+keywords: ["animasi scroll tanpa javascript"]
+tags: ["scroll", "kartu", "memudar"]
+full: true
+use: ["Efek muncul dan progres yang sederhana"]
+avoid: ["Browser lama tanpa rencana cadangan"]
+a11y: ["Bungkus dengan supports dan prefers-reduced-motion."]
+libraries: ["CSS"]
+refs: [{"label": "MDN: Scroll-driven animations", "url": "https://developer.mozilla.org/docs/Web/CSS/CSS_scroll-driven_animations"}]
+---
+animation-timeline view mengikat keyframes ke posisi elemen di layar. Browser menjalankannya di luar thread utama, jadi tetap lancar ketika JavaScript sibuk.

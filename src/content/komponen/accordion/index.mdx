@@ -1,0 +1,16 @@
+---
+title: Accordion
+summary: Daftar judul yang bisa dibuka dan ditutup untuk menampilkan isinya satu per satu.
+aliases: [Collapse, Expander, Disclosure Group]
+keywords: [lipat, buka tutup, faq, tanya jawab, panel, menyembunyikan isi]
+tags: [klik, teks, membesar]
+use: [Halaman FAQ atau pengaturan yang isinya panjang, Pengguna hanya butuh satu atau dua bagian dari banyak bagian]
+avoid: [Pengguna perlu membandingkan isi beberapa bagian, Isinya pendek dan muat ditampilkan langsung]
+a11y: [Pemicu harus berupa tombol di dalam heading., Status terbuka diumumkan lewat aria-expanded., Enter dan Spasi membuka atau menutup panel.]
+libraries: [Radix UI, Base UI, shadcn/ui]
+related: [tabs, dialog, hicks-law]
+refs: [{label: WAI-ARIA Accordion Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"}]
+---
+Setiap judul adalah tombol yang mengatur tampil tidaknya satu panel. Mode `single` hanya mengizinkan satu panel terbuka, sedangkan `multiple` membiarkan beberapa panel terbuka bersamaan.
+
+Tinggi panel tidak diketahui sebelumnya, jadi Radix mengukurnya dan menyediakan variabel `--radix-accordion-content-height` yang bisa dipakai untuk animasi tinggi.

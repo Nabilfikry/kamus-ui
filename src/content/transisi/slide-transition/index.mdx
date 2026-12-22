@@ -1,0 +1,16 @@
+---
+title: Slide Transition
+summary: Tampilan baru mendorong tampilan lama ke samping sesuai arah maju atau mundur.
+aliases: [Push Transition, Page Slide, Directional Transition]
+keywords: [geser halaman, maju mundur, langkah, wizard, pindah halaman]
+tags: [klik, halaman, bergerak]
+use: [Formulir bertahap, Navigasi berjenjang di aplikasi ponsel]
+avoid: [Perpindahan antarhalaman yang setara, Konten yang sangat tinggi]
+a11y: [Umumkan langkah saat ini kepada pembaca layar., Ganti dengan crossfade pada reduced motion.]
+libraries: [Motion, View Transitions API]
+related: [crossfade, drawer, reduced-motion]
+refs: [{label: "Motion: AnimatePresence", url: "https://motion.dev/docs/react-animate-presence"}]
+---
+Arah gerak memberi tahu posisi pengguna dalam alur. Maju berarti konten baru datang dari kanan, mundur berarti dari kiri.
+
+Arah dikirim lewat prop `custom` supaya elemen yang sedang keluar ikut memakai arah terbaru, bukan arah saat ia pertama muncul.

@@ -1,0 +1,200 @@
+- name: "axe DevTools"
+  url: https://www.deque.com/axe/devtools
+  stack: [Aksesibilitas]
+  description: "Uji aksesibilitas di browser dan CI."
+  access: [open-source, gratis]
+- name: "Balsamiq"
+  url: https://balsamiq.com
+  stack: [Wireframe]
+  description: "Wireframe cepat bergaya sketsa."
+  access: [gratis, berbayar]
+- name: "Bundlephobia"
+  url: https://bundlephobia.com
+  stack: [Performa]
+  description: "Melihat ukuran paket npm."
+- name: "Chromatic"
+  url: https://www.chromatic.com
+  stack: [Tes]
+  description: "Tes visual untuk Storybook."
+  access: [gratis, berbayar]
+- name: "CodeSandbox"
+  url: https://codesandbox.io
+  stack: [Editor]
+  description: "Menulis dan membagikan proyek web."
+  access: [gratis, berbayar]
+- name: "CSS Grid Generator"
+  url: https://cssgrid-generator.netlify.app
+  stack: [CSS]
+  description: "Menyusun grid CSS secara visual."
+- name: "cubic-bezier"
+  url: https://cubic-bezier.com
+  stack: [Easing]
+  description: "Menyusun dan membandingkan kurva easing."
+- name: "Easing Wizard"
+  url: https://easingwizard.com
+  stack: [Easing]
+  description: "Pembuat easing pegas, pantul, dan kurva."
+- name: "Easings.net"
+  url: https://easings.net
+  stack: [Easing]
+  description: "Kumpulan fungsi easing umum."
+  access: [open-source]
+- name: "FigJam"
+  url: https://www.figma.com/figjam
+  stack: [Kolaborasi]
+  description: "Papan tulis kolaboratif dari Figma."
+  access: [gratis, berbayar]
+- name: "Figma"
+  url: https://www.figma.com
+  stack: [Desain]
+  description: "Alat desain dan prototipe kolaboratif."
+  access: [gratis, berbayar]
+- name: "Glassmorphism Generator"
+  url: https://hype4.academy/tools/glassmorphism-generator
+  stack: [CSS]
+  description: "Pembuat efek kaca CSS."
+  access: [gratis, berbayar]
+- name: "Hotjar"
+  url: https://contentsquare.com/hotjar
+  stack: [Riset]
+  description: "Heatmap dan rekaman sesi."
+  access: [gratis, berbayar]
+- name: "Layoutit Grid"
+  url: https://grid.layoutit.com
+  stack: [CSS]
+  description: "Editor grid CSS interaktif."
+- name: "Linear Easing Generator"
+  url: https://linear-easing-generator.netlify.app
+  stack: [Easing]
+  description: "Mengubah fungsi easing menjadi linear() CSS."
+- name: "Lyssna"
+  url: https://www.lyssna.com
+  stack: [Riset]
+  description: "Uji preferensi, lima detik, dan card sorting."
+  access: [gratis, berbayar]
+- name: "Maze"
+  url: https://maze.co
+  stack: [Riset]
+  description: "Uji prototipe dan riset pengguna."
+  access: [gratis, berbayar]
+- name: "Microsoft Clarity"
+  url: https://clarity.microsoft.com
+  stack: [Riset]
+  description: "Heatmap dan rekaman sesi dari Microsoft."
+  access: [gratis, berbayar]
+- name: "Miro"
+  url: https://miro.com
+  stack: [Kolaborasi]
+  description: "Papan tulis untuk lokakarya dan pemetaan."
+  access: [berbayar]
+- name: "MJML"
+  url: https://mjml.io
+  stack: [Email]
+  description: "Bahasa untuk membuat email responsif."
+  access: [open-source]
+- name: "Neumorphism.io"
+  url: https://neumorphism.io
+  stack: [CSS]
+  description: "Pembuat bayangan soft UI."
+- name: "Optimal Workshop"
+  url: https://www.optimalworkshop.com
+  stack: [Riset]
+  description: "Card sorting dan tree testing."
+  access: [gratis, berbayar]
+- name: "PageSpeed Insights"
+  url: https://pagespeed.web.dev
+  stack: [Performa]
+  description: "Mengukur performa dan Core Web Vitals."
+- name: "Paper"
+  url: https://paper.design
+  stack: [Desain]
+  description: "Kanvas desain berbasis HTML dan CSS."
+  access: [berbayar]
+- name: "Playwright"
+  url: https://playwright.dev
+  stack: [Tes]
+  description: "Tes browser otomatis lintas mesin."
+  access: [open-source]
+- name: "Polypane"
+  url: https://polypane.app
+  stack: [Browser]
+  description: "Browser untuk menguji banyak ukuran layar."
+  access: [gratis, berbayar]
+- name: "Principle"
+  url: https://principleformac.com
+  stack: [Prototipe]
+  description: "Prototipe animasi untuk Mac."
+  access: [gratis, berbayar]
+- name: "ProtoPie"
+  url: https://www.protopie.io
+  stack: [Prototipe]
+  description: "Prototipe interaktif tingkat lanjut."
+  access: [gratis, berbayar]
+- name: "React Email"
+  url: https://react.email
+  stack: [Email, React]
+  description: "Membuat email dengan komponen React."
+  access: [gratis]
+- name: "RealFaviconGenerator"
+  url: https://realfavicongenerator.net
+  stack: [Gambar]
+  description: "Membuat favicon untuk semua perangkat."
+- name: "Regex101"
+  url: https://regex101.com
+  stack: [Kode]
+  description: "Menguji dan menjelaskan regex."
+- name: "Responsively"
+  url: https://responsively.app
+  stack: [Browser]
+  description: "Melihat halaman di banyak perangkat sekaligus."
+  access: [open-source, gratis]
+- name: "Sketch"
+  url: https://www.sketch.com
+  stack: [Desain]
+  description: "Aplikasi desain antarmuka untuk Mac."
+  access: [gratis, berbayar]
+- name: "Squoosh"
+  url: https://squoosh.app
+  stack: [Gambar]
+  description: "Mengompres dan membandingkan format gambar."
+- name: "StackBlitz"
+  url: https://stackblitz.com
+  stack: [Editor]
+  description: "Lingkungan pengembangan web di browser."
+  access: [berbayar]
+- name: "SVGOMG"
+  url: https://jakearchibald.github.io/svgomg
+  stack: [SVG]
+  description: "Mengecilkan file SVG di browser."
+- name: "TinyPNG"
+  url: https://tinypng.com
+  stack: [Gambar]
+  description: "Mengompres gambar."
+  access: [gratis, berbayar]
+- name: "Transform"
+  url: https://transform.tools
+  stack: [Kode]
+  description: "Mengubah SVG, JSON, dan CSS ke format lain."
+- name: "Wappalyzer"
+  url: https://www.wappalyzer.com
+  stack: [Riset]
+  description: "Mengenali teknologi yang dipakai sebuah situs."
+  access: [gratis, berbayar]
+- name: "WAVE"
+  url: https://wave.webaim.org
+  stack: [Aksesibilitas]
+  description: "Memeriksa aksesibilitas halaman."
+- name: "WebPageTest"
+  url: https://www.webpagetest.org
+  stack: [Performa]
+  description: "Uji performa mendalam dari banyak lokasi."
+- name: "WhatFont"
+  url: https://getwhatfont.com
+  stack: [Tipografi]
+  description: "Mengenali font di halaman web."
+  access: [gratis]
+- name: "Whimsical"
+  url: https://whimsical.com
+  stack: [Wireframe]
+  description: "Diagram, wireframe, dan papan tulis."
+  access: [gratis, berbayar]

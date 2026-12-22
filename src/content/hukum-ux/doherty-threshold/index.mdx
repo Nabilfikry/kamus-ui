@@ -1,0 +1,16 @@
+---
+title: Doherty Threshold
+summary: Pengguna tetap fokus bila sistem merespons dalam waktu kurang dari 400 milidetik.
+aliases: [Ambang Doherty]
+keywords: [cepat, respons, 400ms, lambat, umpan balik, loading, lag]
+tags: [klik]
+use: [Menentukan target kecepatan interaksi, Memutuskan kapan perlu indikator memuat]
+avoid: [Menampilkan spinner untuk proses yang selesai seketika]
+a11y: [Umumkan status memuat dan selesai lewat aria-live.]
+libraries: []
+related: [skeleton, toast, ripple]
+refs: [{label: "Laws of UX: Doherty Threshold", url: "https://lawsofux.com/doherty-threshold/"}]
+---
+Kalau proses aslinya lebih lama, balas dulu dengan umpan balik. Tombol yang langsung berubah status membuat jeda yang sama terasa lebih singkat.
+
+Coba jeda 1000 milidetik dengan dan tanpa umpan balik langsung.

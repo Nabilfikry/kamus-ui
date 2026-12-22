@@ -1,0 +1,16 @@
+---
+title: Toast
+summary: Pemberitahuan singkat yang muncul di tepi layar lalu hilang sendiri.
+aliases: [Snackbar, Notification]
+keywords: [notifikasi, pesan berhasil, pemberitahuan, urungkan, undo]
+tags: [muncul, kartu, bergerak]
+use: [Mengabarkan bahwa tindakan berhasil, Menawarkan tombol urungkan sesaat setelah tindakan]
+avoid: [Kesalahan yang harus diperbaiki pengguna, Informasi yang perlu dibaca ulang]
+a11y: [Umumkan lewat wilayah aria-live dengan mode polite., Beri waktu cukup dan hentikan hitungan saat disorot.]
+libraries: [Sonner, Radix UI, Base UI]
+related: [dialog, stagger, doherty-threshold]
+refs: [{label: "Sonner: toast untuk React", url: "https://sonner.emilkowal.ski/"}]
+---
+Pesan baru mendorong pesan lama ke atas. Prop `layout` membuat pesan lain bergeser dengan mulus ketika ada yang masuk atau keluar.
+
+Demo ini sengaja sederhana. Untuk produksi, Sonner sudah menangani antrean, gestur geser, dan jeda saat disorot.

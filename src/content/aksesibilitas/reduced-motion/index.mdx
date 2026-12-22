@@ -1,0 +1,16 @@
+---
+title: Reduced Motion
+summary: Mengurangi gerakan bagi pengguna yang memintanya lewat pengaturan perangkat.
+aliases: [prefers-reduced-motion, Kurangi Gerakan]
+keywords: [pusing, mual, vestibular, matikan animasi, sensitif gerakan]
+tags: [bergerak]
+use: [Setiap situs yang memakai animasi, Parallax serta perpindahan besar]
+avoid: [Menghapus semua umpan balik sampai perubahan tidak terlihat]
+a11y: [Ganti gerakan dengan perubahan opasitas atau warna., Hindari kedipan lebih dari tiga kali per detik.]
+libraries: [CSS, Motion]
+related: [parallax, crossfade, focus-visible]
+refs: [{label: "MDN: prefers-reduced-motion", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion"}]
+---
+Pengaturan ini dibaca lewat media query `prefers-reduced-motion`. Di Motion, bungkus aplikasi dengan `MotionConfig` dan setel `reducedMotion="user"`. Transform akan dilewati, sedangkan opasitas tetap berjalan.
+
+Situs ini mengikuti pengaturan perangkat kamu. Demo di atas menirukannya dengan tombol.

@@ -1,0 +1,206 @@
+- name: "21st.dev"
+  url: https://21st.dev
+  stack: [React]
+  description: "Pasar komponen React dan alat pembuat UI dengan AI."
+  access: [gratis, berbayar]
+- name: "Anima"
+  url: https://www.animaapp.com
+  stack: [AI, Figma]
+  description: "Mengubah desain menjadi kode React, Vue, atau HTML."
+  access: [gratis, berbayar]
+- name: "Astro Themes"
+  url: https://astro.build/themes
+  stack: [Astro]
+  description: "Direktori tema untuk Astro."
+  access: [open-source, gratis]
+- name: "Bolt"
+  url: https://bolt.new
+  stack: [AI, JavaScript]
+  description: "Membuat dan menjalankan aplikasi penuh di browser dengan AI."
+  access: [gratis, berbayar]
+- name: "Bricks"
+  url: https://bricksbuilder.io
+  stack: [No-code]
+  description: "Pembuat situs visual untuk WordPress."
+  access: [gratis, berbayar]
+- name: "Builder.io"
+  url: https://www.builder.io
+  stack: [AI, No-code]
+  description: "Editor visual dan pengubah desain menjadi kode."
+  access: [gratis, berbayar]
+- name: "Carrd"
+  url: https://carrd.com
+  stack: [No-code]
+  description: "Pembuat situs satu halaman."
+  access: [gratis, berbayar]
+- name: "Creative Tim"
+  url: https://www.creative-tim.com
+  stack: [React, Vue, Angular, "HTML & CSS"]
+  description: "Template dashboard dan kit UI."
+  access: [open-source, gratis, berbayar]
+- name: "Cruip"
+  url: https://cruip.com
+  stack: [Tailwind CSS, React]
+  description: "Template landing page dan dashboard Tailwind."
+  access: [gratis]
+- name: "Figma Community"
+  url: https://www.figma.com/community
+  stack: [Figma]
+  description: "Kit, plugin, dan file desain dari komunitas."
+- name: "Figma Make"
+  url: https://www.figma.com/make
+  stack: [AI, Figma]
+  description: "Membuat prototipe interaktif dari prompt di Figma."
+  access: [gratis, berbayar]
+- name: "Framer"
+  url: https://www.framer.com
+  stack: [No-code]
+  description: "Pembuat situs visual dengan animasi."
+  access: [gratis, berbayar]
+- name: "Google Stitch"
+  url: https://stitch.google.com
+  stack: [AI, Desain]
+  description: "Alat Google untuk membuat rancangan UI dari prompt."
+- name: "HTML5 UP"
+  url: https://html5up.net
+  stack: ["HTML & CSS"]
+  description: "Template HTML responsif."
+  access: [gratis]
+- name: "Locofy"
+  url: https://www.locofy.ai
+  stack: [AI, Figma]
+  description: "Mengubah desain Figma menjadi kode frontend."
+- name: "Lovable"
+  url: https://lovable.dev
+  stack: [AI, React]
+  description: "Pembuat aplikasi web lewat percakapan."
+- name: "Magic Patterns"
+  url: https://www.magicpatterns.com
+  stack: [AI, React]
+  description: "Membuat prototipe UI dengan gaya produk sendiri."
+  access: [gratis, berbayar]
+- name: "Magic UI Pro"
+  url: https://pro.magicui.design
+  stack: [React]
+  description: "Bagian dan template landing page beranimasi."
+  access: [gratis, berbayar]
+- name: "Mobirise"
+  url: https://mobirise.com
+  stack: [No-code]
+  description: "Pembuat situs seret dan lepas."
+  access: [gratis, berbayar]
+- name: "Once UI"
+  url: https://once-ui.com
+  stack: [React]
+  description: "Design system dan template untuk Next.js."
+  access: [open-source, berbayar]
+- name: "Page UI"
+  url: https://pageui.shipixen.com
+  stack: [React]
+  description: "Bagian landing page yang bisa disalin."
+  access: [open-source, gratis, berbayar]
+- name: "Penpot"
+  url: https://penpot.app
+  stack: [Desain]
+  description: "Alat desain terbuka berbasis standar web."
+  access: [open-source, gratis, berbayar]
+- name: "Plasmic"
+  url: https://www.plasmic.app
+  stack: [No-code, React]
+  description: "Pembuat halaman visual untuk aplikasi React."
+  access: [gratis, berbayar]
+- name: "React Admin"
+  url: https://marmelab.com/react-admin
+  stack: [React]
+  description: "Kerangka panel admin di atas REST atau GraphQL."
+  access: [open-source, gratis]
+- name: "Readdy"
+  url: https://readdy.ai
+  stack: [AI]
+  description: "Pembuat situs dari prompt."
+  access: [gratis, berbayar]
+- name: "Refine"
+  url: https://refine.dev
+  stack: [React]
+  description: "Kerangka untuk panel admin dan aplikasi internal."
+  access: [open-source, gratis, berbayar]
+- name: "Relume"
+  url: https://www.relume.ai
+  stack: [AI, Figma, React]
+  description: "Membuat peta situs dan wireframe dari pustaka komponen."
+  access: [gratis, berbayar]
+- name: "Replit"
+  url: https://replit.com
+  stack: [AI, JavaScript]
+  description: "Lingkungan coding online dengan agen AI."
+- name: "SaaS UI"
+  url: https://saas-ui.dev
+  stack: [React]
+  description: "Komponen untuk aplikasi langganan di atas Chakra UI."
+  access: [open-source]
+- name: "Squarespace"
+  url: https://www.squarespace.com
+  stack: [No-code]
+  description: "Pembuat situs dengan template siap pakai."
+  access: [gratis, berbayar]
+- name: "Tailwind Awesome"
+  url: https://www.tailwindawesome.com
+  stack: [Tailwind CSS]
+  description: "Kumpulan template dan komponen Tailwind."
+- name: "Tailwind Flex"
+  url: https://tailwindflex.com
+  stack: [Tailwind CSS]
+  description: "Komponen dan template Tailwind dari komunitas."
+  access: [gratis, berbayar]
+- name: "Tailwind UI Templates"
+  url: https://tailwindcss.com/plus/templates
+  stack: [React, Tailwind CSS]
+  description: "Template situs dari tim Tailwind."
+- name: "ThemeForest"
+  url: https://themeforest.net
+  stack: ["HTML & CSS"]
+  description: "Pasar tema dan template situs."
+  access: [gratis, berbayar]
+- name: "UI8"
+  url: https://ui8.net
+  stack: [Desain, Figma]
+  description: "Pasar kit UI dan aset desain."
+- name: "Uizard"
+  url: https://uizard.io
+  stack: [AI, Desain]
+  description: "Mengubah sketsa dan prompt menjadi rancangan."
+  access: [gratis, berbayar]
+- name: "Untitled UI"
+  url: https://www.untitledui.com
+  stack: [Figma]
+  description: "Kit UI dan design system untuk Figma."
+  access: [open-source, gratis, berbayar]
+- name: "UX Pilot"
+  url: https://uxpilot.ai
+  stack: [AI, Figma]
+  description: "Membuat wireframe dan rancangan UI dengan AI."
+  access: [gratis, berbayar]
+- name: "v0"
+  url: https://v0.app
+  stack: [AI, React]
+  description: "Pembuat antarmuka dan aplikasi dari prompt."
+  access: [berbayar]
+- name: "Vercel Templates"
+  url: https://vercel.com/templates
+  stack: [React, Vue, Svelte]
+  description: "Titik awal proyek untuk banyak framework."
+  access: [open-source, berbayar]
+- name: "Webflow"
+  url: https://webflow.com
+  stack: [No-code]
+  description: "Pembuat situs visual dengan kendali CSS."
+- name: "Windy Toolbox"
+  url: https://windytoolbox.com
+  stack: [Tailwind CSS]
+  description: "Template, plugin, dan alat Tailwind."
+  access: [open-source, gratis, berbayar]
+- name: "Wix Studio"
+  url: https://www.wix.com/studio
+  stack: [No-code]
+  description: "Pembuat situs untuk agensi dan desainer."
+  access: [gratis, berbayar]

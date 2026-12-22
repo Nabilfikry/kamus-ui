@@ -1,0 +1,14 @@
+---
+title: Magnetic Button
+summary: Tombol yang sedikit tertarik ke arah kursor ketika didekati.
+aliases: [Magnetic Hover, Cursor Attraction]
+keywords: [magnet, mengikuti kursor, tertarik, tombol bergerak]
+tags: [hover, tombol, bergerak]
+use: [Satu ajakan utama di halaman promosi, Portofolio yang ingin terasa hidup]
+avoid: [Tombol yang berdekatan, Formulir dan aplikasi kerja]
+a11y: [Tidak berpengaruh di layar sentuh dan keyboard., Batasi jarak geraknya agar target tidak lari dari kursor.]
+libraries: [Motion, GSAP]
+related: [tilt-card, spring, fitts-law]
+refs: [{label: "Motion: useSpring", url: "https://motion.dev/docs/react-use-spring"}]
+---
+Jarak kursor dari titik tengah area dikalikan dengan kekuatan tarikan, lalu diteruskan ke pegas. Area penangkapnya lebih besar daripada tombol sehingga tarikan terasa sebelum kursor menyentuhnya.

@@ -1,0 +1,172 @@
+- name: "Adele"
+  url: https://adele.uxpin.com
+  stack: [Semua]
+  description: "Perbandingan design system dan pattern library."
+  access: [gratis, berbayar]
+- name: "Apple Human Interface Guidelines"
+  url: https://developer.apple.com/design/human-interface-guidelines
+  stack: [Apple]
+  description: "Panduan desain untuk semua platform Apple."
+- name: "Atlassian Design System"
+  url: https://atlassian.design
+  stack: [Atlassian]
+  description: "Fondasi, komponen, dan panduan konten Atlassian."
+- name: "Backpack"
+  url: https://www.skyscanner.design
+  stack: [Skyscanner]
+  description: "Sistem desain Skyscanner."
+- name: "Base Web"
+  url: https://baseweb.design
+  stack: [Uber]
+  description: "Komponen React dari Uber."
+- name: "Carbon"
+  url: https://carbondesignsystem.com
+  stack: [IBM]
+  description: "Sistem desain terbuka IBM."
+  access: [open-source]
+- name: "Cloudscape"
+  url: https://cloudscape.design
+  stack: [AWS]
+  description: "Sistem desain untuk aplikasi cloud."
+  access: [open-source]
+- name: "Decathlon Vitamin"
+  url: https://www.decathlon.design
+  stack: [Decathlon]
+  description: "Sistem desain ritel olahraga."
+- name: "Dell Design System"
+  url: https://www.delldesignsystem.com
+  stack: [Dell]
+  description: "Sistem desain Dell."
+- name: "Design Systems Database"
+  url: https://designsystems.surf
+  stack: [Semua]
+  description: "Pencarian design system beserta komponennya."
+  access: [gratis, berbayar]
+- name: "Design Systems Repo"
+  url: https://designsystemsrepo.com
+  stack: [Semua]
+  description: "Direktori design system."
+- name: "Elastic UI"
+  url: https://eui.elastic.co
+  stack: [Elastic]
+  description: "Komponen untuk aplikasi pencarian dan data."
+- name: "Fluent 2"
+  url: https://fluent2.microsoft.design
+  stack: [Microsoft]
+  description: "Sistem desain Microsoft."
+- name: "Garden"
+  url: https://garden.zendesk.com
+  stack: [Zendesk]
+  description: "Sistem desain Zendesk."
+- name: "Geist Design System"
+  url: https://vercel.com/geist
+  stack: [Vercel]
+  description: "Sistem desain Vercel."
+- name: "Gestalt"
+  url: https://gestalt.pinterest.systems
+  stack: [Pinterest]
+  description: "Sistem desain Pinterest."
+- name: "GOV.UK Design System"
+  url: https://design-system.service.gov.uk
+  stack: [Pemerintah Inggris]
+  description: "Pola layanan publik yang teruji ke pengguna."
+- name: "Grafana Saga"
+  url: https://grafana.com/developers/saga
+  stack: [Grafana]
+  description: "Sistem desain Grafana."
+- name: "Material Design 3"
+  url: https://m3.material.io
+  stack: [Google]
+  description: "Sistem desain Google untuk Android dan web."
+- name: "Mozilla Protocol"
+  url: https://protocol.mozilla.org
+  stack: [Mozilla]
+  description: "Sistem desain situs Mozilla."
+  access: [gratis]
+- name: "NHS Design System"
+  url: https://service-manual.nhs.uk/design-system
+  stack: [NHS]
+  description: "Panduan layanan kesehatan digital."
+- name: "Nord"
+  url: https://nordhealth.design
+  stack: [Nordhealth]
+  description: "Sistem desain perangkat lunak kesehatan."
+- name: "Pajamas"
+  url: https://design.gitlab.com
+  stack: [GitLab]
+  description: "Sistem desain GitLab."
+- name: "Paste"
+  url: https://github.com/twilio-labs/paste
+  stack: [Twilio]
+  description: "Sistem desain Twilio yang mudah diakses."
+  access: [open-source]
+- name: "Porsche Design System"
+  url: https://designsystem.porsche.com
+  stack: [Porsche]
+  description: "Komponen web dan panduan Porsche."
+  access: [open-source]
+- name: "Primer"
+  url: https://primer.style
+  stack: [GitHub]
+  description: "Sistem desain GitHub."
+- name: "Red Hat PatternFly"
+  url: https://www.patternfly.org
+  stack: [Red Hat]
+  description: "Sistem desain untuk aplikasi perusahaan."
+  access: [open-source]
+- name: "Salesforce Lightning"
+  url: https://www.lightningdesignsystem.com
+  stack: [Salesforce]
+  description: "Sistem desain aplikasi Salesforce."
+- name: "SAP Fiori"
+  url: https://experience.sap.com/fiori-design-web
+  stack: [SAP]
+  description: "Panduan desain aplikasi SAP."
+- name: "Seeds"
+  url: https://seeds.sproutsocial.com
+  stack: [Sprout Social]
+  description: "Sistem desain merek dan produk."
+- name: "Shopify Polaris"
+  url: https://shopify.dev/docs/api/polaris
+  stack: [Shopify]
+  description: "Sistem desain untuk aplikasi di Shopify."
+- name: "Singapore Government Design System"
+  url: https://www.designsystem.tech.gov.sg
+  stack: [Pemerintah Singapura]
+  description: "Komponen untuk layanan pemerintah Singapura."
+- name: "Spectrum"
+  url: https://spectrum.adobe.com
+  stack: [Adobe]
+  description: "Sistem desain Adobe."
+- name: "Style Dictionary"
+  url: https://styledictionary.com
+  stack: [Semua]
+  description: "Mengubah design token ke banyak platform."
+- name: "Supernova"
+  url: https://www.supernova.io
+  stack: [Semua]
+  description: "Platform dokumentasi design system."
+  access: [gratis, berbayar]
+- name: "Tokens Studio"
+  url: https://tokens.studio
+  stack: [Figma]
+  description: "Pengelola design token untuk Figma."
+  access: [gratis, berbayar]
+- name: "U.S. Web Design System"
+  url: https://designsystem.digital.gov
+  stack: [Pemerintah AS]
+  description: "Komponen dan panduan situs pemerintah AS."
+  access: [open-source]
+- name: "Wikimedia Codex"
+  url: https://doc.wikimedia.org/codex
+  stack: [Wikimedia]
+  description: "Sistem desain Wikipedia."
+- name: "Workday Canvas"
+  url: https://design.workday.com
+  stack: [Workday]
+  description: "Sistem desain aplikasi perusahaan."
+- name: "zeroheight"
+  url: https://zeroheight.com
+  stack: [Semua]
+  description: "Dokumentasi design system dari Figma dan kode."
+  access: [gratis, berbayar]

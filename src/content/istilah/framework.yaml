@@ -1,0 +1,279 @@
+- name: "Component"
+  aliases: ["Komponen"]
+  definition: "Potongan antarmuka mandiri yang bisa dipakai ulang."
+- name: "JSX"
+  aliases: ["TSX"]
+  definition: "Penulisan mirip HTML di dalam JavaScript."
+- name: "Props"
+  aliases: ["Properties"]
+  definition: "Nilai yang dikirim dari komponen induk ke anak."
+- name: "State"
+  aliases: ["Keadaan"]
+  definition: "Data milik komponen yang membuat tampilan berubah ketika nilainya berganti."
+- name: "Derived State"
+  aliases: ["Computed"]
+  definition: "Nilai yang dihitung dari state lain, jadi tidak perlu disimpan sendiri."
+- name: "Prop Drilling"
+  aliases: ["Oper Props Bertingkat"]
+  definition: "Mengirim props melewati banyak komponen yang tidak memakainya."
+- name: "Context"
+  aliases: ["React Context", "Provide Inject"]
+  definition: "Menyediakan nilai untuk semua komponen di bawahnya tanpa mengoper props."
+- name: "Lifting State Up"
+  aliases: ["Mengangkat State"]
+  definition: "Memindahkan state ke induk bersama supaya bisa dipakai beberapa anak."
+- name: "Controlled Component"
+  aliases: ["Komponen Terkontrol"]
+  definition: "Kolom form yang nilainya diatur oleh state."
+- name: "Uncontrolled Component"
+  aliases: ["defaultValue"]
+  definition: "Kolom form yang nilainya disimpan oleh DOM."
+- name: "Hook"
+  aliases: ["useState", "useEffect"]
+  definition: "Fungsi React untuk memakai state dan fitur lain di komponen fungsi."
+- name: "Custom Hook"
+  aliases: ["useNama"]
+  definition: "Hook buatan sendiri untuk berbagi logika."
+- name: "Rules of Hooks"
+  aliases: ["Aturan Hook"]
+  definition: "Hook hanya dipanggil di tingkat atas komponen dan dengan urutan yang sama."
+- name: "useEffect"
+  aliases: ["Effect"]
+  definition: "Menyelaraskan komponen dengan hal di luar React, misalnya langganan data."
+- name: "useMemo dan useCallback"
+  aliases: ["Memoization Hooks"]
+  definition: "Menyimpan nilai atau fungsi di antara render."
+- name: "useRef"
+  aliases: ["Ref"]
+  definition: "Menyimpan nilai yang tidak memicu render, atau acuan ke elemen DOM."
+- name: "useReducer"
+  aliases: ["Reducer Hook"]
+  definition: "Mengatur state rumit lewat aksi dan satu fungsi pengubah."
+- name: "Dependency Array"
+  aliases: ["Deps"]
+  definition: "Daftar nilai yang menentukan kapan sebuah effect dijalankan ulang."
+- name: "Stale Closure"
+  aliases: ["Nilai Basi"]
+  definition: "Fungsi yang masih memakai nilai dari render lama."
+- name: "Re-render"
+  aliases: ["Render Ulang"]
+  definition: "Komponen dijalankan lagi karena state, props, atau induknya berubah."
+- name: "Reconciliation"
+  aliases: ["Diffing"]
+  definition: "Proses mencocokkan tampilan lama dan baru untuk menemukan perubahan."
+- name: "Key Prop"
+  aliases: ["key"]
+  definition: "Penanda unik supaya framework mengenali setiap butir daftar."
+- name: "React Fiber"
+  aliases: ["Fiber Architecture"]
+  definition: "Cara kerja React yang membagi render menjadi bagian kecil yang bisa disela."
+- name: "Concurrent Rendering"
+  aliases: ["useTransition"]
+  definition: "Render yang bisa ditunda demi interaksi yang lebih mendesak."
+- name: "Suspense"
+  aliases: ["Suspense Boundary"]
+  definition: "Menampilkan pengganti sementara sampai isi di dalamnya siap."
+- name: "Error Boundary"
+  aliases: ["Penangkap Galat"]
+  definition: "Komponen yang menampilkan cadangan ketika anaknya gagal dirender."
+- name: "React Server Components"
+  aliases: ["RSC"]
+  definition: "Komponen yang hanya berjalan di server dan tidak mengirim JavaScript ke browser."
+- name: "Client Component"
+  aliases: ["use client"]
+  definition: "Komponen yang berjalan di browser dan bisa interaktif."
+- name: "Server Actions"
+  aliases: ["use server", "Server Functions"]
+  definition: "Fungsi server yang bisa dipanggil langsung dari komponen."
+- name: "React Compiler"
+  aliases: ["Auto Memoization"]
+  definition: "Penyusun yang menambahkan memoization secara otomatis."
+- name: "Portal"
+  aliases: ["createPortal"]
+  definition: "Merender elemen di tempat lain dalam DOM tetapi tetap milik komponen asalnya."
+- name: "Fragment"
+  aliases: ["<></>"]
+  definition: "Membungkus beberapa elemen tanpa menambah elemen di DOM."
+- name: "Render Props"
+  aliases: ["Function as Children"]
+  definition: "Komponen yang menerima fungsi untuk menentukan isinya."
+- name: "Higher-order Component"
+  aliases: ["HOC"]
+  definition: "Fungsi yang membungkus komponen untuk menambah kemampuan. Kini lebih sering digantikan hook."
+- name: "Class Component"
+  aliases: ["React.Component"]
+  definition: "Cara lama menulis komponen React dengan class."
+  replacedBy: "Komponen fungsi dan hook"
+- name: "Compound Components"
+  aliases: ["Komponen Majemuk"]
+  definition: "Sekumpulan komponen yang bekerja bersama, misalnya Tabs, Tabs.List, dan Tabs.Panel."
+- name: "Headless Component"
+  aliases: ["Unstyled Component"]
+  definition: "Komponen yang menyediakan perilaku dan aksesibilitas tanpa tampilan."
+- name: "asChild"
+  aliases: ["Slot Pattern"]
+  definition: "Meneruskan perilaku komponen ke elemen anak pilihan Anda."
+- name: "Polymorphic Component"
+  aliases: ["as prop"]
+  definition: "Komponen yang elemen HTML-nya bisa diganti."
+- name: "Presentational Component"
+  aliases: ["Dumb Component"]
+  definition: "Komponen yang hanya menampilkan data dari props."
+- name: "Container Component"
+  aliases: ["Smart Component"]
+  definition: "Komponen yang mengurus data lalu mengirimkannya ke komponen tampilan."
+- name: "Strict Mode React"
+  aliases: ["StrictMode"]
+  definition: "Mode pengembangan yang menjalankan ulang komponen untuk menemukan efek samping."
+- name: "Batching"
+  aliases: ["Automatic Batching"]
+  definition: "Menggabungkan beberapa perubahan state menjadi satu render."
+- name: "Optimistic Update"
+  aliases: ["useOptimistic"]
+  definition: "Menampilkan hasil lebih dulu sebelum server menjawab."
+- name: "State Management"
+  aliases: ["Redux", "Zustand", "Pinia"]
+  definition: "Cara menyimpan data yang dipakai banyak bagian aplikasi."
+- name: "Global State"
+  aliases: ["Store"]
+  definition: "State yang bisa dibaca dari mana saja."
+- name: "Server State"
+  aliases: ["TanStack Query", "SWR"]
+  definition: "Data milik server yang disalin ke browser dan perlu disegarkan."
+- name: "URL State"
+  aliases: ["Search Params"]
+  definition: "Menyimpan keadaan seperti filter di alamat supaya bisa dibagikan."
+- name: "Flux"
+  aliases: ["Redux Pattern"]
+  definition: "Pola alur data satu arah dari aksi, ke store, lalu ke tampilan."
+- name: "Atom"
+  aliases: ["Jotai", "Recoil"]
+  definition: "Potongan kecil state yang bisa digabungkan."
+- name: "Finite State Machine"
+  aliases: ["XState"]
+  definition: "Menggambarkan antarmuka sebagai keadaan dan perpindahan yang sah."
+- name: "Signals"
+  aliases: ["Sinyal"]
+  definition: "Nilai reaktif yang hanya memperbarui bagian yang membacanya."
+- name: "Fine-grained Reactivity"
+  aliases: ["Reaktivitas Halus"]
+  definition: "Perubahan langsung menyentuh DOM terkait tanpa menjalankan ulang komponen."
+- name: "One-way Data Flow"
+  aliases: ["Unidirectional Data Flow"]
+  definition: "Data mengalir dari induk ke anak, dan perubahan dikirim lewat peristiwa."
+- name: "Two-way Binding"
+  aliases: ["v-model", "ngModel"]
+  definition: "Nilai form dan state saling memperbarui otomatis."
+- name: "Lifecycle"
+  aliases: ["Siklus Hidup"]
+  definition: "Tahap komponen dari dipasang, diperbarui, sampai dilepas."
+- name: "Mount dan Unmount"
+  aliases: ["Pasang Lepas"]
+  definition: "Saat komponen masuk ke DOM dan saat keluar."
+- name: "Cleanup Function"
+  aliases: ["Fungsi Pembersih"]
+  definition: "Fungsi untuk menghentikan langganan atau timer ketika komponen dilepas."
+- name: "Next.js"
+  aliases: ["App Router"]
+  definition: "Framework React untuk render di server, rute, dan optimasi gambar."
+- name: "React Router"
+  aliases: ["Remix"]
+  definition: "Router React yang juga menyediakan pemuatan data dan render di server."
+- name: "TanStack Start"
+  aliases: ["TanStack Router"]
+  definition: "Framework React dengan rute yang tipenya diperiksa penuh."
+- name: "Expo"
+  aliases: ["React Native Framework"]
+  definition: "Kumpulan alat untuk membuat aplikasi Android dan iOS dengan React Native."
+- name: "React Native"
+  aliases: ["RN"]
+  definition: "Membuat aplikasi asli Android dan iOS dengan React."
+- name: "Vue"
+  aliases: ["Vue.js"]
+  definition: "Framework antarmuka dengan template dan reaktivitas bawaan."
+- name: "Composition API"
+  aliases: ["setup", "ref"]
+  definition: "Cara menulis logika Vue dalam fungsi yang bisa dipakai ulang."
+- name: "Options API"
+  aliases: ["data", "methods"]
+  definition: "Cara menulis komponen Vue dengan objek berisi pilihan tetap."
+- name: "Single-file Component"
+  aliases: ["SFC", ".vue"]
+  definition: "Satu berkas berisi template, logika, dan gaya."
+- name: "Composable"
+  aliases: ["useNama Vue"]
+  definition: "Fungsi Vue yang membungkus logika reaktif untuk dipakai ulang."
+- name: "Directive"
+  aliases: ["v-if", "ngIf"]
+  definition: "Atribut khusus di template yang memberi perilaku."
+- name: "Nuxt"
+  aliases: ["Nuxt.js"]
+  definition: "Framework Vue untuk render di server dan rute berbasis berkas."
+- name: "Svelte"
+  aliases: ["Svelte Compiler"]
+  definition: "Framework yang mengubah komponen menjadi JavaScript ringkas saat build."
+- name: "Runes"
+  aliases: ["$state", "$derived"]
+  definition: "Penanda reaktivitas di Svelte 5."
+- name: "SvelteKit"
+  aliases: ["Svelte Framework"]
+  definition: "Framework aplikasi untuk Svelte."
+- name: "Angular"
+  aliases: ["Angular Framework"]
+  definition: "Framework lengkap dari Google dengan TypeScript dan dependency injection."
+- name: "RxJS"
+  aliases: ["Observable"]
+  definition: "Library untuk mengolah aliran peristiwa."
+- name: "Zone.js"
+  aliases: ["Change Detection"]
+  definition: "Cara lama Angular mengetahui kapan tampilan harus diperiksa ulang."
+  replacedBy: "Signals dan mode zoneless"
+- name: "SolidJS"
+  aliases: ["Solid"]
+  definition: "Framework mirip React yang memakai signals dan tidak menjalankan ulang komponen."
+- name: "Qwik"
+  aliases: ["Resumability"]
+  definition: "Framework yang menunda hampir semua JavaScript sampai dibutuhkan."
+- name: "Preact"
+  aliases: ["React Ringan"]
+  definition: "Alternatif React berukuran sangat kecil."
+- name: "Lit"
+  aliases: ["LitElement"]
+  definition: "Library ringan untuk membuat Web Components."
+- name: "Astro"
+  aliases: ["Astro Islands"]
+  definition: "Framework untuk situs konten yang secara bawaan tidak mengirim JavaScript."
+- name: "htmx"
+  aliases: ["Hypermedia"]
+  definition: "Library yang membuat HTML bisa meminta potongan halaman ke server."
+- name: "Alpine.js"
+  aliases: ["JavaScript di Atribut"]
+  definition: "Library kecil untuk interaksi ringan langsung di HTML."
+- name: "jQuery"
+  aliases: ["$"]
+  definition: "Library lama untuk mengubah DOM dan meminta data."
+  replacedBy: "API DOM bawaan atau framework"
+- name: "File-based Routing"
+  aliases: ["Rute Berbasis Berkas"]
+  definition: "Alamat halaman mengikuti susunan folder."
+- name: "Nested Routes"
+  aliases: ["Layout Route"]
+  definition: "Rute di dalam rute yang berbagi tata letak."
+- name: "Dynamic Route"
+  aliases: ["[slug]"]
+  definition: "Rute dengan bagian yang berubah, misalnya id produk."
+- name: "Route Guard"
+  aliases: ["Protected Route"]
+  definition: "Pemeriksaan sebelum halaman boleh dibuka."
+- name: "Loader"
+  aliases: ["Data Loader"]
+  definition: "Fungsi yang mengambil data sebelum halaman dirender."
+- name: "Hydration Mismatch"
+  aliases: ["Ketidakcocokan Hidrasi"]
+  definition: "HTML dari server berbeda dengan hasil render pertama di browser."
+- name: "React Hook Form"
+  aliases: ["Form Library"]
+  definition: "Library form React yang mengurangi render ulang."
+- name: "shadcn registry"
+  aliases: ["Registry"]
+  definition: "Kumpulan komponen yang disalin ke proyek lewat CLI, bukan dipasang sebagai paket."

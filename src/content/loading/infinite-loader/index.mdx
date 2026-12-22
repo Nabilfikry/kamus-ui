@@ -1,0 +1,12 @@
+---
+title: "Infinite Loader"
+summary: "Data berikutnya dimuat sendiri ketika mendekati akhir daftar."
+aliases: ["Infinite Scroll", "Load More on Scroll", "Endless List"]
+keywords: ["gulir terus muncul lagi", "tidak ada habisnya"]
+tags: ["scroll", "data", "muncul"]
+use: ["Umpan dan galeri tanpa tujuan tertentu"]
+avoid: ["Hasil pencarian yang ingin dicapai lagi", "Halaman dengan footer penting"]
+a11y: ["Sediakan tombol muat lagi.", "Umumkan jumlah data baru."]
+libraries: ["TanStack Query", "react-intersection-observer"]
+---
+Elemen penanda di akhir daftar diamati dengan Intersection Observer. Pemuatan dimulai sebelum penanda benar-benar terlihat supaya terasa tanpa jeda.

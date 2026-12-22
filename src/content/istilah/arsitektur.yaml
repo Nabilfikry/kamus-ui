@@ -1,0 +1,160 @@
+- name: "Client-side Rendering"
+  aliases: ["CSR"]
+  definition: "Halaman dibangun oleh JavaScript di browser. Server hanya mengirim kerangka kosong."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/CSR"
+- name: "Server-side Rendering"
+  aliases: ["SSR"]
+  definition: "HTML dibuat di server setiap kali halaman diminta."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SSR"
+- name: "Static Site Generation"
+  aliases: ["SSG", "Prerender"]
+  definition: "HTML dibuat sekali saat build lalu dibagikan apa adanya."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SSG"
+- name: "Incremental Static Regeneration"
+  aliases: ["ISR"]
+  definition: "Halaman statis yang dibuat ulang di belakang layar setelah waktu tertentu."
+- name: "Partial Prerendering"
+  aliases: ["PPR"]
+  definition: "Bagian tetap dikirim langsung, sedangkan bagian yang berubah menyusul lewat streaming."
+- name: "Streaming SSR"
+  aliases: ["HTML Streaming"]
+  definition: "Server mengirim HTML sepotong demi sepotong tanpa menunggu semua data."
+- name: "Hydration"
+  aliases: ["Hidrasi"]
+  definition: "JavaScript menempelkan interaksi pada HTML yang sudah dikirim server."
+- name: "Partial Hydration"
+  aliases: ["Hidrasi Sebagian"]
+  definition: "Hanya bagian interaktif yang dihidrasi."
+- name: "Progressive Hydration"
+  aliases: ["Hidrasi Bertahap"]
+  definition: "Hidrasi dilakukan sedikit demi sedikit menurut kebutuhan."
+- name: "Selective Hydration"
+  aliases: ["Hidrasi Terpilih"]
+  definition: "React mendahulukan bagian yang sedang disentuh pengguna."
+- name: "Islands Architecture"
+  aliases: ["Arsitektur Pulau"]
+  definition: "Halaman statis dengan beberapa bagian interaktif yang berdiri sendiri."
+- name: "Resumability"
+  aliases: ["Lanjut Tanpa Hidrasi"]
+  definition: "Browser melanjutkan pekerjaan server tanpa menjalankan ulang komponen."
+- name: "Single-page Application"
+  aliases: ["SPA"]
+  definition: "Satu halaman HTML yang isinya diganti oleh JavaScript saat berpindah menu."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SPA"
+- name: "Multi-page Application"
+  aliases: ["MPA"]
+  definition: "Setiap alamat memuat halaman HTML baru."
+- name: "Isomorphic JavaScript"
+  aliases: ["Universal JavaScript"]
+  definition: "Kode yang sama berjalan di server dan browser."
+- name: "Edge Rendering"
+  aliases: ["Edge Function"]
+  definition: "Halaman dirender di server yang dekat dengan pengguna."
+- name: "Serverless"
+  aliases: ["FaaS"]
+  definition: "Kode berjalan sesuai permintaan tanpa mengurus server sendiri."
+- name: "Jamstack"
+  aliases: ["JAM"]
+  definition: "Situs dari HTML yang dibuat lebih dulu, ditambah JavaScript dan API."
+- name: "Micro-frontend"
+  aliases: ["Microfrontend"]
+  definition: "Tampilan besar yang dipecah menjadi beberapa aplikasi milik tim berbeda."
+- name: "Module Federation"
+  aliases: ["Remote Module"]
+  definition: "Berbagi modul antar aplikasi saat aplikasi berjalan."
+- name: "Monolith"
+  aliases: ["Monolit"]
+  definition: "Seluruh aplikasi berada dalam satu kode dan satu rilis."
+- name: "Monorepo"
+  aliases: ["Repo Tunggal"]
+  definition: "Banyak proyek disimpan dalam satu repositori."
+- name: "Polyrepo"
+  aliases: ["Multi-repo"]
+  definition: "Setiap proyek punya repositori sendiri."
+- name: "Backend for Frontend"
+  aliases: ["BFF"]
+  definition: "Lapisan server khusus yang menyiapkan data untuk satu jenis tampilan."
+- name: "API Gateway"
+  aliases: ["Gerbang API"]
+  definition: "Satu pintu masuk untuk banyak layanan di belakangnya."
+- name: "Headless CMS"
+  aliases: ["CMS Tanpa Tampilan"]
+  definition: "Sistem isi yang hanya menyediakan data lewat API."
+- name: "Composable Architecture"
+  aliases: ["MACH"]
+  definition: "Aplikasi yang disusun dari layanan terpisah yang bisa diganti."
+- name: "Feature-sliced Design"
+  aliases: ["FSD"]
+  definition: "Susunan folder menurut lapisan dan fitur."
+- name: "Colocation"
+  aliases: ["Berkas Berdekatan"]
+  definition: "Menyimpan gaya, tes, dan logika dekat dengan komponennya."
+- name: "Separation of Concerns"
+  aliases: ["Pemisahan Tanggung Jawab"]
+  definition: "Setiap bagian mengurus satu urusan saja."
+- name: "MVC"
+  aliases: ["Model View Controller"]
+  definition: "Pola yang memisahkan data, tampilan, dan pengendali."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/MVC"
+- name: "MVVM"
+  aliases: ["Model View ViewModel"]
+  definition: "Pola dengan lapisan penghubung antara data dan tampilan."
+- name: "Clean Architecture"
+  aliases: ["Hexagonal", "Ports and Adapters"]
+  definition: "Aturan bisnis dipisahkan dari framework dan basis data."
+- name: "Local-first"
+  aliases: ["Offline-first"]
+  definition: "Data disimpan di perangkat dulu, baru disamakan dengan server."
+- name: "CRDT"
+  aliases: ["Conflict-free Replicated Data Type"]
+  definition: "Struktur data yang bisa digabung dari banyak perangkat tanpa konflik."
+- name: "Operational Transform"
+  aliases: ["OT"]
+  definition: "Cara menyatukan ketikan banyak orang pada dokumen yang sama."
+- name: "Real-time Collaboration"
+  aliases: ["Multiplayer"]
+  definition: "Beberapa orang mengubah hal yang sama pada saat bersamaan."
+- name: "Multi-tenancy"
+  aliases: ["Multi-tenant"]
+  definition: "Satu aplikasi melayani banyak pelanggan dengan data terpisah."
+- name: "Middleware"
+  aliases: ["Perantara Permintaan"]
+  definition: "Kode yang berjalan sebelum permintaan sampai ke tujuan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Middleware"
+- name: "Data Fetching Waterfall"
+  aliases: ["Request Waterfall"]
+  definition: "Permintaan yang saling menunggu sehingga halaman lambat."
+- name: "Render-as-you-fetch"
+  aliases: ["Fetch Dini"]
+  definition: "Pengambilan data dimulai bersamaan dengan render."
+- name: "Cache Invalidation"
+  aliases: ["Pembatalan Cache"]
+  definition: "Menentukan kapan data simpanan sudah tidak berlaku."
+- name: "Stale While Revalidate"
+  aliases: ["SWR"]
+  definition: "Menampilkan data lama dulu sambil mengambil yang baru."
+- name: "Pagination Cursor"
+  aliases: ["Cursor-based Pagination"]
+  definition: "Halaman berikutnya ditandai dengan penunjuk data terakhir, bukan nomor halaman."
+- name: "Idempotency"
+  aliases: ["Idempoten"]
+  definition: "Permintaan yang diulang memberi hasil sama seperti sekali saja."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Idempotent"
+- name: "Webhook"
+  aliases: ["Callback HTTP"]
+  definition: "Layanan lain mengirim permintaan ke server Anda ketika sesuatu terjadi."
+- name: "Generative UI"
+  aliases: ["UI Buatan AI"]
+  definition: "Model AI memilih atau menyusun komponen sebagai jawaban."
+- name: "Agentic UI"
+  aliases: ["Agent Interface"]
+  definition: "Antarmuka untuk memantau dan mengarahkan AI yang menjalankan tugas."
+- name: "Tool Calling"
+  aliases: ["Function Calling"]
+  definition: "Model AI meminta aplikasi menjalankan fungsi tertentu."
+- name: "MCP"
+  aliases: ["Model Context Protocol"]
+  definition: "Standar untuk menghubungkan aplikasi AI dengan data dan alat."
+- name: "RAG"
+  aliases: ["Retrieval-augmented Generation"]
+  definition: "Model AI menjawab berdasarkan dokumen yang dicarikan lebih dulu."

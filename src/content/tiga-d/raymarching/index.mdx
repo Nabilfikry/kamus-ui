@@ -1,0 +1,13 @@
+---
+title: "Raymarching"
+summary: "Bentuk 3D yang digambar dari rumus jarak, tanpa segitiga."
+aliases: ["Signed Distance Field", "SDF", "Fractal", "Shader Art", "Smooth Union"]
+keywords: ["rumus bentuk", "bola menyatu", "fraktal", "seni shader"]
+tags: ["otomatis", "ikon", "berubah-bentuk", "3d"]
+full: true
+use: ["Bentuk yang melebur dan fraktal"]
+avoid: ["Model rumit dari desainer"]
+a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
+libraries: ["Three.js", "GLSL", "WebGPU"]
+---
+Untuk setiap piksel, sebuah sinar maju sejauh jarak aman ke permukaan terdekat, lalu diulang sampai menyentuh. Rumus smooth minimum membuat dua bentuk melebur.

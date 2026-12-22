@@ -1,0 +1,14 @@
+---
+title: Spotlight Effect
+summary: Cahaya lembut yang mengikuti kursor di permukaan kartu.
+aliases: [Cursor Glow, Hover Spotlight, Flashlight Effect]
+keywords: [senter, cahaya ikut kursor, sorot, menyala, glow]
+tags: [hover, kartu, menyala]
+use: [Kartu fitur di halaman gelap, Memberi tanda halus area yang bisa disentuh]
+avoid: [Latar terang karena cahayanya nyaris hilang, Menjadi satu-satunya tanda hover]
+a11y: [Hanya hiasan sehingga tidak perlu diumumkan.]
+libraries: [CSS, Aceternity UI, React Bits]
+related: [tilt-card, glassmorphism, ripple]
+refs: [{label: "MDN: radial-gradient()", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/radial-gradient"}]
+---
+Posisi kursor disimpan sebagai variabel CSS, lalu dipakai sebagai titik tengah `radial-gradient`. Karena hanya variabel yang berubah, React tidak perlu merender ulang.

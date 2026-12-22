@@ -1,0 +1,16 @@
+---
+title: Bento Grid
+summary: Kotak-kotak berbeda ukuran yang tersusun rapat seperti kotak makan bento.
+aliases: [Bento Box, Modular Grid]
+keywords: [kotak-kotak, kartu beda ukuran, apple, fitur, susunan kartu]
+tags: [kartu]
+use: [Merangkum beberapa fitur dalam satu layar, Dasbor dengan satu metrik utama]
+avoid: [Semua isinya sama penting, Isinya hanya teks sehingga ukuran kotak tidak bermakna]
+a11y: [Urutan di kode harus tetap masuk akal saat dibaca berurutan.]
+libraries: [CSS Grid, Tailwind CSS, Magic UI]
+related: [masonry, visual-hierarchy, container-queries]
+refs: [{label: "MDN: CSS grid layout", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout"}]
+---
+Dasarnya CSS Grid dengan kolom sama lebar. Kotak yang lebih penting diberi `col-span` atau `row-span` lebih besar.
+
+Ukuran kotak adalah pesan. Kotak terbesar akan dibaca sebagai hal terpenting, jadi tentukan prioritasnya sebelum menyusun grid.

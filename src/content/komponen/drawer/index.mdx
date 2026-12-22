@@ -1,0 +1,16 @@
+---
+title: Drawer
+summary: Panel yang meluncur dari tepi layar untuk menampilkan menu, saringan, atau detail tambahan.
+aliases: [Sheet, Side Panel, Bottom Sheet, Off-canvas]
+keywords: [laci, panel samping, geser dari bawah, menu hp, filter]
+tags: [klik, geser, menu, bergerak]
+use: [Menu dan saringan di layar kecil, Melihat detail tanpa meninggalkan daftar]
+avoid: [Keputusan penting yang butuh perhatian penuh, Navigasi utama di layar lebar]
+a11y: [Perlakukan sebagai dialog dengan fokus yang tertahan di dalam., Sediakan tombol tutup selain gestur geser.]
+libraries: [Radix UI, Vaul, shadcn/ui]
+related: [dialog, slide-transition, fitts-law]
+refs: [{label: "Vaul: drawer untuk React", url: "https://github.com/emilkowalski/vaul"}]
+---
+Drawer adalah dialog yang menempel di salah satu sisi layar. Di ponsel, sisi bawah paling nyaman karena dekat dengan ibu jari.
+
+Demo ini memakai `drag` dari Motion. Panel tertutup jika ditarik cukup jauh atau cukup cepat, sehingga gerakannya mengikuti niat pengguna.

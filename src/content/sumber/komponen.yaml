@@ -1,0 +1,613 @@
+- name: "8bitcn"
+  url: https://www.8bitcn.com
+  stack: [React]
+  description: "Komponen shadcn bergaya piksel 8-bit."
+  access: [open-source]
+- name: "98.css"
+  url: https://jdan.github.io/98.css
+  stack: ["HTML & CSS"]
+  description: "Gaya antarmuka Windows 98 untuk HTML."
+  access: [open-source]
+- name: "AG Grid"
+  url: https://www.ag-grid.com
+  stack: [React, Vue, Angular]
+  description: "Tabel data berkinerja tinggi untuk data besar."
+  access: [open-source, gratis, berbayar]
+- name: "AI Elements"
+  url: https://elements.ai-sdk.dev
+  stack: [React]
+  description: "Komponen antarmuka AI bergaya shadcn dari Vercel."
+- name: "Angular Material"
+  url: https://material.angular.dev
+  stack: [Angular]
+  description: "Komponen resmi Material Design untuk Angular."
+- name: "Ant Design"
+  url: https://ant.design
+  stack: [React]
+  description: "Sistem komponen padat untuk aplikasi internal dan perusahaan."
+  access: [gratis]
+- name: "Ant Design Vue"
+  url: https://antdv.com
+  stack: [Vue]
+  description: "Versi Vue dari Ant Design."
+- name: "Ariakit"
+  url: https://ariakit.com
+  stack: [React]
+  description: "Komponen dasar tanpa gaya dengan contoh yang lengkap."
+  access: [open-source]
+- name: "Ark UI"
+  url: https://ark-ui.com
+  stack: [React, Vue, Solid, Svelte]
+  description: "Komponen tanpa gaya berbasis state machine untuk empat framework."
+  access: [open-source]
+- name: "assistant-ui"
+  url: https://www.assistant-ui.com
+  stack: [React]
+  description: "Komponen chat AI dengan streaming dan lampiran."
+  access: [open-source, berbayar]
+- name: "Awesome shadcn/ui"
+  url: https://github.com/birobirobiro/awesome-shadcn-ui
+  stack: [React]
+  description: "Daftar sumber daya seputar shadcn/ui."
+  access: [open-source]
+- name: "Base UI"
+  url: https://base-ui.com
+  stack: [React]
+  description: "Primitif tanpa gaya dari pembuat Radix, Floating UI, dan Material UI."
+  access: [open-source, gratis]
+- name: "Bits UI"
+  url: https://bits-ui.com
+  stack: [Svelte]
+  description: "Primitif tanpa gaya untuk Svelte."
+- name: "BlockNote"
+  url: https://www.blocknotejs.org
+  stack: [React]
+  description: "Editor berbasis blok seperti Notion."
+  access: [open-source, gratis, berbayar]
+- name: "Blueprint"
+  url: https://blueprintjs.com
+  stack: [React]
+  description: "Komponen untuk antarmuka desktop yang padat data."
+  access: [open-source]
+- name: "Bootstrap"
+  url: https://getbootstrap.com
+  stack: ["HTML & CSS"]
+  description: "Kerangka CSS klasik dengan grid dan komponen."
+  access: [open-source]
+- name: "Bulma"
+  url: https://bulma.io
+  stack: ["HTML & CSS"]
+  description: "Kerangka CSS modern tanpa JavaScript."
+  access: [open-source, gratis]
+- name: "Carbon Components"
+  url: https://carbondesignsystem.com/developing/frameworks/react
+  stack: [React]
+  description: "Komponen React dari design system IBM."
+- name: "Carbon Components Svelte"
+  url: https://svelte.carbondesignsystem.com
+  stack: [Svelte]
+  description: "Design system IBM untuk Svelte."
+- name: "Catalyst"
+  url: https://catalyst.tailwindui.com
+  stack: [React, Tailwind CSS]
+  description: "Kit aplikasi dari tim Tailwind sebagai titik awal."
+- name: "Chakra UI"
+  url: https://chakra-ui.com
+  stack: [React]
+  description: "Komponen bertema dengan props gaya dan token."
+  access: [open-source]
+- name: "Clarity"
+  url: https://clarity.design
+  stack: [Angular, Web Components]
+  description: "Design system dan komponen untuk aplikasi perusahaan."
+- name: "cmdk"
+  url: https://github.com/dip/cmdk
+  stack: [React]
+  description: "Menu perintah tanpa gaya."
+  access: [open-source]
+- name: "Component Gallery"
+  url: https://component.gallery
+  stack: [Semua]
+  description: "Perbandingan nama dan contoh komponen dari banyak design system."
+  access: [open-source]
+- name: "CopilotKit"
+  url: https://www.copilotkit.ai
+  stack: [React, Angular]
+  description: "Kerangka untuk menanam asisten AI di aplikasi."
+  access: [open-source, berbayar]
+- name: "Corvu"
+  url: https://corvu.dev
+  stack: [Solid]
+  description: "Primitif drawer, dialog, dan lainnya untuk SolidJS."
+  access: [open-source]
+- name: "coss ui"
+  url: https://coss.com/ui
+  stack: [React]
+  description: "Koleksi komponen salin dan tempel di atas Base UI."
+  access: [open-source, gratis]
+- name: "coss ui Particles"
+  url: https://coss.com/ui/particles
+  stack: [React]
+  description: "Contoh susunan komponen yang siap disalin."
+  access: [open-source, gratis]
+- name: "Craft.js"
+  url: https://craft.js.org
+  stack: [React]
+  description: "Kerangka untuk membuat editor seret dan lepas."
+- name: "Cult UI"
+  url: https://www.cult-ui.com
+  stack: [React]
+  description: "Komponen beranimasi dan blok AI bergaya shadcn."
+  access: [open-source, gratis]
+- name: "daisyUI"
+  url: https://daisyui.com
+  stack: [Tailwind CSS]
+  description: "Kelas komponen untuk Tailwind yang tidak bergantung framework."
+  access: [open-source, gratis]
+- name: "Dice UI"
+  url: https://www.diceui.com
+  stack: [React]
+  description: "Komponen rumit yang mudah diakses, seperti mention dan kanban."
+- name: "dnd kit"
+  url: https://dndkit.com
+  stack: [React, Vue, Solid, Svelte]
+  description: "Seret dan lepas yang mudah disesuaikan."
+- name: "Eldora UI"
+  url: https://www.eldoraui.site
+  stack: [React]
+  description: "Komponen dan blok beranimasi untuk landing page."
+  access: [open-source, gratis]
+- name: "Element Plus"
+  url: https://element-plus.org
+  stack: [Vue]
+  description: "Komponen Vue 3 untuk aplikasi bisnis."
+  access: [open-source]
+- name: "Embla Carousel"
+  url: https://www.embla-carousel.com
+  stack: [React, Vue, Svelte, Solid]
+  description: "Dasar carousel ringan dengan gestur halus."
+- name: "Excalidraw"
+  url: https://excalidraw.com
+  stack: [React]
+  description: "Papan tulis bergaya gambar tangan yang bisa ditanam."
+- name: "Float UI"
+  url: https://floatui.com
+  stack: [React, Vue, Svelte, Tailwind CSS]
+  description: "Komponen dan template Tailwind untuk situs promosi."
+  access: [open-source, gratis, berbayar]
+- name: "Floating UI"
+  url: https://floating-ui.com
+  stack: [React, Vue]
+  description: "Menghitung posisi tooltip, popover, dan menu."
+  access: [open-source, gratis]
+- name: "Flowbite"
+  url: https://flowbite.com
+  stack: [Tailwind CSS, React, Vue, Svelte, Angular]
+  description: "Komponen dan blok Tailwind dengan data attribute."
+- name: "Flowbite Svelte"
+  url: https://flowbite-svelte.com
+  stack: [Svelte]
+  description: "Komponen Flowbite untuk Svelte."
+- name: "Fluent UI"
+  url: https://developer.microsoft.com/en-us/fluentui
+  stack: [React, Web Components]
+  description: "Komponen bergaya produk Microsoft."
+- name: "Fomantic UI"
+  url: https://fomantic-ui.com
+  stack: ["HTML & CSS"]
+  description: "Kelanjutan komunitas dari Semantic UI."
+  access: [open-source, gratis]
+- name: "Foundation"
+  url: https://get.foundation
+  stack: ["HTML & CSS"]
+  description: "Kerangka responsif untuk situs dan email."
+- name: "Framework7"
+  url: https://framework7.io
+  stack: [React, Vue, Svelte]
+  description: "Komponen aplikasi mobile bergaya iOS dan Material."
+  access: [open-source, gratis]
+- name: "Glide Data Grid"
+  url: https://grid.glideapps.com
+  stack: [React]
+  description: "Grid data berbasis canvas untuk jutaan baris."
+  access: [open-source, gratis, berbayar]
+- name: "gluestack-ui"
+  url: https://gluestack.io
+  stack: [React Native, React]
+  description: "Komponen salin dan tempel untuk React Native dan web."
+  access: [open-source, gratis, berbayar]
+- name: "Handsontable"
+  url: https://handsontable.com
+  stack: [React, Vue, Angular]
+  description: "Grid yang bekerja seperti lembar kerja."
+  access: [open-source, berbayar]
+- name: "Headless UI"
+  url: https://headlessui.com
+  stack: [React, Vue]
+  description: "Menu, dialog, dan pilihan tanpa gaya dari tim Tailwind CSS."
+- name: "HeroUI"
+  url: https://heroui.com
+  stack: [React, React Native]
+  description: "Komponen halus berbasis React Aria dan Tailwind."
+  access: [open-source, gratis, berbayar]
+- name: "HyperUI"
+  url: https://www.hyperui.dev
+  stack: [Tailwind CSS]
+  description: "Potongan HTML Tailwind untuk promosi, aplikasi, dan toko."
+  access: [open-source, gratis, berbayar]
+- name: "Inspira UI"
+  url: https://inspira-ui.com
+  stack: [Vue]
+  description: "Komponen beranimasi untuk Vue dan Nuxt."
+- name: "Intent UI"
+  url: https://intentui.com
+  stack: [React]
+  description: "Komponen salin dan tempel di atas React Aria."
+  access: [open-source]
+- name: "Ionic"
+  url: https://ionicframework.com
+  stack: [React, Vue, Angular, Web Components]
+  description: "Komponen mobile yang menyesuaikan iOS dan Android."
+- name: "JollyUI"
+  url: https://www.jollyui.dev
+  stack: [React]
+  description: "Komponen bergaya shadcn yang memakai React Aria."
+  access: [open-source]
+- name: "Keen Slider"
+  url: https://keen-slider.io
+  stack: [React, Vue, Angular]
+  description: "Slider sentuh tanpa dependensi."
+  access: [open-source]
+- name: "Kibo UI"
+  url: https://www.kibo-ui.com
+  stack: [React]
+  description: "Komponen lanjutan bergaya shadcn seperti Gantt, Kanban, dan editor."
+  access: [open-source, gratis, berbayar]
+- name: "Kobalte"
+  url: https://kobalte.dev
+  stack: [Solid]
+  description: "Primitif tanpa gaya untuk SolidJS."
+- name: "Konsta UI"
+  url: https://konstaui.com
+  stack: [React, Vue, Svelte]
+  description: "Komponen iOS dan Material dengan Tailwind."
+  access: [open-source]
+- name: "Launch UI"
+  url: https://www.launchuicomponents.com
+  stack: [React]
+  description: "Bagian landing page bergaya shadcn."
+  access: [open-source, gratis, berbayar]
+- name: "Lexical"
+  url: https://lexical.dev
+  stack: [React]
+  description: "Kerangka editor teks dari Meta."
+- name: "Lit"
+  url: https://lit.dev
+  stack: [Web Components]
+  description: "Library kecil untuk membuat web component."
+- name: "Mantine"
+  url: https://mantine.dev
+  stack: [React]
+  description: "Ratusan komponen dan hook, dari form sampai editor teks."
+  access: [open-source, gratis]
+- name: "Material Tailwind"
+  url: https://www.material-tailwind.com
+  stack: [React, Tailwind CSS]
+  description: "Komponen bergaya Material dengan kelas Tailwind."
+  access: [open-source, gratis, berbayar]
+- name: "Material UI"
+  url: https://mui.com
+  stack: [React]
+  description: "Implementasi Material Design dengan komponen data yang luas."
+  access: [open-source, gratis, berbayar]
+- name: "Material Web"
+  url: https://material-web.dev
+  stack: [Web Components]
+  description: "Web component Material Design 3 dari Google."
+- name: "Media Chrome"
+  url: https://www.media-chrome.org
+  stack: [Web Components, React]
+  description: "Kontrol pemutar media berupa elemen HTML."
+- name: "Melt UI"
+  url: https://melt-ui.com
+  stack: [Svelte]
+  description: "Pembangun komponen aksesibel untuk Svelte."
+  access: [open-source]
+- name: "Meraki UI"
+  url: https://merakiui.com
+  stack: [Tailwind CSS]
+  description: "Komponen Tailwind yang mendukung arah kanan ke kiri."
+  access: [open-source, gratis, berbayar]
+- name: "Naive UI"
+  url: https://www.naiveui.com
+  stack: [Vue]
+  description: "Komponen Vue dengan tema TypeScript."
+- name: "NativeWind"
+  url: https://www.nativewind.dev
+  stack: [React Native]
+  description: "Kelas Tailwind untuk React Native."
+  access: [open-source]
+- name: "Neobrutalism Components"
+  url: https://www.neobrutalism.dev
+  stack: [React]
+  description: "Komponen shadcn dengan gaya neobrutalis."
+- name: "NES.css"
+  url: https://nostalgic-css.github.io/NES.css
+  stack: ["HTML & CSS"]
+  description: "Gaya 8-bit untuk HTML."
+- name: "NG-ZORRO"
+  url: https://ng.ant.design
+  stack: [Angular]
+  description: "Versi Angular dari Ant Design."
+  access: [open-source, gratis]
+- name: "Novel"
+  url: https://novel.sh
+  stack: [React]
+  description: "Editor bergaya Notion dengan pelengkapan AI."
+- name: "Nuxt UI"
+  url: https://ui.nuxt.com
+  stack: [Vue]
+  description: "Komponen resmi Nuxt berbasis Reka UI dan Tailwind."
+  access: [open-source]
+- name: "Open Props"
+  url: https://open-props.style
+  stack: ["HTML & CSS"]
+  description: "Kumpulan variabel CSS siap pakai."
+  access: [open-source, gratis]
+- name: "Oruga"
+  url: https://oruga-ui.com
+  stack: [Vue]
+  description: "Komponen Vue ringan yang mudah digayakan."
+  access: [open-source]
+- name: "Pico CSS"
+  url: https://picocss.com
+  stack: ["HTML & CSS"]
+  description: "Gaya bawaan yang rapi untuk HTML semantik."
+- name: "Plate"
+  url: https://platejs.org
+  stack: [React]
+  description: "Kerangka editor teks kaya dengan komponen shadcn."
+- name: "Pragmatic drag and drop"
+  url: https://atlassian.design/components/pragmatic-drag-and-drop
+  stack: [React]
+  description: "Seret dan lepas ringan dari Atlassian."
+- name: "Preline UI"
+  url: https://preline.co
+  stack: [Tailwind CSS]
+  description: "Komponen, blok, dan plugin JavaScript untuk Tailwind."
+  access: [gratis, berbayar]
+- name: "PrimeNG"
+  url: https://primeng.dev
+  stack: [Angular]
+  description: "Versi Angular dari keluarga Prime."
+- name: "PrimeReact"
+  url: https://primereact.dev
+  stack: [React]
+  description: "Kumpulan komponen besar dengan tabel dan chart."
+- name: "PrimeVue"
+  url: https://primevue.dev
+  stack: [Vue]
+  description: "Kumpulan komponen Vue yang luas dengan mode tanpa gaya."
+- name: "Prompt Kit"
+  url: https://www.prompt-kit.com
+  stack: [React]
+  description: "Komponen input prompt, pesan, dan alur berpikir."
+- name: "Puck"
+  url: https://puckeditor.com
+  stack: [React]
+  description: "Editor visual halaman berbasis komponen React."
+  access: [open-source, berbayar]
+- name: "Quasar"
+  url: https://quasar.dev
+  stack: [Vue]
+  description: "Kerangka Vue untuk web, desktop, dan mobile."
+  access: [open-source]
+- name: "Radix Primitives"
+  url: https://www.radix-ui.com/primitives
+  stack: [React]
+  description: "Primitif tanpa gaya dengan perilaku keyboard dan ARIA yang lengkap."
+  access: [open-source]
+- name: "Radix Themes"
+  url: https://www.radix-ui.com
+  stack: [React]
+  description: "Komponen siap pakai di atas Radix Primitives dengan sistem tema."
+  access: [open-source, berbayar]
+- name: "React Aria"
+  url: https://react-aria.adobe.com
+  stack: [React]
+  description: "Hook dan komponen tanpa gaya dari Adobe, kuat di aksesibilitas dan bahasa."
+  access: [gratis]
+- name: "React DayPicker"
+  url: https://daypicker.dev
+  stack: [React]
+  description: "Pemilih tanggal yang menjadi dasar kalender shadcn."
+  access: [open-source]
+- name: "React Flow"
+  url: https://reactflow.dev
+  stack: [React, Svelte]
+  description: "Editor berbasis node dan diagram interaktif."
+  access: [open-source]
+- name: "React Hook Form"
+  url: https://react-hook-form.com
+  stack: [React]
+  description: "Pengelola form dengan sedikit render ulang."
+  access: [open-source, gratis]
+- name: "React Native Elements"
+  url: https://reactnativeelements.com
+  stack: [React Native]
+  description: "Kumpulan komponen lintas platform."
+  access: [open-source]
+- name: "React Native Paper"
+  url: https://reactnativepaper.com
+  stack: [React Native]
+  description: "Komponen Material Design untuk React Native."
+  access: [open-source, gratis]
+- name: "React Native Reusables"
+  url: https://reactnativereusables.com
+  stack: [React Native]
+  description: "Versi React Native dari shadcn/ui."
+- name: "React Spectrum"
+  url: https://react-spectrum.adobe.com
+  stack: [React]
+  description: "Implementasi design system Adobe Spectrum."
+- name: "Reka UI"
+  url: https://reka-ui.com
+  stack: [Vue]
+  description: "Primitif Vue tanpa gaya, penerus Radix Vue."
+  access: [open-source, gratis]
+- name: "RetroUI"
+  url: https://neobrutalism.com
+  stack: [React]
+  description: "Komponen bergaya neobrutalis untuk React."
+  access: [open-source, gratis, berbayar]
+- name: "ReUI"
+  url: https://reui.io
+  stack: [React]
+  description: "Komponen, blok, dan pola aplikasi bergaya shadcn."
+  access: [open-source, gratis, berbayar]
+- name: "Shadcn Studio"
+  url: https://shadcnstudio.com
+  stack: [React]
+  description: "Varian komponen, blok, dan penyunting tema shadcn."
+  access: [open-source, gratis, berbayar]
+- name: "shadcn-svelte"
+  url: https://www.shadcn-svelte.com
+  stack: [Svelte]
+  description: "Versi Svelte dari shadcn/ui."
+- name: "shadcn-vue"
+  url: https://www.shadcn-vue.com
+  stack: [Vue]
+  description: "Versi Vue dari shadcn/ui."
+  access: [open-source]
+- name: "shadcn/ui"
+  url: https://ui.shadcn.com
+  stack: [React]
+  description: "Komponen yang kodenya disalin ke proyek dan bebas diubah."
+- name: "Shadcnblocks"
+  url: https://www.shadcnblocks.com
+  stack: [React]
+  description: "Blok halaman dan komponen untuk shadcn/ui."
+- name: "Shoelace"
+  url: https://shoelace.style
+  stack: [Web Components]
+  description: "Web component yang bisa dipakai di framework apa pun."
+  access: [open-source, gratis]
+- name: "Skeleton"
+  url: https://www.skeleton.dev
+  stack: [Svelte, React]
+  description: "Design system Tailwind untuk Svelte dan React."
+  access: [open-source]
+- name: "solid-ui"
+  url: https://www.solid-ui.com
+  stack: [Solid]
+  description: "Versi Solid dari shadcn/ui."
+- name: "Sonner"
+  url: https://sonner.emilkowal.ski
+  stack: [React]
+  description: "Komponen toast yang menumpuk rapi."
+- name: "spartan/ui"
+  url: https://spartan.ng
+  stack: [Angular]
+  description: "Versi Angular dari shadcn/ui."
+  access: [open-source, gratis]
+- name: "Splide"
+  url: https://splidejs.com
+  stack: [React, Vue, Svelte]
+  description: "Slider ringan yang memperhatikan aksesibilitas."
+  access: [open-source, gratis]
+- name: "Storybook"
+  url: https://storybook.js.org
+  stack: [Semua]
+  description: "Tempat membangun, menguji, dan mendokumentasikan komponen."
+  access: [open-source, gratis]
+- name: "Subframe"
+  url: https://www.subframe.com
+  stack: [React]
+  description: "Alat desain visual yang menghasilkan komponen React."
+  access: [gratis, berbayar]
+- name: "SUID"
+  url: https://github.com/swordev/suid
+  stack: [Solid]
+  description: "Material UI yang dipindahkan ke SolidJS."
+  access: [open-source]
+- name: "Swiper"
+  url: https://swiperjs.com
+  stack: [React, Vue, Svelte, Web Components]
+  description: "Slider sentuh dengan banyak efek."
+- name: "Taiga UI"
+  url: https://taiga-ui.dev
+  stack: [Angular]
+  description: "Kumpulan komponen Angular yang modular."
+- name: "Tailark"
+  url: https://tailark.com
+  stack: [React]
+  description: "Blok situs promosi untuk shadcn/ui."
+  access: [berbayar]
+- name: "Tailwind Plus"
+  url: https://tailwindcss.com/plus
+  stack: [Tailwind CSS, React, Vue]
+  description: "Blok dan template resmi dari pembuat Tailwind."
+- name: "Tamagui"
+  url: https://tamagui.dev
+  stack: [React Native, React]
+  description: "Gaya dan komponen untuk React Native serta web."
+- name: "TanStack Form"
+  url: https://tanstack.com/form
+  stack: [React, Vue, Solid, Svelte, Angular]
+  description: "Pengelola form dengan tipe yang ketat."
+  access: [open-source]
+- name: "TanStack Table"
+  url: https://tanstack.com/table
+  stack: [React, Vue, Solid, Svelte, Angular]
+  description: "Logika tabel tanpa gaya: urut, saring, dan kelompokkan."
+  access: [open-source]
+- name: "Tiptap"
+  url: https://tiptap.dev
+  stack: [React, Vue, Svelte]
+  description: "Kerangka editor teks tanpa gaya berbasis ProseMirror."
+  access: [open-source, gratis, berbayar]
+- name: "tldraw"
+  url: https://tldraw.dev
+  stack: [React]
+  description: "SDK papan tulis tanpa batas."
+  access: [berbayar]
+- name: "Tremor"
+  url: https://tremor.so
+  stack: [React]
+  description: "Komponen dashboard dan chart untuk React."
+  access: [open-source]
+- name: "UI Kitten"
+  url: https://akveo.github.io/react-native-ui-kitten
+  stack: [React Native]
+  description: "Komponen React Native berbasis Eva Design."
+- name: "UIkit"
+  url: https://getuikit.com
+  stack: ["HTML & CSS"]
+  description: "Kerangka antarmuka modular dan ringan."
+- name: "Untitled UI React"
+  url: https://www.untitledui.com/react
+  stack: [React]
+  description: "Komponen React yang cocok dengan kit Figma Untitled UI."
+  access: [open-source, gratis, berbayar]
+- name: "Vant"
+  url: https://vant-ui.github.io/vant
+  stack: [Vue]
+  description: "Komponen Vue untuk layar HP."
+- name: "Vaul"
+  url: https://vaul.emilkowal.ski
+  stack: [React]
+  description: "Drawer yang bisa ditarik untuk React."
+- name: "Vidstack"
+  url: https://vidstack.io
+  stack: [React, Web Components]
+  description: "Pemutar video dan audio dengan komponen yang bisa disusun."
+  access: [open-source]
+- name: "Vuetify"
+  url: https://vuetifyjs.com
+  stack: [Vue]
+  description: "Kerangka komponen Material Design untuk Vue."
+- name: "Web Awesome"
+  url: https://webawesome.com
+  stack: [Web Components]
+  description: "Web component umum, penerus Shoelace."
+  access: [open-source, gratis]

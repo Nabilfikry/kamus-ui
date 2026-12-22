@@ -1,0 +1,13 @@
+---
+title: "Alert Dialog"
+summary: "Dialog yang meminta keputusan sebelum tindakan berisiko dijalankan."
+aliases: ["Confirmation Dialog", "Confirm Modal"]
+keywords: ["konfirmasi hapus", "yakin ingin", "dialog peringatan", "batal"]
+tags: ["klik", "halaman", "memudar"]
+use: ["Tindakan yang tidak bisa dibatalkan", "Keluar dari pekerjaan yang belum disimpan"]
+avoid: ["Tindakan yang mudah diurungkan, pakai tombol urungkan", "Sekadar memberi informasi"]
+a11y: ["Fokus awal ada di tombol batal.", "Klik di luar tidak menutup dialog.", "Tombol menyebut akibatnya, bukan \"Ya\" atau \"OK\"."]
+libraries: ["Radix UI", "shadcn/ui", "Base UI"]
+refs: [{"label": "WAI-ARIA APG: Alert Dialog", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/"}]
+---
+Berbeda dari dialog biasa, alert dialog menahan pengguna sampai ada keputusan. Karena itu ia mengganggu, dan sebaiknya hanya dipakai ketika akibatnya benar-benar permanen.

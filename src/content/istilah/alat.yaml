@@ -1,0 +1,191 @@
+- name: "Bundler"
+  aliases: ["Module Bundler"]
+  definition: "Alat yang menggabungkan banyak modul menjadi berkas siap kirim."
+- name: "Vite"
+  aliases: ["Dev Server"]
+  definition: "Alat build dengan server pengembangan yang cepat."
+- name: "webpack"
+  aliases: ["Bundler Klasik"]
+  definition: "Bundler lama yang sangat bisa diatur."
+- name: "Rolldown"
+  aliases: ["Rollup", "esbuild"]
+  definition: "Bundler berbasis Rust yang dipakai oleh Vite."
+- name: "Turbopack"
+  aliases: ["Bundler Next.js"]
+  definition: "Bundler berbasis Rust untuk Next.js."
+- name: "Hot Module Replacement"
+  aliases: ["HMR"]
+  definition: "Mengganti kode yang berubah tanpa memuat ulang halaman."
+- name: "Fast Refresh"
+  aliases: ["React Refresh"]
+  definition: "HMR untuk React yang menjaga state komponen."
+- name: "Source Map"
+  aliases: ["Peta Sumber"]
+  definition: "Berkas yang menghubungkan kode hasil build dengan kode asli."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Source_map"
+- name: "Package Manager"
+  aliases: ["npm", "pnpm", "Yarn", "Bun"]
+  definition: "Alat untuk memasang dan memperbarui paket."
+- name: "Lockfile"
+  aliases: ["package-lock.json"]
+  definition: "Catatan versi pasti setiap paket supaya pemasangan selalu sama."
+- name: "Semantic Versioning"
+  aliases: ["SemVer"]
+  definition: "Aturan nomor versi: besar untuk perubahan yang merusak, tengah untuk fitur, kecil untuk perbaikan."
+- name: "Peer Dependency"
+  aliases: ["peerDependencies"]
+  definition: "Paket yang harus disediakan oleh proyek pemakai."
+- name: "Workspace"
+  aliases: ["Monorepo Package"]
+  definition: "Fitur untuk mengelola beberapa paket dalam satu repositori."
+- name: "Linter"
+  aliases: ["ESLint", "Oxlint"]
+  definition: "Alat yang menemukan kesalahan dan kebiasaan buruk dalam kode."
+- name: "Formatter"
+  aliases: ["Prettier", "Biome"]
+  definition: "Alat yang merapikan penulisan kode secara otomatis."
+- name: "Pre-commit Hook"
+  aliases: ["Husky", "Lefthook"]
+  definition: "Pemeriksaan yang berjalan sebelum perubahan disimpan ke Git."
+- name: "Git Branch"
+  aliases: ["Cabang"]
+  definition: "Jalur kerja terpisah untuk satu perubahan."
+- name: "Trunk-based Development"
+  aliases: ["Cabang Pendek"]
+  definition: "Semua orang sering menggabungkan perubahan kecil ke cabang utama."
+- name: "Pull Request"
+  aliases: ["PR", "Merge Request"]
+  definition: "Permintaan supaya perubahan ditinjau dan digabungkan."
+- name: "Code Review"
+  aliases: ["Tinjauan Kode"]
+  definition: "Rekan memeriksa perubahan sebelum digabungkan."
+- name: "Conventional Commits"
+  aliases: ["feat", "fix"]
+  definition: "Format pesan commit yang bisa dibaca mesin."
+- name: "Changelog"
+  aliases: ["Release Notes"]
+  definition: "Catatan perubahan di setiap versi."
+- name: "Continuous Integration"
+  aliases: ["CI"]
+  definition: "Setiap perubahan dites dan dibangun secara otomatis."
+- name: "Continuous Deployment"
+  aliases: ["CD"]
+  definition: "Perubahan yang lolos tes langsung dirilis."
+- name: "Preview Deployment"
+  aliases: ["Deploy Preview"]
+  definition: "Alamat sementara untuk mencoba perubahan sebelum dirilis."
+- name: "Staging"
+  aliases: ["Lingkungan Uji"]
+  definition: "Salinan aplikasi untuk pemeriksaan akhir."
+- name: "Environment Variable"
+  aliases: [".env"]
+  definition: "Nilai konfigurasi yang disimpan di luar kode."
+- name: "Feature Flag"
+  aliases: ["Feature Toggle"]
+  definition: "Saklar untuk menyalakan fitur tanpa rilis baru."
+- name: "Canary Release"
+  aliases: ["Rilis Bertahap"]
+  definition: "Versi baru diberikan ke sebagian kecil pengguna dulu."
+- name: "Blue-green Deployment"
+  aliases: ["Dua Lingkungan"]
+  definition: "Dua versi berjalan berdampingan lalu lalu lintas dipindahkan sekaligus."
+- name: "Rollback"
+  aliases: ["Kembali ke Versi Lama"]
+  definition: "Mengembalikan rilis sebelumnya ketika ada masalah."
+- name: "Unit Test"
+  aliases: ["Tes Unit"]
+  definition: "Tes untuk satu fungsi atau komponen kecil."
+- name: "Integration Test"
+  aliases: ["Tes Integrasi"]
+  definition: "Tes beberapa bagian yang bekerja bersama."
+- name: "End-to-end Test"
+  aliases: ["E2E"]
+  definition: "Tes alur lengkap di browser seperti pengguna sungguhan."
+- name: "Component Test"
+  aliases: ["Tes Komponen"]
+  definition: "Tes komponen dari sudut pandang pemakainya."
+- name: "Snapshot Test"
+  aliases: ["Tes Rekaman"]
+  definition: "Membandingkan hasil render dengan rekaman sebelumnya."
+- name: "Visual Regression Test"
+  aliases: ["Tes Visual"]
+  definition: "Membandingkan tangkapan layar untuk menemukan perubahan tampilan."
+- name: "Accessibility Test"
+  aliases: ["axe"]
+  definition: "Pemeriksaan otomatis untuk sebagian masalah aksesibilitas."
+- name: "Smoke Test"
+  aliases: ["Tes Asap"]
+  definition: "Pemeriksaan singkat bahwa bagian terpenting masih berjalan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Smoke_Test"
+- name: "Test-driven Development"
+  aliases: ["TDD"]
+  definition: "Menulis tes lebih dulu, baru kodenya."
+- name: "Mock"
+  aliases: ["Stub", "Fake"]
+  definition: "Pengganti buatan untuk layanan asli saat tes."
+- name: "Test Coverage"
+  aliases: ["Cakupan Tes"]
+  definition: "Persentase kode yang dijalankan oleh tes."
+- name: "Flaky Test"
+  aliases: ["Tes Tidak Stabil"]
+  definition: "Tes yang kadang lolos dan kadang gagal tanpa perubahan kode."
+- name: "Testing Library"
+  aliases: ["getByRole"]
+  definition: "Library tes yang mencari elemen seperti cara pengguna mengenalinya."
+- name: "Playwright"
+  aliases: ["Cypress"]
+  definition: "Alat untuk menjalankan tes di browser sungguhan."
+- name: "Vitest"
+  aliases: ["Jest"]
+  definition: "Penjalan tes untuk proyek JavaScript."
+- name: "Mock Service Worker"
+  aliases: ["MSW"]
+  definition: "Library yang mencegat permintaan jaringan untuk tes."
+- name: "Storybook"
+  aliases: ["Component Workshop"]
+  definition: "Tempat mengembangkan dan mendokumentasikan komponen secara terpisah."
+- name: "DevTools"
+  aliases: ["Inspect Element"]
+  definition: "Alat pengembang bawaan browser."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Developer_Tools"
+- name: "Breakpoint Debugging"
+  aliases: ["Titik Berhenti"]
+  definition: "Menghentikan kode di baris tertentu untuk diperiksa."
+- name: "Error Tracking"
+  aliases: ["Sentry"]
+  definition: "Mengumpulkan galat yang dialami pengguna."
+- name: "Observability"
+  aliases: ["Logs", "Metrics", "Traces"]
+  definition: "Kemampuan memahami keadaan sistem dari catatan yang dihasilkannya."
+- name: "Browserslist"
+  aliases: ["Target Browser"]
+  definition: "Daftar browser yang harus didukung proyek."
+- name: "Headless Browser"
+  aliases: ["Browser Tanpa Layar"]
+  definition: "Browser yang dikendalikan program tanpa jendela."
+- name: "Codemod"
+  aliases: ["jscodeshift"]
+  definition: "Skrip yang mengubah kode lama secara massal."
+- name: "Scaffolding"
+  aliases: ["create-app"]
+  definition: "Perintah yang membuat kerangka awal proyek."
+- name: "Technical Debt"
+  aliases: ["Utang Teknis"]
+  definition: "Beban di masa depan akibat jalan pintas saat ini."
+- name: "Refactoring"
+  aliases: ["Penataan Ulang Kode"]
+  definition: "Memperbaiki susunan kode tanpa mengubah hasilnya."
+- name: "DRY"
+  aliases: ["Don't Repeat Yourself"]
+  definition: "Satu pengetahuan ditulis di satu tempat saja."
+- name: "KISS dan YAGNI"
+  aliases: ["Sederhana Dulu"]
+  definition: "Pilih cara paling sederhana dan jangan membuat yang belum dibutuhkan."
+- name: "Bower"
+  aliases: ["Bower Components"]
+  definition: "Pengelola paket frontend lama."
+  replacedBy: "npm atau pnpm"
+- name: "Create React App"
+  aliases: ["CRA"]
+  definition: "Alat lama untuk memulai proyek React."
+  replacedBy: "Vite atau framework React"

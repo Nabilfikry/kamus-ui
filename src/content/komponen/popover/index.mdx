@@ -1,0 +1,12 @@
+---
+title: "Popover"
+summary: "Panel kecil yang menempel pada tombol dan bisa berisi kontrol."
+aliases: ["Popup", "Flyout", "Popper"]
+keywords: ["panel melayang", "kotak pengaturan kecil", "menempel tombol"]
+tags: ["klik", "kartu", "memudar"]
+use: ["Pengaturan singkat tanpa meninggalkan halaman", "Penjelasan yang memuat tautan"]
+avoid: ["Teks satu baris, pakai tooltip", "Tugas panjang, pakai dialog atau halaman"]
+a11y: ["Fokus masuk ke panel saat dibuka.", "Esc menutup dan fokus kembali ke tombol."]
+libraries: ["Radix UI", "Floating UI", "shadcn/ui"]
+---
+Atribut popover bawaan HTML sudah menangani lapisan teratas, klik di luar, dan Esc. CSS anchor positioning kemudian menempelkannya ke tombol. Contoh ini memakai Radix agar posisinya konsisten di semua browser.

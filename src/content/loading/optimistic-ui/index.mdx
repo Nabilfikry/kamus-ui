@@ -1,0 +1,13 @@
+---
+title: "Optimistic UI"
+summary: "Hasil langsung ditampilkan sebelum server menjawab."
+aliases: ["Optimistic Update", "Instant Feedback", "Latency Compensation"]
+keywords: ["langsung tampil", "terasa cepat", "kirim belakangan"]
+tags: ["klik", "ketik", "data", "muncul"]
+use: ["Suka, komentar, dan pesan yang hampir selalu berhasil"]
+avoid: ["Pembayaran dan tindakan yang tidak bisa dibatalkan"]
+a11y: ["Kegagalan diumumkan dan isinya tidak hilang."]
+libraries: ["React useOptimistic", "TanStack Query", "SWR"]
+refs: [{"label": "React: useOptimistic", "url": "https://react.dev/reference/react/useOptimistic"}]
+---
+Item baru tampil redup selama dikirim. Bila gagal, item diberi tanda dan bisa dikirim ulang.

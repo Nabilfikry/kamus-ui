@@ -1,0 +1,299 @@
+- name: "User Experience"
+  aliases: ["UX", "Pengalaman Pengguna"]
+  definition: "Keseluruhan kesan seseorang saat memakai produk, dari awal sampai selesai."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/UX"
+- name: "User Interface"
+  aliases: ["UI", "Antarmuka"]
+  definition: "Bagian produk yang dilihat dan disentuh pengguna."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/UI"
+- name: "Interaction Design"
+  aliases: ["IxD"]
+  definition: "Merancang cara produk menanggapi tindakan pengguna."
+- name: "Product Design"
+  aliases: ["Desain Produk"]
+  definition: "Merancang solusi yang memenuhi kebutuhan pengguna sekaligus tujuan usaha."
+- name: "Service Design"
+  aliases: ["Desain Layanan"]
+  definition: "Merancang layanan utuh, termasuk proses di belakang layar."
+- name: "Human-centered Design"
+  aliases: ["HCD", "User-centered Design"]
+  definition: "Pendekatan yang selalu berangkat dari kebutuhan manusia."
+- name: "Design Thinking"
+  aliases: ["Pola Pikir Desain"]
+  definition: "Proses memahami, merumuskan, menggagas, membuat, dan menguji."
+- name: "Double Diamond"
+  aliases: ["Dua Berlian"]
+  definition: "Model proses dengan dua kali melebar dan menyempit: untuk masalah, lalu solusi."
+- name: "Lean UX"
+  aliases: ["UX Ramping"]
+  definition: "Merancang dengan dugaan kecil yang cepat diuji."
+- name: "Design Sprint"
+  aliases: ["Sprint Lima Hari"]
+  definition: "Proses singkat dari masalah sampai prototipe yang diuji pengguna."
+- name: "Discovery"
+  aliases: ["Tahap Penemuan"]
+  definition: "Tahap awal untuk memahami masalah sebelum membuat solusi."
+- name: "Problem Statement"
+  aliases: ["Rumusan Masalah"]
+  definition: "Kalimat singkat tentang siapa yang mengalami masalah dan mengapa penting."
+- name: "How Might We"
+  aliases: ["HMW"]
+  definition: "Pertanyaan pembuka gagasan yang diawali \"bagaimana kita bisa\"."
+- name: "Design Brief"
+  aliases: ["Ringkasan Tugas"]
+  definition: "Dokumen singkat berisi tujuan, batasan, dan hasil yang diharapkan."
+- name: "Stakeholder Interview"
+  aliases: ["Wawancara Pemangku Kepentingan"]
+  definition: "Percakapan untuk memahami tujuan dan batasan usaha."
+- name: "User Research"
+  aliases: ["Riset Pengguna"]
+  definition: "Mempelajari perilaku, kebutuhan, dan masalah pengguna."
+- name: "Qualitative Research"
+  aliases: ["Riset Kualitatif"]
+  definition: "Mencari alasan dan cerita di balik perilaku."
+- name: "Quantitative Research"
+  aliases: ["Riset Kuantitatif"]
+  definition: "Mengukur perilaku dengan angka dan sampel besar."
+- name: "Generative Research"
+  aliases: ["Exploratory Research"]
+  definition: "Riset untuk menemukan masalah dan peluang baru."
+- name: "Evaluative Research"
+  aliases: ["Riset Evaluasi"]
+  definition: "Riset untuk menilai apakah solusi sudah bekerja."
+- name: "User Interview"
+  aliases: ["Wawancara Pengguna"]
+  definition: "Percakapan terarah untuk memahami pengalaman seseorang."
+- name: "Contextual Inquiry"
+  aliases: ["Observasi Lapangan"]
+  definition: "Mengamati orang bekerja di tempat aslinya sambil bertanya."
+- name: "Ethnographic Study"
+  aliases: ["Etnografi"]
+  definition: "Mempelajari kebiasaan orang dalam kehidupan sehari-hari."
+- name: "Diary Study"
+  aliases: ["Catatan Harian"]
+  definition: "Peserta mencatat pengalamannya selama beberapa hari atau minggu."
+- name: "Survey"
+  aliases: ["Kuesioner"]
+  definition: "Pertanyaan yang sama untuk banyak orang."
+- name: "Focus Group"
+  aliases: ["Diskusi Kelompok"]
+  definition: "Diskusi terpandu dengan beberapa peserta."
+- name: "Usability Testing"
+  aliases: ["Uji Kegunaan"]
+  definition: "Mengamati orang menyelesaikan tugas dengan produk."
+- name: "Moderated Test"
+  aliases: ["Uji Terpandu"]
+  definition: "Uji kegunaan yang didampingi peneliti."
+- name: "Unmoderated Test"
+  aliases: ["Uji Mandiri"]
+  definition: "Peserta mengerjakan tugas sendiri lewat alat perekam."
+- name: "Guerrilla Testing"
+  aliases: ["Uji Cepat"]
+  definition: "Uji singkat dengan orang yang ditemui di tempat umum."
+- name: "Think Aloud"
+  aliases: ["Berpikir Keras"]
+  definition: "Peserta mengucapkan apa yang dipikirkan saat memakai produk."
+- name: "Task Success Rate"
+  aliases: ["Tingkat Keberhasilan"]
+  definition: "Persentase peserta yang menyelesaikan tugas."
+- name: "Time on Task"
+  aliases: ["Waktu Pengerjaan"]
+  definition: "Lama waktu untuk menyelesaikan satu tugas."
+- name: "System Usability Scale"
+  aliases: ["SUS"]
+  definition: "Sepuluh pertanyaan standar untuk menilai kemudahan pakai."
+- name: "Net Promoter Score"
+  aliases: ["NPS"]
+  definition: "Ukuran seberapa besar keinginan orang merekomendasikan produk."
+- name: "CSAT dan CES"
+  aliases: ["Skor Kepuasan"]
+  definition: "CSAT mengukur kepuasan, CES mengukur seberapa berat usahanya."
+- name: "HEART Framework"
+  aliases: ["Google HEART"]
+  definition: "Lima ukuran UX: kebahagiaan, keterlibatan, adopsi, retensi, dan keberhasilan tugas."
+- name: "Heuristic Evaluation"
+  aliases: ["Evaluasi Heuristik"]
+  definition: "Ahli memeriksa antarmuka dengan daftar prinsip kegunaan."
+- name: "Cognitive Walkthrough"
+  aliases: ["Telusur Kognitif"]
+  definition: "Memeriksa setiap langkah dari sudut pandang pengguna baru."
+- name: "Expert Review"
+  aliases: ["Tinjauan Ahli"]
+  definition: "Penilaian berdasarkan pengalaman seorang ahli."
+- name: "UX Audit"
+  aliases: ["Audit UX"]
+  definition: "Pemeriksaan menyeluruh terhadap masalah pengalaman pengguna."
+- name: "Competitive Analysis"
+  aliases: ["Benchmarking", "Analisis Pesaing"]
+  definition: "Membandingkan produk dengan pesaing."
+- name: "A/B Testing"
+  aliases: ["Split Test"]
+  definition: "Membandingkan dua versi pada pengguna sungguhan."
+- name: "Multivariate Test"
+  aliases: ["MVT"]
+  definition: "Menguji beberapa unsur sekaligus dalam banyak kombinasi."
+- name: "First Click Test"
+  aliases: ["Uji Klik Pertama"]
+  definition: "Melihat di mana orang pertama kali mengeklik untuk suatu tugas."
+- name: "Five Second Test"
+  aliases: ["Uji Lima Detik"]
+  definition: "Menanyakan apa yang diingat setelah melihat layar lima detik."
+- name: "Preference Test"
+  aliases: ["Uji Pilihan"]
+  definition: "Menanyakan versi mana yang lebih disukai dan alasannya."
+- name: "Eye Tracking"
+  aliases: ["Pelacakan Mata"]
+  definition: "Merekam arah pandangan mata peserta."
+- name: "Click Heatmap"
+  aliases: ["Peta Panas Klik"]
+  definition: "Gambaran tempat yang paling sering diklik atau dilihat."
+- name: "Session Replay"
+  aliases: ["Rekaman Sesi"]
+  definition: "Pemutaran ulang kunjungan pengguna."
+- name: "Rage Click"
+  aliases: ["Klik Marah"]
+  definition: "Klik berulang karena sesuatu tidak menanggapi."
+- name: "Card Sorting"
+  aliases: ["Penyortiran Kartu"]
+  definition: "Peserta mengelompokkan isi menurut pemahamannya sendiri."
+- name: "Open dan Closed Card Sort"
+  aliases: ["Jenis Penyortiran Kartu"]
+  definition: "Pada yang terbuka peserta memberi nama kelompok, pada yang tertutup kelompoknya sudah ada."
+- name: "Tree Testing"
+  aliases: ["Uji Pohon Menu"]
+  definition: "Menguji apakah orang bisa menemukan sesuatu di susunan menu."
+- name: "Affinity Mapping"
+  aliases: ["Affinity Diagram", "KJ Method"]
+  definition: "Mengelompokkan temuan riset menurut kemiripannya."
+- name: "Thematic Analysis"
+  aliases: ["Analisis Tema"]
+  definition: "Mencari pola yang berulang dalam data kualitatif."
+- name: "Insight"
+  aliases: ["Temuan Inti"]
+  definition: "Pemahaman baru yang menjelaskan alasan di balik perilaku."
+- name: "Triangulation"
+  aliases: ["Triangulasi"]
+  definition: "Memeriksa temuan dengan beberapa metode berbeda."
+- name: "Persona"
+  aliases: ["User Persona"]
+  definition: "Tokoh rekaan berdasarkan data yang mewakili satu kelompok pengguna."
+- name: "Proto-persona"
+  aliases: ["Persona Dugaan"]
+  definition: "Persona yang dibuat dari dugaan tim dan masih harus dibuktikan."
+- name: "Jobs to Be Done"
+  aliases: ["JTBD"]
+  definition: "Melihat produk sebagai alat yang \"disewa\" untuk menyelesaikan kebutuhan."
+- name: "Empathy Map"
+  aliases: ["Peta Empati"]
+  definition: "Rangkuman hal yang dikatakan, dipikirkan, dilakukan, dan dirasakan pengguna."
+- name: "Customer Journey Map"
+  aliases: ["User Journey", "Peta Perjalanan Pengguna"]
+  definition: "Gambaran langkah, perasaan, dan masalah pengguna dari awal sampai akhir."
+- name: "Service Blueprint"
+  aliases: ["Cetak Biru Layanan"]
+  definition: "Peta layanan yang menunjukkan bagian depan dan belakang layar."
+- name: "Touchpoint"
+  aliases: ["Titik Sentuh"]
+  definition: "Setiap saat pengguna berhubungan dengan produk atau layanan."
+- name: "Pain Point"
+  aliases: ["Titik Masalah"]
+  definition: "Hal yang menyulitkan atau mengganggu pengguna."
+- name: "Edge Case"
+  aliases: ["Kasus Tepi"]
+  definition: "Keadaan jarang yang tetap harus ditangani."
+- name: "Happy Path"
+  aliases: ["Jalur Mulus"]
+  definition: "Alur ketika semuanya berjalan sesuai harapan."
+- name: "Unhappy Path"
+  aliases: ["Jalur Gagal"]
+  definition: "Alur ketika terjadi galat atau keadaan tidak biasa."
+- name: "Information Architecture"
+  aliases: ["IA", "Arsitektur Informasi"]
+  definition: "Cara menyusun, menamai, dan menghubungkan isi."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Information_architecture"
+- name: "Sitemap"
+  aliases: ["Peta Situs"]
+  definition: "Daftar atau bagan seluruh halaman."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Site_map"
+- name: "Taxonomy"
+  aliases: ["Taksonomi"]
+  definition: "Sistem pengelompokan dan pelabelan isi."
+- name: "Findability"
+  aliases: ["Kemudahan Ditemukan"]
+  definition: "Seberapa mudah orang menemukan hal yang dicari."
+- name: "Discoverability"
+  aliases: ["Kemudahan Diketahui"]
+  definition: "Seberapa mudah orang menyadari sebuah fitur ada."
+- name: "User Flow"
+  aliases: ["Alur Pengguna"]
+  definition: "Bagan langkah untuk mencapai satu tujuan."
+- name: "Task Analysis"
+  aliases: ["Analisis Tugas"]
+  definition: "Memecah pekerjaan pengguna menjadi langkah kecil."
+- name: "Task Flow"
+  aliases: ["Alur Tugas"]
+  definition: "Urutan langkah tunggal untuk satu tugas tanpa percabangan."
+- name: "User Story"
+  aliases: ["Cerita Pengguna"]
+  definition: "Kebutuhan yang ditulis sebagai \"sebagai siapa, saya ingin apa, supaya apa\"."
+- name: "Acceptance Criteria"
+  aliases: ["Kriteria Penerimaan"]
+  definition: "Syarat supaya pekerjaan dianggap selesai."
+- name: "Storyboard"
+  aliases: ["Papan Cerita"]
+  definition: "Rangkaian gambar yang menceritakan pemakaian produk."
+- name: "Sketching"
+  aliases: ["Crazy 8s"]
+  definition: "Menggambar gagasan dengan cepat dan kasar."
+- name: "Wireframe"
+  aliases: ["Kerangka Layar"]
+  definition: "Gambaran susunan layar tanpa warna dan hiasan."
+  homonym: true
+- name: "Low Fidelity"
+  aliases: ["Lo-fi"]
+  definition: "Rancangan kasar untuk membahas ide dengan cepat."
+- name: "High Fidelity"
+  aliases: ["Hi-fi"]
+  definition: "Rancangan yang sudah mendekati hasil akhir."
+- name: "Mockup"
+  aliases: ["Rancangan Visual"]
+  definition: "Gambar diam dari tampilan akhir."
+- name: "Prototype Interaktif"
+  aliases: ["Clickable Prototype"]
+  definition: "Rancangan yang bisa diklik untuk diuji."
+- name: "Wizard of Oz Test"
+  aliases: ["Uji Penyihir Oz"]
+  definition: "Sistem tampak otomatis padahal dijalankan manusia."
+- name: "Fake Door Test"
+  aliases: ["Painted Door"]
+  definition: "Menampilkan fitur yang belum ada untuk mengukur minat."
+- name: "Design Critique"
+  aliases: ["Kritik Desain"]
+  definition: "Pembahasan rancangan untuk memperbaikinya, bukan menilai orangnya."
+- name: "Design Rationale"
+  aliases: ["Alasan Desain"]
+  definition: "Penjelasan mengapa sebuah keputusan dipilih."
+- name: "Iteration"
+  aliases: ["Iterasi"]
+  definition: "Memperbaiki rancangan sedikit demi sedikit berdasarkan masukan."
+- name: "Onboarding"
+  aliases: ["Pengenalan Produk"]
+  definition: "Pengalaman pertama yang membantu orang mendapat manfaat dengan cepat."
+- name: "Customer Effort"
+  aliases: ["Beban Pengguna"]
+  definition: "Tenaga dan waktu yang dibutuhkan untuk menyelesaikan sesuatu."
+- name: "Research Repository"
+  aliases: ["Gudang Riset"]
+  definition: "Tempat menyimpan temuan supaya bisa dicari kembali."
+- name: "Informed Consent"
+  aliases: ["Persetujuan Peserta"]
+  definition: "Peserta memahami dan menyetujui cara datanya dipakai."
+- name: "Leading Question"
+  aliases: ["Pertanyaan Menggiring"]
+  definition: "Pertanyaan yang mengarahkan peserta ke jawaban tertentu."
+- name: "Sample Size"
+  aliases: ["Jumlah Peserta"]
+  definition: "Banyaknya peserta yang dibutuhkan supaya hasilnya berguna."
+- name: "Statistical Significance"
+  aliases: ["Signifikansi"]
+  definition: "Keyakinan bahwa perbedaan bukan sekadar kebetulan."

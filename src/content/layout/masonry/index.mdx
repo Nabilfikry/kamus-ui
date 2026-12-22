@@ -1,0 +1,16 @@
+---
+title: Masonry
+summary: Kolom berisi kartu dengan tinggi berbeda yang mengisi celah seperti susunan batu bata.
+aliases: [Pinterest Layout, Waterfall Layout]
+keywords: [pinterest, galeri foto, tinggi berbeda, kolom foto, batu bata]
+tags: [kartu, gambar]
+use: [Galeri foto dengan rasio beragam, Kumpulan catatan atau kutipan]
+avoid: [Urutan kiri ke kanan penting, Data yang perlu dibandingkan]
+a11y: [Pada CSS columns urutan tab berjalan ke bawah per kolom.]
+libraries: [CSS Columns, Masonry.js]
+related: [bento-grid, skeleton, container-queries]
+refs: [{label: "MDN: CSS multi-column layout", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Multicol_layout"}]
+---
+Cara paling sederhana adalah CSS `columns`. Tambahkan `break-inside: avoid` supaya kartu tidak terpotong ke kolom berikutnya.
+
+Konsekuensinya, item kedua berada di bawah item pertama, bukan di sebelahnya. Jika urutan penting, bagi item ke tiap kolom lewat JavaScript.

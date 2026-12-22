@@ -1,0 +1,14 @@
+---
+title: Stagger
+summary: Beberapa elemen bergerak dengan jeda kecil di antaranya sehingga muncul berurutan.
+aliases: [Staggered Animation, Cascade, Sequence]
+keywords: [muncul satu per satu, bergantian, berurutan, daftar, jeda]
+tags: [muncul, kartu, bergerak, memudar]
+use: [Daftar pendek yang baru muncul, Mengarahkan urutan baca]
+avoid: [Daftar panjang karena item terakhir terlalu lama ditunggu, Konten yang sering dibuka ulang]
+a11y: [Konten harus tetap ada di halaman walau animasinya dimatikan.]
+libraries: [Motion, GSAP]
+related: [scroll-reveal, spring, crossfade]
+refs: [{label: "Motion: stagger", url: "https://motion.dev/docs/stagger"}]
+---
+Setiap item memakai animasi yang sama dengan `delay` berbeda, yaitu urutannya dikali jeda. Jeda 30 sampai 80 milidetik terasa mengalir. Di atas 150 milidetik, pengguna mulai merasa menunggu.

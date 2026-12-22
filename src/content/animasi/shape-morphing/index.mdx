@@ -1,0 +1,16 @@
+---
+title: Shape Morphing
+summary: Satu elemen berubah bentuk dan ukuran menjadi elemen lain secara mulus.
+aliases: [Morph, Container Transform, Shape Shifting]
+keywords: [tombol berubah jadi dialog, berubah bentuk, membesar, melebar, transformasi, morphing]
+tags: [klik, tombol, berubah-bentuk]
+use: [Tombol yang membuka formulir kecil, Kartu yang membesar menjadi detail]
+avoid: [Dua elemen yang tidak ada hubungannya, Tindakan yang diulang puluhan kali sehari]
+a11y: [Pindahkan fokus ke isi baru setelah terbuka., Matikan perubahan ukuran bila pengguna memilih reduced motion.]
+libraries: [Motion, GSAP Flip, View Transitions API]
+related: [shared-element, dialog, spring]
+refs: [{label: "Motion: layout animations", url: "https://motion.dev/docs/react-layout-animations"}]
+---
+Mengubah `width` dan `height` memaksa browser menghitung ulang tata letak di setiap frame. Prop `layout` milik Motion mengukur posisi awal dan akhir, lalu memainkan perubahannya dengan `transform` sehingga lebih ringan.
+
+Isi elemen diberi `layout="position"` supaya teks hanya berpindah dan tidak ikut melar. Teknik di baliknya dikenal sebagai FLIP, singkatan dari First, Last, Invert, Play.

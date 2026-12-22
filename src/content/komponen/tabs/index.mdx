@@ -1,0 +1,16 @@
+---
+title: Tabs
+summary: Deretan label untuk berpindah antara beberapa panel di tempat yang sama.
+aliases: [Tab Bar, Segmented Control]
+keywords: [pindah panel, bagian, garis bawah bergerak, indikator aktif]
+tags: [klik, menu, bergerak]
+use: [Dua sampai enam bagian yang setara, Pengguna sering bolak-balik antarbagian]
+avoid: [Langkah yang harus berurutan, Isi panel perlu dibandingkan berdampingan]
+a11y: [Tombol panah berpindah antartab., Setiap panel terhubung ke tabnya lewat aria-labelledby.]
+libraries: [Radix UI, Motion, shadcn/ui]
+related: [accordion, shared-element, crossfade]
+refs: [{label: WAI-ARIA Tabs Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"}]
+---
+Indikator di belakang label memakai `layoutId`. Motion mengenali dua elemen dengan id yang sama sebagai satu elemen yang berpindah, lalu menganimasikan posisi dan ukurannya.
+
+Gerakan indikator membantu mata mengikuti perpindahan, terutama ketika lebar labelnya berbeda-beda.

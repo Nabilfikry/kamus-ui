@@ -1,0 +1,257 @@
+- name: "Aesthetic-Usability Effect"
+  aliases: ["Efek Keindahan"]
+  definition: "Tampilan yang indah membuat orang menganggapnya lebih mudah dipakai."
+  url: "https://lawsofux.com/aesthetic-usability-effect/"
+- name: "Choice Overload"
+  aliases: ["Kelebihan Pilihan"]
+  definition: "Terlalu banyak pilihan membuat orang sulit memutuskan."
+  url: "https://lawsofux.com/choice-overload/"
+- name: "Chunking Information"
+  aliases: ["Pengelompokan Informasi"]
+  definition: "Memecah isi menjadi kelompok kecil yang bermakna."
+  url: "https://lawsofux.com/chunking/"
+- name: "Cognitive Bias"
+  aliases: ["Bias Kognitif"]
+  definition: "Kecenderungan berpikir yang memengaruhi keputusan."
+  url: "https://lawsofux.com/cognitive-bias/"
+- name: "Cognitive Load Theory"
+  aliases: ["Beban Kognitif"]
+  definition: "Jumlah usaha berpikir yang dibutuhkan untuk memakai sesuatu."
+  url: "https://lawsofux.com/cognitive-load/"
+- name: "Flow State"
+  aliases: ["Keadaan Mengalir"]
+  definition: "Keadaan sangat fokus ketika tantangan seimbang dengan kemampuan."
+  url: "https://lawsofux.com/flow/"
+- name: "Law of Common Region"
+  aliases: ["Wilayah Bersama"]
+  definition: "Benda di dalam batas yang sama dianggap satu kelompok."
+  url: "https://lawsofux.com/law-of-common-region/"
+- name: "Law of Proximity"
+  aliases: ["Hukum Kedekatan"]
+  definition: "Benda yang berdekatan dianggap berhubungan."
+  url: "https://lawsofux.com/law-of-proximity/"
+- name: "Law of Prägnanz"
+  aliases: ["Hukum Kesederhanaan"]
+  definition: "Mata menafsirkan bentuk rumit sebagai bentuk yang paling sederhana."
+  url: "https://lawsofux.com/law-of-pr%C3%A4gnanz/"
+- name: "Law of Similarity"
+  aliases: ["Hukum Kemiripan"]
+  definition: "Benda yang tampak mirip dianggap satu jenis."
+  url: "https://lawsofux.com/law-of-similarity/"
+- name: "Law of Uniform Connectedness"
+  aliases: ["Hukum Keterhubungan"]
+  definition: "Benda yang dihubungkan garis atau warna dianggap berhubungan."
+  url: "https://lawsofux.com/law-of-uniform-connectedness/"
+- name: "Mental Models"
+  aliases: ["Model Mental"]
+  definition: "Gambaran di kepala pengguna tentang cara sesuatu bekerja."
+  url: "https://lawsofux.com/mental-model/"
+- name: "Occam's Razor"
+  aliases: ["Pisau Occam"]
+  definition: "Di antara solusi yang sama baik, pilih yang paling sederhana."
+  url: "https://lawsofux.com/occams-razor/"
+- name: "Paradox of the Active User"
+  aliases: ["Paradoks Pengguna Aktif"]
+  definition: "Orang langsung memakai produk tanpa membaca petunjuk."
+  url: "https://lawsofux.com/paradox-of-the-active-user/"
+- name: "Pareto Principle"
+  aliases: ["Aturan 80/20"]
+  definition: "Sebagian kecil penyebab sering menghasilkan sebagian besar akibat."
+  url: "https://lawsofux.com/pareto-principle/"
+- name: "Parkinson's Law"
+  aliases: ["Hukum Parkinson"]
+  definition: "Pekerjaan melebar memenuhi waktu yang tersedia."
+  url: "https://lawsofux.com/parkinsons-law/"
+- name: "Postel's Law"
+  aliases: ["Prinsip Ketangguhan"]
+  definition: "Terima masukan dengan longgar, tetapi keluarkan hasil dengan rapi."
+  url: "https://lawsofux.com/postels-law/"
+- name: "Selective Attention"
+  aliases: ["Perhatian Selektif"]
+  definition: "Orang hanya memperhatikan hal yang terkait dengan tujuannya."
+  url: "https://lawsofux.com/selective-attention/"
+- name: "Tesler's Law"
+  aliases: ["Hukum Kekekalan Kerumitan"]
+  definition: "Setiap sistem punya kerumitan yang tidak bisa dihilangkan, hanya bisa dipindahkan."
+  url: "https://lawsofux.com/teslers-law/"
+- name: "Working Memory"
+  aliases: ["Ingatan Kerja"]
+  definition: "Ingatan sementara yang terbatas untuk mengerjakan sesuatu."
+  url: "https://lawsofux.com/working-memory/"
+- name: "Gestalt Psychology"
+  aliases: ["Psikologi Gestalt"]
+  definition: "Teori bahwa manusia melihat keseluruhan sebelum bagian-bagiannya."
+- name: "Closure Principle"
+  aliases: ["Penutupan"]
+  definition: "Mata melengkapi bagian bentuk yang hilang."
+- name: "Continuity Principle"
+  aliases: ["Kesinambungan"]
+  definition: "Mata mengikuti garis atau lengkungan yang berlanjut."
+- name: "Figure-ground"
+  aliases: ["Bentuk dan Latar"]
+  definition: "Mata memisahkan benda utama dari latarnya."
+- name: "Common Fate"
+  aliases: ["Nasib Bersama"]
+  definition: "Benda yang bergerak searah dianggap satu kelompok."
+- name: "Nielsen's Heuristics"
+  aliases: ["10 Usability Heuristics"]
+  definition: "Sepuluh prinsip umum untuk menilai antarmuka, disusun oleh Jakob Nielsen."
+- name: "Visibility of System Status"
+  aliases: ["Status Sistem Terlihat"]
+  definition: "Pengguna selalu tahu apa yang sedang terjadi lewat umpan balik yang tepat waktu."
+- name: "Match with the Real World"
+  aliases: ["Sesuai Dunia Nyata"]
+  definition: "Memakai kata dan konsep yang dikenal pengguna."
+- name: "User Control and Freedom"
+  aliases: ["Kendali Pengguna"]
+  definition: "Selalu ada jalan keluar yang jelas, misalnya batal dan urungkan."
+- name: "Consistency and Standards"
+  aliases: ["Konsisten dan Lazim"]
+  definition: "Hal yang sama memakai kata dan tindakan yang sama."
+- name: "Error Prevention"
+  aliases: ["Pencegahan Galat"]
+  definition: "Merancang supaya kesalahan tidak sempat terjadi."
+- name: "Recognition over Recall"
+  aliases: ["Mengenali", "Bukan Mengingat"]
+  definition: "Menampilkan pilihan supaya pengguna tidak harus menghafal."
+- name: "Flexibility and Efficiency"
+  aliases: ["Fleksibel dan Efisien"]
+  definition: "Menyediakan jalan pintas untuk pengguna mahir tanpa mengganggu pemula."
+- name: "Minimalist Design Heuristic"
+  aliases: ["Desain Seperlunya"]
+  definition: "Hanya menampilkan informasi yang dibutuhkan."
+- name: "Error Recovery"
+  aliases: ["Pemulihan Galat"]
+  definition: "Pesan galat menjelaskan masalah dan cara memperbaikinya."
+- name: "Help and Documentation"
+  aliases: ["Bantuan"]
+  definition: "Petunjuk yang mudah dicari dan langsung ke langkahnya."
+- name: "Progressive Disclosure"
+  aliases: ["Pengungkapan Bertahap"]
+  definition: "Menampilkan hal dasar dulu, dan hal lanjutan hanya saat diminta."
+- name: "Feedforward"
+  aliases: ["Petunjuk di Muka"]
+  definition: "Memberi tahu apa yang akan terjadi sebelum tindakan dilakukan."
+- name: "Feedback Loop"
+  aliases: ["Umpan Balik"]
+  definition: "Tanggapan sistem terhadap tindakan yang memengaruhi tindakan berikutnya."
+- name: "Constraints"
+  aliases: ["Batasan Desain"]
+  definition: "Membatasi pilihan supaya kesalahan lebih sulit terjadi."
+- name: "Mapping"
+  aliases: ["Pemetaan Alami"]
+  definition: "Hubungan antara kontrol dan hasilnya terasa wajar."
+- name: "Visual Weight"
+  aliases: ["Bobot Visual"]
+  definition: "Seberapa kuat sebuah unsur menarik perhatian."
+- name: "Balance"
+  aliases: ["Keseimbangan"]
+  definition: "Pembagian bobot visual yang terasa stabil."
+- name: "Rhythm"
+  aliases: ["Ritme Visual"]
+  definition: "Pengulangan jarak dan bentuk yang menciptakan irama."
+- name: "Emphasis"
+  aliases: ["Penekanan"]
+  definition: "Membuat satu unsur paling menonjol."
+- name: "Rule of Thirds"
+  aliases: ["Aturan Sepertiga"]
+  definition: "Membagi bidang menjadi tiga bagian dan menaruh fokus di garisnya."
+- name: "Golden Ratio"
+  aliases: ["Rasio Emas"]
+  definition: "Perbandingan sekitar 1 banding 1,618 yang sering dipakai untuk proporsi."
+- name: "Signal-to-noise Ratio"
+  aliases: ["Rasio Isi dan Gangguan"]
+  definition: "Perbandingan informasi penting dengan hiasan yang tidak perlu."
+- name: "F-pattern"
+  aliases: ["Pola F"]
+  definition: "Kebiasaan memindai halaman teks membentuk huruf F."
+- name: "Z-pattern"
+  aliases: ["Pola Z"]
+  definition: "Kebiasaan memindai halaman berisi sedikit teks dari kiri ke kanan lalu turun menyilang."
+- name: "Information Scent"
+  aliases: ["Jejak Informasi"]
+  definition: "Petunjuk pada tautan yang membuat orang yakin sedang menuju tujuan."
+- name: "Information Foraging"
+  aliases: ["Berburu Informasi"]
+  definition: "Orang mencari informasi seperti hewan mencari makan: hasil sebesar mungkin dengan usaha sekecil mungkin."
+- name: "Banner Blindness"
+  aliases: ["Buta Spanduk"]
+  definition: "Orang mengabaikan bagian yang terlihat seperti iklan."
+- name: "Change Blindness"
+  aliases: ["Buta Perubahan"]
+  definition: "Orang tidak menyadari perubahan yang terjadi di luar fokusnya."
+- name: "Inattentional Blindness"
+  aliases: ["Buta karena Fokus"]
+  definition: "Hal yang jelas terlihat bisa terlewat saat perhatian tertuju ke tempat lain."
+- name: "Decision Fatigue"
+  aliases: ["Lelah Memutuskan"]
+  definition: "Mutu keputusan menurun setelah banyak memilih."
+- name: "Anchoring"
+  aliases: ["Efek Jangkar"]
+  definition: "Angka pertama yang dilihat memengaruhi penilaian berikutnya."
+- name: "Framing Effect"
+  aliases: ["Efek Bingkai"]
+  definition: "Cara penyampaian mengubah keputusan walaupun faktanya sama."
+- name: "Loss Aversion"
+  aliases: ["Takut Rugi"]
+  definition: "Kehilangan terasa lebih berat daripada keuntungan yang setara."
+- name: "Default Bias"
+  aliases: ["Efek Pilihan Bawaan"]
+  definition: "Orang cenderung membiarkan pilihan yang sudah dipilihkan."
+- name: "Social Proof"
+  aliases: ["Bukti Sosial"]
+  definition: "Orang mengikuti apa yang dilakukan banyak orang lain."
+- name: "Scarcity"
+  aliases: ["Kelangkaan"]
+  definition: "Hal yang terbatas terasa lebih berharga."
+- name: "Reciprocity"
+  aliases: ["Timbal Balik"]
+  definition: "Orang cenderung membalas setelah menerima sesuatu."
+- name: "Halo Effect"
+  aliases: ["Efek Halo"]
+  definition: "Satu kesan baik memengaruhi penilaian terhadap hal lain."
+- name: "Confirmation Bias"
+  aliases: ["Bias Konfirmasi"]
+  definition: "Mencari bukti yang mendukung keyakinan sendiri."
+- name: "IKEA Effect"
+  aliases: ["Efek Buatan Sendiri"]
+  definition: "Orang lebih menghargai sesuatu yang ikut dibuatnya."
+- name: "Endowment Effect"
+  aliases: ["Rasa Memiliki"]
+  definition: "Sesuatu terasa lebih berharga setelah dimiliki."
+- name: "Variable Reward"
+  aliases: ["Hadiah Tidak Tentu"]
+  definition: "Hasil yang tidak terduga membuat orang ingin mengulang."
+- name: "Nudge"
+  aliases: ["Dorongan Halus"]
+  definition: "Mengarahkan pilihan tanpa melarang pilihan lain."
+- name: "Friction"
+  aliases: ["Gesekan"]
+  definition: "Hal yang memperlambat pengguna. Kadang sengaja dipasang sebelum tindakan berbahaya."
+- name: "Dark Pattern"
+  aliases: ["Deceptive Pattern"]
+  definition: "Rancangan yang menipu orang supaya melakukan hal yang merugikannya."
+- name: "Confirmshaming"
+  aliases: ["Mempermalukan Penolak"]
+  definition: "Pilihan menolak ditulis supaya orang merasa bersalah."
+- name: "Roach Motel"
+  aliases: ["Sulit Keluar"]
+  definition: "Mudah mendaftar tetapi sulit berhenti."
+- name: "Forced Continuity"
+  aliases: ["Perpanjangan Diam-diam"]
+  definition: "Masa coba berubah menjadi berbayar tanpa peringatan yang jelas."
+- name: "Hidden Cost"
+  aliases: ["Drip Pricing"]
+  definition: "Biaya tambahan baru muncul di akhir pembayaran."
+- name: "Emotional Design"
+  aliases: ["Desain Emosional"]
+  definition: "Merancang untuk kesan pertama, pemakaian, dan kenangan."
+- name: "Delight"
+  aliases: ["Kejutan Kecil"]
+  definition: "Sentuhan menyenangkan setelah kebutuhan dasar terpenuhi."
+- name: "Uncanny Valley"
+  aliases: ["Lembah Ganjil"]
+  definition: "Rasa tidak nyaman terhadap sosok yang hampir mirip manusia."
+- name: "Skeuomorph"
+  aliases: ["Tiruan Benda Nyata"]
+  definition: "Unsur digital yang meniru benda fisik supaya mudah dipahami."

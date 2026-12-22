@@ -1,0 +1,172 @@
+- name: "AntV"
+  url: https://antv.antgroup.com
+  stack: [JavaScript, React]
+  description: "Keluarga library chart, graf, dan peta."
+- name: "Apache ECharts"
+  url: https://echarts.apache.org
+  stack: [JavaScript]
+  description: "Chart interaktif yang luas untuk data besar."
+  access: [open-source]
+- name: "ApexCharts"
+  url: https://apexcharts.com
+  stack: [JavaScript, React, Vue, Angular]
+  description: "Chart interaktif dengan API sederhana."
+  access: [berbayar]
+- name: "billboard.js"
+  url: https://naver.github.io/billboard.js
+  stack: [JavaScript]
+  description: "Chart berbasis D3 dengan konfigurasi mudah."
+  access: [open-source]
+- name: "Chart.js"
+  url: https://www.chartjs.org
+  stack: [JavaScript]
+  description: "Chart canvas yang mudah dipakai."
+  access: [open-source]
+- name: "Chartist"
+  url: https://gionkunz.github.io/chartist-js
+  stack: [JavaScript]
+  description: "Chart SVG kecil dan responsif."
+- name: "Cytoscape.js"
+  url: https://js.cytoscape.org
+  stack: [JavaScript]
+  description: "Analisis dan visualisasi graf."
+  access: [open-source, gratis]
+- name: "D3 Graph Gallery"
+  url: https://d3-graph-gallery.com
+  stack: [JavaScript]
+  description: "Contoh chart D3 yang ringkas."
+- name: "D3.js"
+  url: https://d3js.org
+  stack: [JavaScript]
+  description: "Dasar paling lentur untuk visualisasi data khusus."
+- name: "Data Viz Catalogue"
+  url: https://datavizcatalogue.com
+  stack: [Data]
+  description: "Katalog jenis chart dan kegunaannya."
+- name: "Datawrapper"
+  url: https://www.datawrapper.de
+  stack: [No-code]
+  description: "Membuat chart, peta, dan tabel untuk artikel."
+  access: [berbayar]
+- name: "deck.gl"
+  url: https://deck.gl
+  stack: [JavaScript, React]
+  description: "Visualisasi data geografis berskala besar."
+- name: "Flourish"
+  url: https://flourish.studio
+  stack: [No-code]
+  description: "Membuat visualisasi dan cerita data interaktif."
+  access: [berbayar]
+- name: "Frappe Charts"
+  url: https://frappe.io/charts
+  stack: [JavaScript]
+  description: "Chart ringan tanpa dependensi."
+  access: [open-source, gratis]
+- name: "From Data to Viz"
+  url: https://www.data-to-viz.com
+  stack: [Data]
+  description: "Panduan memilih chart berdasarkan bentuk data."
+  access: [gratis]
+- name: "Highcharts"
+  url: https://www.highcharts.com
+  stack: [JavaScript, React]
+  description: "Chart matang dengan modul aksesibilitas."
+  access: [gratis, berbayar]
+- name: "LayerChart"
+  url: https://www.layerchart.com
+  stack: [Svelte]
+  description: "Komponen visualisasi untuk Svelte."
+- name: "Leaflet"
+  url: https://leafletjs.com
+  stack: [JavaScript]
+  description: "Peta interaktif yang ringan."
+  access: [open-source]
+- name: "Lightweight Charts"
+  url: https://www.tradingview.com/lightweight-charts
+  stack: [JavaScript]
+  description: "Chart keuangan ringan dari TradingView."
+  access: [open-source, gratis, berbayar]
+- name: "Mapbox GL JS"
+  url: https://www.mapbox.com/mapbox-gljs
+  stack: [JavaScript]
+  description: "Peta vektor yang bisa digayakan."
+  access: [gratis, berbayar]
+- name: "MapLibre GL JS"
+  url: https://maplibre.org
+  stack: [JavaScript]
+  description: "Peta vektor terbuka berbasis WebGL."
+  access: [open-source]
+- name: "Mermaid"
+  url: https://mermaid.js.org
+  stack: [JavaScript]
+  description: "Membuat diagram dari teks."
+  access: [open-source, gratis]
+- name: "MUI X Charts"
+  url: https://mui.com/x/react-charts
+  stack: [React]
+  description: "Chart untuk Material UI."
+  access: [open-source, gratis, berbayar]
+- name: "Nivo"
+  url: https://nivo.rocks
+  stack: [React]
+  description: "Chart React dengan banyak bentuk dan tema."
+- name: "Observable Plot"
+  url: https://observablehq.com/plot
+  stack: [JavaScript]
+  description: "Membuat chart ringkas dari tabel data."
+- name: "Plotly.js"
+  url: https://plotly.com/javascript
+  stack: [JavaScript]
+  description: "Chart ilmiah, statistik, dan 3D."
+  access: [open-source, gratis, berbayar]
+- name: "RAWGraphs"
+  url: https://www.rawgraphs.io
+  stack: [No-code]
+  description: "Mengubah lembar kerja menjadi chart vektor."
+  access: [open-source, gratis]
+- name: "React Graph Gallery"
+  url: https://www.react-graph-gallery.com
+  stack: [React]
+  description: "Contoh chart React dan D3."
+  access: [berbayar]
+- name: "Recharts"
+  url: https://recharts.github.io
+  stack: [React]
+  description: "Komponen chart React berbasis SVG."
+  access: [open-source]
+- name: "shadcn Charts"
+  url: https://ui.shadcn.com/charts
+  stack: [React]
+  description: "Contoh chart siap salin di atas Recharts."
+- name: "Sigma.js"
+  url: https://www.sigmajs.org
+  stack: [JavaScript]
+  description: "Menampilkan graf besar dengan WebGL."
+  access: [open-source]
+- name: "Unovis"
+  url: https://unovis.dev
+  stack: [React, Vue, Svelte, Angular]
+  description: "Kerangka chart lintas framework."
+- name: "uPlot"
+  url: https://leeoniya.github.io/uPlot
+  stack: [JavaScript]
+  description: "Chart deret waktu yang sangat cepat."
+  access: [open-source]
+- name: "Vega-Lite"
+  url: https://vega.github.io/vega-lite
+  stack: [JavaScript]
+  description: "Tata bahasa chart interaktif dalam JSON."
+- name: "Victory"
+  url: https://nearform.com/open-source/victory
+  stack: [React, React Native]
+  description: "Komponen chart untuk web dan mobile."
+  access: [open-source]
+- name: "visx"
+  url: https://visx.airbnb.tech
+  stack: [React]
+  description: "Bagian visualisasi tingkat rendah dari Airbnb."
+- name: "vue-chartjs"
+  url: https://vue-chartjs.org
+  stack: [Vue]
+  description: "Pembungkus Chart.js untuk Vue."
+  access: [open-source]

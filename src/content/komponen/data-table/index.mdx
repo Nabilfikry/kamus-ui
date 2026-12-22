@@ -1,0 +1,13 @@
+---
+title: "Data Table"
+summary: "Tabel yang bisa diurutkan, disaring, dan dipilih barisnya."
+aliases: ["Data Grid", "Sortable Table"]
+keywords: ["tabel data", "urutkan kolom", "saring", "pilih baris", "pagination"]
+tags: ["klik", "data"]
+use: ["Membandingkan banyak data dengan kolom yang sama", "Bekerja dengan baris satu per satu atau sekaligus"]
+avoid: ["Data kurang dari lima baris tanpa kebutuhan urut", "Tata letak halaman"]
+a11y: ["Pakai elemen table asli.", "aria-sort ada di judul kolom yang aktif.", "Angka rata kanan agar mudah dibandingkan."]
+libraries: ["TanStack Table", "AG Grid", "shadcn/ui"]
+refs: [{"label": "WAI-ARIA APG: Table", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/table/"}]
+---
+Judul kolom menjadi tombol yang membalik arah urutan. Angka memakai tabular-nums supaya digitnya sejajar, dan ringkasan pilihan muncul di bawah.

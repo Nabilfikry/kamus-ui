@@ -1,0 +1,12 @@
+---
+title: "Lanyard Badge"
+summary: "Kartu identitas yang tergantung pada tali dan bisa ditarik."
+aliases: ["Swinging Badge", "Hanging Card", "Rope Physics", "ID Card Physics"]
+keywords: ["kartu gantung", "tali kartu nama", "ayunan"]
+tags: ["geser", "kartu", "bergerak", "3d"]
+use: ["Acara, konferensi, dan profil"]
+avoid: ["Banyak benda berayun sekaligus"]
+a11y: ["Isi kartu tersedia sebagai teks.", "Gerakan hanya terjadi saat ditarik."]
+libraries: ["React Bits", "Rapier", "React Three Fiber"]
+---
+Tali terdiri dari beberapa titik yang jaraknya dijaga tetap, teknik yang disebut verlet integration. Kartu mengikuti dua titik terakhir.

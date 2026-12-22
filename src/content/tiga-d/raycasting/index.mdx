@@ -1,0 +1,14 @@
+---
+title: "Raycasting"
+summary: "Cara mengetahui benda 3D mana yang ditunjuk kursor."
+aliases: ["3D Hover", "Object Picking", "Pointer Events 3D", "Mouse Picking"]
+keywords: ["klik benda 3D", "sentuh objek", "pilih kotak"]
+tags: ["hover", "klik", "kartu", "membesar", "3d"]
+full: true
+use: ["Benda 3D yang bisa dipilih"]
+avoid: ["Ribuan benda rumit tanpa percepatan"]
+a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
+libraries: ["Three.js", "React Three Fiber", "drei"]
+refs: [{"label": "Three.js: Raycaster", "url": "https://threejs.org/docs/#api/en/core/Raycaster"}]
+---
+Sebuah garis ditembakkan dari kamera melewati posisi kursor. Benda pertama yang tertembus adalah yang ditunjuk. React Three Fiber menyediakannya sebagai onPointerOver dan onClick.

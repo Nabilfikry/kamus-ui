@@ -1,0 +1,13 @@
+---
+title: "Tree View"
+summary: "Daftar bertingkat yang cabangnya bisa dibuka dan ditutup."
+aliases: ["File Tree", "Hierarchical List", "Folder Tree"]
+keywords: ["struktur folder", "pohon file", "bertingkat", "sarang"]
+tags: ["klik", "menu"]
+use: ["Struktur file atau kategori bertingkat", "Pengguna perlu melihat posisi di hierarki"]
+avoid: ["Hanya dua tingkat, pakai daftar berkelompok", "Layar sempit dengan banyak tingkat"]
+a11y: ["Panah kanan membuka dan panah kiri menutup cabang.", "Tingkat disebut lewat aria-level atau elemen bertingkat."]
+libraries: ["Magic UI", "React Aria"]
+refs: [{"label": "WAI-ARIA APG: Tree View", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/"}]
+---
+Komponen memanggil dirinya sendiri untuk setiap folder. Elemen details bawaan HTML sudah memberi perilaku buka tutup dan dukungan keyboard dasar.

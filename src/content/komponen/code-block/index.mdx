@@ -1,0 +1,12 @@
+---
+title: "Code Block"
+summary: "Potongan kode dengan pewarnaan sintaks dan tombol salin."
+aliases: ["Snippet", "Code Snippet", "Syntax Highlighter"]
+keywords: ["kode program", "salin kode", "tab bahasa", "highlight"]
+tags: ["teks"]
+use: ["Dokumentasi teknis", "Contoh perintah terminal"]
+avoid: ["Satu nama fungsi di tengah kalimat, pakai inline code"]
+a11y: ["Area kode yang bisa digulir perlu bisa difokus.", "Umumkan ketika kode berhasil disalin."]
+libraries: ["Shiki", "Prism", "shadcn/ui"]
+---
+Warna membantu mengenali bagian kode, tetapi tombol salin adalah yang paling sering dipakai. Lakukan pewarnaan saat build bila isinya tetap, supaya browser tidak memuat parser.

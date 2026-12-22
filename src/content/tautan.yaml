@@ -1,0 +1,1538 @@
+accordion:
+- label: Accordion
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/accordion
+ai-image-generation:
+- label: Image Generation Loader
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/image-generation-loader
+alert:
+- label: Alert
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/alert
+alert-dialog:
+- label: Alert Dialog
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/alert-dialog
+animated-beam:
+- label: Animated Beam
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-beam
+animated-list:
+- label: Animated List
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-list
+- label: Animated List
+  source: react-bits
+  url: https://reactbits.dev/components/animated-list
+ascii-background:
+- label: Ascii Art
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/ascii-art
+- label: Gradient Ascii
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/gradient-ascii
+aurora:
+- label: Aurora Background
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/aurora-background
+- label: Aurora
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/aurora
+- label: Soft Aurora
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/soft-aurora
+avatar:
+- label: Avatar
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/avatar
+- label: Avatar Circles
+  source: magic-ui
+  url: https://magicui.design/docs/components/avatar-circles
+background-beams:
+- label: Background Beams
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-beams
+- label: Background Beams With Collision
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-beams-with-collision
+- label: Background Lines
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-lines
+- label: Lightfall
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/lightfall
+- label: Scanner
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/scanner
+badge:
+- label: Badge
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/badge
+- label: Label
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/label
+banner:
+- label: Sticky Banner
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/sticky-banner
+bento-grid:
+- label: Bento Grid
+  source: magic-ui
+  url: https://magicui.design/docs/components/bento-grid
+- label: Bento Grid
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/bento-grid
+- label: Layout Grid
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/layout-grid
+- label: Magic Bento
+  source: react-bits
+  url: https://reactbits.dev/components/magic-bento
+blob:
+- label: Shape Blur
+  source: react-bits
+  url: https://reactbits.dev/animations/shape-blur
+blur-text:
+- label: Blur Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/blur-text
+border-beam:
+- label: Border Beam
+  source: magic-ui
+  url: https://magicui.design/docs/components/border-beam
+- label: Neon Gradient Card
+  source: magic-ui
+  url: https://magicui.design/docs/components/neon-gradient-card
+- label: Shine Border
+  source: magic-ui
+  url: https://magicui.design/docs/components/shine-border
+- label: Hover Border Gradient
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/hover-border-gradient
+- label: Moving Border
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/moving-border
+- label: Border Glow
+  source: react-bits
+  url: https://reactbits.dev/components/border-glow
+- label: Electric Border
+  source: react-bits
+  url: https://reactbits.dev/animations/electric-border
+- label: Star Border
+  source: react-bits
+  url: https://reactbits.dev/animations/star-border
+breadcrumb:
+- label: Breadcrumb
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/breadcrumb
+bubble-menu:
+- label: Bubble Menu
+  source: react-bits
+  url: https://reactbits.dev/components/bubble-menu
+button:
+- label: Button
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/button
+- label: Tailwindcss Buttons
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/tailwindcss-buttons
+button-group:
+- label: Button Group
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/button-group
+calendar:
+- label: Calendar
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/calendar
+card:
+- label: Card
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/card
+- label: Cards Free
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/cards-free
+- label: Bounce Cards
+  source: react-bits
+  url: https://reactbits.dev/components/bounce-cards
+card-nav:
+- label: Card Nav
+  source: react-bits
+  url: https://reactbits.dev/components/card-nav
+carousel:
+- label: Carousel
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/carousel
+- label: Slider
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/slider
+- label: Apple Cards Carousel
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/apple-cards-carousel
+- label: Carousel
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/carousel
+- label: Images Slider
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/images-slider
+- label: Carousel
+  source: react-bits
+  url: https://reactbits.dev/components/carousel
+- label: Flex Carousel
+  source: react-bits
+  url: https://reactbits.dev/components/flex-carousel
+carousel-3d:
+- label: Circular Carousel
+  source: react-bits
+  url: https://reactbits.dev/components/circular-carousel
+- label: Circular Gallery
+  source: react-bits
+  url: https://reactbits.dev/components/circular-gallery
+chat-bubble:
+- label: Bubble
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/bubble
+- label: Message
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/message
+- label: Message Scroller
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/message-scroller
+checkbox:
+- label: Checkbox
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/checkbox
+circular-progress:
+- label: Animated Circular Progress Bar
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-circular-progress-bar
+circular-text:
+- label: Spinning Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/spinning-text
+- label: Circular Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/circular-text
+click-spark:
+- label: Click Spark
+  source: react-bits
+  url: https://reactbits.dev/animations/click-spark
+- label: Splash Cursor
+  source: react-bits
+  url: https://reactbits.dev/animations/splash-cursor
+cloth:
+- label: Elastic Mesh
+  source: react-bits
+  url: https://reactbits.dev/animations/elastic-mesh
+clouds:
+- label: Cloud Shader
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/cloud-shader
+code-block:
+- label: Code Block
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/code-block
+- label: Code Block
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/code-block
+combobox:
+- label: Combobox
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/combobox
+command-palette:
+- label: Command
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/command
+confetti:
+- label: Confetti
+  source: magic-ui
+  url: https://magicui.design/docs/components/confetti
+- label: Cool Mode
+  source: magic-ui
+  url: https://magicui.design/docs/components/cool-mode
+connection-map:
+- label: World Map
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/world-map
+context-menu:
+- label: Context Menu
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/context-menu
+count-up:
+- label: Count Up
+  source: react-bits
+  url: https://reactbits.dev/text-animations/count-up
+coverflow:
+- label: Depth Carousel
+  source: react-bits
+  url: https://reactbits.dev/components/depth-carousel
+curtain-transition:
+- label: Gradient Blinds
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/gradient-blinds
+- label: Micro Slats
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/micro-slats
+curved-loop:
+- label: Curved Loop
+  source: react-bits
+  url: https://reactbits.dev/text-animations/curved-loop
+custom-cursor:
+- label: Pointer
+  source: magic-ui
+  url: https://magicui.design/docs/components/pointer
+- label: smooth-cursor
+  source: magic-ui
+  url: https://magicui.design/docs/components/smooth-cursor
+- label: Blob Cursor
+  source: react-bits
+  url: https://reactbits.dev/animations/blob-cursor
+- label: Crosshair
+  source: react-bits
+  url: https://reactbits.dev/animations/crosshair
+- label: Glow Cursor
+  source: react-bits
+  url: https://reactbits.dev/animations/glow-cursor
+- label: Target Cursor
+  source: react-bits
+  url: https://reactbits.dev/animations/target-cursor
+data-table:
+- label: Data Table
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/data-table
+- label: Table
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/table
+date-picker:
+- label: Date Picker
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/date-picker
+day-night-toggle:
+- label: Theme Toggler
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-theme-toggler
+dialog:
+- label: Dialog
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/dialog
+- label: Animated Modal
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/animated-modal
+diff-review:
+- label: Code Comparison
+  source: magic-ui
+  url: https://magicui.design/docs/components/code-comparison
+direction-aware-hover:
+- label: Direction Aware Hover
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/direction-aware-hover
+disclosure:
+- label: Collapsible
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/collapsible
+dither:
+- label: Dither
+  source: magic-ui
+  url: https://magicui.design/docs/components/dither
+- label: Dither Shader
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/dither-shader
+- label: Dither
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/dither
+- label: Dither Veil
+  source: react-bits
+  url: https://reactbits.dev/animations/dither-veil
+dot-pattern:
+- label: Dot Pattern
+  source: magic-ui
+  url: https://magicui.design/docs/components/dot-pattern
+- label: Canvas Reveal Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/canvas-reveal-effect
+- label: Dotted Glow Background
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/dotted-glow-background
+- label: Dot Field
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/dot-field
+- label: Dot Grid
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/dot-grid
+drag-stack:
+- label: Draggable Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/draggable-card
+- label: Card Swap
+  source: react-bits
+  url: https://reactbits.dev/components/card-swap
+- label: Stack
+  source: react-bits
+  url: https://reactbits.dev/components/stack
+drawer:
+- label: Drawer
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/drawer
+- label: Sheet
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/sheet
+dropdown-menu:
+- label: Dropdown Menu
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/dropdown-menu
+dynamic-island:
+- label: Notch
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/notch
+elastic-slider:
+- label: Elastic Slider
+  source: react-bits
+  url: https://reactbits.dev/components/elastic-slider
+empty-state:
+- label: Empty
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/empty
+expanding-cards:
+- label: Focus Cards
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/focus-cards
+- label: Accordion Gallery
+  source: react-bits
+  url: https://reactbits.dev/components/accordion-gallery
+extruded-text:
+- label: Comic Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/comic-text
+- label: Line Shadow Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/line-shadow-text
+- label: Depth Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/depth-text
+falling-text:
+- label: Falling Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/falling-text
+feature-grid:
+- label: Feature Sections Free
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/feature-sections-free
+file-upload:
+- label: Attachment
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/attachment
+- label: File Upload
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/file-upload
+fill-button:
+- label: interactive-hover-button
+  source: magic-ui
+  url: https://magicui.design/docs/components/interactive-hover-button
+flickering-grid:
+- label: Animated Grid Pattern
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-grid-pattern
+- label: Flickering Grid
+  source: magic-ui
+  url: https://magicui.design/docs/components/flickering-grid
+flip-text:
+- label: Text 3D Flip
+  source: magic-ui
+  url: https://magicui.design/docs/components/text-3d-flip
+- label: Fold Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/fold-text
+floating-dock:
+- label: Dock
+  source: magic-ui
+  url: https://magicui.design/docs/components/dock
+- label: Floating Dock
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/floating-dock
+- label: Dock
+  source: react-bits
+  url: https://reactbits.dev/components/dock
+floating-pill-navbar:
+- label: Floating Navbar
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/floating-navbar
+- label: Pill Nav
+  source: react-bits
+  url: https://reactbits.dev/components/pill-nav
+flow-field:
+- label: Vortex
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/vortex
+- label: Flux Lines
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/flux-lines
+- label: Magnet Lines
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/magnet-lines
+follow-tooltip:
+- label: Following Pointer
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/following-pointer
+- label: Tooltip Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/tooltip-card
+fresnel-hologram:
+- label: Holo Card
+  source: react-bits
+  url: https://reactbits.dev/components/holo-card
+fullscreen-menu:
+- label: Staggered Menu
+  source: react-bits
+  url: https://reactbits.dev/components/staggered-menu
+geometric-pattern:
+- label: Hexagon Pattern
+  source: magic-ui
+  url: https://magicui.design/docs/components/hexagon-pattern
+- label: Striped Pattern
+  source: magic-ui
+  url: https://magicui.design/docs/components/striped-pattern
+- label: Scales
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/scales
+- label: Shape Grid
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/shape-grid
+glare-hover:
+- label: Glare Hover
+  source: magic-ui
+  url: https://magicui.design/docs/components/glare-hover
+- label: Glare Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/glare-card
+- label: Glare Hover
+  source: react-bits
+  url: https://reactbits.dev/animations/glare-hover
+- label: Reflective Card
+  source: react-bits
+  url: https://reactbits.dev/components/reflective-card
+- label: Specular Button
+  source: react-bits
+  url: https://reactbits.dev/components/specular-button
+glass-material:
+- label: Aero Shards
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/aero-shards
+- label: Crystalized Ball
+  source: react-bits
+  url: https://reactbits.dev/animations/crystalized-ball
+glassmorphism:
+- label: Glass Icons
+  source: react-bits
+  url: https://reactbits.dev/components/glass-icons
+glitch-text:
+- label: Chromatic Image
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/chromatic-image
+- label: Glitch Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/glitch-text
+globe:
+- label: Dotted Map
+  source: magic-ui
+  url: https://magicui.design/docs/components/dotted-map
+- label: Globe
+  source: magic-ui
+  url: https://magicui.design/docs/components/globe
+- label: 3D Globe
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/3d-globe
+- label: Github Globe
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/github-globe
+glow-button:
+- label: Backlight
+  source: magic-ui
+  url: https://magicui.design/docs/components/backlight
+- label: Pulsating Button
+  source: magic-ui
+  url: https://magicui.design/docs/components/pulsating-button
+- label: Rainbow Button
+  source: magic-ui
+  url: https://magicui.design/docs/components/rainbow-button
+- label: Glowing Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/glowing-effect
+gooey-effect:
+- label: Gooey Input
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/gooey-input
+gooey-nav:
+- label: Gooey Nav
+  source: react-bits
+  url: https://reactbits.dev/components/gooey-nav
+gradient-noise:
+- label: Noise Texture
+  source: magic-ui
+  url: https://magicui.design/docs/components/noise-texture
+- label: Noise Background
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/noise-background
+- label: Dark Veil
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/dark-veil
+- label: Grainient
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/grainient
+- label: Noise
+  source: react-bits
+  url: https://reactbits.dev/animations/noise
+gradient-text:
+- label: Animated Gradient Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-gradient-text
+- label: Aurora Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/aurora-text
+- label: Colourful Text
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/colourful-text
+- label: Gradient Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/gradient-text
+grid-pattern:
+- label: Grid Pattern
+  source: magic-ui
+  url: https://magicui.design/docs/components/grid-pattern
+- label: Interactive Grid Pattern
+  source: magic-ui
+  url: https://magicui.design/docs/components/interactive-grid-pattern
+- label: Background Boxes
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-boxes
+- label: Background Cubes Grid
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-cubes-grid
+- label: Grid And Dot Backgrounds
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/grid-and-dot-backgrounds
+- label: Cursor Grid
+  source: react-bits
+  url: https://reactbits.dev/animations/cursor-grid
+- label: Ripple Grid
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/ripple-grid
+halftone:
+- label: Webcam Pixel Grid
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/webcam-pixel-grid
+- label: Halftone Reveal
+  source: react-bits
+  url: https://reactbits.dev/animations/halftone-reveal
+hero-section:
+- label: Hero Sections Free
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/hero-sections-free
+highlighter:
+- label: Highlighter
+  source: magic-ui
+  url: https://magicui.design/docs/components/highlighter
+- label: Hero Highlight
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/hero-highlight
+- label: Pointer Highlight
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/pointer-highlight
+hover-card:
+- label: Hover Card
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/hover-card
+- label: Link Preview
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/link-preview
+- label: Profile Card
+  source: react-bits
+  url: https://reactbits.dev/components/profile-card
+hover-image-reveal:
+- label: Images Badge
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/images-badge
+hover-lift:
+- label: Card Hover Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/card-hover-effect
+image-compare:
+- label: Compare
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/compare
+image-distortion:
+- label: Decay Card
+  source: react-bits
+  url: https://reactbits.dev/components/decay-card
+- label: Grid Distortion
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/grid-distortion
+- label: Heatwave
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/heatwave
+- label: Liquid Drag
+  source: react-bits
+  url: https://reactbits.dev/components/liquid-drag
+- label: Morph Slider
+  source: react-bits
+  url: https://reactbits.dev/components/morph-slider
+image-lens:
+- label: Lens
+  source: magic-ui
+  url: https://magicui.design/docs/components/lens
+- label: Lens
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/lens
+image-text:
+- label: Video Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/video-text
+- label: Canvas Text
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/canvas-text
+- label: Masked Heading
+  source: react-bits
+  url: https://reactbits.dev/text-animations/masked-heading
+image-trail:
+- label: Ghost Cursor
+  source: react-bits
+  url: https://reactbits.dev/animations/ghost-cursor
+- label: Image Trail
+  source: react-bits
+  url: https://reactbits.dev/animations/image-trail
+- label: Pixel Trail
+  source: react-bits
+  url: https://reactbits.dev/animations/pixel-trail
+- label: Ribbons
+  source: react-bits
+  url: https://reactbits.dev/animations/ribbons
+- label: Text Cursor
+  source: react-bits
+  url: https://reactbits.dev/text-animations/text-cursor
+infinite-gallery:
+- label: Dome Gallery
+  source: react-bits
+  url: https://reactbits.dev/components/dome-gallery
+- label: Flying Posters
+  source: react-bits
+  url: https://reactbits.dev/components/flying-posters
+- label: Infinite Menu
+  source: react-bits
+  url: https://reactbits.dev/components/infinite-menu
+- label: Infinite Spiral
+  source: react-bits
+  url: https://reactbits.dev/components/infinite-spiral
+instancing:
+- label: Cubes
+  source: react-bits
+  url: https://reactbits.dev/animations/cubes
+iridescence:
+- label: Holo Mosaic
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/holo-mosaic
+- label: Iridescence
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/iridescence
+kbd:
+- label: Kbd
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/kbd
+- label: Keyboard
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/keyboard
+kinetic-typography:
+- label: Kinetic Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/kinetic-text
+lanyard:
+- label: Lanyard
+  source: react-bits
+  url: https://reactbits.dev/components/lanyard
+layered-card:
+- label: 3D Card Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/3d-card-effect
+light-rays:
+- label: Light Rays
+  source: magic-ui
+  url: https://magicui.design/docs/components/light-rays
+- label: Lamp Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/lamp-effect
+- label: Spotlight New
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/spotlight-new
+- label: Beams
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/beams
+- label: Laser Flow
+  source: react-bits
+  url: https://reactbits.dev/animations/laser-flow
+- label: Light Pillar
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/light-pillar
+- label: Light Rays
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/light-rays
+- label: Particle Rays
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/particle-rays
+- label: Prismatic Burst
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/prismatic-burst
+- label: Side Rays
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/side-rays
+light-trails:
+- label: Hyperspeed
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/hyperspeed
+lightning:
+- label: Electric Logo
+  source: react-bits
+  url: https://reactbits.dev/animations/electric-logo
+- label: Lightning
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/lightning
+liquid-chrome:
+- label: Liquid Chrome
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/liquid-chrome
+- label: Metallic Paint
+  source: react-bits
+  url: https://reactbits.dev/animations/metallic-paint
+- label: Molten Metal
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/molten-metal
+liquid-glass:
+- label: Liquid Glass
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/liquid-glass
+- label: Fluid Glass
+  source: react-bits
+  url: https://reactbits.dev/components/fluid-glass
+- label: Glass Surface
+  source: react-bits
+  url: https://reactbits.dev/components/glass-surface
+liquid-text:
+- label: Fuzzy Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/fuzzy-text
+- label: Warp Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/warp-text
+list:
+- label: Item
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/item
+login-page:
+- label: Signup Form
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/signup-form
+magnetic-button:
+- label: Magnetic Button
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/magnetic-button
+- label: Magnet
+  source: react-bits
+  url: https://reactbits.dev/animations/magnet
+marquee:
+- label: Marquee
+  source: magic-ui
+  url: https://magicui.design/docs/components/marquee
+- label: Infinite Moving Cards
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/infinite-moving-cards
+- label: Logo Loop
+  source: react-bits
+  url: https://reactbits.dev/animations/logo-loop
+marquee-3d:
+- label: 3D Marquee
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/3d-marquee
+- label: Grid Motion
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/grid-motion
+masked-reveal:
+- label: Text Reveal Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/text-reveal-card
+masonry:
+- label: Masonry
+  source: react-bits
+  url: https://reactbits.dev/components/masonry
+matrix-rain:
+- label: Glyph Matrix
+  source: magic-ui
+  url: https://magicui.design/docs/components/glyph-matrix
+- label: Letter Glitch
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/letter-glitch
+mega-menu:
+- label: Navbar Menu
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/navbar-menu
+menubar:
+- label: Menubar
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/menubar
+mesh-gradient:
+- label: Background Gradient
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-gradient
+- label: Background Gradient Animation
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-gradient-animation
+- label: Color Bends
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/color-bends
+metaballs:
+- label: Ballpit
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/ballpit
+- label: Ferrofluid
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/ferrofluid
+- label: Meta Balls
+  source: react-bits
+  url: https://reactbits.dev/animations/meta-balls
+meteors:
+- label: Meteors
+  source: magic-ui
+  url: https://magicui.design/docs/components/meteors
+- label: Meteors
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/meteors
+- label: Shooting Stars And Stars Background
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/shooting-stars-and-stars-background
+multi-step-form:
+- label: Questionnaire
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/questionnaire
+navbar-dasar:
+- label: Navigation Menu
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/navigation-menu
+neon-text:
+- label: Neon Glyphs
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/neon-glyphs
+- label: Neon Logo
+  source: react-bits
+  url: https://reactbits.dev/animations/neon-logo
+number-input:
+- label: Counter
+  source: react-bits
+  url: https://reactbits.dev/components/counter
+number-ticker:
+- label: Number Ticker
+  source: magic-ui
+  url: https://magicui.design/docs/components/number-ticker
+orbit:
+- label: Icon Cloud
+  source: magic-ui
+  url: https://magicui.design/docs/components/icon-cloud
+- label: Orbiting Circles
+  source: magic-ui
+  url: https://magicui.design/docs/components/orbiting-circles
+- label: Orbit Images
+  source: react-bits
+  url: https://reactbits.dev/animations/orbit-images
+otp-input:
+- label: Input Otp
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/input-otp
+outline-fill-text:
+- label: Stroke Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/stroke-text
+page-curl:
+- label: Sticker Peel
+  source: react-bits
+  url: https://reactbits.dev/animations/sticker-peel
+pagination:
+- label: Pagination
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/pagination
+parallax:
+- label: Parallax Hero Images
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/parallax-hero-images
+parallax-columns:
+- label: Parallax Scroll
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/parallax-scroll
+- label: Drift Wall
+  source: react-bits
+  url: https://reactbits.dev/components/drift-wall
+particle-network:
+- label: Particles
+  source: magic-ui
+  url: https://magicui.design/docs/components/particles
+- label: Antigravity
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/antigravity
+- label: Particles
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/particles
+- label: Swarm Cursor
+  source: react-bits
+  url: https://reactbits.dev/animations/swarm-cursor
+particle-text:
+- label: Ascii Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/ascii-text
+- label: Particle Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/particle-text
+particles-3d:
+- label: Floating 3D Particles
+  source: magic-ui
+  url: https://magicui.design/docs/components/floating-3d-particles
+- label: Galaxy
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/galaxy
+path-drawing:
+- label: Google Gemini Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/google-gemini-effect
+pixel-transition:
+- label: Pixel Image
+  source: magic-ui
+  url: https://magicui.design/docs/components/pixel-image
+- label: Pixelated Canvas
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/pixelated-canvas
+- label: Acid Squares
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/acid-squares
+- label: Pixel Blast
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/pixel-blast
+- label: Pixel Card
+  source: react-bits
+  url: https://reactbits.dev/components/pixel-card
+- label: Pixel Swap
+  source: react-bits
+  url: https://reactbits.dev/animations/pixel-swap
+- label: Pixel Transition
+  source: react-bits
+  url: https://reactbits.dev/animations/pixel-transition
+plasma:
+- label: Balatro
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/balatro
+- label: Plasma
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/plasma
+- label: Plasma Wave
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/plasma-wave
+popover:
+- label: Popover
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/popover
+product-configurator:
+- label: Model Viewer
+  source: react-bits
+  url: https://reactbits.dev/components/model-viewer
+progress:
+- label: Progress
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/progress
+radio-group:
+- label: Radio Group
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/radio-group
+raymarching:
+- label: Prism
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/prism
+reasoning-trace:
+- label: Trace
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/trace
+resizable-panels:
+- label: Resizable
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/resizable
+retro-grid:
+- label: Retro Grid
+  source: magic-ui
+  url: https://magicui.design/docs/components/retro-grid
+- label: Grid Scan
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/grid-scan
+retro-os:
+- label: Crt Warp
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/crt-warp
+ripple:
+- label: Ripple
+  source: magic-ui
+  url: https://magicui.design/docs/components/ripple
+- label: Ripple Button
+  source: magic-ui
+  url: https://magicui.design/docs/components/ripple-button
+- label: Ripple Button Shader
+  source: magic-ui
+  url: https://magicui.design/docs/components/ripple-button-shader
+ripple-background:
+- label: Background Ripple Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/background-ripple-effect
+- label: Magic Rings
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/magic-rings
+- label: Radar
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/radar
+rotating-words:
+- label: Word Rotate
+  source: magic-ui
+  url: https://magicui.design/docs/components/word-rotate
+- label: Container Text Flip
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/container-text-flip
+- label: Flip Words
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/flip-words
+- label: Layout Text Flip
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/layout-text-flip
+- label: Rotating Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/rotating-text
+- label: Text Loop
+  source: react-bits
+  url: https://reactbits.dev/text-animations/text-loop
+scramble-text:
+- label: Hyper Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/hyper-text
+- label: Encrypted Text
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/encrypted-text
+- label: Evervault Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/evervault-card
+- label: Decrypted Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/decrypted-text
+- label: Scrambled Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/scrambled-text
+- label: Shuffle
+  source: react-bits
+  url: https://reactbits.dev/text-animations/shuffle
+- label: Tech Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/tech-text
+scroll-area:
+- label: Scroll Area
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/scroll-area
+- label: Progressive Blur
+  source: magic-ui
+  url: https://magicui.design/docs/components/progressive-blur
+- label: Gradual Blur
+  source: react-bits
+  url: https://reactbits.dev/animations/gradual-blur
+scroll-perspective:
+- label: Container Scroll Animation
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/container-scroll-animation
+- label: Hero Parallax
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/hero-parallax
+- label: Macbook Scroll
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/macbook-scroll
+scroll-pinning:
+- label: Sticky Scroll Reveal
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/sticky-scroll-reveal
+scroll-progress-circle:
+- label: Scroll Progress
+  source: magic-ui
+  url: https://magicui.design/docs/components/scroll-progress
+scroll-reveal:
+- label: Blur Fade
+  source: magic-ui
+  url: https://magicui.design/docs/components/blur-fade
+- label: Animated Content
+  source: react-bits
+  url: https://reactbits.dev/animations/animated-content
+- label: Fade Content
+  source: react-bits
+  url: https://reactbits.dev/animations/fade-content
+- label: Scroll Float
+  source: react-bits
+  url: https://reactbits.dev/text-animations/scroll-float
+- label: Scroll Reveal
+  source: react-bits
+  url: https://reactbits.dev/text-animations/scroll-reveal
+scroll-text-reveal:
+- label: Dia Text Reveal
+  source: magic-ui
+  url: https://magicui.design/docs/components/dia-text-reveal
+- label: Text Reveal
+  source: magic-ui
+  url: https://magicui.design/docs/components/text-reveal
+scroll-velocity:
+- label: Scroll Based Velocity
+  source: magic-ui
+  url: https://magicui.design/docs/components/scroll-based-velocity
+- label: Scroll Velocity
+  source: react-bits
+  url: https://reactbits.dev/text-animations/scroll-velocity
+scroll-zoom:
+- label: Scroll Expand
+  source: react-bits
+  url: https://reactbits.dev/animations/scroll-expand
+search-field:
+- label: Placeholders And Vanish Input
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/placeholders-and-vanish-input
+segmented-control:
+- label: Toggle Group
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/toggle-group
+select:
+- label: Native Select
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/native-select
+- label: Select
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/select
+separator:
+- label: Separator
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/separator
+shared-element:
+- label: Expandable Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/expandable-card
+shine-button:
+- label: Shimmer Button
+  source: magic-ui
+  url: https://magicui.design/docs/components/shimmer-button
+- label: Shiny Button
+  source: magic-ui
+  url: https://magicui.design/docs/components/shiny-button
+shiny-text:
+- label: Animated Shiny Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/animated-shiny-text
+- label: Shiny Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/shiny-text
+shrinking-navbar:
+- label: Resizable Navbar
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/resizable-navbar
+sidebar:
+- label: Sidebar
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/sidebar
+- label: Sidebar
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/sidebar
+silk:
+- label: Ghost Fibers
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/ghost-fibers
+- label: Liquid Ether
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/liquid-ether
+- label: Silk
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/silk
+- label: Strands
+  source: react-bits
+  url: https://reactbits.dev/animations/strands
+skeleton:
+- label: Skeleton
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/skeleton
+snow-rain:
+- label: Pixel Snow
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/pixel-snow
+sparkles-text:
+- label: Sparkles Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/sparkles-text
+- label: Sparkles
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/sparkles
+spinner-variants:
+- label: Spinner
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/spinner
+- label: Loader
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/loader
+split-flap:
+- label: Text Flipping Board
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/text-flipping-board
+- label: Split Flap Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/split-flap-text
+split-text:
+- label: Text Animate
+  source: magic-ui
+  url: https://magicui.design/docs/components/text-animate
+- label: Text Generate Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/text-generate-effect
+- label: Split Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/split-text
+spotlight:
+- label: Spotlight
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/spotlight
+spotlight-card:
+- label: Magic Card
+  source: magic-ui
+  url: https://magicui.design/docs/components/magic-card
+- label: Card Spotlight
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/card-spotlight
+- label: Chroma Grid
+  source: react-bits
+  url: https://reactbits.dev/components/chroma-grid
+- label: Spotlight Card
+  source: react-bits
+  url: https://reactbits.dev/components/spotlight-card
+spotlight-text:
+- label: Svg Mask Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/svg-mask-effect
+- label: Text Hover Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/text-hover-effect
+- label: True Focus
+  source: react-bits
+  url: https://reactbits.dev/text-animations/true-focus
+stacking-cards:
+- label: Scroll Stack
+  source: react-bits
+  url: https://reactbits.dev/components/scroll-stack
+starfield-warp:
+- label: Warp Background
+  source: magic-ui
+  url: https://magicui.design/docs/components/warp-background
+- label: Container Cover
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/container-cover
+- label: Glowing Stars Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/glowing-stars-effect
+stateful-button:
+- label: Stateful Button
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/stateful-button
+step-loader:
+- label: Multi Step Loader
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/multi-step-loader
+stepper:
+- label: Stepper
+  source: react-bits
+  url: https://reactbits.dev/components/stepper
+swipe-cards:
+- label: Card Stack
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/card-stack
+switch:
+- label: Switch
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/switch
+tabs:
+- label: Tabs
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/tabs
+- label: Tabs
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/tabs
+terminal:
+- label: Terminal
+  source: magic-ui
+  url: https://magicui.design/docs/components/terminal
+- label: Terminal
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/terminal
+- label: Faulty Terminal
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/faulty-terminal
+testimonials:
+- label: Animated Testimonials
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/animated-testimonials
+text-field:
+- label: Field
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/field
+- label: Input
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/input
+- label: Input Group
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/input-group
+- label: Curved Input
+  source: react-bits
+  url: https://reactbits.dev/components/curved-input
+text-morph:
+- label: Morphing Text
+  source: magic-ui
+  url: https://magicui.design/docs/components/morphing-text
+text-pressure:
+- label: Text Pressure
+  source: react-bits
+  url: https://reactbits.dev/text-animations/text-pressure
+- label: Variable Proximity
+  source: react-bits
+  url: https://reactbits.dev/text-animations/variable-proximity
+text-roll:
+- label: Echo Text
+  source: react-bits
+  url: https://reactbits.dev/text-animations/echo-text
+textarea:
+- label: Textarea
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/textarea
+tilt-card:
+- label: 3D Pin
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/3d-pin
+- label: Comet Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/comet-card
+- label: Wobble Card
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/wobble-card
+- label: Tilted Card
+  source: react-bits
+  url: https://reactbits.dev/components/tilted-card
+timeline:
+- label: Timeline
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/timeline
+toast:
+- label: Sonner
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/sonner
+- label: Toast
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/toast
+toggle-button:
+- label: Toggle
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/toggle
+tooltip:
+- label: Tooltip
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/tooltip
+- label: Animated Tooltip
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/animated-tooltip
+topography:
+- label: Line Spiral
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/line-spiral
+- label: Topography
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/topography
+tracing-beam:
+- label: Tracing Beam
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/tracing-beam
+tree-view:
+- label: File Tree
+  source: magic-ui
+  url: https://magicui.design/docs/components/file-tree
+- label: Folder
+  source: react-bits
+  url: https://reactbits.dev/components/folder
+tunnel:
+- label: Light Tunnel
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/light-tunnel
+typewriter:
+- label: Typing Animation
+  source: magic-ui
+  url: https://magicui.design/docs/components/typing-animation
+- label: Typewriter Effect
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/typewriter-effect
+- label: Text Type
+  source: react-bits
+  url: https://reactbits.dev/text-animations/text-type
+typography:
+- label: Typography
+  source: shadcn-ui
+  url: https://ui.shadcn.com/docs/components/typography
+vertical-nav:
+- label: Flowing Menu
+  source: react-bits
+  url: https://reactbits.dev/components/flowing-menu
+- label: Line Sidebar
+  source: react-bits
+  url: https://reactbits.dev/components/line-sidebar
+video-player:
+- label: Hero Video Dialog
+  source: magic-ui
+  url: https://magicui.design/docs/components/hero-video-dialog
+voice-orb:
+- label: Orb
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/orb
+water-surface:
+- label: Raindrop Shader
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/raindrop-shader
+- label: Ripple Distortion
+  source: react-bits
+  url: https://reactbits.dev/animations/ripple-distortion
+wave-lines:
+- label: Wavy Background
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/wavy-background
+- label: Floating Lines
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/floating-lines
+- label: Gradient Waves
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/gradient-waves
+- label: Line Waves
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/line-waves
+- label: Pattern Waves
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/pattern-waves
+- label: Shape Waves
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/shape-waves
+- label: Sliced Waves
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/sliced-waves
+- label: Threads
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/threads
+- label: Waves
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/waves
+- label: Web Threads
+  source: react-bits
+  url: https://reactbits.dev/backgrounds/web-threads
+wavy-text:
+- label: Squiggly Text
+  source: aceternity-ui
+  url: https://ui.aceternity.com/components/squiggly-text
+wheel-picker:
+- label: Option Wheel
+  source: react-bits
+  url: https://reactbits.dev/components/option-wheel

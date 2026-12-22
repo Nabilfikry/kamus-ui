@@ -1,0 +1,13 @@
+---
+title: "Resizable Panels"
+summary: "Dua panel yang ukurannya diatur dengan menyeret garis pemisah."
+aliases: ["Split View", "Split Pane", "Resizable", "Window Splitter"]
+keywords: ["garis geser", "bagi layar", "panel kiri kanan", "ubah lebar"]
+tags: ["geser", "halaman", "membesar"]
+use: ["Editor, email, dan alat kerja", "Isi yang kebutuhan ruangnya berbeda tiap orang"]
+avoid: ["Halaman bacaan", "Layar HP"]
+a11y: ["Pemisah memakai role=\"separator\" dan bisa digeser dengan panah."]
+libraries: ["react-resizable-panels", "shadcn/ui"]
+refs: [{"label": "WAI-ARIA APG: Window Splitter", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/windowsplitter/"}]
+---
+Pointer capture menjaga gerakan tetap terbaca meski kursor keluar dari garis tipis. Batas minimum mencegah panel menghilang tanpa sengaja.

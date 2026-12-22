@@ -1,0 +1,16 @@
+---
+title: Glassmorphism
+summary: Permukaan tembus pandang seperti kaca buram dengan latar yang terlihat samar.
+aliases: [Frosted Glass, Glass UI, Backdrop Blur]
+keywords: [kartu efek kaca, transparan, buram, blur, tembus pandang, ios]
+tags: [kartu]
+use: [Bilah atau panel yang mengambang di atas gambar, Menjaga konteks latar tetap terasa]
+avoid: [Latar polos karena efeknya tidak terlihat, Teks kecil di atas latar yang ramai]
+a11y: [Ukur kontras teks pada bagian latar yang paling terang., Sediakan warna solid bila pengguna mengurangi transparansi.]
+libraries: [CSS, Tailwind CSS]
+related: [neumorphism, spotlight, color-contrast]
+refs: [{label: "MDN: backdrop-filter", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"}]
+---
+`backdrop-filter: blur()` mengaburkan apa pun yang ada di belakang elemen. Warna semi-transparan di atasnya menjaga teks tetap terbaca, dan garis tepi tipis mempertegas bentuk kacanya.
+
+Efek ini cukup berat bagi GPU. Batasi jumlah dan luasnya, terutama di ponsel.

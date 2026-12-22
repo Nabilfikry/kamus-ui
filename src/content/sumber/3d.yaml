@@ -1,0 +1,186 @@
+- name: "A-Frame"
+  url: https://aframe.io
+  stack: [Web Components]
+  description: "Membuat pengalaman 3D dan VR dengan HTML."
+- name: "ambientCG"
+  url: https://ambientcg.com
+  stack: [3D]
+  description: "Material dan tekstur PBR."
+  access: [gratis]
+- name: "Babylon.js"
+  url: https://www.babylonjs.com
+  stack: [JavaScript]
+  description: "Mesin 3D dan game di browser."
+- name: "Blender"
+  url: https://www.blender.org
+  stack: [Desain]
+  description: "Aplikasi modeling, animasi, dan render 3D."
+- name: "CesiumJS"
+  url: https://cesium.com/platform/cesiumjs
+  stack: [JavaScript]
+  description: "Globe dan peta 3D di browser."
+  access: [open-source, gratis]
+- name: "COBE"
+  url: https://cobe.vercel.app
+  stack: [JavaScript]
+  description: "Globe WebGL berukuran sekitar 5 kB."
+- name: "Drei"
+  url: https://drei.docs.pmnd.rs
+  stack: [React]
+  description: "Kumpulan pembantu untuk React Three Fiber."
+- name: "globe.gl"
+  url: https://globe.gl
+  stack: [JavaScript, React]
+  description: "Visualisasi data di atas globe 3D."
+  access: [open-source, gratis]
+- name: "gltfjsx"
+  url: https://gltf.pmnd.rs
+  stack: [React]
+  description: "Mengubah model GLTF menjadi komponen React."
+- name: "Kenney"
+  url: https://kenney.nl
+  stack: [Aset]
+  description: "Aset permainan 2D dan 3D."
+  access: [gratis]
+- name: "LYGIA"
+  url: https://lygia.xyz
+  stack: [GLSL]
+  description: "Pustaka fungsi shader lintas bahasa."
+- name: "Meshy"
+  url: https://www.meshy.ai
+  stack: [AI]
+  description: "Membuat model 3D dari teks atau gambar."
+- name: "Mixamo"
+  url: https://www.mixamo.com
+  stack: [Aset]
+  description: "Karakter 3D dan animasi gerak tubuh."
+- name: "model-viewer"
+  url: https://modelviewer.dev
+  stack: [Web Components]
+  description: "Menampilkan model 3D dan AR lewat satu elemen HTML."
+- name: "OGL"
+  url: https://oframe.github.io/ogl
+  stack: [JavaScript]
+  description: "Library WebGL kecil untuk efek khusus."
+  access: [gratis]
+- name: "Paper Shaders"
+  url: https://shaders.paper.design
+  stack: [React, JavaScript]
+  description: "Kumpulan shader latar siap pakai."
+- name: "PlayCanvas"
+  url: https://playcanvas.com
+  stack: [JavaScript]
+  description: "Mesin dan editor 3D berbasis web."
+  access: [open-source, gratis, berbayar]
+- name: "Poimandres"
+  url: https://pmnd.rs
+  stack: [React]
+  description: "Komunitas di balik React Three Fiber, Drei, dan Zustand."
+- name: "Poly Haven"
+  url: https://polyhaven.com
+  stack: [3D]
+  description: "HDRI, tekstur, dan model 3D."
+  access: [gratis]
+- name: "Poly Pizza"
+  url: https://poly.pizza
+  stack: [3D]
+  description: "Model 3D low-poly."
+  access: [gratis]
+- name: "Quaternius"
+  url: https://quaternius.com
+  stack: [Aset]
+  description: "Paket model 3D low-poly."
+  access: [gratis]
+- name: "Rapier"
+  url: https://rapier.rs
+  stack: [JavaScript]
+  description: "Mesin fisika 2D dan 3D yang cepat."
+  access: [open-source, gratis]
+- name: "React Postprocessing"
+  url: https://react-postprocessing.docs.pmnd.rs
+  stack: [React]
+  description: "Efek bloom, noise, dan lainnya untuk adegan 3D."
+- name: "React Three Fiber"
+  url: https://r3f.docs.pmnd.rs
+  stack: [React]
+  description: "Menulis adegan Three.js sebagai komponen React."
+- name: "React Three Rapier"
+  url: https://pmndrs.github.io/react-three-rapier
+  stack: [React]
+  description: "Fisika 3D untuk React Three Fiber."
+- name: "Shadertoy"
+  url: https://www.shadertoy.com
+  stack: [GLSL]
+  description: "Komunitas dan editor shader di browser."
+- name: "Sketchfab"
+  url: https://sketchfab.com
+  stack: [3D]
+  description: "Pustaka model 3D yang bisa ditampilkan di web."
+- name: "Spline"
+  url: https://spline.design
+  stack: [Desain, React]
+  description: "Alat desain 3D yang bisa ditanam di web."
+  access: [gratis, berbayar]
+- name: "The Book of Shaders"
+  url: https://thebookofshaders.com
+  stack: [GLSL]
+  description: "Pengantar bertahap untuk menulis shader."
+- name: "Theatre.js"
+  url: https://www.theatrejs.com
+  stack: [JavaScript, React]
+  description: "Editor timeline untuk animasi web dan 3D."
+- name: "Three.js"
+  url: https://threejs.org
+  stack: [JavaScript]
+  description: "Library 3D utama untuk web."
+- name: "Three.js Examples"
+  url: https://threejs.org/examples
+  stack: [JavaScript]
+  description: "Ratusan contoh resmi Three.js beserta kodenya."
+- name: "Three.js Journey"
+  url: https://threejs-journey.com
+  stack: [JavaScript, React]
+  description: "Kursus Three.js dari dasar sampai mahir."
+  access: [gratis]
+- name: "Threlte"
+  url: https://threlte.xyz
+  stack: [Svelte]
+  description: "Membuat adegan Three.js dengan komponen Svelte."
+- name: "TresJS"
+  url: https://tresjs.org
+  stack: [Vue]
+  description: "Membuat adegan Three.js dengan komponen Vue."
+  access: [open-source]
+- name: "Triplex"
+  url: https://triplex.dev
+  stack: [React]
+  description: "Editor visual untuk adegan React Three Fiber."
+  access: [open-source]
+- name: "Tripo"
+  url: https://www.tripo3d.ai
+  stack: [AI]
+  description: "Membuat model 3D dari teks atau gambar."
+  access: [gratis, berbayar]
+- name: "Unicorn Studio"
+  url: https://www.unicorn.studio
+  stack: [Desain]
+  description: "Alat visual untuk membuat efek WebGL."
+  access: [gratis, berbayar]
+- name: "Vanta.js"
+  url: https://www.vantajs.com
+  stack: [JavaScript]
+  description: "Latar 3D beranimasi yang mudah dipasang."
+- name: "Vectary"
+  url: https://www.vectary.com
+  stack: [Desain]
+  description: "Platform desain 3D dan AR di browser."
+  access: [gratis, berbayar]
+- name: "Womp"
+  url: https://womp.com
+  stack: [Desain]
+  description: "Alat desain 3D di browser yang mudah dipelajari."
+  access: [gratis, berbayar]
+- name: "zdog"
+  url: https://zzz.dog
+  stack: [JavaScript]
+  description: "Gambar semu 3D bergaya datar."

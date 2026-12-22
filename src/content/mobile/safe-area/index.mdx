@@ -1,0 +1,12 @@
+---
+title: "Safe Area"
+summary: "Ruang aman supaya isi tidak tertutup notch, sudut, atau garis gestur."
+aliases: ["Safe Area Insets", "Notch", "Edge-to-edge"]
+keywords: ["poni layar", "sudut bulat", "garis bawah iphone", "viewport-fit"]
+tags: ["halaman"]
+use: ["Aplikasi web layar penuh", "Bilah yang menempel di tepi layar"]
+avoid: ["Memberi jarak di semua sisi tanpa melihat kebutuhan"]
+a11y: ["Tombol tidak bertumpuk dengan area gestur sistem."]
+refs: [{"label": "MDN: env()", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/env"}]
+---
+Latar boleh mengisi seluruh layar, tetapi isi mengikuti env(safe-area-inset-*). Nilainya baru terisi bila meta viewport memakai viewport-fit=cover.

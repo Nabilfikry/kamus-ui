@@ -1,0 +1,14 @@
+---
+title: Tooltip
+summary: Label kecil yang muncul saat elemen disorot atau difokus untuk menjelaskan fungsinya.
+aliases: [Infotip, Hint]
+keywords: [petunjuk, keterangan ikon, muncul saat hover, balon teks]
+tags: [hover, teks, memudar]
+use: [Tombol ikon tanpa label, Menampilkan pintasan keyboard]
+avoid: [Informasi penting yang wajib dibaca, Isi yang bisa diklik di dalamnya]
+a11y: [Harus muncul juga saat elemen difokus lewat keyboard., Tetap beri aria-label pada tombol ikon., Layar sentuh tidak punya hover sehingga jangan andalkan tooltip.]
+libraries: [Radix UI, Base UI, Floating UI]
+related: [floating-dock, focus-visible, dialog]
+refs: [{label: WAI-ARIA Tooltip Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/"}]
+---
+Tooltip menunggu sebentar sebelum muncul agar tidak berkedip saat kursor hanya lewat. Setelah satu tooltip terbuka, tooltip di sebelahnya muncul seketika karena pengguna jelas sedang mencari informasi.

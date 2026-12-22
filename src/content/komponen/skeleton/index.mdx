@@ -1,0 +1,14 @@
+---
+title: Skeleton Loading
+summary: Kerangka abu-abu yang menempati posisi konten selama datanya masih dimuat.
+aliases: [Skeleton Screen, Content Placeholder, Shimmer]
+keywords: [memuat, loading, kotak abu-abu, kerangka, berkilau]
+tags: [otomatis, kartu, menyala]
+use: [Bentuk konten sudah bisa ditebak, Waktu muat sekitar satu sampai beberapa detik]
+avoid: [Pemuatan di bawah 300 milidetik karena hanya berkedip, Proses panjang yang butuh persentase kemajuan]
+a11y: [Tandai wadahnya dengan aria-busy selama memuat., Sembunyikan kotak kerangka dari pembaca layar.]
+libraries: [shadcn/ui, Tailwind CSS]
+related: [doherty-threshold, crossfade, marquee]
+refs: [{label: "NN/g: Skeleton Screens 101", url: "https://www.nngroup.com/articles/skeleton-screens/"}]
+---
+Ukuran kerangka harus sama dengan konten aslinya supaya halaman tidak bergeser saat data tiba. Kilau yang bergerak memberi tanda bahwa proses masih berjalan.

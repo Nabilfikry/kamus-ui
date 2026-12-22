@@ -1,0 +1,13 @@
+---
+title: "Cloth Simulation"
+summary: "Kain yang berkibar ditiup angin dan bereaksi saat disentuh."
+aliases: ["Flag Wave", "Fabric Simulation", "Soft Body", "Verlet Cloth"]
+keywords: ["bendera berkibar", "kain", "tirai tertiup"]
+tags: ["otomatis", "geser", "gambar", "bergerak", "3d"]
+full: true
+use: ["Bendera, mode, dan poster"]
+avoid: ["Kain dalam jumlah banyak"]
+a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
+libraries: ["Three.js", "React Three Fiber", "drei"]
+---
+Kain adalah jaring titik yang dihubungkan pegas. Setiap frame, titik digerakkan oleh angin dan gravitasi, lalu jaraknya dikembalikan ke panjang semula.

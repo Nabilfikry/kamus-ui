@@ -1,0 +1,16 @@
+---
+title: Spring
+summary: Gerakan yang meniru pegas sehingga elemen berhenti secara alami, kadang sedikit memantul.
+aliases: [Spring Physics, Elastic, Bouncy]
+keywords: [pegas, memantul, kenyal, fisika, membal]
+tags: [klik, kartu, bergerak]
+use: [Elemen yang digeser atau dilempar pengguna, Animasi yang bisa dipotong di tengah jalan]
+avoid: [Antarmuka serius dengan pantulan berlebihan, Perubahan warna atau opasitas]
+a11y: [Pantulan besar bisa mengganggu sehingga hormati reduced motion.]
+libraries: [Motion, React Spring, GSAP]
+related: [shape-morphing, magnetic-button, tabs]
+refs: [{label: "Motion: transitions", url: "https://motion.dev/docs/react-transitions"}]
+---
+Pegas tidak punya durasi tetap. Geraknya ditentukan oleh `stiffness` (kekakuan), `damping` (redaman), dan `mass` (berat benda). Redaman kecil membuatnya memantul lebih lama.
+
+Kelebihannya terlihat saat arah berubah mendadak. Pegas meneruskan kecepatan terakhir, sedangkan animasi berdurasi tetap akan terasa tersentak.

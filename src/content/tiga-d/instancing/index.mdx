@@ -1,0 +1,13 @@
+---
+title: "Instancing"
+summary: "Ribuan benda serupa digambar dalam satu perintah."
+aliases: ["InstancedMesh", "GPU Instancing", "Mass Rendering"]
+keywords: ["ribuan kotak", "banyak benda ringan"]
+tags: ["otomatis", "kartu", "bergerak", "3d"]
+full: true
+use: ["Rumput, kerumunan, dan visualisasi data"]
+avoid: ["Benda yang semuanya berbeda bentuk"]
+a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
+libraries: ["Three.js", "React Three Fiber", "drei"]
+---
+GPU menerima satu bentuk dan daftar posisi, sehingga jumlah perintah gambar tetap satu. Tanpa ini, ribuan benda akan membuat frame rate jatuh.

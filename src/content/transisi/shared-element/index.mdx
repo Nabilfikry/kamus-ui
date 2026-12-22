@@ -1,0 +1,16 @@
+---
+title: Shared Element Transition
+summary: Elemen yang sama berpindah dari satu tampilan ke tampilan berikutnya sehingga konteksnya tidak putus.
+aliases: [Hero Animation, Magic Move, Matched Geometry]
+keywords: [gambar membesar, thumbnail ke detail, elemen berpindah, kartu ke detail]
+tags: [klik, kartu, berubah-bentuk, membesar]
+use: [Daftar menuju detail, Galeri foto menuju tampilan penuh]
+avoid: [Tampilan tujuan tidak memuat elemen yang sama, Jarak tempuhnya memotong seluruh layar]
+a11y: [Kembalikan fokus ke item asal setelah detail ditutup.]
+libraries: [Motion, View Transitions API]
+related: [shape-morphing, tabs, crossfade]
+refs: [{label: "MDN: View Transition API", url: "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"}]
+---
+Dua elemen diberi `layoutId` yang sama, satu di daftar dan satu di detail. Ketika yang satu hilang dan yang lain muncul, Motion menganimasikan selisih posisi dan ukurannya.
+
+View Transitions API menawarkan hasil serupa langsung dari browser lewat properti CSS `view-transition-name`.

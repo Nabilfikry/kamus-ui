@@ -1,0 +1,13 @@
+---
+title: "Sticky Sidebar"
+summary: "Kolom samping yang tetap terlihat selama isi utama digulir."
+aliases: ["Sticky Column", "Affix", "Fixed Aside"]
+keywords: ["menempel saat scroll", "ringkasan ikut turun", "kolom samping"]
+tags: ["scroll", "halaman"]
+full: true
+use: ["Ringkasan belanja dan daftar isi"]
+avoid: ["Kolom samping yang lebih tinggi dari layar"]
+a11y: ["Isi kolom tetap bisa dicapai dengan keyboard."]
+libraries: ["CSS position sticky"]
+---
+Sticky gagal bila salah satu induknya memakai overflow, atau bila kolomnya ikut meregang setinggi isi. Pakai align-self start untuk mengatasi yang kedua.

@@ -1,0 +1,16 @@
+---
+title: Crossfade
+summary: Konten lama memudar sementara konten baru muncul di tempat yang sama.
+aliases: [Fade Transition, Dissolve]
+keywords: [memudar, pudar, ganti isi, opasitas, bergantian]
+tags: [klik, gambar, memudar]
+use: [Mengganti isi panel yang ukurannya sama, Pengganti gerakan untuk reduced motion]
+avoid: [Perpindahan yang punya arah maju dan mundur, Ukuran konten lama dan baru jauh berbeda]
+a11y: [Aman bagi sebagian besar pengguna karena tidak ada perpindahan posisi.]
+libraries: [Motion, View Transitions API, CSS]
+related: [slide-transition, shared-element, reduced-motion]
+refs: [{label: "Motion: AnimatePresence", url: "https://motion.dev/docs/react-animate-presence"}]
+---
+React langsung membuang elemen yang tidak lagi dirender, sehingga animasi keluarnya tidak sempat terlihat. `AnimatePresence` menahan elemen lama sampai animasinya selesai.
+
+Sedikit `blur` membantu menyamarkan momen ketika kedua konten bertumpuk.

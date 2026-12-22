@@ -1,0 +1,13 @@
+---
+title: "Lazy Loading"
+summary: "Gambar baru diunduh ketika hampir terlihat."
+aliases: ["Deferred Loading", "Load on Scroll", "loading=lazy"]
+keywords: ["gambar muncul saat digulir", "muat belakangan"]
+tags: ["scroll", "gambar", "memudar"]
+use: ["Gambar di bawah layar pertama"]
+avoid: ["Gambar utama di layar pertama, karena memperlambat LCP"]
+a11y: ["Tempat gambar sudah disediakan supaya halaman tidak bergeser."]
+libraries: ["HTML loading", "Intersection Observer"]
+refs: [{"label": "MDN: Lazy loading", "url": "https://developer.mozilla.org/docs/Web/Performance/Guides/Lazy_loading"}]
+---
+Atribut loading lazy pada elemen img sudah cukup untuk kebanyakan kasus. Penghitung di contoh ini menunjukkan berapa gambar yang belum perlu diunduh.

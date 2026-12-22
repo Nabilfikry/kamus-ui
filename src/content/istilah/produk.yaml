@@ -1,0 +1,111 @@
+- name: "Microcopy"
+  aliases: ["UX Writing"]
+  definition: "Teks kecil di antarmuka, misalnya label tombol dan pesan galat."
+- name: "Voice and Tone"
+  aliases: ["Gaya Bahasa"]
+  definition: "Kepribadian tulisan yang tetap, dengan nada yang menyesuaikan keadaan."
+- name: "Plain Language"
+  aliases: ["Bahasa Sederhana"]
+  definition: "Tulisan yang langsung dipahami saat pertama dibaca."
+- name: "Content Strategy"
+  aliases: ["Strategi Konten"]
+  definition: "Rencana membuat, mengatur, dan merawat isi."
+- name: "Inverted Pyramid"
+  aliases: ["Piramida Terbalik"]
+  definition: "Menulis hal terpenting lebih dulu, lalu rinciannya."
+- name: "Content-first Design"
+  aliases: ["Isi Dulu"]
+  definition: "Merancang setelah isinya tersedia."
+- name: "Localization"
+  aliases: ["l10n"]
+  definition: "Menyesuaikan produk dengan bahasa dan budaya setempat."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Localization"
+- name: "Internationalization"
+  aliases: ["i18n"]
+  definition: "Menyiapkan produk supaya mudah diterjemahkan."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/Internationalization"
+- name: "Above the Fold"
+  aliases: ["Layar Pertama"]
+  definition: "Bagian halaman yang terlihat sebelum digulir."
+- name: "Call to Action"
+  aliases: ["CTA"]
+  definition: "Ajakan untuk melakukan tindakan utama."
+- name: "Value Proposition"
+  aliases: ["Nilai Utama"]
+  definition: "Alasan singkat mengapa orang harus memilih produk."
+- name: "Landing Page"
+  aliases: ["Halaman Arahan"]
+  definition: "Halaman dengan satu tujuan, biasanya dari iklan atau tautan."
+- name: "Conversion Rate"
+  aliases: ["CRO"]
+  definition: "Persentase pengunjung yang melakukan tindakan yang diharapkan."
+- name: "Bounce Rate"
+  aliases: ["Rasio Pentalan"]
+  definition: "Persentase kunjungan yang pergi tanpa berinteraksi."
+- name: "Click-through Rate"
+  aliases: ["CTR"]
+  definition: "Persentase orang yang mengeklik setelah melihat."
+- name: "Retention"
+  aliases: ["Retensi"]
+  definition: "Persentase pengguna yang kembali setelah waktu tertentu."
+- name: "Churn"
+  aliases: ["Tingkat Berhenti"]
+  definition: "Persentase pelanggan yang berhenti."
+- name: "Conversion Funnel"
+  aliases: ["Corong Konversi"]
+  definition: "Tahapan menuju pembelian atau pendaftaran, dan berapa orang yang tersisa di setiap tahap."
+- name: "North Star Metric"
+  aliases: ["Ukuran Utama"]
+  definition: "Satu angka yang paling mewakili nilai bagi pengguna."
+- name: "OKR dan KPI"
+  aliases: ["Target Kinerja"]
+  definition: "OKR adalah tujuan beserta hasil kunci, KPI adalah ukuran yang dipantau rutin."
+- name: "Minimum Viable Product"
+  aliases: ["MVP"]
+  definition: "Versi terkecil yang sudah bisa memberi pelajaran dari pengguna."
+- name: "Product-market Fit"
+  aliases: ["PMF"]
+  definition: "Produk memenuhi kebutuhan pasar dengan kuat."
+- name: "Aha Moment"
+  aliases: ["Aktivasi"]
+  definition: "Saat pengguna pertama kali merasakan manfaat produk."
+- name: "Product-led Growth"
+  aliases: ["PLG"]
+  definition: "Pertumbuhan yang didorong oleh pemakaian produk itu sendiri."
+- name: "Freemium"
+  aliases: ["Gratis Terbatas"]
+  definition: "Versi dasar gratis dengan fitur lanjutan berbayar."
+- name: "Paywall"
+  aliases: ["Dinding Berbayar"]
+  definition: "Pembatas yang meminta pembayaran untuk melanjutkan."
+- name: "Backlog"
+  aliases: ["Daftar Pekerjaan"]
+  definition: "Daftar hal yang akan dikerjakan, diurutkan menurut prioritas."
+- name: "Roadmap"
+  aliases: ["Peta Jalan"]
+  definition: "Rencana arah produk dalam beberapa waktu ke depan."
+- name: "RICE dan MoSCoW"
+  aliases: ["Penentuan Prioritas"]
+  definition: "Cara menilai mana yang dikerjakan lebih dulu."
+- name: "Agile"
+  aliases: ["Scrum", "Kanban"]
+  definition: "Cara kerja bertahap dengan masukan yang sering."
+- name: "Sprint"
+  aliases: ["Iterasi Kerja"]
+  definition: "Periode kerja singkat, biasanya satu atau dua minggu."
+- name: "Definition of Done"
+  aliases: ["DoD"]
+  definition: "Syarat bersama supaya pekerjaan dianggap tuntas."
+- name: "SEO"
+  aliases: ["Search Engine Optimization"]
+  definition: "Membuat halaman mudah ditemukan mesin pencari."
+  url: "https://developer.mozilla.org/en-US/docs/Glossary/SEO"
+- name: "Generative Engine Optimization"
+  aliases: ["GEO", "AEO"]
+  definition: "Membuat isi mudah dikutip oleh mesin jawaban AI."
+- name: "Dogfooding"
+  aliases: ["Pakai Produk Sendiri"]
+  definition: "Tim memakai produknya sendiri sehari-hari."
+- name: "Vibe Coding"
+  aliases: ["Prompt to App"]
+  definition: "Membuat aplikasi dengan menjelaskan keinginan kepada AI."

@@ -1,0 +1,202 @@
+- name: "Adobe Color"
+  url: https://color.adobe.com
+  stack: [Warna]
+  description: "Roda warna dan pemeriksa kontras."
+  access: [gratis]
+- name: "Adobe Fonts"
+  url: https://fonts.adobe.com
+  stack: [Font]
+  description: "Pustaka font untuk pelanggan Adobe."
+  access: [gratis]
+- name: "Collletttivo"
+  url: https://www.collletttivo.it
+  stack: [Font]
+  description: "Kolektif font terbuka dari Italia."
+  access: [open-source]
+- name: "Color Hunt"
+  url: https://colorhunt.co
+  stack: [Warna]
+  description: "Palet warna pilihan komunitas."
+- name: "Color Review"
+  url: https://color.review
+  stack: [Warna]
+  description: "Memeriksa kontras teks secara visual."
+- name: "Color Space"
+  url: https://mycolor.space
+  stack: [Warna]
+  description: "Palet dan gradien dari satu warna."
+- name: "ColorBrewer"
+  url: https://colorbrewer2.org
+  stack: [Warna]
+  description: "Palet untuk peta dan data."
+- name: "Coloring for Colorblindness"
+  url: https://davidmathlogic.com/colorblind
+  stack: [Warna]
+  description: "Menguji palet untuk buta warna."
+- name: "Contrast Checker"
+  url: https://webaim.org/resources/contrastchecker
+  stack: [Warna]
+  description: "Pemeriksa rasio kontras dari WebAIM."
+- name: "Coolors"
+  url: https://coolors.co
+  stack: [Warna]
+  description: "Pembuat palet warna cepat."
+  access: [gratis, berbayar]
+- name: "CSS Gradient"
+  url: https://cssgradient.io
+  stack: [Warna]
+  description: "Pembuat gradien CSS."
+  access: [gratis]
+- name: "Font Squirrel"
+  url: https://www.fontsquirrel.com
+  stack: [Font]
+  description: "Font berlisensi komersial dan pembuat webfont."
+- name: "Fontjoy"
+  url: https://fontjoy.com
+  stack: [Font]
+  description: "Membuat pasangan font dengan machine learning."
+- name: "Fontpair"
+  url: https://www.fontpair.co
+  stack: [Font]
+  description: "Contoh pasangan font."
+  access: [gratis, berbayar]
+- name: "Fontshare"
+  url: https://www.fontshare.com
+  stack: [Font]
+  description: "Font dari Indian Type Foundry."
+  access: [gratis]
+- name: "Fontsource"
+  url: https://fontsource.org
+  stack: [Font, npm]
+  description: "Font terbuka sebagai paket npm."
+  access: [open-source]
+- name: "Geist"
+  url: https://vercel.com/font
+  stack: [Font]
+  description: "Keluarga huruf dari Vercel."
+  access: [open-source, berbayar]
+- name: "Google Fonts"
+  url: https://fonts.google.com
+  stack: [Font]
+  description: "Pustaka font web terbuka."
+- name: "Happy Hues"
+  url: https://www.happyhues.co
+  stack: [Warna]
+  description: "Palet dengan contoh penerapannya."
+  access: [gratis]
+- name: "Huemint"
+  url: https://huemint.com
+  stack: [Warna]
+  description: "Pembuat palet sesuai konteks desain."
+- name: "Inter"
+  url: https://rsms.me/inter
+  stack: [Font]
+  description: "Huruf yang dirancang untuk layar."
+  access: [open-source, gratis]
+- name: "Khroma"
+  url: https://www.khroma.co
+  stack: [Warna]
+  description: "Kombinasi warna berdasarkan selera."
+- name: "Leonardo"
+  url: https://leonardocolor.io
+  stack: [Warna]
+  description: "Membuat skala warna berdasarkan rasio kontras."
+  access: [open-source]
+- name: "Mesh Gradient"
+  url: https://meshgradient.com
+  stack: [Warna]
+  description: "Pembuat gradien mesh."
+- name: "Modern Font Stacks"
+  url: https://modernfontstacks.com
+  stack: [Tipografi]
+  description: "Susunan font bawaan sistem per gaya."
+- name: "MyFonts"
+  url: https://www.myfonts.com
+  stack: [Font]
+  description: "Toko font dari banyak foundry."
+- name: "OKLCH Color Picker"
+  url: https://oklch.com
+  stack: [Warna]
+  description: "Memilih dan mengubah warna OKLCH."
+- name: "Open Color"
+  url: https://yeun.github.io/open-color
+  stack: [Warna]
+  description: "Skema warna untuk antarmuka."
+  access: [open-source]
+- name: "Open Foundry"
+  url: https://open-foundry.com
+  stack: [Font]
+  description: "Kurasi font terbuka."
+  access: [gratis]
+- name: "Paletton"
+  url: https://paletton.com
+  stack: [Warna]
+  description: "Menyusun skema warna dari roda warna."
+  access: [gratis]
+- name: "Pangram Pangram"
+  url: https://pangrampangram.com
+  stack: [Font]
+  description: "Foundry dengan huruf kontemporer."
+  access: [gratis]
+- name: "Radix Colors"
+  url: https://www.radix-ui.com/colors
+  stack: [Warna]
+  description: "Skala warna dengan peran di setiap langkah."
+- name: "Realtime Colors"
+  url: https://www.realtimecolors.com
+  stack: [Warna]
+  description: "Mencoba warna dan font di halaman nyata."
+  access: [gratis, berbayar]
+- name: "Tailwind Colors"
+  url: https://tailwindcss.com/docs/colors
+  stack: [Warna]
+  description: "Palet bawaan Tailwind CSS."
+- name: "The League of Moveable Type"
+  url: https://www.theleagueofmoveabletype.com
+  stack: [Font]
+  description: "Foundry font terbuka."
+  access: [open-source, gratis]
+- name: "tweakcn"
+  url: https://tweakcn.com
+  stack: [Warna, React]
+  description: "Penyunting tema visual untuk shadcn/ui."
+- name: "Type Scale"
+  url: https://typescale.com
+  stack: [Tipografi]
+  description: "Menghitung skala ukuran huruf."
+  access: [berbayar]
+- name: "UI Colors"
+  url: https://uicolors.app
+  stack: [Warna]
+  description: "Membuat skala warna Tailwind dari satu warna."
+- name: "uiGradients"
+  url: https://uigradients.com
+  stack: [Warna]
+  description: "Kumpulan gradien dua warna."
+- name: "Uncut"
+  url: https://uncut.wtf
+  stack: [Font]
+  description: "Katalog font terbuka kontemporer."
+- name: "Utopia"
+  url: https://utopia.fyi
+  stack: [Tipografi]
+  description: "Skala huruf dan jarak yang mengalir mengikuti layar."
+  access: [gratis]
+- name: "v-fonts"
+  url: https://v-fonts.com
+  stack: [Font]
+  description: "Penjelajah font variabel."
+  access: [open-source, gratis]
+- name: "Velvetyne"
+  url: https://velvetyne.fr
+  stack: [Font]
+  description: "Font terbuka yang eksperimental."
+- name: "Wakamai Fondue"
+  url: https://wakamaifondue.com
+  stack: [Tipografi]
+  description: "Memeriksa fitur di dalam file font."
+- name: "WebGradients"
+  url: https://webgradients.com
+  stack: [Warna]
+  description: "Gradien linear siap salin."
+  access: [gratis]

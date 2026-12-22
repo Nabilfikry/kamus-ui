@@ -1,0 +1,16 @@
+---
+title: Dialog
+summary: Jendela di atas halaman yang meminta perhatian penuh sebelum pengguna bisa melanjutkan.
+aliases: [Modal, Popup]
+keywords: [jendela, konfirmasi, muncul di tengah, overlay, layar gelap]
+tags: [klik, muncul, halaman, memudar]
+use: [Konfirmasi tindakan yang sulit dibatalkan, Formulir pendek yang masih terkait halaman saat ini]
+avoid: [Pesan informasi yang tidak butuh keputusan, Alur panjang yang lebih cocok menjadi halaman sendiri]
+a11y: [Fokus pindah ke dalam dialog dan tertahan di sana., Esc menutup dialog lalu fokus kembali ke pemicunya., Dialog wajib punya judul yang terbaca pembaca layar.]
+libraries: [Radix UI, Base UI, shadcn/ui]
+related: [drawer, shape-morphing, toast]
+refs: [{label: WAI-ARIA Dialog Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"}, {label: "MDN: elemen dialog", url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"}]
+---
+Saat dialog terbuka, halaman di belakangnya menjadi tidak aktif. Lapisan gelap memberi tanda bahwa konteksnya berpindah sementara.
+
+Beri nama tombol sesuai tindakannya. "Hapus proyek" lebih jelas daripada "Ya", karena pengguna sering membaca tombolnya saja.

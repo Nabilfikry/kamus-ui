@@ -1,0 +1,13 @@
+---
+title: "Dropdown Menu"
+summary: "Daftar tindakan yang muncul dari sebuah tombol."
+aliases: ["Action Menu", "Kebab Menu", "Overflow Menu"]
+keywords: ["menu titik tiga", "menu tindakan", "pilihan lain"]
+tags: ["klik", "menu"]
+use: ["Tindakan tambahan untuk satu objek", "Menghemat ruang di toolbar"]
+avoid: ["Memilih nilai form, pakai select", "Hanya satu atau dua tindakan"]
+a11y: ["Panah berpindah pilihan dan Esc menutup.", "Fokus kembali ke tombol pemicu."]
+libraries: ["Radix UI", "shadcn/ui", "Headless UI"]
+refs: [{"label": "WAI-ARIA APG: Menu Button", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/"}]
+---
+Menu dirender di luar wadahnya supaya tidak terpotong overflow, lalu diposisikan relatif terhadap tombol dan dibalik bila ruangnya habis.
