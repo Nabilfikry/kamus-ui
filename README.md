@@ -1,67 +1,69 @@
+<img src="public/favicon.svg" alt="" width="72">
+
 # Kamus UI
 
-Kamus dan portal frontend serta UI/UX berbahasa Indonesia. Cari nama komponen, animasi, chart, atau istilah lewat ciri-cirinya, coba langsung, lalu salin kode, prompt AI, atau efek suaranya.
+**Tahu bentuknya, lupa namanya?** Kamus UI membantu Anda menemukan nama komponen, animasi, chart, dan istilah frontend lewat ciri-cirinya. Lihat contohnya bergerak, atur nilainya, lalu salin kode atau prompt AI-nya.
 
-## Menjalankan
+Untuk frontend developer dan desainer UI/UX, seluruhnya berbahasa Indonesia.
 
-Butuh Node.js 22 atau lebih baru.
+## Masalah yang diselesaikan
 
-```bash
-npm install
-npm run dev
-```
+Library UI mudah dipakai kalau Anda sudah tahu apa yang dicari. Sering kali yang diingat hanya bentuknya: "tombol yang berubah jadi dialog", atau "bintik di latar yang menghindari kursor". Tanpa namanya, sulit mencari di Google, bertanya ke AI, atau menjelaskannya ke rekan tim.
 
-| Perintah | Kegunaan |
-|---|---|
-| `npm run dev` | Menjalankan di komputer sendiri |
-| `npm test` | Menguji pencarian, isi, URL playground, suara, dan kode yang disalin |
-| `npm run build` | Memeriksa tipe lalu membuat versi produksi di `dist/` |
-| `npm run preview` | Melihat hasil build |
-| `npm run check:coverage` | Membandingkan isi dengan daftar rujukan. Tambahkan `-- --semua` untuk rinciannya |
-| `npm run sync:registries` | Memperbarui daftar registry shadcn |
+Kamus UI mulai dari ciri-ciri itu, memberi tahu namanya, lalu mengantar Anda ke contoh, kode, dan library yang menyediakannya.
 
-## Beranda
+## Bedanya dengan library UI
 
-Hiasan 3D di beranda ada di `src/hero/`: `shapes.ts` berisi bentuk dan tempat tiap benda, `physics.ts` tumbukan dan tarikannya, dan `scene.ts` pengubah gambar 3D menjadi huruf ASCII. Animasinya berhenti saat di luar layar dan diam bila pengguna mengurangi gerakan.
+Kamus UI bukan pengganti shadcn/ui, Magic UI, atau React Bits. Kamus UI adalah petanya.
 
-## Menambah topik
+| | Library UI pada umumnya | Kamus UI |
+|---|---|---|
+| Titik awal | Nama komponen | Ciri-ciri, nama lain, atau nama |
+| Isi | Komponen buatan sendiri | Komponen, animasi, chart, gaya visual, prinsip, dan istilah |
+| Penjelasan | Cara memasang dan daftar props | Cara kerja, kapan dipakai, kapan dihindari, dan aksesibilitas |
+| Versi di tempat lain | Tidak dibahas | Ditautkan langsung ke halamannya |
+| Cara memakai | Pasang paket atau salin kode | Salin kode atau prompt AI |
 
-Buat satu folder di `src/content/<kategori>/<slug>/`. Topik langsung muncul di dokumentasi, pencarian, dan galeri.
+Kalau Anda butuh satu set komponen siap pakai dengan pembaruan versi, pakailah library UI. Bagian Sumber di Kamus UI membantu memilihnya.
 
-1. **`index.mdx`** (wajib). Salin frontmatter dari topik lain. Semua field wajib ada, tetapi daftarnya boleh kosong (`[]`). Isi di bawahnya menjadi bagian "Cara kerja".
-2. **`demo.tsx`** (opsional). Ekspor default berupa komponen React.
-3. **Playground** (opsional). Tambahkan `export const controls` di baris **paling bawah** `demo.tsx`. Nama tiap kontrol harus sama dengan nama prop, dan nilai awalnya harus sama dengan nilai default prop.
+## Isinya
 
-```tsx
-import type { Controls } from '@/lib/controls'
+| Bagian | Jumlah | Kegunaan |
+|---|---|---|
+| Topik | 529 | Penjelasan komponen, animasi, 3D, chart, layout, gaya visual, dan prinsip UX. 524 di antaranya punya demo dan kode |
+| Playground | 492 | Mengubah nilai demo. Kode dan alamat halamannya ikut berubah, jadi hasilnya bisa dibagikan |
+| Istilah | 1.092 | Arti singkat istilah CSS, JavaScript, performa, riset UX, tipografi, dan lainnya |
+| Sumber | 591 | Library, inspirasi, ikon, font, dan alat bantu, ditambah 614 registry shadcn |
+| Efek suara | 52 | Suara untuk klik, geser, dan notifikasi. Bisa diunduh, atau disalin sebagai prompt dan kode |
+| Prompt AI | – | Prompt untuk setiap topik, ditambah template untuk membuat, meninjau, dan memperbaiki antarmuka |
 
-export default function Contoh({ size = 40 }) {
-  return <div className="bg-primary" style={{ width: size, height: size }} />
-}
+Demo bisa dilihat dalam ukuran HP, tablet, dan desktop. Situsnya punya tema gelap dan terang.
 
-export const controls = {
-  size: { type: 'range', label: 'Ukuran', min: 20, max: 100, step: 5, default: 40, unit: ' px' },
-} satisfies Controls
-```
+## Fokus
 
-Jenis kontrol: `range`, `select`, `toggle`, `color`. Kode yang tampil di web berasal dari `demo.tsx` itu sendiri tanpa blok `controls`.
+- **Nama dulu, kode kemudian.** Setiap topik mencatat nama lain dan kata yang biasa dipakai orang saat lupa namanya.
+- **Bisa dicoba, bukan hanya dibaca.** Contoh berjalan langsung di halaman.
+- **Ditulis sendiri.** Demo, definisi, prompt, dan suara dibuat untuk proyek ini. Karya library lain dicapai lewat tautan ke situs aslinya. Deskripsi registry berasal dari direktori resmi shadcn/ui.
+- **Bisa dipakai semua orang.** Tiap topik memuat catatan aksesibilitas, dan animasi menghormati pengaturan pengurangan gerakan.
+- **Kelengkapan yang diukur.** Isinya dibandingkan dengan daftar komponen shadcn/ui, Magic UI, Aceternity UI, React Bits, Component Gallery, pola ARIA APG, Data to Viz, dan Laws of UX. Yang sengaja dilewati dicatat alasannya.
 
-Kata di `keywords` menentukan apakah topik bisa ditemukan lewat ciri-cirinya, jadi tulis seperti orang yang lupa namanya. Topik yang tidak lengkap membuat build gagal dengan pesan yang menyebutkan masalahnya.
+## Batasannya
 
-## Menambah isi lain
+- Contoh kode memakai React dan Tailwind CSS. Untuk Vue, Svelte, atau HTML biasa, gunakan prompt AI-nya.
+- Kamus UI tidak tersedia sebagai paket npm.
+- Istilah jaringan tingkat rendah, kriptografi, dan backend belum banyak dibahas.
+- Label gratis atau berbayar pada sumber bisa berubah. Periksa lagi di situs aslinya.
 
-| Isi | Berkas |
-|---|---|
-| Istilah | `src/content/istilah/<bidang>.yaml` |
-| Sumber | `src/content/sumber/<jenis>.yaml` |
-| Tautan ke komponen di library lain | `src/content/tautan.yaml` |
-| Template prompt AI | `src/content/prompts.ts` |
-| Efek suara | `src/lib/sounds.ts`, dan pemakaiannya per topik di `src/lib/topic-sounds.ts` |
+## Mengembangkan
 
-Semua suara dibuat dengan Web Audio dari resep di `sounds.ts`, jadi tidak ada berkas audio dari pihak lain. Pengunjung bisa mematikannya lewat ikon pengeras suara di atas.
+Cara menjalankan proyek, menambah isi, dan deploy ada di [setup.md](setup.md).
 
-Kategori diatur di `src/lib/topic.ts`, nama situs di `src/lib/site.ts`, dan warna di `src/index.css`.
+Dibangun dengan React, TypeScript, Vite, Tailwind CSS, MDX, Motion, dan Three.js.
 
-## Deploy ke Vercel
+## Lisensi
 
-Impor repositori ini di Vercel. Pengaturannya sudah ada di `vercel.json`, dan tidak ada environment variable yang dibutuhkan.
+Belum ditentukan.
+
+---
+
+Made by **navysaas**
