@@ -13,12 +13,11 @@ const sound = (id: string) => soundEnabled() && void playSound(id, 0.35).catch((
  * Komponen UI 3D dari huruf ASCII yang bisa didorong dan dilempar.
  * Hanya hiasan: semua topiknya juga ada di pencarian dan daftar kategori.
  */
-export function HeroStage() {
+export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPausedChange: (paused: boolean) => void }) {
   const canvas = useRef<HTMLCanvasElement>(null)
   const label = useRef<HTMLDivElement>(null)
   const stage = useRef<ReturnType<typeof createStage>>(null)
   const [ready, setReady] = useState(false)
-  const [paused, setPaused] = useState(false)
   const [slug, setSlug] = useState<string | null>(null)
   // Nama terakhir tetap ditulis selama labelnya memudar.
   const [name, setName] = useState('')
@@ -98,7 +97,7 @@ export function HeroStage() {
         <Button
           variant="ghost"
           size="icon"
-          onClick={() => setPaused(!paused)}
+          onClick={() => onPausedChange(!paused)}
           aria-label={paused ? 'Jalankan animasi' : 'Jeda animasi'}
           title={paused ? 'Jalankan animasi' : 'Jeda animasi'}
           className="absolute bottom-3 left-2 z-10 sm:left-4"

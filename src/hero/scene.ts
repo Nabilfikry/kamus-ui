@@ -1,9 +1,9 @@
 import {
-  CanvasTexture, Group, Mesh, NearestFilter, OrthographicCamera, PerspectiveCamera, PlaneGeometry, Plane, Raycaster, Scene, ShaderMaterial,
+  CanvasTexture, Group, Mesh, NearestFilter, NoBlending, OrthographicCamera, PerspectiveCamera, PlaneGeometry, Plane, Raycaster, Scene, ShaderMaterial,
   Vector2, Vector3, WebGLRenderer, WebGLRenderTarget, type Intersection,
 } from 'three'
 import { advance, createBody, type Ball, type Body, type World } from './physics'
-import { pieces, type Tint } from './shapes'
+import { pieces, type Piece, type Tint } from './shapes'
 
 const RAMP = ' .·:-=+*oaZ#8%@'
 export type Theme = 'dark' | 'light'
@@ -33,7 +33,7 @@ void main() {
 const ascii = {
   vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }`,
   // Alfa menyimpan dua hal: ada benda atau tidak, dan seberapa jauh benda itu berubah dari huruf menjadi padat.
-  fragmentShader: `varying vec2 vUv; uniform sampler2D view, glyphs; uniform vec2 size, cell; uniform vec3 ground; uniform float count, light;
+  fragmentShader: `varying vec2 vUv; uniform sampler2D view, glyphs; uniform vec2 size, cell; uniform float count, light;
 float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 void main() {
   vec2 px = vUv * size, id = floor(px / cell), mid = (id + .5) * cell;
@@ -50,9 +50,9 @@ void main() {
   vec2 local = fract(px / cell);
   float mask = texture2D(glyphs, vec2((index + local.x) / count, local.y)).r;
   vec3 tone = mix(c / max(max(c.r, max(c.g, c.b)), .001) * (.4 + .6 * lum + .15), mix(c, c / max(max(c.r, max(c.g, c.b)), .001) * .8, .55), light);
-  vec3 text = mix(ground, tone, mask);
   vec4 raw = texture2D(view, vUv);
-  gl_FragColor = vec4(reveal > hash(id + 9.) * .98 + .01 ? raw.rgb : text, 1.);
+  // Tembus pandang di luar benda, supaya latar bintik terlihat.
+  gl_FragColor = reveal > hash(id + 9.) * .98 + .01 ? vec4(raw.rgb, 1.) * step(.01, raw.a) : vec4(tone * mask, mask);
 }`,
 }
 
@@ -83,6 +83,7 @@ export interface StageEvents {
 
 interface Item {
   slug: string
+  piece: Piece
   body: Body
   group: Group
   reveal: { value: number }
@@ -90,7 +91,7 @@ interface Item {
 
 export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: boolean, events: StageEvents) {
   const host = canvas.parentElement!
-  const renderer = new WebGLRenderer({ canvas, powerPreference: 'high-performance' })
+  const renderer = new WebGLRenderer({ canvas, alpha: true, powerPreference: 'high-performance' })
   const scene = new Scene()
   const camera = new PerspectiveCamera(28, 1, 1, 60)
   const target = new WebGLRenderTarget(1, 1, { samples: 4 })
@@ -103,9 +104,7 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
   const time = { value: 0 }
   const items: Item[] = pieces().map((piece, i) => {
     const { scale } = piece
-    const home = new Vector3(...piece.home, 0)
-    // Datang dari luar layar, lalu saling bersenggolan sampai menempati tempatnya.
-    const body = createBody(piece.balls.map((b) => b.map((v) => v * scale) as Ball), home, home.clone().multiplyScalar(still ? 1 : 2.4).setZ(still ? 0 : -6 - i))
+    const body = createBody(piece.balls.map((b) => b.map((v) => v * scale) as Ball), new Vector3(), new Vector3())
     body.spin.set(Math.sin(i * 3.1) * 2, Math.cos(i * 1.9) * 2, Math.sin(i) * 1.5)
     const reveal = { value: 0 }
     const group = new Group()
@@ -115,16 +114,36 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
       group.add(new Mesh(geometry, new ShaderMaterial({ ...surface, uniforms: { tint: tints[tint], reveal, time, middle: { value: world.center } } })))
     }
     scene.add(group)
-    world.bodies.push(body)
-    return { slug: piece.slug, body, group, reveal }
+    return { slug: piece.slug, piece, body, group, reveal }
   })
+
+  /** Benda yang tampil pada lebar layar sekarang. */
+  let visible: Item[] = []
+  let wide: boolean | null = null
+  function arrange(next: boolean) {
+    if (next === wide) return
+    const first = wide === null
+    wide = next
+    visible = items.filter(({ piece }) => wide || piece.narrow)
+    world.bodies = visible.map((item) => item.body)
+    for (const item of items) {
+      item.group.visible = visible.includes(item)
+      const [x, y] = (wide ? undefined : item.piece.narrow) ?? item.piece.home
+      item.body.home.set(x, y, 0)
+      // Datang dari luar layar, lalu saling bersenggolan sampai menempati tempatnya.
+      if (first) item.body.position.set(x, y, 0).multiplyScalar(still ? 1 : 2.4).setZ(still ? 0 : -6 - items.indexOf(item))
+    }
+  }
 
   const screen = new ShaderMaterial({
     ...ascii,
     depthTest: false,
+    transparent: true,
+    premultipliedAlpha: true,
+    blending: NoBlending,
     uniforms: {
       view: { value: target.texture }, glyphs: { value: null }, size: { value: new Vector2() }, cell: { value: new Vector2() },
-      ground: { value: new Vector3() }, count: { value: RAMP.length }, light: { value: 0 },
+      count: { value: RAMP.length }, light: { value: 0 },
     },
   })
   const quad = new Scene().add(new Mesh(new PlaneGeometry(2, 2), screen))
@@ -138,7 +157,6 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
   function setTheme(next: Theme) {
     const p = palettes[next]
     for (const [name, uniform] of Object.entries(tints)) uniform.value.copy(rgb(p[name as Tint]))
-    screen.uniforms.ground.value.copy(rgb(p.ground))
     screen.uniforms.light.value = next === 'light' ? 1 : 0
     // Tanpa konversi warna: nilai yang ditulis sama dengan nilai yang tampil.
     const { x, y, z } = rgb(p.ground)
@@ -163,13 +181,14 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
     screen.uniforms.glyphs.value?.dispose()
     screen.uniforms.glyphs.value = glyphAtlas(cw, ch)
 
-    // Susunan benda selebar 10 dan setinggi 9 satuan: di kanan pada layar lebar, di bawah pada HP.
-    const wide = width >= 1024
-    const unit = wide ? Math.min((Math.min(width, 1700) * 0.56) / 9.8, height / 9.2) : Math.min(width / 9.8, (height * 0.5) / 9)
+    // Layar lebar: susunan 10 x 9 satuan di kanan. Layar sempit: 7 x 7,4 satuan di bagian bawah, setinggi ruang yang disisakan beranda.
+    const large = width >= 1024, room = Math.min(width * 1.04, 448)
+    arrange(large)
+    const unit = large ? Math.min((Math.min(width, 1700) * 0.56) / 9.8, height / 9.2) : room / 7.5
     camera.aspect = width / height
     camera.position.z = height / unit / 2 / Math.tan((camera.fov * Math.PI) / 360)
     camera.updateProjectionMatrix()
-    world.center.set(wide ? (Math.min(width, 1440) * 0.215) / unit : 0, wide ? 0 : (-height * 0.24) / unit, 0)
+    world.center.set(large ? (Math.min(width, 1440) * 0.215) / unit : 0, large ? 0 : (room / 2 - height / 2) / unit, 0)
     if (!running) draw()
   }
 
@@ -193,7 +212,7 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
 
   const pick = () => {
     ray.setFromCamera(mouse, camera)
-    const hit: Intersection | undefined = ray.intersectObjects(scene.children, true)[0]
+    const hit: Intersection | undefined = ray.intersectObjects(visible.map((item) => item.group), true)[0]
     return hit ? { item: items.find((i) => i.group === hit.object.parent)!, at: hit.point } : null
   }
 
@@ -228,7 +247,7 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
     else if (now - idleSince > 1400) {
       const elapsed = now - idleSince - 1400
       turnIndex = Math.floor(elapsed / 3000)
-      if (elapsed % 3000 < 2300) active = items[(turnIndex * 4) % items.length]
+      if (elapsed % 3000 < 2300) active = visible[(turnIndex * 4) % visible.length]
     }
     for (const item of items) item.reveal.value += ((item === active ? 1 : 0) - item.reveal.value) * (1 - Math.exp(-delta * 9))
     draw()

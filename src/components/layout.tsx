@@ -37,11 +37,11 @@ function Logo() {
 function Footer() {
   return (
     <footer className="border-t">
-      <div className="mx-auto flex max-w-[90rem] flex-col gap-6 px-4 py-8 text-sm sm:px-6 lg:flex-row lg:items-center lg:justify-between">
+      <div className="mx-auto flex max-w-[90rem] flex-col gap-5 px-5 py-8 text-sm sm:px-6 lg:flex-row lg:items-center lg:justify-between">
         <Logo />
-        <nav aria-label="Kaki halaman" className="flex flex-wrap gap-x-5 gap-y-1 text-muted-foreground">
+        <nav aria-label="Kaki halaman" className="flex flex-wrap gap-x-5 text-muted-foreground">
           {nav.map((n) => (
-            <Link key={n.to} to={n.to} className="py-1 transition-colors hover:text-foreground">
+            <Link key={n.to} to={n.to} className="py-2 transition-colors hover:text-foreground sm:py-1">
               {n.label}
             </Link>
           ))}

@@ -13,6 +13,7 @@ describe('pencarian', () => {
     ['morphng', 'shape-morphing'],
     ['tombol berubah jadi dialog', 'shape-morphing'],
     ['kartu efek kaca', 'glassmorphism'],
+    ['background bintik mengikuti kursor', 'interactive-dot-grid'],
     ['teks berjalan', 'marquee'],
     ['menu seperti macOS', 'floating-dock'],
   ])('"%s" menemukan %s di urutan pertama', (query, slug) => {

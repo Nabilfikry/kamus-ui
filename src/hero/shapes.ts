@@ -11,6 +11,8 @@ export interface Piece {
   slug: string
   /** Tempat asal benda di sekitar pusat; benda selalu pelan-pelan kembali ke sini. */
   home: [x: number, y: number]
+  /** Tempatnya di layar sempit. Benda tanpa nilai ini tidak ditampilkan di sana supaya sisanya bisa lebih besar. */
+  narrow?: [x: number, y: number]
   scale: number
   parts: Part[]
   balls: Ball[]
@@ -54,6 +56,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'switch',
     home: [-2.75, 2.5],
+    narrow: [-1.95, 2.55],
     scale: 1.2,
     parts: [
       { geometry: plate(2.3, 1.2, 0.59, 0.5), tint: 'blue' },
@@ -64,6 +67,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'card',
     home: [0, 0.45],
+    narrow: [0, 0.3],
     scale: 1.3,
     parts: [
       { geometry: plate(1.75, 2.15, 0.2, 0.24), tint: 'ink' },
@@ -76,6 +80,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'checkbox',
     home: [-2.75, 0.3],
+    narrow: [-2.45, 0.05],
     scale: 1.15,
     parts: [
       { geometry: plate(1.35, 1.35, 0.32, 0.46), tint: 'blue' },
@@ -86,6 +91,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'pie-chart',
     home: [2.7, 2],
+    narrow: [1.95, 2.3],
     scale: 1.25,
     parts: [
       { geometry: slice(0.1, 2.5), tint: 'sky' },
@@ -97,6 +103,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'custom-cursor',
     home: [2.6, -0.65],
+    narrow: [2.4, -0.25],
     scale: 1.15,
     parts: [{ geometry: solid(polygon([[-0.55, 0.85], [-0.55, -0.6], [-0.2, -0.28], [0.05, -0.85], [0.32, -0.73], [0.08, -0.18], [0.55, -0.16]]), 0.4, 0.07), tint: 'ink' }],
     balls: [[-0.25, 0.3, 0, 0.42], [-0.05, -0.2, 0, 0.42], [0.12, -0.6, 0, 0.28]],
@@ -104,6 +111,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'column-chart',
     home: [-1.95, -2.05],
+    narrow: [1.6, -2.45],
     scale: 1.2,
     parts: [
       { geometry: plate(0.42, 0.8, 0.1, 0.42).translate(-0.56, -0.4, 0), tint: 'teal' },
@@ -126,6 +134,7 @@ export const pieces = (): Piece[] => [
   {
     slug: 'button',
     home: [0.95, -2.2],
+    narrow: [-1.75, -2.35],
     scale: 1.1,
     parts: [
       { geometry: plate(2.1, 0.86, 0.42, 0.46), tint: 'orange' },

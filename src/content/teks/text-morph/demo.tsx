@@ -7,14 +7,14 @@ export default function TextMorph({ duration = 1.4, pause = 0.8, goo = 140 }) {
   const a = useRef<HTMLSpanElement>(null)
   const b = useRef<HTMLSpanElement>(null)
   useEffect(() => {
-    const start = performance.now()
+    const first = a.current!, second = b.current!, start = performance.now()
     let frame = 0
     const tick = (now: number) => {
       const t = (now - start) / 1000 / (duration + pause), index = Math.floor(t)
       const p = Math.min(1, ((t - index) * (duration + pause)) / duration)
       const show = (el: HTMLSpanElement, word: string, amount: number) => { el.textContent = word; el.style.filter = `blur(${Math.min(8 / Math.max(amount, 0.001) - 8, 100)}px)`; el.style.opacity = `${amount ** 0.4}` }
-      show(a.current!, words[index % words.length], 1 - p)
-      show(b.current!, words[(index + 1) % words.length], p)
+      show(first, words[index % words.length], 1 - p)
+      show(second, words[(index + 1) % words.length], p)
       frame = requestAnimationFrame(tick)
     }
     frame = requestAnimationFrame(tick)

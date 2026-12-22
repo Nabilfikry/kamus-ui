@@ -18,7 +18,8 @@ function Replay({ children }: { children: ReactNode }) {
 function Count({ to, duration }: { to: number; duration: number }) {
   const ref = useRef<HTMLSpanElement>(null)
   useEffect(() => {
-    const controls = animate(0, to, { duration, ease: [0.16, 1, 0.3, 1], onUpdate: (v) => { ref.current!.textContent = Math.round(v).toLocaleString('id-ID') } })
+    const el = ref.current!
+    const controls = animate(0, to, { duration, ease: [0.16, 1, 0.3, 1], onUpdate: (v) => { el.textContent = Math.round(v).toLocaleString('id-ID') } })
     return () => controls.stop()
   }, [to, duration])
   return <span ref={ref} aria-hidden className="tabular-nums">0</span>

@@ -1,0 +1,13 @@
+---
+title: "Interactive Dot Grid"
+summary: "Latar bintik yang bergerak pelan dan bergeser halus di sekitar kursor."
+aliases: ["Dot Field", "Reactive Dots", "Mouse-reactive Dots"]
+keywords: ["bintik bintik", "background bintik mengikuti kursor", "titik bereaksi dengan mouse", "titik menjauh dari kursor", "latar bintik interaktif"]
+tags: ["latar", "hover", "bergerak"]
+full: true
+use: ["Latar hero dan halaman produk", "Memberi kesan hidup tanpa mengalihkan perhatian"]
+avoid: ["Di belakang teks panjang", "Titik terang atau gerak cepat"]
+a11y: ["Kanvas disembunyikan dari pembaca layar.", "Titik diam saat pengguna mengurangi gerakan."]
+libraries: ["React Bits", "Aceternity UI"]
+---
+Titik disusun dalam kisi lalu digeser sedikit dengan gelombang sinus. Posisi kursor tidak dipakai langsung, tetapi dikejar perlahan setiap frame. Titik di dalam radius didorong menjauh, makin kuat makin dekat, sehingga geserannya terasa lembut.
