@@ -19,6 +19,8 @@
   --primary-foreground: #ffffff;
   --link: #1d4ed8;
   --ring: #2563eb;
+  --logo-page: #2563eb;
+  --logo-gem: #38bdf8;
   --chart-1: #2563eb;
   --chart-2: #0d9488;
   --chart-3: #d97706;
@@ -42,6 +44,8 @@
   --primary-foreground: #ffffff;
   --link: #7aa7ff;
   --ring: #5b8dff;
+  --logo-page: #3b82f6;
+  --logo-gem: #7dd3fc;
   --chart-1: #3b82f6;
   --chart-2: #0d9f8f;
   --chart-3: #d9820f;

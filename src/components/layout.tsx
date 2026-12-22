@@ -5,7 +5,8 @@ import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-rou
 import { cn } from '@/lib/cn'
 import { site } from '@/lib/site'
 import { useSoundSetting, useTheme } from '@/lib/storage'
-import { Button } from './ui'
+import { GitHubMark, LogoMark } from './logo'
+import { Button, buttonClass } from './ui'
 
 const loadPalette = () => import('./search-palette')
 const SearchPalette = lazy(loadPalette)
@@ -25,10 +26,10 @@ const nav = [
   { to: '/suara', label: 'Suara' },
 ]
 
-function Logo() {
+function Logo({ className }: { className?: string }) {
   return (
-    <Link to="/" className="flex shrink-0 items-center gap-2 rounded-md text-sm font-semibold tracking-tight">
-      <img src="/favicon.svg" alt="" className="size-6" />
+    <Link to="/" className={cn('flex shrink-0 items-center gap-2 rounded-md text-sm font-semibold tracking-tight', className)}>
+      <LogoMark className="size-6.5" />
       {site.name}
     </Link>
   )
@@ -72,7 +73,8 @@ function MobileMenu() {
           className="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] overflow-y-auto overscroll-contain border-r bg-background p-4 outline-none"
         >
           <div className="mb-4 flex items-center justify-between">
-            <Dialog.Title className="font-semibold">Menu</Dialog.Title>
+            <Dialog.Title className="sr-only">Menu</Dialog.Title>
+            <Logo />
             <Dialog.Close asChild>
               <Button variant="ghost" size="icon" aria-label="Tutup menu">
                 <X />
@@ -131,7 +133,8 @@ export function Layout() {
       <header className="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-lg">
         <div className="mx-auto flex h-14 max-w-[90rem] items-center gap-3 px-4 sm:px-6">
           <MobileMenu />
-          <Logo />
+          {/* Di HP tempatnya dipakai tautan GitHub; logo tetap ada di menu dan kaki halaman. */}
+          <Logo className="max-sm:hidden" />
           <nav aria-label="Utama" className="ml-3 hidden items-center gap-1 lg:flex">
             {nav.map((n) => (
               <NavLink
@@ -161,6 +164,9 @@ export function Layout() {
               <span className="hidden flex-1 text-left sm:block">Cari…</span>
               <kbd className="hidden font-mono text-xs sm:block">Ctrl K</kbd>
             </button>
+            <a href={site.repo} target="_blank" rel="noreferrer" aria-label="Kode sumber di GitHub" title="GitHub" className={buttonClass('ghost', 'icon')}>
+              <GitHubMark />
+            </a>
             <Button variant="ghost" size="icon" onClick={sound.toggle} aria-label="Efek suara demo" aria-pressed={sound.on} title={sound.on ? 'Suara menyala' : 'Suara mati'}>
               {sound.on ? <Volume2 /> : <VolumeX />}
             </Button>
