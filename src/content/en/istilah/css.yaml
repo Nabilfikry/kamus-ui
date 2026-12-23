@@ -1,0 +1,265 @@
+cascade:
+  definition: How the browser picks one rule when several rules match the same element.
+  aliases: []
+specificity:
+  definition: The weight of a selector that decides which rule wins. An id is stronger than a class, and a class is stronger than an element.
+  aliases:
+  - Selector Weight
+inheritance:
+  definition: Some properties, such as color and font, pass down to child elements automatically.
+  aliases: []
+cascade-layers: Layers of rules whose order you define, so winning or losing does not depend on specificity.
+important: A marker that makes a rule beat normal rules. Use it as a last resort.
+box-model:
+  definition: Every element is a box made of content, padding, border, and margin.
+  aliases: []
+box-sizing: Decides whether an element's width already includes padding and border.
+margin-collapsing:
+  definition: The top and bottom margins of two blocks that meet are merged into the larger one.
+  aliases: []
+padding:
+  definition: The space between the content and the edge of an element.
+  aliases:
+  - Inner Spacing
+gap:
+  definition: The distance between children inside flexbox and grid.
+  aliases:
+  - Gutter
+flexbox: A one-direction layout that shares empty space among its children.
+main-axis-dan-cross-axis:
+  definition: The direction of a flexbox layout and the direction perpendicular to it. justify controls the first, align controls the second.
+  aliases: []
+flex-grow: How much of the empty space a flexbox child takes.
+flex-shrink: How easily a flexbox child shrinks when space runs out.
+css-grid: A two-direction layout with rows and columns.
+fr-unit: A unit that divides the remaining space in a grid.
+minmax:
+  definition: A grid function for the smallest and largest size of a track.
+  aliases: []
+grid-template-areas: Building a layout by naming each area of the grid.
+implicit-grid: Rows or columns created automatically when there is more content than you defined.
+logical-properties: Properties that follow the writing direction instead of a fixed left and right.
+intrinsic-sizing: Sizes decided by the content, not by the container.
+aspect-ratio:
+  definition: Keeps the ratio between an element's width and height.
+  aliases: []
+object-fit: Controls how an image fills its box.
+positioning: 'Ways to take an element out of normal flow: relative, absolute, fixed, or sticky.'
+containing-block:
+  definition: The box that an element's size and position are based on.
+  aliases: []
+stacking-context:
+  definition: An independent group of layers. A z-index inside it cannot escape the group.
+  aliases: []
+z-index:
+  definition: The front and back order of elements within one stacking context.
+  aliases:
+  - Stacking Order
+isolation: Creates a new stacking context without other effects.
+block-formatting-context: An independent layout area that contains floats and margins inside it.
+normal-flow:
+  definition: The default arrangement of elements before flexbox, grid, or position changes it.
+  aliases:
+  - Document Flow
+float: An old way to make text flow beside an object. For page layout, use grid or flexbox.
+display-contents: Removes an element's box so its children act as children of its parent.
+overflow:
+  definition: Content that is larger than its box, and how it is displayed.
+  aliases: []
+overscroll-behavior: Prevents scrolling inside a box from spreading to the page.
+scrollbar-gutter:
+  definition: Reserves room for the scrollbar so the page does not shift.
+  aliases: []
+scroll-behavior: Turns a jump to a page section into a smooth movement.
+scroll-margin: Space left when the page jumps to a section, for example for a sticky header.
+media-query: Rules that apply at certain screen sizes or device capabilities.
+breakpoint:
+  definition: The screen width where a layout changes.
+  aliases: []
+mobile-first: Writing styles for small screens first, then adding to them for wider screens.
+responsive-web-design:
+  definition: One page that adapts to different screen sizes.
+  aliases:
+  - RWD
+  - Responsive Design
+adaptive-design:
+  definition: Several fixed layouts chosen by certain screen widths.
+  aliases: []
+fluid-typography: Text sizes that grow smoothly with the screen width.
+clamp: A value that moves between a lower and an upper limit.
+calc:
+  definition: Calculates values with different units directly in CSS.
+  aliases:
+  - CSS Math
+viewport-units: Units based on the screen size. dvh follows the phone's address bar as it appears and disappears.
+container-query-units: Units based on the container size, not the screen size.
+rem-dan-em:
+  definition: rem follows the page's font size, while em follows the font size of its element.
+  aliases:
+  - Relative Units
+ch-dan-lh:
+  definition: ch is about as wide as the digit zero, while lh is as tall as one line of text.
+  aliases:
+  - Character Units
+custom-properties:
+  definition: Named values that can be reused and changed through JavaScript.
+  aliases:
+  - CSS Variables
+  - --name
+property: Gives a custom property a type so its value can be animated.
+style-query: Rules that apply when a container has a certain custom property value.
+selector:
+  definition: A pattern that decides which elements are styled.
+  aliases: []
+combinator: A symbol that connects selectors, such as a direct child or a following sibling.
+pseudo-class: A keyword for the state or position of an element.
+pseudo-element: A virtual part of an element that can be styled without adding HTML.
+has: Selects an element based on its contents or its following siblings.
+is-dan-where: Shorten several selectors. :where adds no specificity at all.
+not: Selects elements that do not match a certain selector.
+focus-within:
+  definition: Applies when an element or one of its children has focus.
+  aliases: []
+css-nesting: Writing selectors inside other selectors directly in CSS.
+scope: Limits rules to one part of the DOM.
+supports: Runs rules only if the browser supports a feature.
+import: Loads another CSS file from within CSS.
+anchor-positioning: Attaches a floating element to another element with CSS only.
+css-transition: A value changing smoothly from one state to another.
+transition-behavior: Allows transitions on properties such as display.
+starting-style: The starting values for a transition when an element first appears.
+css-animation: Movement with several keyframes that can repeat.
+cubic-bezier: A four-point curve that defines how an animation speeds up and slows down.
+linear: An easing function made of many points, so bounces and springs can be made in CSS.
+steps: Easing that jumps in stages, suited to sprites.
+animation-fill-mode: Decides the values before an animation starts and after it ends.
+animation-timeline: Connects a CSS animation to scrolling.
+interpolate-size: Allows animation toward automatic sizes such as height auto.
+transform: Moves, rotates, and scales without affecting the layout.
+transform-origin:
+  definition: The center point of a rotation or scale.
+  aliases:
+  - Pivot Point
+perspective:
+  definition: An imaginary distance to the screen that sets how strong the 3D effect is.
+  aliases: []
+transform-style: Keeps child elements in the same 3D space.
+backface-visibility:
+  definition: Hides the back of an element when it is turned around.
+  aliases: []
+offset-path:
+  definition: Moves an element along a line.
+  aliases:
+  - CSS Motion Path
+filter: Image effects such as blur, grayscale, and shadows.
+backdrop-filter: A filter effect on whatever is behind an element.
+mix-blend-mode: How an element's color mixes with what is behind it.
+clip-path: Cuts an element to a certain shape.
+css-mask: Hides part of an element with an image or gradient.
+shape: Writes curved shapes with ordinary CSS units.
+corner-shape: Sets the shape of corners, such as a squircle, not only a circular curve.
+shape-outside: Makes text flow around the shape of an object beside it.
+gradient: A smooth change between several colors made by the browser.
+conic-gradient: A gradient that rotates around a point.
+box-shadow:
+  definition: A shadow outside or inside an element's box.
+  aliases: []
+text-shadow:
+  definition: A shadow that follows the shape of letters.
+  aliases: []
+outline:
+  definition: A line outside the border that does not affect layout, often used for focus.
+  aliases: []
+accent-color:
+  definition: Changes the color of built-in checkboxes, radios, and sliders.
+  aliases: []
+color-scheme: Tells the browser the page's theme so built-in controls change too.
+light-dark: Picks one of two colors based on the theme.
+prefers-color-scheme: A media query for the device's dark or light theme.
+prefers-contrast:
+  definition: A media query for users who ask for stronger contrast.
+  aliases:
+  - High Contrast
+forced-colors: A mode where the system replaces page colors with the user's palette.
+oklch: A color space with lightness, chroma, and hue that match human vision.
+oklab: A color space whose transitions look even to the eye.
+color-mix:
+  definition: Mixes two colors directly in CSS.
+  aliases: []
+relative-color-syntax: Creates a new color by changing parts of another color.
+currentcolor:
+  definition: A keyword that takes the value of the element's color.
+  aliases: []
+wide-gamut-color: Colors beyond sRGB for modern screens.
+alpha-channel:
+  definition: The part of a color that sets how see-through it is.
+  aliases:
+  - Transparency
+font-face: Loads your own font for a page.
+font-display: Decides what is shown while a font has not loaded.
+size-adjust: Adjusts the size of a fallback font so text does not shift.
+font-feature-settings: Turns on font features such as tabular numbers and ligatures.
+font-variant-numeric: Sets the form of numbers, such as equal width for every digit.
+text-wrap: Controls line breaks in headings and paragraphs so they look tidier.
+text-box-trim: Trims the empty space above and below letters.
+line-clamp: Cuts text off after a number of lines.
+text-overflow: Shows an ellipsis on a single line of text that is cut off.
+hyphens:
+  definition: Breaks words at the end of a line according to the page language.
+  aliases:
+  - Hyphenation
+writing-mode:
+  definition: Horizontal or vertical writing direction.
+  aliases:
+  - Vertical Text
+user-select:
+  definition: Allows or prevents text from being selected.
+  aliases:
+  - Text Selection
+pointer-events-css: Makes an element ignore clicks so they pass to whatever is behind it.
+touch-action:
+  definition: Decides which gestures the browser handles.
+  aliases:
+  - Touch Gestures
+will-change: A hint that a property is about to change. Using it too much wastes memory.
+contain: Tells the browser that an element's contents do not affect the outside, so rendering is lighter.
+content-visibility: Delays rendering of sections that are not visible yet.
+css-reset: Starting rules that even out default styles between browsers.
+bem: A class naming pattern such as card__title--large that avoids clashes.
+oocss: Separates structure and appearance into classes that can be combined.
+utility-first-css: Building a design from many small classes that each control one thing.
+css-modules: Class names are made unique automatically for each file.
+css-in-js: Writing styles inside JavaScript, close to the component.
+zero-runtime-css-in-js: CSS written in JavaScript but output as a CSS file at build time.
+preprocessor: An extra language on top of CSS that is turned into plain CSS.
+postcss: A tool that processes CSS through plugins, for example to add browser prefixes.
+vendor-prefix: A prefix for features still specific to one browser.
+critical-css: The CSS needed for the top of the page, placed directly in the HTML.
+houdini: A set of APIs that open the inner workings of the CSS engine to JavaScript.
+baseline: A mark that a feature is now supported by all major browsers.
+hairline-border:
+  definition: The thinnest possible line, often made transparent so it blends with the background.
+  aliases:
+  - 1px Line
+hack-padding-bottom:
+  definition: An old way to keep an image ratio with percentage padding.
+  replacedBy: aspect-ratio
+zoom-hack:
+  definition: A trick for fixing layouts in old Internet Explorer.
+  replacedBy: 'display: flow-root'
+css-pixel: The unit of size on a page, which can be made of several screen pixels.
+device-pixel-ratio: The number of screen pixels for each CSS pixel.
+visual-viewport: The part of the page that is actually visible when the user zooms in.
+bounding-box: The smallest box that wraps an element.
+scroll-container:
+  definition: An element whose content can be scrolled.
+  aliases: []
+inset-properties: Properties that set an element's distance from the edges of its containing block.
+flex-item: A direct child of a flexbox container.
+grid-track: The space between two grid lines, meaning a row or a column.
+grid-line:
+  definition: A numbered line that bounds rows and columns.
+  aliases: []
+grid-cell: One square of a grid, or several joined squares.
+user-agent-stylesheet: The browser's default styles before your CSS applies.
+interpolation: Calculating the values between two points, the basis of every transition.

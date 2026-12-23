@@ -1,0 +1,126 @@
+http: The rules for exchanging data between browsers and servers.
+https:
+  definition: HTTP encrypted with TLS.
+  aliases:
+  - Secure HTTP
+http-2-dan-http-3: Newer versions of HTTP that send many files at once, faster.
+tls: The encryption layer for internet connections.
+dns: The address book that turns domain names into IP addresses.
+http-method: A verb that explains the intent of a request.
+status-code: A three-digit number that explains the result of a request.
+http-header: Extra information in requests and responses.
+query-string: The part of an address after the question mark that carries values.
+payload: The data that is sent.
+rest: An API style that treats data as resources with their own addresses.
+graphql: A language for requesting exactly the data you need.
+trpc: An API whose types a TypeScript client knows directly.
+grpc: Calls between services in a binary format.
+openapi: A standard format for describing an API.
+websocket: A two-way connection that stays open.
+server-sent-events: A one-way stream of data from server to browser.
+long-polling:
+  definition: The server holds its answer until there is new data.
+  aliases: []
+rate-limiting:
+  definition: Limiting the number of requests within a period of time.
+  aliases: []
+exponential-backoff:
+  definition: The wait between retries grows longer each time.
+  aliases: []
+latency:
+  definition: The waiting time until data starts to arrive.
+  aliases: []
+bandwidth:
+  definition: The amount of data that can be sent per second.
+  aliases: []
+cache-control: A header that sets how long something is cached.
+etag: A version mark for a file, used to check whether its content has changed.
+origin:
+  definition: The combination of protocol, domain, and port.
+  aliases: []
+same-origin-policy: A browser rule that limits access between different origins.
+cors: How a server allows requests from other origins.
+preflight-request: A checking request sent before certain cross-origin requests.
+xss: An attack that inserts a script into a page.
+csrf: An attack that makes the victim's browser send a request without their knowledge.
+csp: A list of sources a page is allowed to load from.
+clickjacking: A page is hidden on top of another so the victim clicks the wrong thing.
+sri: A check that a file from another server has not changed.
+sanitization:
+  definition: Removing dangerous parts from user-supplied HTML.
+  aliases:
+  - Input Cleaning
+httponly-cookie: A cookie that JavaScript cannot read.
+authentication:
+  definition: Confirming who the user is.
+  aliases: []
+authorization:
+  definition: Confirming what the user is allowed to do.
+  aliases: []
+session:
+  definition: The signed-in state that a server remembers.
+  aliases: []
+jwt: A signed token that carries the user's identity.
+oauth: A standard for granting access through another account without sharing a password.
+single-sign-on: Signing in once for many apps.
+multi-factor-authentication: Signing in with more than one proof.
+passkey:
+  definition: A password replacement stored on the device that resists phishing.
+  aliases: []
+hsts: Forces the browser to always use HTTPS.
+man-in-the-middle: An attacker listens in between two parties.
+phishing:
+  definition: A scam that imitates a real site to steal data.
+  aliases:
+  - Fake Site
+captcha:
+  definition: A check that tells humans and bots apart.
+  aliases:
+  - Human Verification
+supply-chain-attack:
+  definition: An attack through a package or tool that a project uses.
+  aliases:
+  - Malicious Package
+prompt-injection:
+  definition: Text that slips hidden instructions to an AI model.
+  aliases: []
+encryption:
+  definition: Scrambling data so that only the key holder can read it.
+  aliases: []
+hashing:
+  definition: Turning data into a short fingerprint that cannot be reversed.
+  aliases:
+  - Hash Function
+url:
+  definition: The full address of a page or file.
+  aliases:
+  - URI
+  - Web Address
+domain-name: A site name that is easy to remember.
+ajax:
+  definition: An old term for getting data without reloading the page.
+  aliases:
+  - Background Request
+  replacedBy: Fetch API
+api: A way for one program to ask something of another.
+crud: The four basic operations on data.
+nonce: A random value used once, for example to allow a script in CSP.
+secure-context: A secure page that may use sensitive APIs such as the camera.
+session-hijacking:
+  definition: An attacker uses another user's session.
+  aliases: []
+sql-injection:
+  definition: An attack that inserts commands into a database.
+  aliases: []
+owasp: An organization that publishes a list of the biggest web security risks.
+principle-of-least-privilege:
+  definition: Each part is given only the permissions it needs.
+  aliases: []
+browser-fingerprinting:
+  definition: Recognizing a user from the combination of their device's traits.
+  aliases: []
+rss: A format for following a site's latest content.
+whatwg-dan-w3c:
+  definition: Organizations that write the HTML, CSS, and web standards.
+  aliases:
+  - Web Standards Bodies

@@ -1,0 +1,310 @@
+agent-plan:
+  summary: The list of steps an agent plans to take, with its progress.
+  keywords:
+  - agent plan
+  - ai to-do list
+  - steps ticked off
+  use:
+  - Long jobs with many stages
+  avoid:
+  - Single-step tasks
+  a11y:
+  - The number of finished steps is written out.
+  - The current step uses aria-current.
+  body: Showing the plan before work starts lets users correct the direction early, while changes are still cheap.
+ai-image-generation:
+  summary: An image being generated, shown from blurry to sharp.
+  keywords:
+  - ai image
+  - blurry to clear
+  - image being made
+  - dots
+  use:
+  - Image generation that takes several seconds
+  avoid:
+  - Ordinary images from a server, use a blurred placeholder
+  a11y:
+  - Progress and the result are announced.
+  - The result has alt text.
+  body: The final size is reserved from the start so the page does not jump. Small tiles disappear at random, which makes the process feel alive without showing a made-up percentage.
+artifact-canvas:
+  summary: AI output shown in its own panel beside the conversation.
+  keywords:
+  - side panel
+  - result on the right
+  - document and chat
+  use:
+  - Documents, code, or designs that are revised repeatedly
+  avoid:
+  - Short answers
+  a11y:
+  - On phones the panel becomes a full page with a back button.
+  - Changes are announced.
+  body: The conversation is where you ask, and the panel is where you work. Users never have to hunt for the latest version among old messages.
+chat-bubble:
+  summary: A message bubble that tells the user and the other person apart.
+  keywords:
+  - chat bubble
+  - messages left and right
+  - whatsapp
+  use:
+  - Conversations between people
+  - Short questions and answers with AI
+  avoid:
+  - Long answers with tables and code, show them without a bubble
+  a11y:
+  - The sender is named for screen readers.
+  - New messages go into a log region.
+  body: Consecutive messages from the same person sit close together, and only the last one has a tail. That spacing is what forms the group.
+citations:
+  summary: Numbered references inside an answer that reveal its sources.
+  keywords:
+  - answer sources
+  - small numbers
+  - quotes
+  - footnotes
+  use:
+  - Answers based on documents or web search
+  avoid:
+  - Opinions or creative writing
+  a11y:
+  - References can be opened with a keyboard.
+  - The source is named, not just numbered.
+  body: Each claim points to a source that actually supports it. Highlighting the related sentence lets readers check it without guessing which part is being cited.
+confidence-indicator:
+  summary: A hint about how sure the system is of its result.
+  keywords:
+  - confidence level
+  - needs checking
+  - might be wrong
+  use:
+  - Text recognition, predictions, and data extraction
+  avoid:
+  - Confidence numbers that were never tested for accuracy
+  a11y:
+  - Confidence is written in words.
+  - It does not rely on color.
+  body: The useful part is not the percentage but what needs checking. Flag only the doubtful parts so users do not run out of attention.
+diff-review:
+  summary: AI changes shown side by side so they can be accepted or rejected.
+  keywords:
+  - accept or reject changes
+  - red and green strikethrough
+  - revisions
+  use:
+  - AI edits to a user's own writing or code
+  avoid:
+  - Text created from nothing
+  a11y:
+  - Use the ins and del elements, not color alone.
+  - Each part can be accepted or rejected.
+  body: Users decide change by change instead of accepting everything at once. Removed words are struck through and new ones underlined, so it stays clear without color.
+generative-ui:
+  summary: AI replies with an interactive component instead of only text.
+  keywords:
+  - answer as a card
+  - component from ai
+  - weather widget
+  use:
+  - Answers that work better as a form, chart, or card
+  avoid:
+  - Answers that fit in one sentence
+  a11y:
+  - Components have names and work with a keyboard.
+  - A text summary is included.
+  body: The model picks a component and fills in its data, while the component itself is built by your team. This keeps the look consistent and stops unknown code from running.
+ghost-text:
+  summary: Faded text that continues your sentence and is accepted with Tab.
+  keywords:
+  - gray suggestion
+  - press tab
+  - copilot
+  - sentence completion
+  use:
+  - Code and email editors
+  - Sentences that are easy to predict
+  avoid:
+  - Short fields such as a name
+  a11y:
+  - Tab still moves focus when there is no suggestion.
+  - Suggestions are announced sparingly.
+  body: The suggestion sits on a layer behind the input in exactly the same font. Typing a different letter removes it at once, so it never gets in the way.
+human-approval:
+  summary: A request for permission before AI does something with consequences.
+  keywords:
+  - ask permission
+  - approve first
+  - agent confirmation
+  - ai safety
+  use:
+  - Sending, deleting, buying, or sharing something
+  avoid:
+  - Actions that are frequent and easy to undo
+  a11y:
+  - The impact is written clearly before the buttons.
+  - Focus does not start on the approve button.
+  body: 'Show the action as it is: who receives it, how many, and what follows. The button names the action instead of just saying "Yes".'
+memory-panel:
+  summary: A list of what AI remembers about the user, with controls.
+  keywords:
+  - ai memory
+  - forget this
+  - personal data
+  - preferences
+  use:
+  - Assistants that adapt their answers over time
+  avoid:
+  - Storing sensitive data without telling the user
+  a11y:
+  - Every memory can be deleted.
+  - New memories are announced.
+  body: Users need to see what is stored, where it came from, and how to remove it. Deleting a memory should be as easy as adding one.
+model-selector:
+  summary: A choice of AI models or modes with a short comparison.
+  keywords:
+  - choose a model
+  - fast or careful
+  - switch ai
+  use:
+  - Users who understand how models differ
+  avoid:
+  - Beginners, choose for them automatically
+  a11y:
+  - Describe benefits, not just technical names.
+  - Follows the radio or listbox pattern.
+  body: What helps people choose is a simple comparison such as fast or careful. Two small bars are easier to compare than parameter counts.
+prompt-input:
+  summary: A message box for an AI model with attachments, modes, and a send button.
+  keywords:
+  - ask ai box
+  - like chatgpt
+  - send a message
+  - attachment
+  use:
+  - The main entry point to AI features
+  - Open questions with context
+  avoid:
+  - Commands that never change, use a button
+  a11y:
+  - Enter sends and Shift+Enter adds a line, and the hint says so.
+  - A stop button is available while answering.
+  body: The send button turns into a stop button while the answer is generated. The input stays editable so users can prepare the next question.
+reasoning-trace:
+  summary: A summary of the AI's thinking steps that opens and closes.
+  keywords:
+  - thinking process
+  - ai steps
+  - expand and collapse
+  - transparency
+  use:
+  - Complex tasks whose process needs checking
+  avoid:
+  - Simple questions
+  a11y:
+  - The button uses aria-expanded.
+  - The panel does not interrupt the main answer.
+  body: The panel stays open while work is under way, then collapses into one line. Its contents help with checking but do not guarantee that the answer is right.
+response-actions:
+  summary: Copy, rate, and retry buttons below an AI answer.
+  keywords:
+  - thumbs up and down
+  - regenerate
+  - copy answer
+  use:
+  - Any AI answer that may be reused or rated
+  avoid:
+  - System messages
+  a11y:
+  - Every icon has a name.
+  - The copied status is announced.
+  body: Regenerating does not delete the old version. Numbered versions let users go back to a better answer.
+streaming-text:
+  summary: An AI answer that appears bit by bit as it is generated.
+  keywords:
+  - flowing text
+  - typing by itself
+  - chatgpt answer appearing
+  use:
+  - Answers that take several seconds
+  avoid:
+  - Text that is already complete
+  a11y:
+  - Announce it when finished or per sentence, not per word.
+  - Auto-scroll stops when the user scrolls up.
+  body: The server sends small chunks that are added to the view. Fading in each word hides how unevenly the chunks arrive.
+suggestion-chips:
+  summary: Suggested questions that can be clicked right away.
+  keywords:
+  - suggested questions
+  - example prompts
+  - start here
+  use:
+  - An empty starting screen
+  - Continuing a conversation
+  avoid:
+  - Generic suggestions that ignore the context
+  a11y:
+  - They are buttons with full text.
+  - Focus is kept after a click.
+  body: Good suggestions show what the system can do through real examples. After a click, the next suggestions follow the topic just discussed.
+thinking-indicator:
+  summary: A sign that AI is working before the first answer appears.
+  keywords:
+  - thinking
+  - three dots
+  - text shimmer
+  - waiting for an answer
+  use:
+  - The gap between sending and the first answer
+  avoid:
+  - After the answer has started to appear
+  a11y:
+  - The status is announced once with role="status".
+  - Plain text replaces the shimmer when motion is reduced.
+  body: The moving shine comes from a gradient clipped to the letters. Name the work that is really happening so the wait feels reasonable.
+token-usage:
+  summary: A meter of how full the AI's conversation memory is.
+  keywords:
+  - tokens left
+  - conversation capacity
+  - context limit
+  use:
+  - Tools for advanced users
+  - Long conversations with many files
+  avoid:
+  - General products whose users do not know what a token is
+  a11y:
+  - The value is given as text.
+  - A warning appears before it is full.
+  body: Colored segments show what takes up the space, so users know what they can remove. A total alone does not help them decide.
+tool-call:
+  summary: A card showing the action or tool the AI is using.
+  keywords:
+  - ai agent
+  - using a tool
+  - step status
+  - running
+  use:
+  - Agents that search, open files, or change data
+  avoid:
+  - Answers without any action
+  a11y:
+  - The status is written in words.
+  - Details can be opened.
+  body: 'Its state is always one of four: waiting, running, done, or failed. Each card shows what is being done and a short result.'
+voice-orb:
+  summary: A ball that moves with the voice in a spoken AI conversation.
+  keywords:
+  - voice ball
+  - voice assistant
+  - moving blob
+  - listening
+  use:
+  - Voice conversations
+  - Showing who is speaking
+  avoid:
+  - Text chat
+  a11y:
+  - The status is also written, such as "Listening".
+  - A transcript is available.
+  body: Three gradient layers rotate at different speeds inside a blurred circle. This example uses a simulated voice and does not turn on the microphone.

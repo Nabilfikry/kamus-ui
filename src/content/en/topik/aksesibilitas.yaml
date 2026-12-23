@@ -1,0 +1,109 @@
+color-blindness:
+  summary: How an interface looks to people who have trouble telling certain colors apart.
+  keywords:
+  - color blind
+  - red and green
+  - vision simulation
+  use:
+  - Charts, statuses, and maps
+  avoid:
+  - Replacing tests with real users
+  a11y:
+  - Information does not rely on color alone.
+  body: About one in twelve men has trouble telling red from green. Add an icon, a pattern, or text so the meaning still gets through.
+focus-trap:
+  summary: Keyboard focus kept inside a dialog until it closes.
+  keywords:
+  - tab leaves the dialog
+  - lost focus
+  - keyboard
+  use:
+  - Dialogs, drawers, and fullscreen menus
+  avoid:
+  - Tooltips and panels that do not block the page
+  a11y:
+  - Escape closes the dialog.
+  - Focus returns to the button that opened it.
+  body: A dialog element opened with showModal already traps focus and makes the page behind it inactive. Turn the option off and press Tab to see the difference.
+focus-visible:
+  summary: An outline showing which element is active when using a keyboard.
+  keywords:
+  - keyboard
+  - tab
+  - focus ring
+  - outline
+  - keyboard navigation
+  use:
+  - Every element that can be pressed or filled in
+  avoid:
+  - Removing the outline without a replacement
+  a11y:
+  - The indicator has at least 3 to 1 contrast with its surroundings.
+  - Do not let a sticky header cover it.
+  body: '`:focus` also applies when a button is clicked with a mouse, which tempts many people to remove it. `:focus-visible` only applies when the browser decides the indicator is needed, mainly during keyboard use.
+
+
+    Click inside the demo, then press Tab to watch the indicator move.'
+live-region:
+  summary: A change on the page that a screen reader announces right away.
+  keywords:
+  - read aloud automatically
+  - announcement
+  - screen reader
+  use:
+  - Search results, saved messages, and errors
+  avoid:
+  - Content that changes every second
+  a11y:
+  - Use polite for ordinary news and assertive only for urgent matters.
+  body: The container must be on the page before its content changes. The yellow box here imitates what would be spoken.
+reduced-motion:
+  summary: Less movement for users who ask for it in their device settings.
+  keywords:
+  - dizzy
+  - nausea
+  - vestibular
+  - turn off animation
+  - motion sensitivity
+  use:
+  - Any site that uses animation
+  - Parallax and large movements
+  avoid:
+  - Removing all feedback until changes go unnoticed
+  a11y:
+  - Replace movement with a change in opacity or color.
+  - Avoid flashing more than three times per second.
+  body: 'The setting is read with the `prefers-reduced-motion` media query. In Motion, wrap the app in `MotionConfig` and set `reducedMotion="user"`. Transforms are skipped while opacity keeps running.
+
+
+    This site follows your device setting. The demo above imitates it with a button.'
+  aliases:
+  - prefers-reduced-motion
+  - Reduce Motion
+target-size:
+  summary: A tap area that is large enough for a finger.
+  keywords:
+  - button too small
+  - hard to tap
+  - touch area
+  use:
+  - Every button on a touch screen
+  avoid:
+  - Links inside a sentence
+  a11y:
+  - WCAG 2.2 AA requires at least 24 px.
+  - Apple recommends 44 pt.
+  body: The icon can be small as long as its tap area is large. A pseudo-element can extend the area without changing the look.
+text-alternatives:
+  summary: Replacement text that gives an image's purpose to people who cannot see it.
+  keywords:
+  - image text
+  - photo description
+  - image not loading
+  use:
+  - Every image that carries information
+  avoid:
+  - Decorative images, which get an empty alt
+  a11y:
+  - No need to start with the word image or photo.
+  body: What to write depends on the purpose. The same photo may need different text on a shop page, in the news, and as a link.

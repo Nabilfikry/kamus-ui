@@ -1,16 +1,13 @@
-import topics from 'virtual:content/topics'
+import data from '@/generated/topics.json'
+import type { Lang } from './lang'
 import { categories, groups, type CategoryId, type Topic } from './topic'
 
-/** Daftar berkas per topik cukup besar, jadi dimuat terpisah dari halaman pertama. */
-export const loadDoc = async (topic: Topic) => (await import('./loaders')).loadDoc(topic)
-export const loadDemo = async (topic: Topic) => (await import('./loaders')).loadDemo(topic)
-export const loadSource = async (topic: Topic) => (await import('./loaders')).loadSource(topic)
-
-export { topics }
+export const topics = data as Topic[]
 const bySlug = new Map(topics.map((t) => [t.slug, t]))
 export const findTopic = (slug = '') => bySlug.get(slug)
+export const topicTitle = (topic: Topic, lang: Lang) => (lang === 'en' && topic.titleEn) || topic.title
 export const playgroundTopics = topics.filter((t) => t.hasControls)
-export const categoryLabel = (id: CategoryId) => categories.find((c) => c.id === id)!.label
+export const categoryLabel = (id: CategoryId, lang: Lang) => categories.find((c) => c.id === id)!.label[lang]
 export const topicsByCategory = categories
   .map((c) => ({ ...c, topics: topics.filter((t) => t.category === c.id) }))
   .filter((c) => c.topics.length > 0)

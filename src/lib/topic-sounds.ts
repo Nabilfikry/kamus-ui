@@ -2,19 +2,19 @@ import type { Topic } from './topic'
 
 /** Kejadian di dalam demo yang bisa bersuara. */
 export const soundEvents = {
-  klik: 'Klik',
-  buka: 'Buka',
-  tutup: 'Tutup',
-  nyala: 'Aktif',
-  mati: 'Nonaktif',
-  pilih: 'Pilih',
-  hover: 'Hover',
-  ambil: 'Mulai menyeret',
-  lepas: 'Lepas',
-  nilai: 'Nilai berubah',
-  ketik: 'Ketik',
-  hapus: 'Hapus huruf',
-  gulir: 'Gulir',
+  klik: { id: 'Klik', en: 'Click' },
+  buka: { id: 'Buka', en: 'Open' },
+  tutup: { id: 'Tutup', en: 'Close' },
+  nyala: { id: 'Aktif', en: 'On' },
+  mati: { id: 'Nonaktif', en: 'Off' },
+  pilih: { id: 'Pilih', en: 'Select' },
+  hover: { id: 'Hover', en: 'Hover' },
+  ambil: { id: 'Mulai menyeret', en: 'Start dragging' },
+  lepas: { id: 'Lepas', en: 'Release' },
+  nilai: { id: 'Nilai berubah', en: 'Value changed' },
+  ketik: { id: 'Ketik', en: 'Type' },
+  hapus: { id: 'Hapus huruf', en: 'Delete letter' },
+  gulir: { id: 'Gulir', en: 'Scroll' },
 } as const
 export type SoundEvent = keyof typeof soundEvents
 type SoundMap = Partial<Record<SoundEvent, string>>

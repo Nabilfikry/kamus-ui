@@ -1,0 +1,881 @@
+arc-diagram:
+  summary: Relationships drawn as arcs above a single line.
+  keywords:
+  - arcs
+  - half circles
+  - connections in a row
+  use:
+  - Relationships between things with an order, such as chapters or time
+  avoid:
+  - Very dense networks
+  a11y:
+  - Nodes can be focused and name their connections.
+  body: The order of the nodes matters a lot. Keep nodes that are often connected close together so their arcs stay short.
+area-chart:
+  summary: A line chart with the area below the line filled in.
+  keywords:
+  - mountain chart
+  - colored area
+  - stacked
+  use:
+  - Emphasizing amount, not just direction
+  - A composition that changes over time
+  avoid:
+  - Several series that cover one another
+  a11y:
+  - The axis starts at zero.
+  - Stacked parts have a legend.
+  body: In a stacked area, the top line shows the total. The middle parts are hard to compare because their baseline moves up and down too.
+bar-chart:
+  summary: Horizontal bars for comparing values between categories.
+  keywords:
+  - sideways bars
+  - ranking
+  - comparison
+  use:
+  - Comparing categories with long names
+  - Showing a ranking
+  avoid:
+  - Change over time with many points
+  a11y:
+  - The axis always starts at zero.
+  - Values are also written at the end of the bars.
+  body: The eye is best at comparing lengths that start from the same line. Sort from largest to smallest unless the categories already have an order.
+beeswarm-plot:
+  summary: Dots arranged along one axis so that they do not overlap.
+  keywords:
+  - swarm of bees
+  - rows of dots
+  - one dot per person
+  use:
+  - Dozens to hundreds of values you want to see one by one
+  avoid:
+  - Thousands of values, use a histogram
+  a11y:
+  - Every dot has a description.
+  body: A force simulation pulls each dot to its value, then pushes colliding dots up or down. The width of the swarm shows how dense it is.
+box-plot:
+  summary: A box that summarizes the median, the middle range, and outliers.
+  keywords:
+  - box and whiskers
+  - median
+  - quartiles
+  - violin
+  - outliers
+  use:
+  - Comparing the spread of several groups
+  avoid:
+  - Readers who do not know quartiles, without an explanation
+  a11y:
+  - The median and range are written out.
+  body: A box hides the shape of the spread. Violin mode adds the width of the curve, so a group with two peaks does not look like it has one.
+brush-zoom:
+  summary: A range selector below a chart for enlarging one part.
+  keywords:
+  - select a time range
+  - zoom a chart
+  - drag a window
+  use:
+  - Long data that needs both an overview and detail
+  avoid:
+  - Short data that already fits
+  a11y:
+  - The range edges can be moved with arrow keys.
+  - The selected range is written out.
+  body: The small chart gives context and the large one gives detail. Users always know which part they are looking at.
+bubble-chart:
+  summary: A scatter plot that uses circle size for a third value.
+  keywords:
+  - bubbles
+  - three values
+  - big and small circles
+  use:
+  - Three measures at once with dozens of points
+  avoid:
+  - Slight differences in size
+  a11y:
+  - The third value is given on focus.
+  - Include a size legend.
+  body: The circle's area should match the value, not its radius. That is why the radius is calculated with a square root.
+bubble-map:
+  summary: Circles on a map whose size shows an amount.
+  keywords:
+  - bubble map
+  - dots on a map
+  - number per city
+  use:
+  - Raw counts at specific locations
+  avoid:
+  - Locations very close together without grouping
+  a11y:
+  - The place and the amount are given.
+  body: Unlike a colored region map, circle size is not affected by how large an area is. Big circles are drawn first so the small ones stay visible.
+bullet-chart:
+  summary: A single bar compared with a target and quality ranges.
+  keywords:
+  - target
+  - achievement
+  - target line
+  - gauge replacement
+  use:
+  - Progress against a target in a tight space
+  avoid:
+  - There is no clear target
+  a11y:
+  - The value and the target are written out.
+  body: This form replaces a gauge in far less space. The bar is the result, the vertical line is the target, and the stepped background shows poor, fair, and good.
+bump-chart:
+  summary: Lines that show how rankings change over time.
+  keywords:
+  - changing ranks
+  - league table
+  - positions going up and down
+  use:
+  - When the order matters, not the value
+  avoid:
+  - When people need the difference in value
+  a11y:
+  - Names are written at the end of the lines.
+  - Rank 1 is at the top.
+  body: Because it only shows order, small and large differences look the same. Mention the values in a note if the difference matters.
+calendar-heatmap:
+  summary: One square per day of the year, colored by activity.
+  keywords:
+  - github green squares
+  - contributions
+  - daily habits
+  - streak
+  use:
+  - Daily habits and activity across a year
+  avoid:
+  - Weekly or monthly data
+  a11y:
+  - The daily amount is given.
+  - A total is written out.
+  body: Columns are weeks and rows are days, so weekend patterns show up as horizontal lines.
+candlestick-chart:
+  summary: Candles that show the open, close, high, and low price.
+  keywords:
+  - stock chart
+  - candles
+  - prices up and down
+  - trading
+  - open and close price
+  - price movement
+  use:
+  - Prices that change throughout the day
+  avoid:
+  - Data with one value per moment
+  a11y:
+  - Up and down differ in fill, not only in color.
+  - All four values are given.
+  body: The body of a candle runs from the opening to the closing price, while its wick reaches the highest and lowest price. The data in this example is made up.
+chord-diagram:
+  summary: Ribbons inside a circle that show two-way relationships.
+  keywords:
+  - circle of ribbons
+  - moves between cities
+  - two-way links
+  use:
+  - Two-way flows between a few groups
+  avoid:
+  - General readers
+  - More than eight groups
+  a11y:
+  - Each group can be highlighted on its own.
+  body: A ribbon widens at each end to match the amount from each direction. It looks beautiful but takes effort to read, so highlight one group at a time.
+choropleth-map:
+  summary: A map that colors each region by its value.
+  keywords:
+  - colored map
+  - world map
+  - value per country
+  use:
+  - Relative values per region, such as percentages
+  avoid:
+  - Raw counts, because large regions look more important
+  a11y:
+  - There is always a legend.
+  - Values are available in a table.
+  body: Use per capita figures or percentages. Otherwise the map only shows where many people live. The values in this example are made up.
+circle-packing:
+  summary: Circles inside circles that show nested groups.
+  keywords:
+  - nested circles
+  - bubbles inside a bubble
+  use:
+  - Showing groups in an attractive way
+  avoid:
+  - Comparing sizes precisely
+  - Limited space
+  a11y:
+  - Every circle has a name.
+  body: It uses more space than a treemap, but the levels are easier to see because every group has a clear container.
+column-chart:
+  summary: Vertical bars for comparing values, usually over time.
+  keywords:
+  - vertical bars
+  - sales per month
+  - bar graph
+  use:
+  - Values per month or day with few points
+  - Categories with short names
+  avoid:
+  - Dozens of periods, use a line chart
+  a11y:
+  - The axis always starts at zero.
+  - Highlights are also explained in text.
+  body: One color is enough for one series. Use a second color only to highlight the bar you are talking about.
+combo-chart:
+  summary: Bars and a line in one chart on the same axis.
+  keywords:
+  - bars and line together
+  - target
+  - actual
+  use:
+  - Actual versus target in the same unit
+  avoid:
+  - Two different units on two axes, because it easily misleads
+  a11y:
+  - Bars and the line differ in shape.
+  - A legend is available.
+  body: Use a single axis. Two axes with different scales can suggest a relationship that is not there.
+connected-scatter:
+  summary: Points for two measures joined in order of time.
+  keywords:
+  - winding line
+  - two measures over time
+  use:
+  - How two measures change together
+  avoid:
+  - General readers without an explanation of the direction
+  a11y:
+  - The first and last points are labeled.
+  body: Time is no longer on an axis, so the direction must be marked. Drawing the line as an animation helps readers follow the order.
+connection-map:
+  summary: Curved lines on a map that join origins and destinations.
+  keywords:
+  - flight map
+  - lines between countries
+  - routes
+  - dotted world
+  use:
+  - Flight routes, networks, and service coverage
+  avoid:
+  - Hundreds of routes at once without a filter
+  a11y:
+  - The list of routes is available as text.
+  body: The dotted map is made by checking which grid points fall on land. The lines are curves whose peak rises with distance.
+contour-plot:
+  summary: Lines joining places with the same value or density.
+  keywords:
+  - elevation lines
+  - mountain map
+  - contours
+  use:
+  - Elevation, temperature, and density over an area
+  avoid:
+  - Sparse, unconnected data
+  a11y:
+  - Color and labels show which way is up.
+  body: Lines close together mean the value changes sharply. Too many levels make the picture hard to read.
+correlogram:
+  summary: A table of circles showing how strongly each pair of measures is related.
+  keywords:
+  - correlation matrix
+  - links between columns
+  - plus and minus
+  use:
+  - Checking many measures at once before an analysis
+  avoid:
+  - Explaining cause and effect
+  a11y:
+  - Values appear on focus.
+  - Direction is shown by color and sign.
+  body: Circle size shows strength and color shows direction. The middle of the scale is gray so weak relationships look weak.
+dendrogram:
+  summary: Branches that show parent and child relationships.
+  keywords:
+  - org chart
+  - family tree
+  - branches
+  - mind map
+  use:
+  - Organizations, folders, and classifications
+  avoid:
+  - Data with several parents, use a network graph
+  a11y:
+  - Branches can be opened with a keyboard.
+  - The level is announced.
+  body: Closing branches you are not discussing keeps the tree readable. The curved lines follow the reading direction from left to right.
+density-plot:
+  summary: A smooth curve showing how data is spread.
+  keywords:
+  - bell curve
+  - stacked mountains
+  - smooth distribution
+  use:
+  - Comparing the shape of several groups
+  avoid:
+  - Very little data
+  - Readers who need exact counts
+  a11y:
+  - Every curve is labeled.
+  body: Curves stacked with an overlap are called a ridgeline. The amount of smoothing decides whether a small bump counts as a pattern or as noise.
+diverging-bar-chart:
+  summary: Bars that extend in two directions from a zero line.
+  keywords:
+  - up and down
+  - plus and minus
+  - profit and loss
+  - two directions
+  use:
+  - Positive and negative values
+  - Agree and disagree
+  avoid:
+  - All values have the same sign
+  a11y:
+  - Plus and minus signs are written.
+  - Direction is not shown by color alone.
+  body: The direction of a bar gives the sign and its length gives the size. Two contrasting colors support that direction rather than replace it.
+dumbbell-chart:
+  summary: Two dots joined by a line to show the gap between two values.
+  keywords:
+  - dumbbell
+  - before and after
+  - difference
+  - distance between dots
+  use:
+  - Comparing two times or two groups across many categories
+  avoid:
+  - More than two values per category
+  a11y:
+  - The two dots differ in fill and outline.
+  - The difference is given.
+  body: The length of the line shows the size of the change at once. Sorting by difference makes the biggest changes easy to find.
+edge-bundling:
+  summary: Connection lines gathered into bundles so they do not tangle.
+  keywords:
+  - curved lines merging
+  - bundles
+  - circle of links
+  use:
+  - Hundreds of links between things that belong to groups
+  avoid:
+  - Readers need to follow one exact line
+  a11y:
+  - Connections are given as text on focus.
+  body: Each line passes through its group's parent point, so lines heading the same way merge like a cable. The bundling strength sets how tight the bundle is.
+error-bars:
+  summary: Lines that show the uncertainty around a value.
+  keywords:
+  - margin of error
+  - plus minus
+  - uncertainty
+  - band
+  use:
+  - Surveys, experiments, and forecasts
+  avoid:
+  - Complete counts with no uncertainty
+  a11y:
+  - Explain what the range means, such as a 95% confidence interval.
+  body: If the ranges of two groups overlap a lot, their difference is not yet convincing. Showing only the middle value looks too certain.
+forecast-chart:
+  summary: A line of real data continued by a forecast and an uncertainty band.
+  keywords:
+  - prediction
+  - dashed line
+  - future
+  - widening band
+  use:
+  - Sales or weather forecasts
+  avoid:
+  - Forecasts without a basis or a range
+  a11y:
+  - The line between real data and forecast is labeled.
+  body: A widening band reminds readers that the further ahead you look, the less certain it is. A dashed line separates the forecast from what happened.
+funnel-chart:
+  summary: Narrowing stages that show how many people remain.
+  keywords:
+  - funnel
+  - conversion
+  - purchase stages
+  - where they drop off
+  use:
+  - Ordered processes such as sign-up and checkout
+  avoid:
+  - Stages without an order
+  a11y:
+  - The count and percentage of each stage are written.
+  body: What matters is the biggest drop between stages, not the funnel shape. Show the percentage of the previous stage.
+gantt-chart:
+  summary: A project schedule whose bars show when tasks start and how long they take.
+  keywords:
+  - project schedule
+  - task timeline
+  - time bars
+  use:
+  - Project plans with tasks that depend on each other
+  avoid:
+  - To-do lists without dates
+  a11y:
+  - Start and end dates are given.
+  - The today line is labeled.
+  body: The finished part is shown as a fill inside the bar. The today line reveals which tasks are late.
+gauge-chart:
+  summary: A half-circle meter for one value within a range.
+  keywords:
+  - speedometer
+  - needle
+  - meter
+  - half circle
+  use:
+  - One important number with safe and dangerous limits
+  avoid:
+  - Comparing several values, use a bullet chart
+  a11y:
+  - The value and its meaning are written.
+  - Use role="meter".
+  body: A gauge takes a lot of space for one number. Use it when the feel of a control panel really helps the reader.
+grouped-bar-chart:
+  summary: Several bars side by side in every category.
+  keywords:
+  - grouped bars
+  - two years compared
+  use:
+  - Comparing two or three series in each category
+  avoid:
+  - More than three series, use small multiples
+  a11y:
+  - There is always a legend.
+  - The color order is the same in every category.
+  body: Comparison is easiest within a group because its bars are next to each other. Put what you most want compared there.
+heatmap:
+  summary: A colored table that shows value through intensity.
+  keywords:
+  - colored squares
+  - busy hours
+  - heat map
+  use:
+  - Patterns between two categories, such as day and hour
+  avoid:
+  - Reading exact values
+  a11y:
+  - The color scale is explained.
+  - Values appear on focus.
+  body: Use one color from light to dark for ordered values. Rainbow colors create false boundaries that are not in the data.
+hexbin-chart:
+  summary: Large numbers of points grouped into hexagons.
+  keywords:
+  - hexagons
+  - honeycomb
+  - too many points
+  use:
+  - Thousands of overlapping points
+  avoid:
+  - Dozens of points, use a scatter plot
+  a11y:
+  - The color scale is explained.
+  body: Hexagons fill a plane without gaps and are closer to a circle than squares are, so patterns look more natural.
+highlighted-line:
+  summary: Many gray lines with one highlighted.
+  keywords:
+  - tangled lines
+  - highlight one
+  - the rest gray
+  use:
+  - Comparing one thing with many others
+  avoid:
+  - All series matter equally, use small multiples
+  a11y:
+  - The highlighted line is named.
+  - The choice can be changed with a keyboard.
+  body: Eight colored lines are hard to read. Turning the comparison lines gray makes the story clear without losing context.
+histogram:
+  summary: Bars that show how much data falls into each range of values.
+  keywords:
+  - spread
+  - distribution
+  - value ranges
+  - age groups
+  use:
+  - Seeing the spread of one measure
+  avoid:
+  - Comparing categories, use a bar chart
+  a11y:
+  - The range and count are given.
+  body: The width of the ranges changes the story. Too wide hides two peaks, too narrow shows noise. Try several numbers of groups.
+icicle-chart:
+  summary: A hierarchy drawn as stacked rows of boxes.
+  keywords:
+  - flame graph
+  - performance profile
+  - boxes stacked downward
+  use:
+  - Code execution time
+  - Folder structures
+  avoid:
+  - Very deep hierarchies on narrow screens
+  a11y:
+  - Width always means amount.
+  - Truncated names are shown in full on focus.
+  body: The flame graph in performance tools uses the same form. A wide box means it takes a long time, so that is where to start looking.
+line-chart:
+  summary: Data points joined by a line to show change over time.
+  keywords:
+  - line graph
+  - trend
+  - ups and downs per month
+  use:
+  - Change over time
+  - Comparing two to four series
+  avoid:
+  - Categories without an order
+  - A dozen lines at once
+  a11y:
+  - Label the lines directly at their ends.
+  - Values are available in a tooltip or table.
+  body: Straight lines are the most honest because they add no curves that are not in the data. Smooth lines are fine when the overall shape matters more than exact values.
+  aliases:
+  - Line Graph
+  - Time Series
+live-chart:
+  summary: A chart that keeps moving as new data comes in.
+  keywords:
+  - real-time chart
+  - heartbeat
+  - server monitoring
+  use:
+  - Monitoring systems, sensors, and prices
+  avoid:
+  - Data that changes only a few times a day
+  a11y:
+  - Provide a pause button.
+  - Do not announce every new value.
+  body: The whole line slides left with a linear animation for one step, then the data shifts by one place. It moves smoothly without redrawing on every frame.
+lollipop-chart:
+  summary: Thin lines with a dot at the end instead of bars.
+  keywords:
+  - lollipop
+  - dot at the end of a line
+  - thin bars
+  use:
+  - Many categories with values of similar size
+  avoid:
+  - Readers who need exact values without labels
+  a11y:
+  - The baseline still starts at zero.
+  body: Thick bars of nearly equal length feel heavy and seem to vibrate. A lollipop uses less ink without changing how it is read.
+marimekko-chart:
+  summary: Stacked bars whose width also has a meaning.
+  keywords:
+  - width and height
+  - market share
+  - two percentages
+  use:
+  - Market share across segments of different sizes
+  avoid:
+  - More than five segments
+  a11y:
+  - Width and height are explained in the caption.
+  body: Column width is the size of the segment and height is the share. That makes the area of each box its real size in the market.
+network-graph:
+  summary: Dots and lines showing who is connected to whom.
+  keywords:
+  - network
+  - connected dots
+  - graph
+  - nodes
+  - relationships
+  use:
+  - Free relationships without a hierarchy
+  avoid:
+  - Hundreds of nodes without a filter
+  a11y:
+  - Provide a list of connections as an alternative.
+  body: A simulation makes nodes push each other away while lines pull them together like springs. Drag a node to see the others adjust.
+parallel-coordinates:
+  summary: Several parallel axes crossed by one line per item.
+  keywords:
+  - line across many axes
+  - compare specifications
+  use:
+  - Comparing many measures for dozens of items
+  avoid:
+  - General readers
+  - Hundreds of lines without a filter
+  a11y:
+  - Each line can be focused and is named.
+  body: The order of the axes decides which relationships are easy to see, because the eye only compares neighboring axes.
+pie-chart:
+  summary: A circle divided into slices by share.
+  keywords:
+  - pie
+  - donut
+  - percent
+  - slices
+  use:
+  - Two to five parts of a whole
+  avoid:
+  - Comparing parts of nearly equal size
+  - More than six parts
+  a11y:
+  - Names and values are written outside the color.
+  - Leave a gap between slices.
+  body: People find angles harder to compare than lengths. Use it when the message is simple, such as "more than half", and put the total in the middle.
+polar-area-chart:
+  summary: Slices with equal angles and different lengths.
+  keywords:
+  - rose chart
+  - petals
+  - wind direction
+  - twelve months
+  use:
+  - Circular data such as months, hours, or wind direction
+  avoid:
+  - Categories without a circular order
+  a11y:
+  - Values are given on focus.
+  body: The radius uses a square root so that the area of a slice matches its value. Without it, large values would look exaggerated.
+population-pyramid:
+  summary: Two back-to-back histograms comparing two groups.
+  keywords:
+  - population pyramid
+  - men and women
+  - butterfly
+  use:
+  - Age structure
+  - Two groups with the same categories
+  avoid:
+  - Small differences between the two sides
+  a11y:
+  - Both sides are labeled, not only colored.
+  body: Left and right are hard to compare because they point in opposite directions. This form is better for seeing the overall silhouette.
+radar-chart:
+  summary: Several measures drawn on axes around a circle.
+  keywords:
+  - spider web
+  - player skills
+  - profile
+  use:
+  - Comparing the profile of one or two things on the same scale
+  avoid:
+  - More than three profiles
+  - Measures in different units
+  a11y:
+  - Values are available in a tooltip or table.
+  - Lines differ in more than color.
+  body: The area can mislead because it depends on the order of the axes. Read it axis by axis, and consider a bar chart when precision matters.
+radial-bar-chart:
+  summary: Bars that curve around a center.
+  keywords:
+  - activity rings
+  - circular bars
+  - apple watch
+  use:
+  - Several goals with the same limit
+  - Small square spaces
+  avoid:
+  - Comparing values precisely
+  a11y:
+  - Values are written near the rings.
+  body: An outer ring is longer than an inner one even at the same percentage. So compare each ring with its goal, not with other rings.
+sankey-diagram:
+  summary: Flows whose thickness shows how much moves from one stage to the next.
+  keywords:
+  - money flow
+  - branching ribbons
+  - from where to where
+  - flow
+  - movement between groups
+  - energy flow
+  use:
+  - Flows of money, energy, or visitors
+  avoid:
+  - Flows that loop back
+  - A dozen nodes
+  a11y:
+  - Every flow names its origin, destination, and amount.
+  body: Ribbon thickness matches the amount, so what enters and leaves each node must be equal. Ribbons take the color of their origin.
+scatter-plot:
+  summary: Points placed by two measures to show how they relate.
+  keywords:
+  - scattered dots
+  - link between two numbers
+  - correlation
+  - trend line
+  use:
+  - Looking for relationships, groups, and outliers
+  avoid:
+  - Thousands of overlapping points, use a hexbin
+  a11y:
+  - Groups differ in shape as well as color.
+  - Touch areas are larger than the points.
+  body: A trend line sums up the general direction. A visible relationship does not mean that one thing causes the other.
+  aliases:
+  - Scatter Chart
+  - XY Plot
+slope-chart:
+  summary: Slanted lines joining values at two points in time.
+  keywords:
+  - slanted lines
+  - two columns
+  - ranks up and down
+  use:
+  - Change between exactly two points in time
+  avoid:
+  - Many points in time, use a line chart
+  a11y:
+  - Names and values are written at both ends.
+  body: The slope shows the direction and size of a change at once. Rising lines are highlighted and the others stay neutral.
+small-multiples:
+  summary: Several small charts on the same scale, placed side by side.
+  keywords:
+  - small charts in rows
+  - one category per chart
+  use:
+  - Many series that would tangle in one chart
+  avoid:
+  - Different scales per panel without saying so
+  a11y:
+  - Every panel has a title.
+  - The shared scale is stated.
+  body: A shared scale lets people compare panels at a glance. The average of all groups is repeated in every panel as a reference.
+sparkline:
+  summary: A small chart without axes that blends into text or a table.
+  keywords:
+  - mini chart
+  - small line in a table
+  - short trend
+  use:
+  - Showing the shape of a trend inside a table or card
+  avoid:
+  - Reading exact values
+  a11y:
+  - The last value is always written.
+  - The trend is explained in text.
+  body: The last point is marked because that is the value being read. Each row uses its own scale, so do not compare heights between rows.
+stacked-bar-chart:
+  summary: Bars built from several parts, so both the total and its makeup are visible.
+  keywords:
+  - stacked bars
+  - composition
+  - percent of total
+  use:
+  - The total matters and its makeup needs explaining
+  - Shares in percent when the total does not matter
+  avoid:
+  - Comparing the middle parts precisely
+  a11y:
+  - Leave a gap between parts.
+  - The legend follows the stacking order.
+  body: Only the bottom part shares a common baseline, so put the most important part there. Percent mode removes information about the total.
+streamgraph:
+  summary: Stacked areas flowing around a center line.
+  keywords:
+  - river chart
+  - flow
+  - stacked waves
+  use:
+  - An overview of change across many categories
+  avoid:
+  - Reading exact values
+  a11y:
+  - Each stream can be focused and is named.
+  body: The baseline is chosen to keep the curves as small as possible. It looks attractive, but values can only be read through interaction.
+sunburst-chart:
+  summary: Nested rings showing parts and their subparts.
+  keywords:
+  - sun
+  - nested pie
+  - layered rings
+  use:
+  - Hierarchies with two or three levels
+  avoid:
+  - Very small slices
+  - Precise comparison
+  a11y:
+  - Levels are read out from the inside to the outside.
+  body: The center is the whole and each ring is one level. The same form drawn straight is called an icicle chart.
+tile-grid-map:
+  summary: A map that replaces every region with a square of equal size.
+  keywords:
+  - square map
+  - equal-size provinces
+  - cartogram
+  use:
+  - Small regions matter as much as large ones
+  avoid:
+  - Exact location and distance are needed
+  a11y:
+  - Full region names are available, not just abbreviations.
+  body: Tile positions only roughly follow geography. In return, a small region such as Jakarta is as easy to read as Papua.
+treemap:
+  summary: Nested boxes whose area matches their value.
+  keywords:
+  - big and small boxes
+  - disk usage
+  - nested proportions
+  use:
+  - Parts of a whole with many nested categories
+  avoid:
+  - Precise comparison
+  - Few categories
+  a11y:
+  - Small boxes can still be focused.
+  - Names appear when they fit.
+  body: The squarify algorithm keeps boxes close to square so their areas are easier to compare. Color shows the group, not the value.
+venn-diagram:
+  summary: Overlapping circles showing what groups have in common.
+  keywords:
+  - intersection
+  - two circles
+  - in common
+  - union
+  use:
+  - Two or three groups that share members
+  avoid:
+  - Four or more groups, use an UpSet plot
+  a11y:
+  - Every area has a name and a count.
+  body: The overlap is built from two arcs, not just from stacked transparent colors. That way it can be touched and given its own color.
+waffle-chart:
+  summary: A hundred small squares colored to match a percentage.
+  keywords:
+  - percent squares
+  - 10 by 10
+  - people icons
+  use:
+  - Explaining percentages to general readers
+  avoid:
+  - Many categories or small fractions
+  a11y:
+  - The percentage is written beside it.
+  body: One square is one percent, so the number feels real and can be counted. It is more precise than a pie chart for small differences.
+waterfall-chart:
+  summary: Stepped bars that explain the rises and falls between a start and an end value.
+  keywords:
+  - waterfall
+  - stairs
+  - profit and loss
+  - start to end
+  use:
+  - Breaking down changes in profit, stock, or budget
+  avoid:
+  - More than ten causes
+  a11y:
+  - Rises and falls are marked with signs, not only color.
+  body: Each bar starts where the previous one stopped. Total bars return to zero and use a neutral color.
+word-cloud:
+  summary: A collection of words sized by how often they appear.
+  keywords:
+  - word cloud
+  - big and small words
+  - customer reviews
+  use:
+  - A first impression of a lot of text
+  avoid:
+  - Precise comparison, use a bar chart
+  a11y:
+  - Provide a list of the words with their counts.
+  body: Long words look more important than short ones with the same count. Use it as an opener, then show the numbers.

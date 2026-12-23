@@ -1,0 +1,123 @@
+design-system:
+  definition: A set of components, rules, and decisions that are used together.
+  aliases: []
+component-library:
+  definition: A collection of ready-made components in code or design.
+  aliases: []
+pattern-library:
+  definition: A collection of solutions to design problems that come up often.
+  aliases: []
+style-guide:
+  definition: Rules for color, type, logo, and language.
+  aliases: []
+brand-guidelines:
+  definition: Rules that make a brand look the same everywhere.
+  aliases: []
+design-language:
+  definition: The visual and behavioral traits that make products feel like one family.
+  aliases: []
+atomic-design:
+  definition: Building an interface from atoms, molecules, organisms, templates, and then pages.
+  aliases: []
+design-token:
+  definition: A named design value, such as a color or a space, used in both design and code.
+  aliases: []
+primitive-token: A base token with a raw value, such as blue-600.
+semantic-token: A token named by its purpose, such as background-color.
+component-token:
+  definition: A token used by one component only.
+  aliases: []
+theming:
+  definition: Changing token values to change the look of a whole product.
+  aliases:
+  - Theme
+white-label: One product that can appear under many brands.
+spacing-scale:
+  definition: The list of spaces that may be used, such as 4, 8, 12, and 16.
+  aliases: []
+8-point-grid: All sizes and spaces use multiples of 8 or 4.
+elevation:
+  definition: The sense of front and back layers through shadow or color.
+  aliases: []
+motion-token:
+  definition: A named duration or easing for all animations.
+  aliases: []
+variant:
+  definition: Another version of one component, such as a primary and a secondary button.
+  aliases: []
+component-state: The states of a component that all have to be designed.
+component-anatomy:
+  definition: The name of each part of a component.
+  aliases: []
+slot-component:
+  definition: A place in a component that can be filled freely.
+  aliases:
+  - Content Area
+base-component: The most basic components that make up the others.
+composition:
+  definition: Building big things from small parts instead of from many options.
+  aliases: []
+design-debt:
+  definition: Design inconsistencies that pile up over time.
+  aliases: []
+governance:
+  definition: Rules about who may change the design system.
+  aliases: []
+contribution-model:
+  definition: How other teams add or improve components.
+  aliases: []
+deprecation:
+  definition: Marking an old component so it is no longer used.
+  aliases: []
+adoption:
+  definition: How widely teams use the design system.
+  aliases: []
+single-source-of-truth:
+  definition: One place that is always considered correct.
+  aliases:
+  - SSOT
+design-handoff:
+  definition: Passing a design and its notes to developers.
+  aliases: []
+redline:
+  definition: Notes about spacing and size on top of a design.
+  aliases: []
+design-ops: Taking care of a design team's tools, process, and collaboration.
+figma-frame: A container for one screen or section in Figma.
+auto-layout:
+  definition: A Figma feature that manages spacing and size like flexbox.
+  aliases: []
+constraints-figma: Rules for an object's position when its frame changes size.
+figma-component: A main object whose changes carry over to all its copies.
+instance:
+  definition: A use of a component that stays connected to its main component.
+  aliases: []
+component-properties:
+  definition: Options that can be changed on a copy, such as text and icon.
+  aliases:
+  - Figma Properties
+figma-variables:
+  definition: Values that can change by mode, such as light and dark.
+  aliases: []
+figma-styles:
+  definition: Colors, text, and effects saved for reuse.
+  aliases: []
+team-library:
+  definition: Components shared with other files.
+  aliases:
+  - Shared Library
+dev-mode:
+  definition: A Figma view for inspecting sizes and code.
+  aliases: []
+code-connect:
+  definition: Connects Figma components with their real code.
+  aliases: []
+nine-slice: Splitting an image into nine parts so its corners do not stretch.
+boolean-operation: Combining or cutting shapes.
+vector-network: The lines and points that form a vector image.
+layer-mask:
+  definition: A shape that hides part of another layer.
+  aliases: []
+ui-kit:
+  definition: A set of ready-made design components.
+  aliases: []

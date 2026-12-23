@@ -5,6 +5,9 @@ import {
 import { advance, createBody, type Ball, type Body, type World } from './physics'
 import { pieces, type Piece, type Tint } from './shapes'
 
+/** next/font memberi nama font sendiri, jadi dibaca dari variabel CSS. */
+export const monoFont = () => getComputedStyle(document.body).getPropertyValue('--font-geist-mono') || 'monospace'
+
 const RAMP = ' .·:-=+*oaZ#8%@'
 export type Theme = 'dark' | 'light'
 const palettes: Record<Theme, Record<Tint, string> & { ground: string }> = {
@@ -62,7 +65,7 @@ function glyphAtlas(width: number, height: number) {
   canvas.height = height
   const ctx = canvas.getContext('2d')!
   ctx.fillStyle = '#fff'
-  ctx.font = `600 ${Math.round(height * 0.98)}px "Geist Mono Variable", monospace`
+  ctx.font = `600 ${Math.round(height * 0.98)}px ${monoFont()}, monospace`
   ctx.textAlign = 'center'
   ctx.textBaseline = 'middle'
   ;[...RAMP].forEach((char, i) => ctx.fillText(char, (i + 0.5) * width, height * 0.53))

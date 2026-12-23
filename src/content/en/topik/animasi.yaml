@@ -1,0 +1,295 @@
+animated-beam:
+  summary: Light flowing along a connecting line.
+  keywords:
+  - glowing line between icons
+  - data flow
+  - lit cable
+  use:
+  - Showing integrations and data flow
+  avoid:
+  - Diagrams with many crossing lines
+  a11y:
+  - The connection is explained in text.
+  body: A dim base line is drawn first. On top is the same line with a short colored segment that keeps moving.
+animated-list:
+  summary: New items enter a list and push the old ones along.
+  keywords:
+  - list that grows by itself
+  - incoming notifications
+  use:
+  - Activity feeds and notifications
+  avoid:
+  - Lists that people are reading or clicking
+  a11y:
+  - Use a polite aria-live.
+  - Provide a pause.
+  body: Existing items use a layout animation so they shift smoothly. The oldest item fades out when the limit is reached.
+anticipation:
+  summary: A small move in the opposite direction before the main one.
+  keywords:
+  - wind up
+  - steps back first
+  - overshoot and return
+  use:
+  - Send buttons and objects that shoot off
+  avoid:
+  - Actions people perform very often
+  a11y:
+  - The result does not wait for the animation to finish.
+  body: The wind-up tells the eye that something is about to move. Overshooting at the end makes the object feel like it has weight.
+blob:
+  summary: An organic shape that keeps changing slowly.
+  keywords:
+  - blob
+  - liquid shape
+  - moving stain
+  use:
+  - Photo frames
+  - Background decoration
+  avoid:
+  - Serious, dense interfaces
+  a11y:
+  - Purely decorative.
+  - Stops under reduced motion.
+  body: border-radius accepts eight values, four horizontal and four vertical. Animating all eight is enough to make a shape that feels alive.
+confetti:
+  summary: Colored paper bursting out to celebrate something.
+  keywords:
+  - colorful paper
+  - celebration
+  - fireworks
+  use:
+  - Achievements that rarely happen
+  avoid:
+  - Everyday actions
+  - Bad news
+  a11y:
+  - Success is also written out.
+  - Not shown under reduced motion.
+  body: Each piece has its own starting speed, gravity, and spin. Drawing them on one canvas is far lighter than creating hundreds of elements.
+easing:
+  summary: How a movement speeds up and slows down.
+  keywords:
+  - speed curve
+  - smooth movement
+  - bezier
+  use:
+  - All interface movement
+  avoid:
+  - Linear movement for objects that change place
+  a11y:
+  - Keep durations short and respect reduced motion.
+  body: Entering objects suit ease-out because it responds at once. Leaving objects use ease-in, while movement across the screen uses ease-in-out.
+flip-animation:
+  summary: A light technique for animating layout changes.
+  keywords:
+  - smooth reordering
+  - boxes swapping places
+  - sort animation
+  use:
+  - Sorting, filtering, and resizing
+  avoid:
+  - Hundreds of elements at once
+  a11y:
+  - Focus stays on the same element after it moves.
+  body: Record the starting position, apply the new layout, shift back to the start, then release. Only transform is animated, so the browser does not recalculate the layout on every frame.
+gooey-effect:
+  summary: Circles that merge and separate like thick liquid.
+  keywords:
+  - sticky
+  - merging
+  - liquid bubbles
+  - lava lamp
+  use:
+  - Floating menus
+  - Playful decoration
+  avoid:
+  - Text inside the filtered element
+  a11y:
+  - Text sits outside the filter.
+  body: Blur makes the edges of the circles overlap, then feColorMatrix sharpens them again. Where they overlap, the two shapes appear to merge.
+keyframes:
+  summary: The key points an animation passes through.
+  keywords:
+  - animation points
+  - stages of movement
+  - sequence of poses
+  use:
+  - Movement with more than two states
+  avoid:
+  - A simple move from A to B, use a transition
+  a11y:
+  - Repeating animations can be stopped.
+  body: Each percentage stores one pose. The browser fills in the movement between them. The dot on the line below shows the pose being passed.
+looping-idle:
+  summary: Gentle movement that makes a still object feel alive.
+  keywords:
+  - floating
+  - breathing
+  - slowly up and down
+  use:
+  - Hero illustrations
+  - Buttons waiting to be pressed
+  avoid:
+  - Many objects at once
+  - Close to long text
+  a11y:
+  - Stops under reduced motion.
+  body: The distance is small and the duration long, three to six seconds. Any faster and the movement becomes distracting.
+lottie-sprite:
+  summary: An animation that plays a row of small images one by one.
+  keywords:
+  - moving picture
+  - pixel character
+  - frame animation
+  use:
+  - Pixel characters and small reactions
+  avoid:
+  - Long or high-resolution movement
+  a11y:
+  - Decorative only, or given a description.
+  body: All images sit in one row, and the position jumps with steps instead of moving smoothly. For complex vector illustrations, designers usually use Lottie or Rive.
+marquee:
+  summary: A row of text or logos that scrolls endlessly.
+  keywords:
+  - moving text
+  - scrolling logos
+  - keeps moving
+  - loop
+  - running text
+  use:
+  - Rows of client or technology logos
+  - Decorative accents on promotional pages
+  avoid:
+  - Information that must be read to the end
+  - More than one marquee on a screen
+  a11y:
+  - Movement longer than five seconds can be paused.
+  - The second copy is hidden from screen readers.
+  body: The content is duplicated, then the whole row moves by half its width. Because the second half matches the first, the jump back to the start cannot be seen.
+motion-path:
+  summary: An object that moves along a curved path.
+  keywords:
+  - follow a path
+  - plane flying on a line
+  - trajectory
+  use:
+  - Illustrations of journeys and processes
+  avoid:
+  - Objects that need to be clicked
+  a11y:
+  - The path and object share one description.
+  body: offset-path sets the path and offset-distance sets the position along it. With offset-rotate set to auto, the object faces the direction of travel.
+orbit:
+  summary: Icons circling a center like planets.
+  keywords:
+  - icons going around
+  - planets
+  - spinning around a logo
+  use:
+  - Showing integrations or an ecosystem
+  avoid:
+  - Icons that must be clicked while moving
+  a11y:
+  - The list of icons is available as text.
+  - Stops when touched.
+  body: The parent circle rotates while the icons rotate back at the same speed so they stay upright.
+path-drawing:
+  summary: An illustration or icon outline that seems to be drawn live.
+  keywords:
+  - line drawing itself
+  - icon being drawn
+  use:
+  - Icons, line illustrations, and check marks
+  avoid:
+  - Solid shapes without lines
+  a11y:
+  - The image has a name.
+  - The final shape appears when animation is off.
+  body: The line is dashed with a dash as long as the line itself. The gap is then shifted away so the line appears to grow.
+shape-morphing:
+  summary: One element smoothly changes shape and size into another.
+  keywords:
+  - button turns into a dialog
+  - changes shape
+  - expands
+  - grows
+  - transform
+  - morphing
+  use:
+  - Buttons that open a small form
+  - Cards that expand into details
+  avoid:
+  - Two unrelated elements
+  - Actions repeated dozens of times a day
+  a11y:
+  - Move focus to the new content once open.
+  - Turn off the resizing when the user prefers reduced motion.
+  body: 'Animating `width` and `height` forces the browser to recalculate the layout on every frame. Motion''s `layout` prop measures the start and end positions, then plays the change with `transform`, which is lighter.
+
+
+    The inner content uses `layout="position"` so text only moves and does not stretch. The technique behind it is called FLIP, short for First, Last, Invert, Play.'
+spring:
+  summary: Movement that imitates a spring, so elements settle naturally and may bounce a little.
+  keywords:
+  - spring
+  - bouncy
+  - elastic
+  - physics
+  - rebound
+  use:
+  - Elements that users drag or throw
+  - Animations that can be interrupted
+  avoid:
+  - Serious interfaces with excessive bounce
+  - Changes in color or opacity
+  a11y:
+  - A large bounce can be uncomfortable, so respect reduced motion.
+  body: 'A spring has no fixed duration. Its movement comes from `stiffness`, `damping`, and `mass`. Low damping makes it bounce for longer.
+
+
+    Its strength shows when the direction changes suddenly. A spring carries on with its current speed, while an animation with a fixed duration feels like it jerks.'
+squash-stretch:
+  summary: An object that flattens on landing and stretches when it speeds up.
+  keywords:
+  - bouncy ball
+  - flattened
+  - Disney animation principle
+  use:
+  - Cheerful icons and characters
+  avoid:
+  - Formal interfaces
+  a11y:
+  - Stops under reduced motion.
+  body: 'This is one of the twelve classic principles of animation. The volume should feel constant: when the height shrinks, the width grows.'
+stagger:
+  summary: Several elements move with a small delay between them, so they appear in sequence.
+  keywords:
+  - appear one by one
+  - taking turns
+  - sequential
+  - list
+  - delay
+  use:
+  - Short lists that have just appeared
+  - Guiding the reading order
+  avoid:
+  - Long lists, because the last item takes too long
+  - Content that is reopened often
+  a11y:
+  - Content is still on the page when animation is off.
+  body: Every item uses the same animation with a different `delay`, which is its position times the gap. A gap of 30 to 80 milliseconds feels fluid. Above 150 milliseconds, users start to feel they are waiting.
+svg-morph:
+  summary: One vector shape smoothly turning into another.
+  keywords:
+  - icon changes shape
+  - star to heart
+  - blob
+  use:
+  - Two-state icons
+  - Illustrations
+  avoid:
+  - Shapes with very different numbers of points
+  a11y:
+  - A change in the icon's meaning is also given in its label.
+  body: Both shapes need the same number of points so that each point knows where to go. Here every shape is calculated as 72 points around a center.

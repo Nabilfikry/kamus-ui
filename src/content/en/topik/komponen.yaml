@@ -1,0 +1,815 @@
+accordion:
+  summary: A list of headings that open and close to show their content one at a time.
+  keywords:
+  - fold
+  - open and close
+  - faq
+  - questions and answers
+  - panel
+  - hide content
+  use:
+  - FAQ or settings pages with long content
+  - Users only need one or two of many sections
+  avoid:
+  - Users need to compare several sections
+  - The content is short and fits on the page
+  a11y:
+  - The trigger must be a button inside a heading.
+  - The open state is announced with aria-expanded.
+  - Enter and Space open or close a panel.
+  body: 'Each heading is a button that shows or hides one panel. `single` mode allows only one open panel, while `multiple` lets several stay open together.
+
+
+    The height of a panel is not known in advance, so Radix measures it and provides a `--radix-accordion-content-height` variable for animating the height.'
+alert-dialog:
+  summary: A dialog that asks for a decision before a risky action runs.
+  keywords:
+  - confirm delete
+  - are you sure
+  - warning dialog
+  - cancel
+  use:
+  - Actions that cannot be undone
+  - Leaving unsaved work
+  avoid:
+  - Actions that are easy to undo, use an undo button
+  - Only giving information
+  a11y:
+  - Focus starts on the cancel button.
+  - Clicking outside does not close the dialog.
+  - Buttons name the consequence, not "Yes" or "OK".
+  body: Unlike a normal dialog, an alert dialog holds the user until a decision is made. That makes it disruptive, so use it only when the consequence is truly permanent.
+alert:
+  summary: An important message that stays inside the page.
+  keywords:
+  - warning
+  - notice
+  - message box
+  - info
+  - success
+  - error
+  - color
+  use:
+  - Explaining a problem or state people should know before continuing
+  - Messages that must stay visible
+  avoid:
+  - Short news after a successful action, use a toast
+  - More than one message stacked up
+  a11y:
+  - Use role="alert" only for messages that appear suddenly.
+  - Do not tell message types apart by color alone.
+  body: The icon and title give the type of message, while the body explains the next step. Color only supports them, so the message stays clear in black and white.
+avatar:
+  summary: A small picture or initials that represent a person.
+  keywords:
+  - profile photo
+  - name initials
+  - stacked photos
+  - team members
+  - round
+  use:
+  - Showing an author or member
+  - Saving space in a list of people
+  avoid:
+  - The only way to recognize someone
+  - Decoration without meaning
+  a11y:
+  - Give the full name in text or with aria-label.
+  - Provide initials when the photo fails to load.
+  body: Stacked avatars use a negative margin and a ring in the background color so their edges stay visible. The remaining members are summed up in one number.
+badge:
+  summary: A small label for a status, count, or category.
+  keywords:
+  - status
+  - tag
+  - marker
+  - notification count
+  - colored dot
+  use:
+  - Marking a status in a table or card
+  - Showing an unread count
+  avoid:
+  - Buttons or links
+  - Decorating every heading
+  a11y:
+  - Write the status, do not rely on color.
+  - A notification count needs a description, such as "3 new messages".
+  body: A good badge is short and uses a fixed vocabulary. The colored dot helps the eye scan, while the text keeps a color that is easy to read.
+banner:
+  summary: A full-width message that applies to the whole site.
+  keywords:
+  - announcement above the page
+  - promotion
+  - info bar
+  - site notice
+  use:
+  - Service problems or schedule changes
+  - Announcements relevant to every visitor
+  avoid:
+  - Messages about one field or card
+  - Ads that cannot be closed
+  a11y:
+  - Provide a close button with a clear name.
+  - Do not push the content down after the page has loaded.
+  body: Remember when a user closes it so the same banner does not return. Give it a fixed height or show it from the start so the layout does not shift.
+button-group:
+  summary: Several related buttons joined into one unit.
+  keywords:
+  - joined buttons
+  - button with an arrow
+  - extra actions
+  use:
+  - One main action with variations
+  - Small controls that belong together
+  avoid:
+  - Unrelated actions
+  - Choosing one of several values, use a segmented control
+  a11y:
+  - Give it role="group" and a name.
+  - The arrow button needs its own label.
+  body: Only the ends of the group are rounded, and thin dividers mark the edges. A split button puts the most common option on the left and the rest in a menu.
+button:
+  summary: Triggers an action, with an emphasis that matches its importance.
+  keywords:
+  - primary button
+  - secondary
+  - ghost
+  - outline
+  - button variants
+  use:
+  - Submitting, saving, or starting something
+  - Actions on the same page
+  avoid:
+  - Moving to another page, use a link
+  - Two primary buttons side by side
+  a11y:
+  - Use a real button element.
+  - Icon buttons need an aria-label.
+  - Touch areas are at least 44 x 44 px on phones.
+  body: Variants are not about taste but about importance. One primary button shows the expected step, and the rest stay quieter.
+  aliases:
+  - CTA Button
+  - Action Button
+calendar:
+  summary: A one-month view for choosing or looking at dates.
+  keywords:
+  - calendar
+  - date
+  - month
+  - schedule
+  - events
+  use:
+  - Choosing a date that needs the context of weekdays
+  - Seeing how events are spread
+  avoid:
+  - Birth dates, use a text field
+  - Choosing a range longer than a few months
+  a11y:
+  - Arrow keys move between days in the grid.
+  - Give the full date on every button.
+  body: The seven-column grid starts with empty cells until the first day of the month. In Indonesia the week usually starts on Monday, so the day count is shifted by one.
+card:
+  summary: A container for one topic and its actions.
+  keywords:
+  - content box
+  - container
+  - product card
+  - frame
+  use:
+  - A set of similar things with different content
+  - Content that can be opened for more
+  avoid:
+  - Wrapping every part of a page
+  - Data that needs comparing by column, use a table
+  a11y:
+  - One main link whose area covers the whole card.
+  - The card title is a heading.
+  body: A card groups things with a clear edge. The link in the title uses a pseudo-element as large as the card, so the whole card is clickable without wrapping everything in one link.
+carousel:
+  summary: A row of content that moves one item at a time.
+  keywords:
+  - sliding images
+  - slideshow
+  - left and right arrows
+  - dots
+  use:
+  - Photos of one product
+  - Similar content people may skip
+  avoid:
+  - Information that must be read
+  - A hero that changes by itself
+  a11y:
+  - Provide previous and next buttons.
+  - Automatic movement can be stopped.
+  - Name every slide.
+  body: CSS scroll snap handles the sliding and stops in the right place, so touch, trackpad, and keyboard work without a library. JavaScript only drives the buttons.
+coach-mark:
+  summary: A sequence of hints that highlight parts of the screen one by one.
+  keywords:
+  - app tour
+  - getting started guide
+  - feature highlight
+  - dark cutout
+  use:
+  - New features that are easy to miss
+  - Short flows of a few steps
+  avoid:
+  - Explaining a confusing interface, fix the interface
+  - More than five steps
+  a11y:
+  - Can be skipped at any time.
+  - Focus moves to the hint.
+  - Esc closes the tour.
+  body: A very wide shadow surrounds the target element and darkens the rest, with no need to cut a hole in an overlay.
+code-block:
+  summary: A piece of code with syntax colors and a copy button.
+  keywords:
+  - program code
+  - copy code
+  - language tabs
+  - highlight
+  use:
+  - Technical documentation
+  - Example terminal commands
+  avoid:
+  - A single function name inside a sentence, use inline code
+  a11y:
+  - A scrollable code area needs to be focusable.
+  - Announce when the code has been copied.
+  body: Colors help identify parts of the code, but the copy button is what gets used most. If the content is fixed, highlight it at build time so the browser does not load a parser.
+comment-thread:
+  summary: A nested conversation with replies below their parent comment.
+  keywords:
+  - comments
+  - reply
+  - discussion
+  - nested
+  use:
+  - Discussions on an article or document
+  - Reviewing together
+  avoid:
+  - Live two-way conversation, use chat
+  a11y:
+  - The collapse button gives the number of replies.
+  - Reply levels are conveyed by nested lists.
+  body: The line on the left links a parent to its replies. Limit the visual depth on small screens, because every level takes up width.
+context-menu:
+  summary: A menu that opens at the cursor on right-click.
+  keywords:
+  - right click
+  - long press
+  - shortcut menu
+  use:
+  - Apps with many objects, such as file managers or editors
+  - Shortcuts for experienced users
+  avoid:
+  - The only way to reach an action
+  - Reading sites
+  a11y:
+  - Every action is also available elsewhere.
+  - It can be opened with the Menu key or Shift+F10.
+  body: The browser's own menu is prevented and yours opens at the click position. On touch screens the trigger is a long press.
+countdown:
+  summary: A count down to a specific time.
+  keywords:
+  - count down
+  - time left
+  - launch
+  - promotion
+  use:
+  - Events with a definite time
+  - Real deadlines
+  avoid:
+  - False pressure that restarts on every visit
+  a11y:
+  - Do not announce every second to screen readers.
+  - Provide the full date.
+  body: The time is calculated from the difference between now and the target, not by subtracting one each second. That stays accurate even if the tab was inactive.
+data-table:
+  summary: A table whose rows can be sorted, filtered, and selected.
+  keywords:
+  - data table
+  - sort columns
+  - filter
+  - select rows
+  - pagination
+  use:
+  - Comparing a lot of data with the same columns
+  - Working with rows one by one or together
+  avoid:
+  - Fewer than five rows with no need to sort
+  - Page layout
+  a11y:
+  - Use a real table element.
+  - aria-sort is on the active column heading.
+  - Numbers align right so they are easy to compare.
+  body: Column headings become buttons that reverse the sort order. Numbers use tabular-nums so digits line up, and a summary of the selection appears below.
+description-list:
+  summary: Pairs of names and values that describe one thing.
+  keywords:
+  - order details
+  - label and value
+  - breakdown
+  - specifications
+  use:
+  - Details of an order, profile, or product
+  - One object with many properties
+  avoid:
+  - Comparing several objects, use a table
+  a11y:
+  - Use dl, dt, and dd so the pairs are conveyed.
+  body: Two columns make labels easy to scan. On narrow screens the label moves above its value so long text is not squeezed.
+dialog:
+  summary: A window above the page that needs full attention before users can continue.
+  keywords:
+  - window
+  - confirmation
+  - appears in the middle
+  - overlay
+  - dark screen
+  use:
+  - Confirming an action that is hard to undo
+  - Short forms related to the current page
+  avoid:
+  - Information that needs no decision
+  - Long flows that would work better as a page
+  a11y:
+  - Focus moves into the dialog and stays there.
+  - Esc closes the dialog and focus returns to its trigger.
+  - The dialog must have a title that screen readers can read.
+  body: 'While the dialog is open, the page behind it is inactive. The dark layer signals that the context has moved for a moment.
+
+
+    Name the button after its action. "Delete project" is clearer than "Yes", because people often read only the buttons.'
+disclosure:
+  summary: A button that shows or hides one piece of content.
+  keywords:
+  - read more
+  - show more
+  - expand and collapse
+  - details
+  use:
+  - Details only some people need
+  - Shortening long text
+  avoid:
+  - Hiding important information such as fees
+  - Many similar sections, use an accordion
+  a11y:
+  - The details and summary elements have everything built in.
+  - aria-expanded is required if you build your own.
+  body: Animating grid-template-rows from 0fr to 1fr lets the height animate without measuring the content in JavaScript.
+drawer:
+  summary: A panel that slides in from the edge of the screen with a menu, filters, or details.
+  keywords:
+  - drawer
+  - side panel
+  - slide up from the bottom
+  - mobile menu
+  - filters
+  use:
+  - Menus and filters on small screens
+  - Viewing details without leaving a list
+  avoid:
+  - Important decisions that need full attention
+  - Main navigation on wide screens
+  a11y:
+  - Treat it as a dialog with focus kept inside.
+  - Provide a close button besides the drag gesture.
+  body: 'A drawer is a dialog attached to one side of the screen. On phones the bottom is most comfortable because it is close to the thumb.
+
+
+    This demo uses Motion''s `drag`. The panel closes when it is pulled far enough or fast enough, so it follows the user''s intent.'
+dropdown-menu:
+  summary: A list of actions that opens from a button.
+  keywords:
+  - three-dot menu
+  - action menu
+  - more options
+  use:
+  - Extra actions for one object
+  - Saving space in a toolbar
+  avoid:
+  - Choosing a form value, use a select
+  - Only one or two actions
+  a11y:
+  - Arrow keys move between options and Esc closes.
+  - Focus returns to the trigger.
+  body: The menu is rendered outside its container so overflow does not cut it off, then positioned relative to the button and flipped when there is no room.
+empty-state:
+  summary: What appears when there is no content yet, with a first step.
+  keywords:
+  - empty
+  - no data yet
+  - no results
+  - empty illustration
+  use:
+  - Features opened for the first time
+  - Searches without results
+  avoid:
+  - Loading failures, use an error message
+  a11y:
+  - Decorative illustrations are hidden from screen readers.
+  - The button names a clear action.
+  body: 'Answer two questions: what will appear here, and how do I start? Tell "nothing exists yet" apart from "nothing matches the filter".'
+hover-card:
+  summary: A preview that appears when the cursor rests on a link.
+  keywords:
+  - link preview
+  - profile on hover
+  - floating card
+  use:
+  - Previews of profiles or articles
+  - Saving a page visit
+  avoid:
+  - Information that must be read
+  - Touch screens without another way in
+  a11y:
+  - Its content is only extra, because touch users cannot reach it.
+  - Add a delay so it does not appear by accident.
+  body: The opening delay stops the card from appearing when the cursor just passes by. The closing delay gives the cursor time to cross from the link to the card.
+image-compare:
+  summary: Two stacked images with a line you drag to compare them.
+  keywords:
+  - before and after
+  - drag to compare
+  - photo editing
+  use:
+  - Photo edits or renovations
+  - Two aligned versions
+  avoid:
+  - Images with different compositions
+  - More than two versions
+  a11y:
+  - Use a range input so it can be moved with a keyboard.
+  - Both images have alt text.
+  body: The second image is clipped with clip-path to match the slider value. A transparent range input covers the whole area, so mouse, touch, and keyboard are supported right away.
+kanban:
+  summary: A board of work stages with cards that move between them.
+  keywords:
+  - task board
+  - move cards
+  - status columns
+  - drag and drop
+  use:
+  - Organizing work by stage
+  - Seeing where work piles up
+  avoid:
+  - Data without clear stages
+  - Hundreds of cards per column
+  a11y:
+  - Provide a way to move cards without dragging.
+  - Announce moves to screen readers.
+  body: This example uses HTML's built-in drag and drop plus arrow buttons, so keyboard and touch users can also move cards.
+kbd:
+  summary: A mark that shows which keyboard keys make a shortcut.
+  keywords:
+  - keyboard shortcut
+  - ctrl key
+  - hotkey
+  - keycap
+  use:
+  - Showing shortcuts in menus and help
+  - Instructions in documentation
+  avoid:
+  - Decoration on touch screens
+  a11y:
+  - Use the kbd element.
+  - Write the common key name, not just a symbol.
+  body: A thicker bottom border makes it look like a three-dimensional key. Try pressing one of the keys on your keyboard.
+lightbox:
+  summary: An image opened large above a darkened page.
+  keywords:
+  - enlarge photo
+  - photo gallery
+  - dark background
+  - image zoom
+  use:
+  - Photo galleries
+  - Images with small details
+  avoid:
+  - Content other than media, use a dialog
+  - Images that are already large enough
+  a11y:
+  - Focus is kept inside and Esc closes.
+  - Every image has alt text.
+  body: The small and large images share a layoutId, so Motion animates their position and size as if they were one object.
+list:
+  summary: Rows of similar things that are easy to scan from top to bottom.
+  keywords:
+  - list
+  - rows
+  - icon on the left
+  - list item
+  - feed
+  use:
+  - Contacts, messages, or settings
+  - Content recognized by its name
+  avoid:
+  - Content recognized by its image, use a grid
+  - Many columns that need comparing
+  a11y:
+  - Use ul or ol.
+  - If the whole row is clickable, one link per row is enough.
+  body: 'Every row has the same arrangement: a marker on the left, name and description in the middle, supporting data on the right. A steady arrangement lets the eye scan quickly.'
+notification-center:
+  summary: A panel that gathers every notification in one place.
+  keywords:
+  - bell
+  - notifications
+  - unread
+  - red number
+  use:
+  - Apps with many events caused by other people
+  - Notifications that can be read later
+  avoid:
+  - Messages that must be handled right away
+  a11y:
+  - The unread count is part of the button name.
+  - The colored dot comes with text.
+  body: The number on the bell says something is new without interrupting. A "mark all as read" button keeps that number from piling up and being ignored.
+popover:
+  summary: A small panel attached to a button that can hold controls.
+  keywords:
+  - floating panel
+  - small settings box
+  - attached to a button
+  use:
+  - Quick settings without leaving the page
+  - Explanations that include a link
+  avoid:
+  - One line of text, use a tooltip
+  - Long tasks, use a dialog or page
+  a11y:
+  - Focus moves into the panel when it opens.
+  - Esc closes it and focus returns to the button.
+  body: HTML's popover attribute already handles the top layer, outside clicks, and Esc. CSS anchor positioning then attaches it to the button. This example uses Radix so the position is consistent in every browser.
+progress:
+  summary: A bar or circle that shows how far a process has come.
+  keywords:
+  - percentage
+  - progress bar
+  - percent circle
+  - upload
+  use:
+  - Measurable processes such as uploads
+  - Progress in learning or toward a goal
+  avoid:
+  - Processes of unknown length, use a spinner
+  a11y:
+  - Use the progress element or role="progressbar" with a value.
+  - Show a number or description.
+  body: The circle uses a stroke-dasharray as long as its circumference, shifted with stroke-dashoffset. Avoid fake progress that sits at 99% for a long time.
+resizable-panels:
+  summary: Two panels whose size is set by dragging the divider.
+  keywords:
+  - draggable divider
+  - split screen
+  - left and right panels
+  - change width
+  use:
+  - Editors, email, and work tools
+  - Content whose space needs differ per person
+  avoid:
+  - Reading pages
+  - Phone screens
+  a11y:
+  - The divider uses role="separator" and can be moved with arrow keys.
+  body: Pointer capture keeps the movement going even when the cursor leaves the thin line. A minimum size stops a panel from disappearing by accident.
+scroll-area:
+  summary: A container that scrolls on its own, with fading edges as a hint.
+  keywords:
+  - scroll inside a box
+  - faded edge
+  - thin scrollbar
+  use:
+  - Long lists in a panel or dialog
+  - Showing that there is more below
+  avoid:
+  - The main content of a page
+  - A scroll container inside another
+  a11y:
+  - The container needs to be focusable so it can be scrolled with a keyboard.
+  body: A gradient mask fades the content at the edges without covering the background color. CSS scrollbar-width tidies the native scrollbar without replacing it with a custom one.
+separator:
+  summary: A thin line that divides groups of content.
+  keywords:
+  - dividing line
+  - divider
+  - line with the word or
+  use:
+  - Separating two equal choices, such as ways to sign in
+  - Groups inside a menu
+  avoid:
+  - Every section, because spacing is often enough
+  a11y:
+  - Decorative separators are hidden from screen readers.
+  - Meaningful separators use hr or role="separator".
+  body: Try removing the line and adding space first. If the groups are still clear, you do not need the line.
+skeleton:
+  summary: A gray outline that holds the place of content while its data loads.
+  keywords:
+  - loading
+  - gray boxes
+  - outline
+  - shimmering
+  - placeholder
+  use:
+  - The shape of the content is known in advance
+  - Loading takes about one to a few seconds
+  avoid:
+  - Loading under 300 milliseconds, because it only flickers
+  - Long processes that need a percentage
+  a11y:
+  - Mark the container with aria-busy while loading.
+  - Hide the skeleton boxes from screen readers.
+  body: The skeleton should be the same size as the real content so the page does not shift when the data arrives. The moving shine signals that work is still going on.
+sortable-list:
+  summary: A list whose order changes by dragging its rows.
+  keywords:
+  - change order
+  - drag rows
+  - set priorities
+  use:
+  - Setting priorities or menu order
+  - Lists whose order belongs to the user
+  avoid:
+  - Long lists that need a lot of scrolling
+  - An order that can be calculated
+  a11y:
+  - Provide up and down buttons.
+  - Announce the new position.
+  body: Motion's Reorder component works out when a row passes its neighbor, then animates the rest into place.
+stat-card:
+  summary: One important number with something to compare it to.
+  keywords:
+  - big number
+  - dashboard summary
+  - percent up or down
+  - metric
+  use:
+  - The top of a dashboard
+  - Numbers checked every day
+  avoid:
+  - More than six numbers at once
+  - Numbers without a comparison
+  a11y:
+  - Up or down is given in words, not only an arrow.
+  body: 'The large number answers "how much", and the comparison answers "is that good". Up is not always good: a longer loading time is bad, so the color follows the meaning.'
+tabs:
+  summary: A row of labels for switching between panels in the same place.
+  keywords:
+  - switch panels
+  - sections
+  - moving underline
+  - active indicator
+  use:
+  - Two to six equal sections
+  - Users often switch back and forth
+  avoid:
+  - Steps that must be done in order
+  - Panels that need comparing side by side
+  a11y:
+  - Arrow keys move between tabs.
+  - Each panel is linked to its tab with aria-labelledby.
+  body: 'The indicator behind the label uses `layoutId`. Motion treats two elements with the same id as one element that moved, then animates its position and size.
+
+
+    The moving indicator helps the eye follow the change, especially when labels have different widths.'
+terminal:
+  summary: An imitation terminal window that types commands and their output.
+  keywords:
+  - terminal window
+  - npm command
+  - black screen
+  - three dots
+  use:
+  - Showing how to install a tool
+  - Product pages for developers
+  avoid:
+  - Audiences who do not use a terminal
+  a11y:
+  - Provide the command as text that can be copied.
+  - The animation stops when motion is reduced.
+  body: Lines appear in order with a delay. The text is in the DOM from the start, so screen readers do not have to wait for the animation.
+timeline:
+  summary: A series of events arranged by time.
+  keywords:
+  - history
+  - order of events
+  - vertical line
+  - track a package
+  use:
+  - Order history or changes
+  - A company's story
+  avoid:
+  - Events whose order does not matter
+  a11y:
+  - Use ol because the order has meaning.
+  - Times use the time element.
+  body: The line is a single element behind the markers and stops at the last event. Marker colors separate finished, current, and waiting stages.
+toast:
+  summary: A short message that appears at the edge of the screen and then leaves by itself.
+  keywords:
+  - notification
+  - success message
+  - alert
+  - undo
+  use:
+  - Saying that an action succeeded
+  - Offering undo right after an action
+  avoid:
+  - Errors the user must fix
+  - Information that needs rereading
+  a11y:
+  - Announce it in an aria-live region set to polite.
+  - Give enough time and pause the timer on hover.
+  body: 'New messages push older ones up. The `layout` prop lets the others shift smoothly when one enters or leaves.
+
+
+    This demo is simple on purpose. For production, Sonner already handles the queue, swipe gestures, and pausing on hover.'
+toolbar:
+  summary: A row of tools for working on the open content.
+  keywords:
+  - toolbar
+  - bold and italic
+  - text formatting
+  - editor icons
+  use:
+  - Text or image editors
+  - Actions used again and again
+  avoid:
+  - Navigation between pages
+  - Unfamiliar icons without a label
+  a11y:
+  - One Tab enters the toolbar, then arrow keys move between tools.
+  - On and off buttons use aria-pressed.
+  body: Tools are grouped by function with thin dividers. The roving tabindex pattern saves keyboard users from pressing Tab a dozen times.
+tooltip:
+  summary: A small label that appears on hover or focus to explain what something does.
+  keywords:
+  - hint
+  - icon description
+  - appears on hover
+  - text balloon
+  use:
+  - Icon buttons without a label
+  - Showing a keyboard shortcut
+  avoid:
+  - Important information people must read
+  - Content that needs clicking inside it
+  a11y:
+  - It must also appear when the element gets keyboard focus.
+  - Still give icon buttons an aria-label.
+  - Touch screens have no hover, so do not rely on tooltips.
+  body: A tooltip waits briefly before appearing so it does not flicker when the cursor passes by. Once one is open, its neighbors appear instantly because the user is clearly looking for information.
+tree-view:
+  summary: A nested list whose branches open and close.
+  keywords:
+  - folder structure
+  - file tree
+  - nested
+  - levels
+  use:
+  - File structures or nested categories
+  - Users need to see where they are in a hierarchy
+  avoid:
+  - Only two levels, use a grouped list
+  - Narrow screens with many levels
+  a11y:
+  - Right arrow opens a branch and left arrow closes it.
+  - Levels are given with aria-level or nested elements.
+  body: The component calls itself for every folder. HTML's details element already provides opening, closing, and basic keyboard support.
+typography:
+  summary: Base text styles for headings, paragraphs, quotes, and lists.
+  keywords:
+  - text style
+  - headings
+  - paragraphs
+  - quotes
+  - article
+  use:
+  - Articles and documentation
+  - Content from a CMS
+  avoid:
+  - Interface labels that need small, tight text
+  a11y:
+  - Heading levels are not skipped.
+  - Lines are about 45 to 75 characters long.
+  body: The space above a heading is larger than the space below, so it stays close to what it describes. All spacing follows the text size.
+video-player:
+  summary: A video player whose controls match the site's design.
+  keywords:
+  - play video
+  - play button
+  - time bar
+  - pause
+  use:
+  - Sites with many videos
+  - Special controls such as chapters or notes
+  avoid:
+  - One simple video, the native controls are enough
+  a11y:
+  - Provide closed captions.
+  - Every control works with a keyboard.
+  - Do not play sound automatically.
+  body: The controls read and change the video element's playback time. This example uses an animation in place of a video file, with the same control logic.

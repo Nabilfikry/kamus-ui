@@ -1,0 +1,528 @@
+checkbox:
+  summary: A tick box for choosing none, one, or many options.
+  keywords:
+  - tick
+  - select all
+  - agree
+  - checklist box
+  use:
+  - Choosing several things
+  - Agreeing to something before submitting
+  avoid:
+  - Settings that apply at once, use a switch
+  - Only one choice is allowed
+  a11y:
+  - The group is wrapped in a fieldset with a legend.
+  - The click area includes the label.
+  body: The indeterminate state appears when only some children are selected. It can only be set through JavaScript, not with an HTML attribute.
+choice-card:
+  summary: An option shown as a card with a title and an explanation.
+  keywords:
+  - choose a plan
+  - option card
+  - subscription
+  use:
+  - Options that need an explanation or a price
+  - Two to four options
+  avoid:
+  - Short options that need no explanation
+  a11y:
+  - It still uses a radio inside.
+  - The selected mark is more than a color.
+  body: The whole card is a label, so a click anywhere selects it. The :has() selector styles the card based on the radio inside.
+color-picker:
+  summary: A way to choose a color by area, hue, or code.
+  keywords:
+  - choose a color
+  - hue
+  - hex code
+  - eyedropper
+  use:
+  - Design tools
+  - Customizing a theme or label
+  avoid:
+  - A fixed set of colors, use a list of swatches
+  a11y:
+  - Provide a field for the code.
+  - Every slider has a name and a value.
+  body: OKLCH separates lightness, intensity, and hue. Changing the hue does not change the perceived brightness, so the resulting colors feel equal.
+combobox:
+  summary: An input you can type in to filter a list of options.
+  keywords:
+  - type to search
+  - autocomplete
+  - suggestions
+  - many options
+  use:
+  - Dozens to thousands of options
+  - Users know the name they want
+  avoid:
+  - Fewer than ten options
+  - Users do not know what they can type
+  a11y:
+  - aria-activedescendant points to the active option without moving focus.
+  - Announce the number of results.
+  body: Focus stays in the input while the arrow keys move the highlight. The matching part of each word is bold so the reason for a result is clear.
+date-picker:
+  summary: A date field that opens a small calendar.
+  keywords:
+  - choose a date
+  - departure date
+  - date range
+  - check-in
+  use:
+  - Appointments or travel
+  - Dates close to today
+  avoid:
+  - Birth dates, because they take too many clicks
+  a11y:
+  - The date can be typed.
+  - The date format is explained.
+  - The calendar can be explored with arrow keys.
+  body: The first click sets the start and the second sets the end. The days in between get a background so the length is clear at once.
+emoji-picker:
+  summary: A panel of emoji that can be searched and chosen.
+  keywords:
+  - reactions
+  - emoticons
+  - quick response
+  use:
+  - Chat and comments
+  - Light responses
+  avoid:
+  - Replacing interface icons
+  a11y:
+  - Every emoji has a name.
+  - Reaction counts are read out in full.
+  body: Identical reactions are merged into a count. A reaction you already chose can be pressed again to remove it.
+file-upload:
+  summary: An area for choosing or dropping files, with their progress.
+  keywords:
+  - upload a file
+  - drop here
+  - attachment
+  - dashed border
+  use:
+  - Sending documents or photos
+  - Several files at once
+  avoid:
+  - A drop area with no button to choose files
+  a11y:
+  - A choose file button is always available.
+  - Progress and failures are given per file.
+  body: A label wraps the hidden file input, so click, keyboard, and drop all take the same path. Files in this example are not sent anywhere.
+filter-bar:
+  summary: A set of active filters that can be added and removed.
+  keywords:
+  - filter products
+  - active filters
+  - clear all filters
+  use:
+  - Catalogs and large tables
+  - Results that can be narrowed in several ways
+  avoid:
+  - Fewer than twenty results
+  a11y:
+  - The number of results is announced after a filter changes.
+  - Filters use aria-pressed.
+  body: A count on each option keeps users from ending up with no results. Results change right away without an apply button.
+floating-label:
+  summary: A label inside a field that moves up when it is filled in.
+  keywords:
+  - label moves up
+  - floating label
+  - material input
+  use:
+  - Short forms with limited space
+  - Following the Material Design style
+  avoid:
+  - Long, complex forms
+  - Fields that need an example format
+  a11y:
+  - It still uses the label element.
+  - The small label has enough contrast.
+  body: The :placeholder-shown selector detects an empty field. With a single space as the placeholder, the whole effect works with CSS alone.
+inline-edit:
+  summary: Text that turns into a field when clicked.
+  keywords:
+  - edit directly
+  - click the title
+  - edit in place
+  use:
+  - Changing a title or name
+  - Pages that are read more than edited
+  avoid:
+  - Many fields that are edited together
+  a11y:
+  - The trigger is a button, not plain text.
+  - Enter saves and Esc cancels.
+  body: The size and position of the text should not shift between modes. That is why the field uses the same font and spacing as the text.
+knob:
+  summary: A dial for setting a value, as on musical equipment.
+  keywords:
+  - rotary
+  - volume knob
+  - angle in degrees
+  - round dial
+  use:
+  - Audio and video apps
+  - Choosing an angle
+  avoid:
+  - Ordinary forms, because it is hard to set precisely
+  a11y:
+  - role="slider" and arrow keys.
+  - The value is shown as a number.
+  body: The angle is calculated with atan2 from the center to the pointer. Its range is limited to 270 degrees so the lowest and highest values do not meet.
+masked-input:
+  summary: An input that tidies up the number format as you type.
+  keywords:
+  - phone number
+  - card number
+  - automatic format
+  - space every four digits
+  use:
+  - Numbers with a fixed format
+  - Preventing miscounted digits
+  avoid:
+  - Formats that differ by country without a country choice
+  a11y:
+  - Values pasted in another format are still accepted.
+  body: Everything that is not a digit is removed, then spaces are put back. The card flips when its back is being filled in. This example does not store or send any numbers.
+mention-input:
+  summary: An input that lists people after you type @.
+  keywords:
+  - mention a name
+  - tag a friend
+  - slash commands
+  use:
+  - Team comments
+  - Quick commands in an editor
+  avoid:
+  - Fields without people or commands to choose from
+  a11y:
+  - The list follows the combobox pattern.
+  - Esc closes the list without deleting text.
+  body: The last word before the cursor is checked. If it starts with @, the rest becomes the search term, and the chosen option replaces that part.
+multi-step-form:
+  summary: A long form split into several steps.
+  keywords:
+  - step 1 2 3
+  - in stages
+  - checkout
+  - next and back
+  use:
+  - Long forms with clear groups
+  - Steps that depend on earlier answers
+  avoid:
+  - Forms that fit on one screen
+  a11y:
+  - State the current step and the total.
+  - Input is kept when going back.
+  body: A progress line shows how much is left. Content slides left when moving forward and right when going back, so the direction can be felt.
+number-input:
+  summary: A number field with plus and minus buttons.
+  keywords:
+  - increase and decrease
+  - item quantity
+  - plus minus
+  use:
+  - Quantities that change in small steps
+  - Numbers that rarely move far from the default
+  avoid:
+  - Phone numbers or codes, because they are not amounts
+  - Very large ranges
+  a11y:
+  - Buttons have clear names.
+  - The value can be typed directly.
+  body: The changing digits slide up or down with the direction of the change. Buttons are disabled at the limits so users understand why.
+otp-input:
+  summary: Separate boxes for a one-time verification code.
+  keywords:
+  - verification code
+  - six digits
+  - sms
+  - pin
+  use:
+  - Short codes with a fixed length
+  avoid:
+  - Passwords
+  - Codes longer than eight characters
+  a11y:
+  - One real input is better than six separate ones.
+  - Use autocomplete="one-time-code".
+  body: A single transparent input covers the decorative boxes. This makes pasting, deleting, and autofill from SMS work like any normal field.
+password-input:
+  summary: A password field with a show button and a strength meter.
+  keywords:
+  - password
+  - show password
+  - strong or weak
+  - eye icon
+  use:
+  - Creating an account or changing a password
+  avoid:
+  - Demanding complex patterns that are hard to remember
+  a11y:
+  - The show button uses aria-pressed.
+  - Strength is given in words.
+  - Pasting from a password manager is not blocked.
+  body: Length matters more than symbols. The meter in this example is only a simple hint, so a real product should also check lists of leaked passwords.
+radio-group:
+  summary: A set of options from which only one can be chosen.
+  keywords:
+  - choose one
+  - round button
+  - single option
+  use:
+  - Two to five options that need comparing
+  - Options that should all be visible
+  avoid:
+  - More than seven options, use a select
+  - More than one choice is allowed
+  a11y:
+  - Arrow keys move between options within one Tab stop.
+  - The group is named by its legend.
+  body: Native radio buttons already handle arrow keys and form values. If you do not need a custom shape, accent-color is enough to set their color.
+rating:
+  summary: A score given with a row of stars or symbols.
+  keywords:
+  - five stars
+  - review
+  - score
+  - like
+  use:
+  - Product reviews
+  - Quick feedback
+  avoid:
+  - Scores that need an explanation
+  - Scales that are not explained
+  a11y:
+  - Built from radio buttons so it works with a keyboard.
+  - Every star has a name such as "4 stars".
+  body: Stars to the left of the cursor light up as a preview. The radio buttons underneath hold the real value.
+rich-text-editor:
+  summary: An editor that shows text formatting while you write.
+  keywords:
+  - article editor
+  - bold and italic
+  - slash menu
+  - like notion
+  use:
+  - Articles, notes, and email
+  - Writers who do not use Markdown
+  avoid:
+  - Short comments
+  a11y:
+  - Formatting buttons use aria-pressed.
+  - Common shortcuts such as Ctrl+B work.
+  body: This example uses contentEditable and execCommand to stay short. Both behave differently between browsers, so use Tiptap, Lexical, or Plate in a real product.
+search-field:
+  summary: A search input with a clear button and a magnifying glass.
+  keywords:
+  - search box
+  - magnifying glass
+  - expands on click
+  use:
+  - Sites with a lot of content
+  - Filtering long lists
+  avoid:
+  - Sites with only a few pages
+  a11y:
+  - Use type="search" inside a search landmark.
+  - A placeholder does not replace a label.
+  body: The field grows when focused to save space. Its initial width should still be large enough to be recognized as search.
+segmented-control:
+  summary: Side-by-side options with an indicator that slides to the active one.
+  keywords:
+  - sliding choice
+  - daily weekly
+  - pill tabs
+  use:
+  - Two to five short options
+  - Switching the view of the same data
+  avoid:
+  - Options with long text
+  - Moving between pages
+  a11y:
+  - Built from a radio group.
+  - The active mark is more than a faint color.
+  body: The indicator uses the same layoutId in every option, so Motion moves it from the old position to the new one.
+select:
+  summary: A drop-down list for choosing one value.
+  keywords:
+  - option list
+  - choose a state
+  - form dropdown
+  use:
+  - Five to fifteen familiar options
+  - Limited form space
+  avoid:
+  - Fewer than five options, use radio buttons
+  - Dozens of options, use a combobox
+  a11y:
+  - Typing a letter jumps to an option.
+  - The native select is the most comfortable on phones.
+  body: A custom select gives you control over its look but loses the phone's native picker. Use the native one if the options are only text.
+signature-pad:
+  summary: An area for signing with a finger, pen, or mouse.
+  keywords:
+  - signature
+  - scribble
+  - draw by hand
+  use:
+  - Approving documents
+  - Proof of delivery
+  avoid:
+  - Signatures that need special legal standing
+  a11y:
+  - Offer typing a name instead.
+  - The clear button is easy to reach.
+  body: Each pointer movement adds a point to an SVG path. Because it is a vector, the result stays sharp when printed.
+slider:
+  summary: A handle dragged to choose a value within a range.
+  keywords:
+  - drag a value
+  - volume
+  - price range
+  - two handles
+  use:
+  - Approximate values such as volume
+  - Price ranges with two ends
+  avoid:
+  - Numbers that must be exact, use a number field
+  - Very wide ranges
+  a11y:
+  - Arrow keys change the value.
+  - Show the value as text.
+  - Handles are at least 24 px.
+  body: Two handles set a lower and an upper limit that cannot cross. The value is shown live so users do not have to guess.
+switch:
+  summary: An on and off switch that takes effect at once.
+  keywords:
+  - toggle
+  - slide button
+  - enable
+  - on off
+  use:
+  - Settings that apply immediately
+  - Yes or no choices
+  avoid:
+  - Forms that must be submitted first, use a checkbox
+  - One-time actions
+  a11y:
+  - The label does not change when the state changes.
+  - role="switch" with aria-checked.
+  body: The handle is animated with a spring through a layout change. The off state uses a gray with enough contrast that it does not look disabled.
+tag-input:
+  summary: An input that turns each word into a removable label.
+  keywords:
+  - multiple values
+  - labels
+  - separated by commas
+  - email recipients
+  use:
+  - Keywords, recipients, or skills
+  - Any number of values
+  avoid:
+  - A few fixed options, use checkboxes
+  a11y:
+  - The remove button names its label.
+  - Backspace in an empty field removes the last label.
+  body: Enter or a comma adds a label. Pasted text with several words is split at once, because people often copy lists from elsewhere.
+text-field:
+  summary: A single-line text input with a label, help text, and an error message.
+  keywords:
+  - input field
+  - label
+  - placeholder
+  - error message
+  use:
+  - Names, email addresses, or short answers
+  - Fields with a free format
+  avoid:
+  - Long answers, use a textarea
+  - Options that are already known
+  a11y:
+  - The label is always visible.
+  - The error message is linked with aria-describedby.
+  - Text is at least 16 px on phones so iOS does not zoom in.
+  body: A placeholder disappears as soon as the user types, so it cannot replace a label. Errors appear after the user leaves the field, not on the first letter.
+textarea:
+  summary: A multi-line input whose height follows the text.
+  keywords:
+  - long text box
+  - comment
+  - automatic height
+  - characters left
+  use:
+  - Comments, reviews, and messages
+  - Answers longer than a sentence
+  avoid:
+  - Short one-line answers
+  - Formatted documents
+  a11y:
+  - Remaining characters are announced when they are nearly used up.
+  - Users can still resize it.
+  body: 'The CSS property field-sizing: content makes the height follow the text without JavaScript. Browsers that do not support it still show a normal textarea that scrolls.'
+time-picker:
+  summary: A way to choose hours and minutes.
+  keywords:
+  - choose a time
+  - minutes
+  - time slot
+  - appointment
+  use:
+  - Meeting schedules
+  - Choosing an available slot
+  avoid:
+  - Durations, because they are not a time of day
+  a11y:
+  - The native input type="time" is already accessible.
+  - Full slots are explained in text.
+  body: For appointments, a list of slots is clearer than a free time field because it shows what is still available.
+toggle-button:
+  summary: A button that stays pressed until it is pressed again.
+  keywords:
+  - sticky button
+  - like
+  - save
+  - favorite
+  - on and off
+  use:
+  - Saving or liking something
+  - Text formatting
+  avoid:
+  - Settings with long labels, use a switch
+  a11y:
+  - Use aria-pressed and do not change the label as well.
+  body: The icon fills in and the color changes together, so the active state is clear without relying on color.
+transfer-list:
+  summary: Two lists side by side for moving items from one to the other.
+  keywords:
+  - move left and right
+  - two boxes
+  - choose members
+  use:
+  - Choosing many items from a large list while seeing the result
+  avoid:
+  - A few options, use checkboxes
+  - Narrow screens
+  a11y:
+  - Each list has a name and a count.
+  - Moves are announced.
+  body: Clicking a name moves it right away. A layout animation helps the eye follow where it goes.
+validation:
+  summary: How to point out a wrong field and help fix it.
+  keywords:
+  - error message
+  - required
+  - live validation
+  - green tick
+  use:
+  - Every form with specific requirements
+  avoid:
+  - Showing an error before the user has finished typing
+  a11y:
+  - Focus moves to the first wrong field.
+  - Errors are given in text, not only color.
+  body: The pattern is to stay quiet during first typing, check when the user leaves the field, then update live while it is being fixed. Users see right away that the mistake is gone.

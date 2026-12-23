@@ -1,0 +1,205 @@
+cinematic:
+  summary: 'A site that feels like a film: full images, slow camera moves, and little text.'
+  keywords:
+  - like a movie
+  - widescreen
+  - black bars
+  - dramatic
+  use:
+  - Films, cars, travel, and luxury brands
+  avoid:
+  - Work tools and pages that must be fast
+  a11y:
+  - Background video can be stopped.
+  - Text has a dark layer behind it.
+  body: The key is slow camera movement, film-like color grading, and black bars. Cut the content down to one image and one sentence.
+dark-saas:
+  summary: A dark software product site with faint light and fine lines.
+  keywords:
+  - dark startup site
+  - Linear style
+  - faint glow
+  use:
+  - Tools for developers
+  avoid:
+  - Brands that do not want to look like other startups
+  a11y:
+  - Secondary text still meets 4.5:1 contrast.
+  body: Depth comes from one-pixel lines and small differences in gray. The style is very common now, so it needs a visual idea of its own to be remembered.
+dashboard-style:
+  summary: A work screen that sums up key numbers and the next actions.
+  keywords:
+  - admin panel
+  - data summary
+  - work screen
+  - store statistics
+  use:
+  - Watching a situation that changes often
+  avoid:
+  - Tasks completed in a single step
+  a11y:
+  - Charts have a text description.
+  - Status colors come with words.
+  body: Arrange it by the user's questions, not by the data you have. Things that need action go at the top.
+editorial:
+  summary: A magazine-like layout with large serif headlines and columns of text.
+  keywords:
+  - like a magazine
+  - newspaper
+  - serif type
+  - columns
+  use:
+  - Media, essays, and brands with a lot to tell
+  avoid:
+  - Apps used while working
+  a11y:
+  - Lines are 45 to 75 characters long.
+  - The reading order of columns is clear.
+  body: Strong contrast in type size, fine lines, and asymmetric margins give it character. Empty space is part of the design.
+kinetic-typography:
+  summary: A site whose main character is large type that keeps moving.
+  keywords:
+  - moving letters
+  - big scrolling text
+  - living poster
+  use:
+  - Festivals, music, and design studios
+  avoid:
+  - Information that must be read quickly
+  a11y:
+  - The original text is available once for screen readers.
+  - Stops under reduced motion.
+  body: The same text repeats per row with a wave-like delay. Readability is sacrificed in one place, so important information should stay still.
+luxury:
+  summary: Wide empty space, thin type, and very few elements.
+  keywords:
+  - luxurious
+  - elegant
+  - expensive
+  - jewelry
+  - exclusive
+  use:
+  - Jewelry, hotels, and fashion
+  avoid:
+  - Low-cost products with many options
+  a11y:
+  - Thin type still has contrast and is large enough.
+  body: Luxury comes from what is not shown. One object, one sentence, and movement that is never rushed.
+organic-design:
+  summary: Curves from nature, earthy colors, and soft edges.
+  keywords:
+  - natural
+  - curved
+  - leaf shapes
+  - earth tones
+  - eco-friendly
+  use:
+  - Food, health, and natural products
+  avoid:
+  - Technical tools and finance
+  a11y:
+  - Text does not sit on the border between two colors.
+  body: Avoid right angles and straight lines. One kind of curve repeated feels more natural than many random shapes.
+playful:
+  summary: Bright colors, chubby shapes, and objects that react when touched.
+  keywords:
+  - cute
+  - cheerful
+  - childlike
+  - colorful
+  - fun
+  use:
+  - Children, snacks, and events
+  avoid:
+  - Bereavement, law, and serious health matters
+  a11y:
+  - Movement does not block the content.
+  body: The joy comes from the response, not from the amount of decoration. Make one character that reacts well.
+retro-os:
+  summary: A site that imitates an old computer screen with draggable windows.
+  keywords:
+  - old computer
+  - old windows
+  - desktop
+  - nostalgia
+  use:
+  - Portfolios and art projects
+  avoid:
+  - Sites used mostly on phones
+  a11y:
+  - Windows can be closed with a keyboard.
+  body: A light line at the top left and a dark one at the bottom right make buttons look raised. That is the whole secret of the look from that era.
+scrapbook:
+  summary: A look like a scrapbook, with tilted photos, tape, and scribbles.
+  keywords:
+  - collage
+  - pasted
+  - stickers
+  - tape
+  - diary
+  - paper cutouts
+  - clippings
+  - scrapbook
+  use:
+  - Portfolios, travel, and personal brands
+  avoid:
+  - Data and forms
+  a11y:
+  - The reading order in HTML still makes sense.
+  body: The untidiness has to be planned. Tilt a little, overlap a few things, but leave one quiet space for the main text.
+scrollytelling:
+  summary: A story whose images change with the part of the text being read.
+  keywords:
+  - interactive story
+  - moving article
+  - image sticks while scrolling
+  use:
+  - Data journalism and reports
+  avoid:
+  - Information people only look up quickly
+  a11y:
+  - Every step can be read without its image.
+  - Scrolling is not hijacked.
+  body: The image sticks to the screen while the text passes by. Each paragraph changes just one thing, so readers know what to look at.
+swiss-style:
+  summary: A strict grid, sans-serif type, left alignment, and strong color.
+  keywords:
+  - swiss poster
+  - neat grid
+  - large left-aligned type
+  use:
+  - Museums, architecture, and institutional identity
+  avoid:
+  - Brands that want to feel warm
+  a11y:
+  - Large type still follows the heading order.
+  body: Every element sits on the same grid. Balance comes from an asymmetric arrangement, not from decoration.
+terminal-style:
+  summary: A site that looks and works like a command line.
+  keywords:
+  - like a terminal
+  - green screen
+  - hacker
+  - monospace type
+  use:
+  - Developer tools and technical portfolios
+  avoid:
+  - General visitors who do not know commands
+  a11y:
+  - Ordinary links are still available.
+  - Scan lines do not reduce contrast.
+  body: Suggest commands to try, because not everyone dares to type. One monospace font and one color are enough.
+web-brutalism:
+  summary: A raw look that deliberately resembles unstyled HTML.
+  keywords:
+  - raw site
+  - ugly on purpose
+  - no style
+  - rough
+  use:
+  - Art, music, and studios that want to stand apart
+  avoid:
+  - Public services and transactions
+  a11y:
+  - Rough is fine, but contrast and focus must remain.
+  body: 'It differs from neobrutalism, which is cheerful and tidy. Brutalism shows the structure as it is: default fonts, table lines, and blue links.'

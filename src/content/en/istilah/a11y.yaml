@@ -1,0 +1,113 @@
+accessibility:
+  definition: Making a product usable by everyone, including people with disabilities.
+  aliases:
+  - a11y
+wcag: International web accessibility guidelines with levels A, AA, and AAA.
+pour: 'The four foundations of WCAG: perceivable, operable, understandable, and robust.'
+wai-aria: Attributes that describe the role and state of elements to assistive technology.
+aria-role: The role of an element, such as dialog or tab.
+aria-state: The current state of an element.
+first-rule-of-aria:
+  definition: Use a built-in HTML element when one exists before adding ARIA.
+  aliases:
+  - HTML First
+accessibility-tree:
+  definition: The version of the page that assistive technology reads.
+  aliases: []
+accessible-name:
+  definition: The text announced as the name of an element.
+  aliases: []
+accessible-description: Extra information announced after the name.
+assistive-technology:
+  definition: Tools that help people use computers, such as screen readers.
+  aliases:
+  - AT
+screen-reader: A program that reads the content of the screen aloud.
+screen-magnifier:
+  definition: A program that enlarges part of the screen.
+  aliases: []
+switch-control: Controlling a device with one or a few switches.
+voice-control:
+  definition: Operating a device by speaking.
+  aliases: []
+braille-display:
+  definition: A device that turns text into braille characters.
+  aliases: []
+visually-hidden: Text that cannot be seen but is still announced.
+skip-navigation: A link that skips repeated sections.
+tab-order: The order in which focus moves when Tab is pressed.
+tabindex: An attribute that controls whether an element can receive focus.
+focus-ring: The visual mark on the element that has focus.
+roving-tabindex:
+  definition: Only one item in a group can be reached with Tab, the rest with arrow keys.
+  aliases: []
+aria-activedescendant:
+  definition: Focus stays in the text field while the active option is marked through an attribute.
+  aliases:
+  - Virtual Focus
+keyboard-trap:
+  definition: Focus cannot leave a section with the keyboard.
+  aliases: []
+focus-restoration:
+  definition: Focus returns to the opening button after a dialog closes.
+  aliases:
+  - Return Focus
+text-resize: The page stays useful when text is enlarged to twice its size.
+reflow-wcag: Content stays readable at 320 pixels wide without sideways scrolling.
+text-spacing:
+  definition: The layout stays intact when users widen letter and line spacing.
+  aliases: []
+captions:
+  definition: Text for speech and important sounds in a video.
+  aliases:
+  - Subtitles
+transcript:
+  definition: The full script of audio or video.
+  aliases: []
+audio-description:
+  definition: Extra narration about what can be seen in a video.
+  aliases: []
+photosensitivity:
+  definition: Flashing more than three times per second can trigger seizures.
+  aliases:
+  - Three Flashes
+vestibular-disorder:
+  definition: A balance disorder that large movement on screen can trigger.
+  aliases:
+  - Motion Sickness
+dyslexia:
+  definition: A reading difficulty that is eased by generous spacing and plain language.
+  aliases: []
+cognitive-accessibility:
+  definition: Making content easy to understand and remember.
+  aliases: []
+situational-disability:
+  definition: A temporary limitation, such as holding a baby or glare on the screen.
+  aliases: []
+inclusive-design:
+  definition: Including the needs of many kinds of people from the start.
+  aliases: []
+curb-cut-effect:
+  definition: A feature made for disability that turns out to help everyone.
+  aliases: []
+error-identification:
+  definition: Errors are described in text and connected to their field.
+  aliases: []
+dragging-alternative:
+  definition: Every drag gesture has another way to do it, such as a button.
+  aliases: []
+lang-attribute:
+  definition: An attribute that lets screen readers use the right pronunciation.
+  aliases:
+  - Page Language
+vpat: A document that reports how accessible a product is.
+accessibility-overlay:
+  definition: An added script that claims to fix accessibility automatically.
+  aliases:
+  - Accessibility Widget
+  replacedBy: Direct fixes in the code
+rtl: Writing direction from right to left, as in Arabic.
+reading-order:
+  definition: The order in which content is read aloud, which follows the HTML and not its position on screen.
+  aliases: []
+bidirectional-text: Text that mixes left-to-right and right-to-left directions.

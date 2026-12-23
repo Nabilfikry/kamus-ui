@@ -1,0 +1,90 @@
+client-side-rendering: The page is built by JavaScript in the browser. The server only sends an empty shell.
+server-side-rendering: HTML is created on the server each time the page is requested.
+static-site-generation: HTML is created once at build time and then served as it is.
+incremental-static-regeneration: Static pages that are rebuilt in the background after a set time.
+partial-prerendering: The fixed parts are sent right away, while the changing parts follow through streaming.
+streaming-ssr: The server sends HTML piece by piece without waiting for all the data.
+hydration:
+  definition: JavaScript attaches interaction to the HTML the server has already sent.
+  aliases: []
+partial-hydration:
+  definition: Only the interactive parts are hydrated.
+  aliases: []
+progressive-hydration:
+  definition: Hydration happens little by little as needed.
+  aliases: []
+selective-hydration:
+  definition: React gives priority to the part the user is interacting with.
+  aliases: []
+islands-architecture:
+  definition: A static page with a few interactive parts that stand on their own.
+  aliases: []
+resumability:
+  definition: The browser continues the server's work without running the components again.
+  aliases: []
+single-page-application: One HTML page whose content JavaScript replaces when users navigate.
+multi-page-application: Every address loads a new HTML page.
+isomorphic-javascript: The same code runs on the server and in the browser.
+edge-rendering: The page is rendered on a server close to the user.
+serverless: Code runs on demand without managing your own server.
+jamstack: Sites made of prebuilt HTML plus JavaScript and APIs.
+micro-frontend: A large interface split into several apps owned by different teams.
+module-federation: Sharing modules between apps while they are running.
+monolith:
+  definition: The whole app lives in one codebase and one release.
+  aliases: []
+monorepo:
+  definition: Many projects stored in one repository.
+  aliases: []
+polyrepo: Each project has its own repository.
+backend-for-frontend: A dedicated server layer that prepares data for one kind of interface.
+api-gateway:
+  definition: A single entry point for the many services behind it.
+  aliases: []
+headless-cms:
+  definition: A content system that only provides data through an API.
+  aliases: []
+composable-architecture: An app assembled from separate services that can be replaced.
+feature-sliced-design: A folder structure organized by layers and features.
+colocation:
+  definition: Keeping styles, tests, and logic close to their component.
+  aliases: []
+separation-of-concerns:
+  definition: Each part takes care of one matter only.
+  aliases: []
+mvc: A pattern that separates data, display, and controller.
+mvvm: A pattern with a connecting layer between data and display.
+clean-architecture: Business rules are kept separate from frameworks and databases.
+local-first: Data is stored on the device first and then synced with the server.
+crdt: A data structure that can be merged from many devices without conflicts.
+operational-transform: A way to combine typing from many people in the same document.
+real-time-collaboration: Several people change the same thing at the same time.
+multi-tenancy: One app serves many customers with separate data.
+middleware:
+  definition: Code that runs before a request reaches its destination.
+  aliases: []
+data-fetching-waterfall: Requests that wait for each other and make the page slow.
+render-as-you-fetch:
+  definition: Data fetching starts at the same time as rendering.
+  aliases: []
+cache-invalidation:
+  definition: Deciding when stored data is no longer valid.
+  aliases: []
+stale-while-revalidate: Showing old data first while fetching new data.
+pagination-cursor: The next page is marked by a pointer to the last item instead of a page number.
+idempotency:
+  definition: Repeating a request gives the same result as making it once.
+  aliases:
+  - Idempotent
+webhook:
+  definition: Another service sends a request to your server when something happens.
+  aliases:
+  - HTTP Callback
+generative-ui:
+  definition: An AI model picks or arranges components as its answer.
+  aliases:
+  - AI-generated UI
+agentic-ui: An interface for monitoring and steering AI that carries out tasks.
+tool-calling: An AI model asks the app to run a certain function.
+mcp: A standard for connecting AI apps with data and tools.
+rag: An AI model answers based on documents that are looked up first.

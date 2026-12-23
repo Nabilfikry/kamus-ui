@@ -1,21 +1,38 @@
-import { useSearchParams } from 'react-router'
+import { useSyncExternalStore } from 'react'
 
-/** Saringan yang disimpan di URL supaya bisa dibagikan. */
+const listeners = new Set<() => void>()
+/** Dipanggil juga oleh layout saat Next.js mengubah alamat. */
+export const notifyFilters = () => listeners.forEach((fn) => fn())
+const subscribe = (fn: () => void) => {
+  listeners.add(fn)
+  window.addEventListener('popstate', fn)
+  return () => {
+    listeners.delete(fn)
+    window.removeEventListener('popstate', fn)
+  }
+}
+
+export function replaceQuery(query: string) {
+  history.replaceState(null, '', `${location.pathname}${query && `?${query}`}`)
+  notifyFilters()
+}
+
+/**
+ * Saringan yang disimpan di URL supaya bisa dibagikan. Saat halaman dibuat di server nilainya kosong,
+ * sehingga daftar lengkapnya ikut tertulis di HTML (useSearchParams akan mengosongkannya).
+ */
 export function useFilters() {
-  const [params, setParams] = useSearchParams()
+  const key = useSyncExternalStore(subscribe, () => location.search.slice(1), () => '')
+  const params = new URLSearchParams(key)
   return {
     get: (name: string) => params.get(name) ?? '',
-    key: params.toString(),
-    set: (name: string, value: string) =>
-      setParams(
-        (previous) => {
-          const next = new URLSearchParams(previous)
-          if (value) next.set(name, value)
-          else next.delete(name)
-          return next
-        },
-        { replace: true, preventScrollReset: true },
-      ),
-    clear: () => setParams({}, { replace: true, preventScrollReset: true }),
+    key,
+    set: (name: string, value: string) => {
+      const next = new URLSearchParams(location.search)
+      if (value) next.set(name, value)
+      else next.delete(name)
+      replaceQuery(next.toString())
+    },
+    clear: () => replaceQuery(''),
   }
 }

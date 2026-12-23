@@ -1,0 +1,741 @@
+ascii-3d:
+  summary: A 3D object drawn with characters.
+  keywords:
+  - donut of letters
+  - 3D in a terminal
+  - characters
+  use:
+  - Developer and art sites
+  avoid:
+  - Objects with fine detail
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The scene is rendered to a small image, then the brightness of each cell is replaced with a character of matching density. Dark parts use dots and bright parts use dense letters.
+ball-pit:
+  summary: Objects that fall, collide, and pile up according to physics.
+  keywords:
+  - falling balls
+  - collisions
+  - pile
+  - ball pool
+  use:
+  - Games and playful opening sections
+  avoid:
+  - Layouts that must stay fixed
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: This example calculates collisions between balls in a simple way. For boxes, hinges, and stable piles, use a physics engine such as Rapier.
+bloom:
+  summary: Bright light that spills over its surroundings, as in a camera.
+  keywords:
+  - post-processing effect
+  - light spill
+  - glowing neon
+  use:
+  - Neon, fire, and outer space
+  avoid:
+  - Making every object glow
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Parts brighter than a threshold are copied, blurred at several sizes, then added back. Effects like this run after the scene has been rendered.
+carousel-3d:
+  summary: Cards arranged in a ring that turns like a merry-go-round.
+  keywords:
+  - merry-go-round
+  - cards in a circle
+  - round gallery
+  use:
+  - Galleries with a small number of works
+  avoid:
+  - Text that must be read
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each card is rotated by some degrees and then pushed out by the radius. The radius is calculated from the width and number of cards so they do not collide.
+cloth:
+  summary: Fabric that flutters in the wind and reacts to touch.
+  keywords:
+  - waving flag
+  - fabric
+  - blowing curtain
+  use:
+  - Flags, fashion, and posters
+  avoid:
+  - Large amounts of cloth
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Cloth is a mesh of points joined by springs. On every frame, wind and gravity move the points, then their distances are restored to the original length.
+contact-shadows:
+  summary: A soft shadow under an object so it seems to stand on the ground.
+  keywords:
+  - shadow on the floor
+  - object does not float
+  use:
+  - Product viewers
+  avoid:
+  - Large outdoor scenes
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The thin shadow at the point of contact matters more than the shadow of the main light. Without it, objects always look like they float.
+coverflow:
+  summary: A row of tilted covers with one facing forward.
+  keywords:
+  - tilted album covers
+  - choose an album
+  - old iTunes
+  use:
+  - Music, books, and films
+  avoid:
+  - Long text on each card
+  a11y:
+  - It can be moved with arrow keys.
+  - The active title is announced.
+  body: Cards on the left and right turn toward the center and are pushed back. The distance from the active card sets the angle and layer.
+css-cube:
+  summary: A cube made only from six HTML elements and CSS.
+  keywords:
+  - css cube
+  - rotating box
+  - html dice
+  use:
+  - HTML content that can be clicked on each face
+  avoid:
+  - Curved shapes or realistic light
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each face is rotated, then pushed out by half the cube's width. The parent uses transform-style preserve-3d so all faces share the same space.
+dice-roll:
+  summary: Dice that tumble and stop on a given number.
+  keywords:
+  - roll the dice
+  - random number
+  - coin
+  use:
+  - Games and prize draws
+  avoid:
+  - Randomness that must be fair, without a record
+  a11y:
+  - The result of the roll is announced as text.
+  body: The result is decided first, then the die turns to that face. A few full turns are added so the movement feels random.
+displacement:
+  summary: A sphere whose surface ripples like living liquid.
+  keywords:
+  - wavy ball
+  - 3D blob
+  - liquid
+  use:
+  - AI assistants and opening decoration
+  avoid:
+  - Objects whose shape must stay fixed
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: A vertex shader pushes each point in or out according to noise. The surface direction is recalculated so light still falls correctly.
+dissolve:
+  summary: An object that burns away or appears from fragments.
+  keywords:
+  - burning
+  - destroyed
+  - slowly disappears
+  use:
+  - Games and product reveals
+  avoid:
+  - Transitions that happen often
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Every point on the surface has a noise value. Points below the threshold are removed, and those right on the edge get a glowing color.
+environment-map:
+  summary: A surrounding image that gives an object light and reflections.
+  keywords:
+  - room reflection
+  - studio light
+  - hdri
+  use:
+  - Metal, glass, and product photos
+  avoid:
+  - Scenes without shiny objects
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: A shiny object is only as good as the surroundings it reflects. This example builds a small studio from glowing planes, so no HDR file has to be downloaded.
+exploded-view:
+  summary: Product parts move apart so their assembly is visible.
+  keywords:
+  - separated components
+  - product teardown
+  - inside view
+  - object apart
+  - split into parts
+  - inside a product
+  use:
+  - Explaining a product's components
+  avoid:
+  - Products without interesting insides
+  a11y:
+  - The story is also available as text.
+  - Scrolling is not hijacked.
+  body: Each part moves along the same axis by its position in the order. Because the direction is straight, the eye still knows where each part fits.
+floating-objects:
+  summary: Objects that hover and turn slowly in the air.
+  keywords:
+  - floating
+  - hovering
+  - zero gravity
+  use:
+  - Opening sections and pricing pages
+  avoid:
+  - Behind long text
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each object has its own phase and speed so they do not move in step. The range is small so it stays calming.
+fog-depth:
+  summary: Fog that swallows distant objects and gives a sense of distance.
+  keywords:
+  - fog
+  - distant objects fade
+  - forest mood
+  use:
+  - Large scenes
+  - Hiding the edge of the world
+  avoid:
+  - A single object in a studio
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: An object's color is mixed with the fog color by its distance from the camera. The fog must match the background so its edge cannot be seen.
+fresnel-hologram:
+  summary: A see-through object with glowing edges and scan lines.
+  keywords:
+  - hologram
+  - glowing edge
+  - science fiction
+  - see-through
+  use:
+  - Futuristic themes
+  avoid:
+  - Objects whose color matters
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Fresnel compares the direction of the surface with the direction of view. Parts turned sideways to the camera glow the brightest.
+gaussian-splatting:
+  summary: A real scene built from millions of soft patches of color.
+  keywords:
+  - photos to 3D
+  - soft patches
+  - scan a room
+  use:
+  - Bringing real places to the web
+  avoid:
+  - Models that must be edited or relit
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The result comes from dozens of photos calculated into see-through oval patches. This example only imitates the principle with round patches arranged by code.
+geometry:
+  summary: The basic shapes that every 3D model is made from.
+  keywords:
+  - sphere
+  - cone
+  - donut
+  - basic shapes
+  - wireframe
+  use:
+  - Prototypes and abstract decoration
+  avoid:
+  - Complex objects, use a model from Blender
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Every shape is made of triangles. More segments make the surface smoother and heavier to render.
+glass-material:
+  summary: Glass that bends the view of objects behind it.
+  keywords:
+  - clear glass
+  - crystal
+  - refraction
+  - prism
+  use:
+  - Logos, perfume, and hero objects
+  avoid:
+  - Old phones
+  - Many glass objects at once
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The scene behind the glass is rendered to an image first, then that image is shifted by the surface direction. Because it renders twice, the effect is heavy.
+globe:
+  summary: A rotating world that can be marked with points and routes.
+  keywords:
+  - world globe
+  - spinning earth
+  - round map
+  use:
+  - Service coverage and office locations
+  avoid:
+  - Comparing values between countries
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Points on land are calculated from map data and placed on the surface of a sphere. Those thousands of points are drawn at once with instancing.
+hotspots:
+  summary: Marker points on a model that open an explanation.
+  keywords:
+  - points on a model
+  - product labels
+  - explain parts
+  use:
+  - Explaining the parts of a product
+  avoid:
+  - More than six points at once
+  a11y:
+  - Points are HTML buttons that can be focused.
+  - The explanation is available as text.
+  body: HTML elements are attached to points in 3D space and their position is recalculated on every frame. Points behind the object should be hidden.
+image-distortion:
+  summary: An image that ripples like cloth or water on hover.
+  keywords:
+  - wavy image
+  - fabric photo
+  - hover distortion
+  use:
+  - Creative studio portfolios
+  avoid:
+  - Product photos that must be accurate
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The image becomes a texture on a plane with many points. A shader shifts those points and separates red and blue around the cursor.
+infinite-gallery:
+  summary: A curved wall of images that can be dragged endlessly.
+  keywords:
+  - curved gallery
+  - keep dragging
+  - photo wall
+  use:
+  - Portfolios and photo collections
+  avoid:
+  - Catalogs that need filtering
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Images that leave one side are moved to the other. The planes are bent by their position so the row feels like a round wall.
+instancing:
+  summary: Thousands of similar objects drawn with one command.
+  keywords:
+  - thousands of boxes
+  - many light objects
+  use:
+  - Grass, crowds, and data visualization
+  avoid:
+  - Objects that all have different shapes
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The GPU receives one shape and a list of positions, so there is still only one draw call. Without this, thousands of objects would make the frame rate drop.
+isometric:
+  summary: Objects drawn at a 30-degree angle without shrinking in the distance.
+  keywords:
+  - tilted drawing
+  - mini city
+  - 2.5D
+  - game map
+  use:
+  - Illustrations of systems, cities, and technology layers
+  avoid:
+  - Showing real photos
+  a11y:
+  - Every layer is a named button.
+  body: There is no vanishing point, so near and far objects are the same size. In CSS, just rotate a plane without adding perspective.
+kinetic-3d-text:
+  summary: A sentence that circles an object and keeps turning.
+  keywords:
+  - 3D circular text
+  - text around a ball
+  - belt of letters
+  use:
+  - Event and music titles
+  avoid:
+  - Sentences that must be read quickly
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The sentence is drawn on a canvas and used as a texture on the inside and outside of a tube. The texture repeats and shifts so it appears to run.
+lanyard:
+  summary: An ID card hanging from a strap that can be pulled.
+  keywords:
+  - hanging card
+  - name badge strap
+  - swing
+  use:
+  - Events, conferences, and profiles
+  avoid:
+  - Many swinging objects at once
+  a11y:
+  - The card's content is available as text.
+  - It only moves when pulled.
+  body: The strap is made of several points kept at a fixed distance, a technique called Verlet integration. The card follows the last two points.
+layered-card:
+  summary: Card content at different depths that shifts when the card tilts.
+  keywords:
+  - layered card
+  - image comes out of the card
+  - raised effect
+  use:
+  - Featured products and posters
+  avoid:
+  - Grids with dozens of cards
+  a11y:
+  - Text is readable while tilted.
+  - The effect stops when the cursor leaves.
+  body: Each layer gets a different translateZ. When the card tilts, closer layers shift further.
+light-trails:
+  summary: Ribbons of light that follow objects through 3D space.
+  keywords:
+  - light tail
+  - flying ribbon
+  - light streaks
+  use:
+  - Speed, sport, and music
+  avoid:
+  - Light backgrounds
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: An object's last positions are stored in order and turned into a ribbon that thins at the end.
+low-poly-scene:
+  summary: A simple scene with few faces and flat colors.
+  keywords:
+  - faceted mountains
+  - simple model
+  - large triangles
+  use:
+  - Light 3D illustrations
+  avoid:
+  - Realistic visuals
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Few triangles mean small files and fast rendering. Flat surfaces in strong colors turn that limit into a style.
+marching-cubes:
+  summary: A liquid surface rebuilt from a field on every frame.
+  keywords:
+  - 3D liquid balls
+  - mercury
+  - merging
+  use:
+  - Liquids and organic shapes
+  avoid:
+  - Weak devices at high resolution
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Space is divided into small cubes. The algorithm checks which corners are inside the field, then picks the matching set of triangles.
+marquee-3d:
+  summary: Columns of cards that keep moving on a tilted plane.
+  keywords:
+  - tilted moving gallery
+  - poster wall
+  - tilted cards
+  use:
+  - Showing off many examples at once
+  avoid:
+  - Cards that must be read one by one
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  body: The whole grid is rotated on three axes just once. After that each column only needs to move up or down.
+morph-targets:
+  summary: One model that changes smoothly between several shapes.
+  keywords:
+  - facial expressions
+  - changing shape
+  - deflating balloon
+  use:
+  - Character expressions and product shapes
+  avoid:
+  - Shapes with different numbers of points
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each shape stores the position of all its points. The influence of each one is a number from 0 to 1, and they can be combined.
+orbit-controls:
+  summary: Rotating, panning, and zooming the camera around an object.
+  keywords:
+  - rotate object with mouse
+  - view from every side
+  - 3d model rotates
+  - turn a model
+  - drag to rotate
+  use:
+  - Product and model viewers
+  avoid:
+  - Opening sections where it interferes with page scrolling
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The camera moves on the surface of an imaginary sphere around the target. Limit the angle so users do not end up below the floor.
+parallax-camera:
+  summary: A camera that shifts slightly with the cursor so space feels deep.
+  keywords:
+  - camera follows mouse
+  - depth
+  - miniature stage
+  use:
+  - Opening sections and layered illustrations
+  avoid:
+  - Users who get dizzy easily
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Only the camera moves, while it keeps looking at the center. Near objects naturally shift further than distant ones.
+particle-morph:
+  summary: Particles that move and form a new shape.
+  keywords:
+  - dots change shape
+  - dust becomes a ball
+  - moving particles
+  use:
+  - Story and product transitions
+  avoid:
+  - Weak devices
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each point stores several target positions. A shader blends the old and new positions, so the processor stays free.
+particles-3d:
+  summary: Tens of thousands of points of light that form a galaxy.
+  keywords:
+  - galaxy
+  - stardust
+  - thousands of points
+  use:
+  - Opening backgrounds and space themes
+  avoid:
+  - Information that must be read
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: All the points are a single object called Points, with positions and colors in one long array. Additive blending makes dense parts glow.
+pbr-material:
+  summary: A surface that imitates how real objects reflect light.
+  keywords:
+  - shiny metal
+  - plastic
+  - realistic material
+  - rough and smooth
+  use:
+  - Products and objects that must look real
+  avoid:
+  - Cartoon styles or very weak devices
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The two most important numbers are metalness and roughness. Metal needs surroundings to reflect, because without them it turns black.
+point-cloud:
+  summary: An object or place recorded as a set of points.
+  keywords:
+  - 3D scan
+  - lidar data
+  - dotted room
+  use:
+  - Scans of buildings and land
+  avoid:
+  - Surfaces that must look solid
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each point stores the position and color from the scan. Coloring by height makes the shape of the land easier to read.
+portal:
+  summary: A frame with another world inside.
+  keywords:
+  - magic window
+  - world inside a card
+  - gateway
+  use:
+  - Product cards and entrances to a scene
+  avoid:
+  - Many portals at once
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each portal renders its own scene, then the result is placed on the frame's surface according to the camera's point of view.
+product-configurator:
+  summary: Shoppers change a product's colors and parts directly on its model.
+  keywords:
+  - change product color
+  - custom shoes
+  - view product in 3D
+  use:
+  - Furniture, shoes, and vehicles
+  avoid:
+  - Products without options
+  a11y:
+  - Color options are named HTML buttons.
+  - The product is also described in text.
+  body: The model usually comes from a compressed glTF file. Every part has a name, so its color can change without loading another model.
+raycasting:
+  summary: How to tell which 3D object the cursor points at.
+  keywords:
+  - click a 3D object
+  - touch an object
+  - select a box
+  use:
+  - 3D objects that can be selected
+  avoid:
+  - Thousands of complex objects without acceleration
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: A line is cast from the camera through the cursor position. The first object it hits is the one being pointed at. React Three Fiber offers this as onPointerOver and onClick.
+raymarching:
+  summary: 3D shapes drawn from a distance formula, without triangles.
+  keywords:
+  - shape formula
+  - merging balls
+  - fractal
+  - shader art
+  use:
+  - Merging shapes and fractals
+  avoid:
+  - Complex models from a designer
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: For each pixel, a ray moves forward by the safe distance to the nearest surface and repeats until it touches. A smooth minimum formula makes two shapes melt together.
+reflective-floor:
+  summary: A shiny floor that reflects the objects on it.
+  keywords:
+  - wet floor
+  - mirror
+  - reflection below
+  use:
+  - Product showcases and stages
+  avoid:
+  - Weak devices
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The scene is rendered again from below the floor, then blurred and mixed into the surface. A fading reflection feels more natural than a perfect mirror.
+scroll-camera:
+  summary: Page scrolling moves a camera through a scene.
+  keywords:
+  - camera flies on scroll
+  - into the scene
+  use:
+  - Brand stories and product launches
+  avoid:
+  - Pages people want to search quickly
+  a11y:
+  - The story is also available as text.
+  - Scrolling is not hijacked.
+  body: The camera path is a curve through several points. Scroll progress sets the position on the curve, and the camera looks slightly ahead.
+terrain:
+  summary: A landscape shaped from a height map.
+  keywords:
+  - 3D mountains
+  - valley
+  - landscape
+  - relief map
+  use:
+  - Maps, games, and travel sites
+  avoid:
+  - Elevation data that must be exact, without a source
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: The points of a dense flat plane are raised by noise values. Color depends on height, from water to snow.
+text-3d:
+  summary: Thick letters with sides that are truly 3D.
+  keywords:
+  - 3D letters
+  - rotating thick text
+  - balloon letters
+  use:
+  - Opening titles and logos
+  avoid:
+  - Long sentences
+  - Text that search engines must find
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Letter outlines from a font file are given thickness and beveled edges. The same HTML text is still provided so search engines can read it.
+three-scene:
+  summary: 'The basic setup of 3D on the web: scene, camera, light, and object.'
+  keywords:
+  - three js basics
+  - camera
+  - light
+  - mesh
+  use:
+  - The starting point of every 3D scene
+  avoid:
+  - Simple effects that CSS can handle
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: A mesh combines geometry as its shape and material as its surface. The camera sets the point of view, then the renderer draws everything on every frame.
+toon-shading:
+  summary: A 3D object with stepped shadows like a cartoon.
+  keywords:
+  - cartoon style
+  - anime
+  - black outline
+  use:
+  - Games and cheerful illustrations
+  avoid:
+  - Products that must look real
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Brightness is rounded to just a few levels. The outline is a slightly larger copy of the object with its sides flipped.
+tunnel:
+  summary: An endless corridor passed at high speed.
+  keywords:
+  - tunnel
+  - corridor of light
+  - into the hole
+  use:
+  - Music, games, and openings
+  avoid:
+  - Users who get dizzy easily
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Rings that have passed are moved back to the far end. The number of objects stays small even though the corridor seems endless.
+voxel-art:
+  summary: A small world built from cubes like toy blocks.
+  keywords:
+  - blocks
+  - small cubes
+  - minecraft
+  - mini island
+  use:
+  - Games, illustrations, and empty pages
+  avoid:
+  - Smooth shapes
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Each cube is one pixel in three dimensions. Its color is varied slightly so the surface does not feel flat.
+water-surface:
+  summary: A sea surface that ripples and reflects light.
+  keywords:
+  - 3D sea
+  - waves
+  - water surface
+  use:
+  - Travel, sailing, and calm moods
+  avoid:
+  - Water that must react to objects
+  a11y:
+  - The scene has a text description.
+  - Automatic movement stops under reduced motion.
+  body: Several waves with different directions and lengths are added together. Peaks are made sharper than troughs, like real waves.

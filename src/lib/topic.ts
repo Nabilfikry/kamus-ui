@@ -1,35 +1,35 @@
 export const groups = [
-  { id: 'antarmuka', label: 'Antarmuka' },
-  { id: 'gerak', label: 'Gerak' },
-  { id: 'visual', label: 'Visual' },
-  { id: 'data', label: 'Data' },
-  { id: 'dasar', label: 'Dasar' },
+  { id: 'antarmuka', label: { id: 'Antarmuka', en: 'Interface' } },
+  { id: 'gerak', label: { id: 'Gerak', en: 'Motion' } },
+  { id: 'visual', label: { id: 'Visual', en: 'Visual' } },
+  { id: 'data', label: { id: 'Data', en: 'Data' } },
+  { id: 'dasar', label: { id: 'Dasar', en: 'Foundations' } },
 ] as const
 
 export const categories = [
-  { id: 'komponen', group: 'antarmuka', label: 'Komponen', description: 'Bagian antarmuka yang dipakai berulang.' },
-  { id: 'form', group: 'antarmuka', label: 'Form & Input', description: 'Cara pengguna memasukkan dan memilih data.' },
-  { id: 'navbar', group: 'antarmuka', label: 'Navbar', description: 'Bentuk dan perilaku bilah navigasi utama.' },
-  { id: 'navigasi', group: 'antarmuka', label: 'Navigasi', description: 'Cara pengguna berpindah tempat.' },
-  { id: 'mobile', group: 'antarmuka', label: 'Pola Mobile', description: 'Pola dan gestur khas layar sentuh.' },
-  { id: 'ai', group: 'antarmuka', label: 'Antarmuka AI', description: 'Pola untuk chat, agen, dan fitur generatif.' },
-  { id: 'animasi', group: 'gerak', label: 'Dasar Motion', description: 'Teknik dan prinsip di balik gerakan.' },
-  { id: 'transisi', group: 'gerak', label: 'Transisi', description: 'Perpindahan dari satu tampilan ke tampilan lain.' },
-  { id: 'teks', group: 'gerak', label: 'Animasi Teks', description: 'Efek pada huruf, kata, dan angka.' },
-  { id: 'scroll', group: 'gerak', label: 'Animasi Scroll', description: 'Gerakan yang mengikuti guliran halaman.' },
-  { id: 'mikrointeraksi', group: 'gerak', label: 'Hover, Tombol & Kursor', description: 'Respons kecil terhadap tindakan pengguna.' },
-  { id: 'loading', group: 'gerak', label: 'Loading & Feedback', description: 'Tanda bahwa sistem bekerja atau selesai.' },
-  { id: 'tiga-d', group: 'visual', label: '3D', description: 'Adegan, efek, dan komponen tiga dimensi untuk web.' },
-  { id: 'latar', group: 'visual', label: 'Latar & Shader', description: 'Pola dan efek di belakang konten.' },
-  { id: 'gaya-visual', group: 'visual', label: 'Gaya Visual', description: 'Bahasa visual dan efek permukaan.' },
-  { id: 'genre', group: 'visual', label: 'Genre Situs', description: 'Arah desain situs secara keseluruhan.' },
-  { id: 'layout', group: 'visual', label: 'Layout', description: 'Cara menyusun konten di dalam ruang.' },
-  { id: 'bagian', group: 'visual', label: 'Bagian Halaman', description: 'Blok penyusun halaman promosi.' },
-  { id: 'chart', group: 'data', label: 'Chart', description: 'Bentuk visualisasi data dan kapan memakainya.' },
-  { id: 'prinsip-desain', group: 'dasar', label: 'Prinsip Desain', description: 'Dasar menyusun tampilan yang mudah dibaca.' },
-  { id: 'hukum-ux', group: 'dasar', label: 'Hukum UX', description: 'Pola perilaku pengguna yang memengaruhi desain.' },
-  { id: 'aksesibilitas', group: 'dasar', label: 'Aksesibilitas', description: 'Agar antarmuka bisa dipakai semua orang.' },
-  { id: 'library', group: 'dasar', label: 'Library', description: 'Pustaka frontend dan kapan memilihnya.' },
+  { id: 'komponen', slug: 'components', group: 'antarmuka', label: { id: 'Komponen', en: 'Components' }, description: { id: 'Bagian antarmuka yang dipakai berulang.', en: 'Interface parts you use again and again.' } },
+  { id: 'form', slug: 'forms', group: 'antarmuka', label: { id: 'Form & Input', en: 'Forms & Inputs' }, description: { id: 'Cara pengguna memasukkan dan memilih data.', en: 'Ways for people to enter and choose data.' } },
+  { id: 'navbar', slug: 'navbars', group: 'antarmuka', label: { id: 'Navbar', en: 'Navbars' }, description: { id: 'Bentuk dan perilaku bilah navigasi utama.', en: 'Shapes and behaviors of the main navigation bar.' } },
+  { id: 'navigasi', slug: 'navigation', group: 'antarmuka', label: { id: 'Navigasi', en: 'Navigation' }, description: { id: 'Cara pengguna berpindah tempat.', en: 'Ways for people to move around.' } },
+  { id: 'mobile', slug: 'mobile-patterns', group: 'antarmuka', label: { id: 'Pola Mobile', en: 'Mobile Patterns' }, description: { id: 'Pola dan gestur khas layar sentuh.', en: 'Patterns and gestures made for touch screens.' } },
+  { id: 'ai', slug: 'ai-interfaces', group: 'antarmuka', label: { id: 'Antarmuka AI', en: 'AI Interfaces' }, description: { id: 'Pola untuk chat, agen, dan fitur generatif.', en: 'Patterns for chat, agents, and generative features.' } },
+  { id: 'animasi', slug: 'motion-basics', group: 'gerak', label: { id: 'Dasar Motion', en: 'Motion Basics' }, description: { id: 'Teknik dan prinsip di balik gerakan.', en: 'Techniques and principles behind movement.' } },
+  { id: 'transisi', slug: 'transitions', group: 'gerak', label: { id: 'Transisi', en: 'Transitions' }, description: { id: 'Perpindahan dari satu tampilan ke tampilan lain.', en: 'Moving from one view to another.' } },
+  { id: 'teks', slug: 'text-animations', group: 'gerak', label: { id: 'Animasi Teks', en: 'Text Animations' }, description: { id: 'Efek pada huruf, kata, dan angka.', en: 'Effects for letters, words, and numbers.' } },
+  { id: 'scroll', slug: 'scroll-animations', group: 'gerak', label: { id: 'Animasi Scroll', en: 'Scroll Animations' }, description: { id: 'Gerakan yang mengikuti guliran halaman.', en: 'Movement that follows the page as it scrolls.' } },
+  { id: 'mikrointeraksi', slug: 'hover-buttons-cursors', group: 'gerak', label: { id: 'Hover, Tombol & Kursor', en: 'Hover, Buttons & Cursors' }, description: { id: 'Respons kecil terhadap tindakan pengguna.', en: 'Small responses to what people do.' } },
+  { id: 'loading', slug: 'loading-feedback', group: 'gerak', label: { id: 'Loading & Feedback', en: 'Loading & Feedback' }, description: { id: 'Tanda bahwa sistem bekerja atau selesai.', en: 'Signs that the system is working or done.' } },
+  { id: 'tiga-d', slug: '3d', group: 'visual', label: { id: '3D', en: '3D' }, description: { id: 'Adegan, efek, dan komponen tiga dimensi untuk web.', en: 'Three-dimensional scenes, effects, and components for the web.' } },
+  { id: 'latar', slug: 'backgrounds-shaders', group: 'visual', label: { id: 'Latar & Shader', en: 'Backgrounds & Shaders' }, description: { id: 'Pola dan efek di belakang konten.', en: 'Patterns and effects behind the content.' } },
+  { id: 'gaya-visual', slug: 'visual-styles', group: 'visual', label: { id: 'Gaya Visual', en: 'Visual Styles' }, description: { id: 'Bahasa visual dan efek permukaan.', en: 'Visual languages and surface effects.' } },
+  { id: 'genre', slug: 'website-genres', group: 'visual', label: { id: 'Genre Situs', en: 'Website Genres' }, description: { id: 'Arah desain situs secara keseluruhan.', en: 'Overall design directions for a website.' } },
+  { id: 'layout', slug: 'layouts', group: 'visual', label: { id: 'Layout', en: 'Layouts' }, description: { id: 'Cara menyusun konten di dalam ruang.', en: 'Ways to arrange content in space.' } },
+  { id: 'bagian', slug: 'page-sections', group: 'visual', label: { id: 'Bagian Halaman', en: 'Page Sections' }, description: { id: 'Blok penyusun halaman promosi.', en: 'Building blocks of a marketing page.' } },
+  { id: 'chart', slug: 'charts', group: 'data', label: { id: 'Chart', en: 'Charts' }, description: { id: 'Bentuk visualisasi data dan kapan memakainya.', en: 'Types of data visualization and when to use them.' } },
+  { id: 'prinsip-desain', slug: 'design-principles', group: 'dasar', label: { id: 'Prinsip Desain', en: 'Design Principles' }, description: { id: 'Dasar menyusun tampilan yang mudah dibaca.', en: 'The basics of layouts that are easy to read.' } },
+  { id: 'hukum-ux', slug: 'laws-of-ux', group: 'dasar', label: { id: 'Hukum UX', en: 'Laws of UX' }, description: { id: 'Pola perilaku pengguna yang memengaruhi desain.', en: 'Patterns in human behavior that shape design.' } },
+  { id: 'aksesibilitas', slug: 'accessibility', group: 'dasar', label: { id: 'Aksesibilitas', en: 'Accessibility' }, description: { id: 'Agar antarmuka bisa dipakai semua orang.', en: 'Making interfaces that everyone can use.' } },
+  { id: 'library', slug: 'libraries', group: 'dasar', label: { id: 'Library', en: 'Libraries' }, description: { id: 'Pustaka frontend dan kapan memilihnya.', en: 'Frontend libraries and when to choose them.' } },
 ] as const
 
 export type CategoryId = (typeof categories)[number]['id']
@@ -37,10 +37,15 @@ export const categoryIds = categories.map((c) => c.id)
 
 /** Label untuk mencari topik lewat ciri-cirinya. */
 export const facets = [
-  { id: 'pemicu', label: 'Kapan terjadi', tags: ['scroll', 'hover', 'klik', 'geser', 'ketik', 'muncul', 'otomatis'] },
-  { id: 'objek', label: 'Pada apa', tags: ['teks', 'tombol', 'kartu', 'gambar', 'ikon', 'menu', 'form', 'latar', 'halaman', 'data'] },
-  { id: 'efek', label: 'Seperti apa', tags: ['bergerak', 'memudar', 'membesar', 'berubah-bentuk', 'berputar', 'menyala', '3d'] },
+  { id: 'pemicu', label: { id: 'Kapan terjadi', en: 'When it happens' }, tags: ['scroll', 'hover', 'klik', 'geser', 'ketik', 'muncul', 'otomatis'] },
+  { id: 'objek', label: { id: 'Pada apa', en: 'On what' }, tags: ['teks', 'tombol', 'kartu', 'gambar', 'ikon', 'menu', 'form', 'latar', 'halaman', 'data'] },
+  { id: 'efek', label: { id: 'Seperti apa', en: 'What it does' }, tags: ['bergerak', 'memudar', 'membesar', 'berubah-bentuk', 'berputar', 'menyala', '3d'] },
 ] as const
+/** Nama label dalam bahasa Inggris; idnya dipakai sebagai nama Indonesia. */
+export const tagsEn: Record<string, string> = {
+  klik: 'click', geser: 'drag', ketik: 'typing', muncul: 'on appear', otomatis: 'automatic', teks: 'text', tombol: 'button', kartu: 'card', gambar: 'image',
+  ikon: 'icon', latar: 'background', halaman: 'page', bergerak: 'moving', memudar: 'fading', membesar: 'scaling', 'berubah-bentuk': 'morphing', berputar: 'rotating', menyala: 'glowing',
+}
 export const allTags: readonly string[] = facets.flatMap((f) => f.tags)
 
 /** Data ringkas yang ikut di bundle utama. */
@@ -48,6 +53,8 @@ export interface Topic {
   slug: string
   category: CategoryId
   title: string
+  /** Hanya diisi bila judul Inggrisnya berbeda. */
+  titleEn?: string
   tags: string[]
   hasDemo: boolean
   hasControls: boolean
@@ -78,24 +85,26 @@ export interface TopicDetail {
   a11y?: string[]
   libraries?: string[]
   related?: string[]
+  /** Paragraf "Cara kerja". */
+  body: string[]
   refs?: { label: string; url: string }[]
 }
 
 export const fields = [
-  { id: 'html-web-api', label: 'HTML & Web API' },
-  { id: 'css', label: 'CSS' },
-  { id: 'javascript', label: 'JavaScript & TypeScript' },
-  { id: 'framework', label: 'React & Framework' },
-  { id: 'arsitektur', label: 'Rendering & Arsitektur' },
-  { id: 'performa', label: 'Performa' },
-  { id: 'alat', label: 'Alat, Tes & Rilis' },
-  { id: 'jaringan', label: 'Jaringan & Keamanan' },
-  { id: 'riset-ux', label: 'Riset & Proses UX' },
-  { id: 'psikologi', label: 'Prinsip & Psikologi' },
-  { id: 'tipografi-warna', label: 'Tipografi & Warna' },
-  { id: 'design-system', label: 'Design System & Figma' },
-  { id: 'a11y', label: 'Aksesibilitas' },
-  { id: 'produk', label: 'Konten & Produk' },
+  { id: 'html-web-api', label: { id: 'HTML & Web API', en: 'HTML & Web APIs' } },
+  { id: 'css', label: { id: 'CSS', en: 'CSS' } },
+  { id: 'javascript', label: { id: 'JavaScript & TypeScript', en: 'JavaScript & TypeScript' } },
+  { id: 'framework', label: { id: 'React & Framework', en: 'React & Frameworks' } },
+  { id: 'arsitektur', label: { id: 'Rendering & Arsitektur', en: 'Rendering & Architecture' } },
+  { id: 'performa', label: { id: 'Performa', en: 'Performance' } },
+  { id: 'alat', label: { id: 'Alat, Tes & Rilis', en: 'Tools, Testing & Release' } },
+  { id: 'jaringan', label: { id: 'Jaringan & Keamanan', en: 'Networking & Security' } },
+  { id: 'riset-ux', label: { id: 'Riset & Proses UX', en: 'UX Research & Process' } },
+  { id: 'psikologi', label: { id: 'Prinsip & Psikologi', en: 'Principles & Psychology' } },
+  { id: 'tipografi-warna', label: { id: 'Tipografi & Warna', en: 'Typography & Color' } },
+  { id: 'design-system', label: { id: 'Design System & Figma', en: 'Design Systems & Figma' } },
+  { id: 'a11y', label: { id: 'Aksesibilitas', en: 'Accessibility' } },
+  { id: 'produk', label: { id: 'Konten & Produk', en: 'Content & Product' } },
 ] as const
 export type FieldId = (typeof fields)[number]['id']
 
@@ -113,17 +122,17 @@ export interface Term {
 }
 
 export const sourceKinds = [
-  { id: 'komponen', label: 'Library komponen' },
-  { id: 'animasi', label: 'Animasi & efek' },
-  { id: '3d', label: '3D & shader' },
-  { id: 'template', label: 'Template & builder' },
-  { id: 'inspirasi', label: 'Inspirasi' },
-  { id: 'chart', label: 'Chart & peta' },
-  { id: 'aset', label: 'Ikon & aset' },
-  { id: 'font-warna', label: 'Font & warna' },
-  { id: 'design-system', label: 'Design system' },
-  { id: 'belajar', label: 'Belajar' },
-  { id: 'alat', label: 'Alat bantu' },
+  { id: 'komponen', label: { id: 'Library komponen', en: 'Component libraries' } },
+  { id: 'animasi', label: { id: 'Animasi & efek', en: 'Animation & effects' } },
+  { id: '3d', label: { id: '3D & shader', en: '3D & shaders' } },
+  { id: 'template', label: { id: 'Template & builder', en: 'Templates & builders' } },
+  { id: 'inspirasi', label: { id: 'Inspirasi', en: 'Inspiration' } },
+  { id: 'chart', label: { id: 'Chart & peta', en: 'Charts & maps' } },
+  { id: 'aset', label: { id: 'Ikon & aset', en: 'Icons & assets' } },
+  { id: 'font-warna', label: { id: 'Font & warna', en: 'Fonts & color' } },
+  { id: 'design-system', label: { id: 'Design system', en: 'Design systems' } },
+  { id: 'belajar', label: { id: 'Belajar', en: 'Learning' } },
+  { id: 'alat', label: { id: 'Alat bantu', en: 'Tools' } },
 ] as const
 export type SourceKind = (typeof sourceKinds)[number]['id']
 

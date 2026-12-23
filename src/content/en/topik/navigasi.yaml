@@ -1,0 +1,216 @@
+back-to-top:
+  summary: A button that appears after a long scroll to go back up.
+  keywords:
+  - return to top
+  - up arrow
+  - corner button
+  use:
+  - Very long pages
+  avoid:
+  - Short pages
+  - A position that covers other buttons
+  a11y:
+  - Focus also moves to the start of the page.
+  - Smooth scrolling is off when motion is reduced.
+  body: The circle around the button also shows how much of the page has been read.
+breadcrumb:
+  summary: A trail showing where a page sits in the site structure.
+  keywords:
+  - page trail
+  - home arrow
+  - location
+  - path
+  use:
+  - Sites with three or more levels
+  - Shops with nested categories
+  avoid:
+  - Flat sites
+  - A user's click history
+  a11y:
+  - Wrap it in a nav named "Breadcrumb".
+  - The last page uses aria-current="page".
+  body: Middle levels collapse into three dots when the trail is too long. The first level and the direct parent matter most and stay visible.
+bubble-menu:
+  summary: A menu of large bubbles that pop in one by one.
+  keywords:
+  - bubble menu
+  - bouncy
+  - big circles
+  - cheerful
+  use:
+  - Children's sites, events, and cheerful brands
+  avoid:
+  - Official sites and work apps
+  a11y:
+  - Esc closes it.
+  - Bouncing is off when motion is reduced.
+  body: A spring with low damping creates the bounce. Slightly different tilts keep the arrangement from looking stiff.
+command-palette:
+  summary: A command search box opened with the keyboard for moving or acting quickly.
+  keywords:
+  - ctrl k
+  - cmd k
+  - quick search
+  - commands
+  - keyboard
+  - raycast
+  use:
+  - Apps with many pages or commands
+  - People who use the keyboard often
+  avoid:
+  - Being the only way to reach a feature
+  a11y:
+  - Uses the combobox pattern with arrow keys and Enter.
+  - Provide a visible button besides the shortcut.
+  body: Focus stays in the text field while the up and down arrows move the selection. Results are filtered on every keystroke. Press Ctrl K on this site to try the full version.
+floating-dock:
+  summary: A floating row of icons that grow near the cursor, as in macOS.
+  keywords:
+  - menu like macos
+  - icons enlarge
+  - floating
+  - bottom bar
+  - dock
+  use:
+  - Portfolios or creative apps
+  - Sets of tools used often
+  avoid:
+  - Navigation with many items
+  - Apps used mainly on phones
+  a11y:
+  - Every icon needs a label.
+  - Enlarging is decorative and cannot be the only active sign.
+  body: Each icon measures its distance from the cursor, and that distance is mapped to a size. A spring smooths the change so icons do not shake when the cursor moves fast.
+infinite-scroll:
+  summary: More content loads automatically near the end of a list.
+  keywords:
+  - endless scrolling
+  - automatic loading
+  - social feed
+  use:
+  - Social feeds and galleries
+  - Content enjoyed without a fixed goal
+  avoid:
+  - Looking for something specific
+  - Pages with an important footer
+  a11y:
+  - Provide a load more button.
+  - Announce new content.
+  - The scroll position is restored on return.
+  body: An IntersectionObserver watches an empty element at the end of the list. Content loads before the user gets there, so there is no noticeable pause.
+language-switcher:
+  summary: A choice of site languages, each shown in its own name.
+  keywords:
+  - change language
+  - flags
+  - translation
+  use:
+  - Sites with two or more languages
+  avoid:
+  - Using flags instead of language names
+  a11y:
+  - Each option uses the lang attribute.
+  - The page language is updated too.
+  body: Write each language's name in that language, because people looking for it may not understand the current one. A flag stands for a country, not a language.
+menubar:
+  summary: A row of menus like those in desktop apps.
+  keywords:
+  - file edit view
+  - application menu
+  - like windows
+  use:
+  - Editors and desktop-style web apps
+  avoid:
+  - Ordinary site navigation
+  a11y:
+  - Left and right arrows move between menus.
+  - Shortcuts are written beside the action.
+  body: Once one menu is open, moving the cursor to the next opens it at once. This behavior is familiar from operating systems.
+pagination:
+  summary: A row of numbers for moving between pages of results.
+  keywords:
+  - page numbers
+  - next
+  - previous
+  - search results
+  use:
+  - Search results and tables
+  - Users want to return to a certain position
+  avoid:
+  - Entertainment people keep consuming, use infinite scroll
+  a11y:
+  - The active page uses aria-current="page".
+  - Each number is read as "Page 3".
+  body: The first page, the last page, and the neighbors of the active page are always shown. The number of buttons stays the same so they do not shift.
+radial-menu:
+  summary: Options that fan out in a circle from one button.
+  keywords:
+  - circular menu
+  - spread out
+  - fan
+  - plus button
+  use:
+  - Three to six quick actions
+  - Games and drawing apps
+  avoid:
+  - Options that need long names
+  a11y:
+  - Every icon has a name.
+  - Esc closes the menu.
+  body: Each button's position is calculated from its angle with sine and cosine. The equal distance from the center makes every option equally easy to reach.
+scrollable-tabs:
+  summary: A row of tabs that scrolls sideways when it does not fit.
+  keywords:
+  - swipeable tabs
+  - sideways categories
+  - faded edge
+  use:
+  - Fifteen or fewer categories on a phone screen
+  avoid:
+  - A great many categories, use a menu or search
+  a11y:
+  - The active tab scrolls into view automatically.
+  - There is a sign that more follows.
+  body: A fading edge shows that there is more to the side. The chosen tab moves to the center so its neighbors are visible too.
+scrollspy:
+  summary: A table of contents that highlights the section being read.
+  keywords:
+  - table of contents
+  - menu follows reading
+  - highlights active section
+  use:
+  - Documentation and long articles
+  avoid:
+  - Short pages
+  a11y:
+  - The active section uses aria-current="location".
+  - Links jump to the right heading.
+  body: The active section is the last heading that has passed a reference line near the top of the screen. This is steadier than picking the section that is most visible.
+skip-link:
+  summary: A hidden link that appears on Tab and jumps to the main content.
+  keywords:
+  - skip the menu
+  - first tab
+  - keyboard users
+  use:
+  - Every site with repeated navigation
+  avoid:
+  - None, it is always useful
+  a11y:
+  - It is the first focusable element.
+  - Focus really moves to the main content.
+  body: Keyboard users do not have to go through the whole menu on every page. Click the example area and press Tab to see it appear.
+stepper:
+  summary: A marker of where you are in an ordered process.
+  keywords:
+  - order stages
+  - which step
+  - checkout
+  use:
+  - Checkout, sign-up, and order tracking
+  avoid:
+  - Pages that can be opened in any order
+  a11y:
+  - The active step uses aria-current="step".
+  - The finished state is more than a color.
+  body: Only finished steps can be clicked. Step names are short so everything fits on one line.

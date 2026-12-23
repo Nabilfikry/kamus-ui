@@ -1,0 +1,154 @@
+doherty-threshold:
+  summary: Users stay focused when a system responds in under 400 milliseconds.
+  keywords:
+  - fast
+  - response
+  - 400ms
+  - slow
+  - feedback
+  - loading
+  - lag
+  use:
+  - Setting a speed target for interactions
+  - Deciding when a loading indicator is needed
+  avoid:
+  - Showing a spinner for something that finishes instantly
+  a11y:
+  - Announce loading and finished states with aria-live.
+  body: 'If the real process takes longer, reply with feedback first. A button that changes state at once makes the same wait feel shorter.
+
+
+    Try a delay of 1000 milliseconds with and without immediate feedback.'
+fitts-law:
+  summary: The larger and closer a target is, the faster it can be reached.
+  keywords:
+  - button size
+  - touch target
+  - cursor distance
+  - easy to click
+  - click area
+  use:
+  - Deciding the size of the main button
+  - Placing actions close to their context
+  avoid:
+  - Making a dangerous button so large that it is easy to press by accident
+  a11y:
+  - Targets are at least 24 pixels under WCAG AA.
+  - On touch screens aim for about 44 pixels.
+  body: 'The time to reach a target depends on distance divided by target width, on a logarithmic scale. That means enlarging a small button helps a lot, while enlarging one that is already big makes almost no difference.
+
+
+    Click the target a few times, then make it smaller in the playground and compare the times.'
+goal-gradient:
+  summary: Motivation grows as the goal feels closer.
+  keywords:
+  - stamp card
+  - almost done
+  - progress
+  - motivation
+  use:
+  - Step-by-step sign-up and loyalty programs
+  avoid:
+  - Faking progress
+  a11y:
+  - Progress is given as text.
+  body: A card with two stamps already filled in is completed more often than an empty one, even when the same number of steps remains.
+hicks-law:
+  summary: The more options are shown, the longer users take to decide.
+  keywords:
+  - many options
+  - menu too long
+  - decision
+  - hard to choose
+  - simple
+  use:
+  - Simplifying menus and forms
+  - Splitting a big decision into steps
+  avoid:
+  - Hiding important options just to look clean
+  - Applying it to sorted lists that are easy to scan
+  a11y:
+  - Fewer options also mean fewer tab stops.
+  body: 'Decision time grows logarithmically with the number of options. Grouping, recommending, and showing only some options first all reduce the load.
+
+
+    This demo measures how long it takes to find a given word. Add more options and see what changes.'
+jakobs-law:
+  summary: People expect your site to work like the other sites they know.
+  keywords:
+  - user habits
+  - common placement
+  - already used to it
+  use:
+  - Navigation, carts, and search
+  avoid:
+  - The part that sets your product apart
+  a11y:
+  - Familiar placement helps screen reader users.
+  body: Save novelty for the thing people come for. The cart and search should be where people expect them.
+millers-law:
+  summary: Short-term memory can only hold a few chunks of information.
+  keywords:
+  - hard to remember
+  - grouped
+  - long numbers
+  - mental load
+  use:
+  - Numbers, codes, and long lists
+  avoid:
+  - Limiting a menu to exactly seven items for no other reason
+  a11y:
+  - Grouped digits can still be copied as one value.
+  body: Breaking content into chunks makes it easier to read and remember. Seven is not a rule for menu length, because menus do not need to be memorized.
+peak-end-rule:
+  summary: An experience is remembered by its strongest moment and its ending.
+  keywords:
+  - last impression
+  - best moment
+  - user feelings
+  use:
+  - Shopping, delivery, and onboarding flows
+  avoid:
+  - Covering up problems in the middle of the flow
+  a11y:
+  - The chart comes with an explanation.
+  body: The finish screen is often neglected, yet it is what people remember. Move the final value and see how the impression changes while the other steps stay the same.
+serial-position:
+  summary: The first and last items are easier to remember than those in the middle.
+  keywords:
+  - beginning and end
+  - menu order
+  - most remembered
+  use:
+  - Arranging menus and short lists
+  avoid:
+  - Lists with a fixed order, such as alphabetical
+  a11y:
+  - The visual order matches the HTML order.
+  body: Put the most important actions at the ends, for example in a tab bar. The curve here is an illustration, not research data.
+von-restorff:
+  summary: The thing that differs from its surroundings is remembered best.
+  keywords:
+  - stands out
+  - the odd one
+  - most remembered
+  use:
+  - The main button and the recommended plan
+  avoid:
+  - Making everything stand out
+  a11y:
+  - The difference is more than color.
+  body: Standing out works because it is rare. Increase the number of highlighted items in the playground and the effect disappears at once.
+zeigarnik:
+  summary: Unfinished tasks stick in the mind more.
+  keywords:
+  - not finished
+  - starter checklist
+  - profile 70 percent
+  use:
+  - Product onboarding and profiles
+  avoid:
+  - Reminders that cannot be closed
+  a11y:
+  - The number completed is given as text.
+  body: A starter list with some items already ticked invites people to finish it. Give them a way to skip it so it does not feel forced.

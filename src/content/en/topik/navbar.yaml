@@ -1,0 +1,195 @@
+card-nav:
+  summary: A navbar that opens downward into several colored cards.
+  keywords:
+  - expanding navbar
+  - cards in a menu
+  - header opens
+  use:
+  - Sites with two to four main sections
+  avoid:
+  - Many equal pages
+  a11y:
+  - Closed content is made inert.
+  - The button uses aria-expanded.
+  body: The navbar and its panel are one box that grows taller. The cards inside rise one after another once there is room.
+dynamic-island:
+  summary: A small capsule at the top of the screen that changes shape with the activity.
+  keywords:
+  - dynamic island
+  - iphone
+  - notch
+  - music player
+  - expands
+  use:
+  - Ongoing status
+  - Short notices that do not cover the page
+  avoid:
+  - Information that takes long to read
+  a11y:
+  - Status changes are announced with aria-live.
+  body: One element changes size and radius with a spring, while its content switches with a fade and slight blur so it feels like one piece.
+floating-pill-navbar:
+  summary: A capsule-shaped navbar that floats away from the screen edge.
+  keywords:
+  - pill navbar
+  - floating
+  - indicator follows cursor
+  - island
+  use:
+  - Landing pages with few links
+  - Sites with full visual backgrounds
+  avoid:
+  - Many links or submenus
+  a11y:
+  - Make sure contrast is enough over every part of the page.
+  body: The indicator moves to the hovered link using layoutId. When the cursor leaves, it returns to the active page.
+fullscreen-menu:
+  summary: A menu that covers the whole screen with large links.
+  keywords:
+  - full screen menu
+  - large links
+  - curtain
+  - portfolio
+  use:
+  - Portfolios and campaign sites
+  - Menus on phones
+  avoid:
+  - Work apps where people change pages often
+  a11y:
+  - Focus is kept inside the menu.
+  - Esc closes it.
+  - Content behind it is made inert.
+  body: A layer of color opens from the corner of the button with clip-path, then the links rise one by one. This order leads the eye from the button to the first choice.
+gooey-nav:
+  summary: A menu indicator that moves like thick liquid between items.
+  keywords:
+  - liquid menu
+  - sticky
+  - blob
+  - jelly-like
+  use:
+  - Creative sites with few links
+  avoid:
+  - Work apps
+  - Pages with many heavy filters
+  a11y:
+  - The effect applies only to decoration, text stays sharp.
+  body: Two circles move at different speeds. An SVG filter blurs them and then sharpens their alpha, so they appear to merge like liquid.
+hide-on-scroll:
+  summary: A navbar that hides when scrolling down and returns when scrolling up.
+  keywords:
+  - navbar disappears
+  - appears on scroll up
+  - hidden
+  use:
+  - Long reading on small screens
+  - Sites that need room for content
+  avoid:
+  - Important actions that must always be visible
+  a11y:
+  - Show it again when its content gets keyboard focus.
+  - Reduce movement on request.
+  body: The scroll direction comes from the difference between the current and previous position. A small threshold keeps the navbar from flickering with unsteady fingers.
+mega-menu:
+  summary: A wide panel with many links grouped in columns.
+  keywords:
+  - large menu
+  - link columns
+  - wide dropdown
+  - online shop
+  use:
+  - Sites with many categories
+  - Visitors need to see the whole range at once
+  avoid:
+  - Fewer than ten links
+  a11y:
+  - It opens with a click and keyboard, not only on hover.
+  - Esc closes the panel.
+  body: One panel is shared by all menu items, and only its content changes. A short delay before closing gives the cursor time to move from the link to the panel.
+navbar-dasar:
+  summary: The main navigation bar at the top of a page, which turns into a menu on narrow screens.
+  keywords:
+  - top menu
+  - site header
+  - logo on the left
+  - hamburger
+  - three lines
+  use:
+  - Sites with three to seven main pages
+  avoid:
+  - Apps with dozens of pages, use a sidebar
+  a11y:
+  - Wrap it in a nav with a name.
+  - The active page uses aria-current.
+  - The menu button uses aria-expanded.
+  body: Links are hidden when there is not enough room and move into a menu. This example uses a container query, so what decides is the navbar's width, not the screen's.
+shrinking-navbar:
+  summary: A tall navbar that shrinks after the page is scrolled.
+  keywords:
+  - navbar gets smaller
+  - logo shrinks
+  - compact header
+  use:
+  - Brand sites with a large logo at the start
+  avoid:
+  - Navbars that are already short
+  a11y:
+  - Buttons stay comfortable to press after shrinking.
+  body: Scroll positions from 0 to 120 px map directly to the navbar's height, width, and corners. Because it is tied to scrolling, the movement can stop halfway.
+sidebar:
+  summary: Navigation at the side of the screen that collapses into a column of icons.
+  keywords:
+  - side menu
+  - rail
+  - icons only
+  - dashboard left
+  use:
+  - Apps with many pages
+  - Users who switch sections often
+  avoid:
+  - Promotional sites with few pages
+  a11y:
+  - Icons keep their names when collapsed.
+  - The chosen width is remembered.
+  body: Icons do not move when the sidebar collapses, only the labels disappear. Fixed positions keep the user's memory of where things are intact.
+transparent-navbar:
+  summary: A see-through navbar over a hero that becomes solid after scrolling.
+  keywords:
+  - transparent navbar
+  - changes color
+  - blends with photo
+  use:
+  - Heroes with a full photo or video
+  avoid:
+  - Heroes with a busy image at the top
+  a11y:
+  - Text contrast is tested in both states.
+  body: The navbar background fades in with scrolling. The text color also changes if the hero and the page content differ in brightness.
+underline-nav:
+  summary: Menu links with an underline that grows on hover.
+  keywords:
+  - menu underline
+  - growing line
+  - link hover
+  use:
+  - Simple, elegant navigation
+  - Links inside text
+  avoid:
+  - Busy backgrounds that hide thin lines
+  a11y:
+  - The line also appears on keyboard focus.
+  body: The line is a pseudo-element with scaleX. Its origin differs on entering and leaving, so the line seems to pass across the text.
+vertical-nav:
+  summary: An upright menu whose marker lines stretch near the cursor.
+  keywords:
+  - thin side menu
+  - stretching lines
+  - chapter markers
+  use:
+  - Long reading with several chapters
+  - One-page portfolios
+  avoid:
+  - A main menu that must be noticed right away
+  a11y:
+  - Text can be read without hovering.
+  body: Each line's width depends on its distance from the hovered row, forming a curve that follows the cursor.

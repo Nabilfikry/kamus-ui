@@ -1,26 +1,17 @@
+'use client'
 import type { ComponentProps } from 'react'
 import { Bookmark, Search } from 'lucide-react'
+import { buttonClass, type Size, type Variant } from '@/lib/button-class'
 import { cn } from '@/lib/cn'
+import { useT } from '@/lib/i18n'
 import { useBookmarks } from '@/lib/storage'
-
-const base =
-  'inline-flex items-center justify-center gap-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors disabled:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0'
-const variants = {
-  primary: 'bg-primary text-primary-foreground hover:bg-primary/85',
-  secondary: 'bg-muted hover:bg-accent',
-  ghost: 'text-muted-foreground hover:bg-muted hover:text-foreground',
-}
-const sizes = { md: 'h-9 px-4', sm: 'h-8 px-3', icon: 'size-9' }
-
-export const buttonClass = (variant: keyof typeof variants = 'primary', size: keyof typeof sizes = 'md') =>
-  cn(base, variants[variant], sizes[size])
 
 export function Button({
   variant,
   size,
   className,
   ...props
-}: ComponentProps<'button'> & { variant?: keyof typeof variants; size?: keyof typeof sizes }) {
+}: ComponentProps<'button'> & { variant?: Variant; size?: Size }) {
   return <button type="button" className={cn(buttonClass(variant, size), className)} {...props} />
 }
 
@@ -29,13 +20,14 @@ type BookmarkProps = { id: string; name: string; kind?: 'bookmarks' | 'sources' 
 export function BookmarkButton({ id, name, kind }: BookmarkProps) {
   const { slugs, toggle } = useBookmarks(kind)
   const saved = slugs.includes(id)
+  const t = useT()
   return (
     <Button
       variant="ghost"
       size="icon"
       aria-pressed={saved}
-      aria-label={`Simpan ${name}`}
-      title={saved ? 'Hapus dari tersimpan' : 'Simpan'}
+      aria-label={t(`Simpan ${name}`, `Save ${name}`)}
+      title={saved ? t('Hapus dari tersimpan', 'Remove from saved') : t('Simpan', 'Save')}
       onClick={() => toggle(id)}
     >
       <Bookmark className={cn(saved && 'fill-link text-link')} />

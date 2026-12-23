@@ -1,8 +1,11 @@
-import links from 'virtual:content/links'
 import { describe, expect, it } from 'vitest'
 import { topics } from '@/lib/registry'
-import { searchSources, searchTerms, searchTopics, sources, terms } from '@/lib/search'
-import { sourceKinds, fields } from '@/lib/topic'
+import data from '@/generated/links.json'
+import { loadSearch } from '@/lib/search'
+import { sourceKinds, fields, type ExternalLinks } from '@/lib/topic'
+
+const links = data as ExternalLinks
+const { searchSources, searchTerms, searchTopics, sources, terms } = await loadSearch('id')
 
 const top3 = <T>(items: T[], id: (item: T) => string) => items.slice(0, 3).map(id)
 

@@ -1,0 +1,301 @@
+art-deco:
+  summary: Symmetrical fans, gold lines, and tall lettering in the style of the 1920s.
+  keywords:
+  - black and gold
+  - fan
+  - gatsby
+  - symmetrical luxury
+  use:
+  - Hotels, invitations, and bars
+  avoid:
+  - Work apps
+  a11y:
+  - Thin lines are not the only thing separating information.
+  body: Symmetry and repetition create its grandeur. Use lines of equal weight and consistent spacing.
+bauhaus:
+  summary: Circles, squares, and triangles in red, yellow, and black.
+  keywords:
+  - basic shapes
+  - German poster
+  - red and yellow
+  - geometric
+  use:
+  - Posters, exhibitions, and design education
+  avoid:
+  - Brands that want to look gentle
+  a11y:
+  - Text contrast is checked on every color.
+  body: Form follows function and every element has a reason. Text is part of the composition too, often rotated 90 degrees.
+claymorphism:
+  summary: Puffy, clay-like objects with inner and outer shadows.
+  keywords:
+  - clay
+  - puffy
+  - soft
+  - balloon
+  - gentle
+  use:
+  - Children's apps and daily habits
+  avoid:
+  - Dense interfaces
+  a11y:
+  - Text stays dark on light colors.
+  body: Two inner shadows make it look round, while one colored outer shadow lifts it up. The corners need to be very round.
+cyberpunk:
+  summary: Glowing yellow and cyan, cut corners, and visual glitches.
+  keywords:
+  - city neon
+  - spaceship screen
+  - futuristic
+  - cut corners
+  - night city lights
+  - neon colors
+  use:
+  - Games and tech events
+  avoid:
+  - Public services
+  a11y:
+  - Glitch effects do not flash quickly.
+  body: Angled corners are made with clip-path. Limit the glowing colors to two so information stays readable.
+duotone:
+  summary: A photo that uses only two colors, one for the darks and one for the lights.
+  keywords:
+  - two colors
+  - single-tone photo
+  - spotify style
+  use:
+  - Unifying photos from many sources
+  avoid:
+  - Product and food photos
+  a11y:
+  - Text over the photo is still tested for contrast.
+  body: The photo is turned gray, then the light color is multiplied and the dark color is blended with the lighten mode. Varied photos instantly look like one family.
+flat-design:
+  summary: Solid colors with no shadows, textures, or gradients.
+  keywords:
+  - flat
+  - no shadows
+  - plain colors
+  - simple
+  use:
+  - Icons, illustrations, and light interfaces
+  avoid:
+  - Interfaces where buttons look the same as decoration
+  a11y:
+  - Clickable things have a sign other than color.
+  body: Its main weakness is buttons that do not look like buttons. Flat 2.0 adds a little shadow to solve that.
+frutiger-aero:
+  summary: Glossy buttons, bright skies, grass, and bubbles in the style of 2005 to 2012.
+  keywords:
+  - glossy
+  - windows vista
+  - bubbles
+  - grass
+  - sky
+  use:
+  - Nostalgia and music
+  avoid:
+  - Modern interfaces that need to be light
+  a11y:
+  - The gloss does not cover the text.
+  body: The shine on the top half is its main signature. It imitates a window reflected on a wet surface.
+glassmorphism:
+  summary: A see-through surface like frosted glass with a faint view of the background.
+  keywords:
+  - glass effect card
+  - transparent
+  - frosted
+  - blur
+  - see-through
+  - ios
+  use:
+  - Bars or panels floating over an image
+  - Keeping the background context in view
+  avoid:
+  - Plain backgrounds, because the effect cannot be seen
+  - Small text over a busy background
+  a11y:
+  - Measure text contrast on the brightest part of the background.
+  - Provide a solid color when the user reduces transparency.
+  body: '`backdrop-filter: blur()` blurs whatever is behind the element. The semi-transparent color on top keeps text readable, and a thin border defines the shape of the glass.
+
+
+    The effect is fairly heavy for the GPU. Limit how many you use and how large they are, especially on phones.'
+line-art:
+  summary: Illustration made only of lines of the same thickness.
+  keywords:
+  - line drawing
+  - no fill
+  - neat sketch
+  use:
+  - Icons, empty pages, and instructions
+  avoid:
+  - Very small sizes with many lines
+  a11y:
+  - Important images have a description.
+  body: Line thickness and line ends should match across the whole image. One shifted area of color brings it to life without making it busy.
+liquid-glass:
+  summary: Thick clear glass that bends the background along its edges.
+  keywords:
+  - liquid glass
+  - refraction
+  - lens
+  - new apple style
+  use:
+  - Controls floating over an image
+  avoid:
+  - Content layers and long text
+  a11y:
+  - Provide a solid background when the user chooses reduced transparency.
+  body: A displacement map inside an SVG filter bends the background pixels at the edges, like thick glass. Safari and Firefox do not yet support SVG filters in backdrop-filter, so there the effect becomes a normal blur.
+material-design:
+  summary: Google's design language, with layered surfaces and derived colors.
+  keywords:
+  - android style
+  - google
+  - colors from wallpaper
+  - layered
+  use:
+  - Android apps and cross-platform products
+  avoid:
+  - Brands that want to look unique without customizing it
+  a11y:
+  - Color pairs are designed for contrast.
+  body: One source color produces the whole palette. Higher surfaces use a slightly stronger color, not just a larger shadow.
+maximalism:
+  summary: Many colors, patterns, and sizes layered on purpose.
+  keywords:
+  - busy
+  - colorful
+  - clashing patterns
+  - bold
+  use:
+  - Fashion, music, and food
+  avoid:
+  - Tasks that need full attention
+  a11y:
+  - Important text sits on a plain area.
+  body: Busy still needs rules. Limit the palette, repeat a few patterns, and keep one quiet spot for the main message.
+memphis:
+  summary: Random geometric shapes, zigzag lines, and bright colors in the style of the 1980s.
+  keywords:
+  - zigzag
+  - scattered shapes
+  - eighties
+  - confetti box
+  use:
+  - Events, young audiences, and short campaigns
+  avoid:
+  - Long reading
+  a11y:
+  - Decorative shapes are hidden from screen readers.
+  body: The shapes look random, but the spacing is nearly even. Thick black lines tie the clashing colors together.
+minimalism:
+  summary: Only what is needed, with empty space doing the arranging.
+  keywords:
+  - simple
+  - clean
+  - lots of white space
+  - plain
+  use:
+  - Portfolios, single products, and reading
+  avoid:
+  - Hiding features so it looks clean
+  a11y:
+  - Links and buttons can still be recognized.
+  body: The hard part is not removing things but making sure what remains is right. Spacing and type size are the only tools.
+neobrutalism:
+  summary: Thick borders, flat colors, and hard shadows without blur.
+  keywords:
+  - thick border
+  - hard shadow
+  - rough
+  - bold
+  - brutalism
+  use:
+  - Brands that want to look bold
+  - Portfolios and products for creative communities
+  avoid:
+  - Finance or health products that should feel calm
+  - Data-heavy screens
+  a11y:
+  - Border contrast is usually high already.
+  - Watch the contrast of text on bright colors.
+  body: The shadow is a `box-shadow` without blur, so it looks like a solid block. When pressed, the button moves over its shadow and feels like a physical button.
+neumorphism:
+  summary: Elements that seem raised from or pressed into a surface of the same color.
+  keywords:
+  - raised
+  - pressed
+  - soft shadow
+  - padded
+  - soft
+  use:
+  - Decorative controls such as a music player
+  - Visual exploration
+  avoid:
+  - Apps where clarity comes first
+  - Important buttons that must be recognized at once
+  a11y:
+  - Element edges are almost invisible, so add a high-contrast icon or label.
+  body: 'Two shadows work in opposite directions: light at the top left and dark at the bottom right. The pressed state uses the same shadows with the `inset` keyword.'
+pixel-art:
+  summary: Images and boxes built from large pixels, like old games.
+  keywords:
+  - blocky
+  - nintendo game
+  - 8 bit
+  - pixels
+  use:
+  - Games and nostalgic projects
+  avoid:
+  - Long text and detailed icons
+  a11y:
+  - Pixel type is large enough.
+  body: Corners are never curved, only stepped. A frame like that can be made from several box-shadows without an image.
+skeuomorphism:
+  summary: An interface that imitates the materials and shapes of real objects.
+  keywords:
+  - like the real thing
+  - metal switch
+  - leather
+  - wood
+  - physical button
+  use:
+  - Digital instruments and controls known from the real world
+  avoid:
+  - Apps with many small controls
+  a11y:
+  - On and off are also stated in text.
+  body: 'Its value is not decoration but guidance: people already know how a switch works. The light must come from the same direction everywhere.'
+spotlight:
+  summary: A soft light that follows the cursor across a card.
+  keywords:
+  - flashlight
+  - light follows cursor
+  - highlight
+  - lit up
+  - glow
+  use:
+  - Feature cards on dark pages
+  - A subtle hint that an area is interactive
+  avoid:
+  - Light backgrounds, because the glow nearly disappears
+  - Being the only hover sign
+  a11y:
+  - Purely decorative, so it does not need to be announced.
+  body: The cursor position is stored as CSS variables and used as the center of a `radial-gradient`. Because only variables change, React does not need to render again.
+y2k:
+  summary: Chrome, bubbles, and neon colors from the turn of the millennium.
+  keywords:
+  - 2000s
+  - shiny chrome
+  - stars
+  - retro futuristic
+  use:
+  - Fashion and music
+  avoid:
+  - Official sites
+  a11y:
+  - Chrome text keeps a dark outline.
+  body: The chrome effect comes from a gradient with a sharp, dark horizon line in the middle. Four-pointed stars and circling ellipses complete it.

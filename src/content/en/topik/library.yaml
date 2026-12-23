@@ -1,0 +1,99 @@
+gsap:
+  summary: A general-purpose animation library with very detailed timeline control.
+  keywords:
+  - timeline
+  - sequence
+  - scrolltrigger
+  - svg animation
+  - greensock
+  use:
+  - Long animation sequences that must stay in sync
+  - Scroll-based stories and SVG animation
+  avoid:
+  - React apps that only need component transitions
+  a11y:
+  - Use gsap.matchMedia to provide a reduced motion version.
+  body: 'GSAP controls animation imperatively: you arrange movement on a `timeline`, then play, pause, or tie it to the scroll position with the ScrollTrigger plugin.
+
+
+    In React, use the `useGSAP` hook from `@gsap/react` so animations are cleaned up when a component unmounts. Check its license page before using it in a commercial product.'
+motion:
+  summary: An animation library for React and JavaScript with a declarative API, springs, and layout animation.
+  keywords:
+  - react animation
+  - framer
+  - spring
+  - layout
+  - gesture
+  use:
+  - Component animation in React apps
+  - Layout and shared element animation
+  avoid:
+  - Simple hover effects that CSS can handle
+  - Long, tightly controlled timelines
+  a11y:
+  - MotionConfig can follow the reduced motion setting automatically.
+  body: 'It used to be called Framer Motion. Replace a normal element with `motion.div`, then write its final state in the `animate` prop. Motion handles the transition, even when an animation is interrupted midway.
+
+
+    Most demos on this site use Motion. Install it with `npm i motion` and import from `motion/react`.'
+radix-ui:
+  summary: Unstyled React components that already handle keyboard, focus, and ARIA.
+  keywords:
+  - headless
+  - no styling
+  - unstyled
+  - accessible
+  - primitives
+  use:
+  - Building a design system with your own look
+  - Complex components such as dialogs and menus
+  avoid:
+  - You need a finished look without writing CSS
+  a11y:
+  - Follows WAI-ARIA patterns for most of its components.
+  body: 'Each component is split into small parts, such as `Dialog.Trigger` and `Dialog.Content`. You style each part while its behavior is taken care of.
+
+
+    States such as open and closed are available as a `data-state` attribute, so you can use them directly in CSS.'
+shadcn-ui:
+  summary: A collection of components whose code is copied into your project instead of installed as a package.
+  keywords:
+  - ready-made components
+  - tailwind
+  - copy code
+  - design system
+  - copy paste
+  use:
+  - Starting a React app that already looks tidy
+  - You need full control over the component code
+  avoid:
+  - Projects that do not use Tailwind
+  - You want automatic updates through npm
+  a11y:
+  - Inherits accessible behavior from its underlying library.
+  body: 'A CLI command puts component files directly in your project folder. Because the code is yours, you can change how it looks and behaves. The trade-off is that you have to fetch and merge updates yourself.
+
+
+    Demos on this site use shadcn-style color names such as `bg-primary` and `text-muted-foreground`, so the code moves easily into a shadcn project.'
+three-js:
+  summary: A library for showing three-dimensional graphics in the browser.
+  keywords:
+  - 3d
+  - webgl
+  - webgpu
+  - model
+  - three-dimensional
+  - camera
+  use:
+  - 3D product viewers
+  - Visualizations and interactive experiences
+  avoid:
+  - Simple tilt effects that CSS 3D can handle
+  - Pages that must be very light
+  a11y:
+  - Screen readers cannot read the canvas, so provide a text description.
+  body: 'It rests on three things: a `Scene` as the space, a `Camera` as the point of view, and a `Renderer` that draws it to a canvas. Objects are made of geometry and material.
+
+
+    For React, React Three Fiber lets you write a scene as components. Load it lazily because it is large.'

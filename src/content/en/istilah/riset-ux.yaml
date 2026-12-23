@@ -1,0 +1,270 @@
+user-experience:
+  definition: A person's whole impression of using a product, from start to finish.
+  aliases:
+  - UX
+user-interface:
+  definition: The part of a product that users see and touch.
+  aliases:
+  - UI
+interaction-design: Designing how a product responds to user actions.
+product-design:
+  definition: Designing solutions that meet both user needs and business goals.
+  aliases: []
+service-design:
+  definition: Designing a whole service, including the processes behind the scenes.
+  aliases: []
+human-centered-design: An approach that always starts from human needs.
+design-thinking:
+  definition: A process of understanding, defining, ideating, making, and testing.
+  aliases: []
+double-diamond:
+  definition: 'A process model that widens and narrows twice: for the problem, then the solution.'
+  aliases: []
+lean-ux:
+  definition: Designing with small assumptions that are tested quickly.
+  aliases: []
+design-sprint:
+  definition: A short process from a problem to a prototype tested by users.
+  aliases:
+  - Five-day Sprint
+discovery:
+  definition: The early stage of understanding a problem before creating a solution.
+  aliases: []
+problem-statement:
+  definition: A short sentence about who has a problem and why it matters.
+  aliases: []
+how-might-we: A question that opens up ideas and starts with "how might we".
+design-brief:
+  definition: A short document with the goals, limits, and expected results.
+  aliases: []
+stakeholder-interview:
+  definition: A conversation to understand business goals and limits.
+  aliases: []
+user-research:
+  definition: Studying users' behavior, needs, and problems.
+  aliases: []
+qualitative-research:
+  definition: Looking for the reasons and stories behind behavior.
+  aliases: []
+quantitative-research:
+  definition: Measuring behavior with numbers and large samples.
+  aliases: []
+generative-research: Research to find new problems and opportunities.
+evaluative-research:
+  definition: Research to judge whether a solution works.
+  aliases: []
+user-interview:
+  definition: A guided conversation to understand someone's experience.
+  aliases: []
+contextual-inquiry:
+  definition: Watching people work in their real setting while asking questions.
+  aliases:
+  - Field Observation
+ethnographic-study:
+  definition: Studying people's habits in everyday life.
+  aliases:
+  - Ethnography
+diary-study:
+  definition: Participants record their experience over several days or weeks.
+  aliases: []
+survey:
+  definition: The same questions for many people.
+  aliases:
+  - Questionnaire
+focus-group:
+  definition: A guided discussion with several participants.
+  aliases: []
+usability-testing:
+  definition: Watching people complete tasks with a product.
+  aliases: []
+moderated-test:
+  definition: A usability test accompanied by a researcher.
+  aliases: []
+unmoderated-test:
+  definition: Participants do the tasks alone with a recording tool.
+  aliases: []
+guerrilla-testing:
+  definition: A short test with people met in a public place.
+  aliases: []
+think-aloud:
+  definition: Participants say what they are thinking while using a product.
+  aliases: []
+task-success-rate:
+  definition: The percentage of participants who complete a task.
+  aliases: []
+time-on-task:
+  definition: How long it takes to complete one task.
+  aliases: []
+system-usability-scale: Ten standard questions for rating ease of use.
+net-promoter-score: A measure of how willing people are to recommend a product.
+csat-dan-ces:
+  definition: CSAT measures satisfaction, CES measures how much effort it took.
+  aliases:
+  - Satisfaction Score
+heart-framework: 'Five UX measures: happiness, engagement, adoption, retention, and task success.'
+heuristic-evaluation:
+  definition: Experts check an interface against a list of usability principles.
+  aliases: []
+cognitive-walkthrough:
+  definition: Checking each step from the point of view of a new user.
+  aliases: []
+expert-review:
+  definition: A judgment based on an expert's experience.
+  aliases: []
+ux-audit:
+  definition: A thorough check for user experience problems.
+  aliases: []
+competitive-analysis:
+  definition: Comparing a product with its competitors.
+  aliases:
+  - Benchmarking
+a-b-testing: Comparing two versions with real users.
+multivariate-test: Testing several elements at once in many combinations.
+first-click-test:
+  definition: Seeing where people click first for a given task.
+  aliases: []
+five-second-test:
+  definition: Asking what people remember after seeing a screen for five seconds.
+  aliases: []
+preference-test:
+  definition: Asking which version people prefer and why.
+  aliases: []
+eye-tracking:
+  definition: Recording where participants look.
+  aliases: []
+click-heatmap:
+  definition: A picture of the places clicked or viewed most often.
+  aliases: []
+session-replay:
+  definition: A playback of a user's visit.
+  aliases: []
+rage-click:
+  definition: Repeated clicks because something does not respond.
+  aliases: []
+card-sorting:
+  definition: Participants group content according to their own understanding.
+  aliases: []
+open-dan-closed-card-sort:
+  definition: In an open sort participants name the groups, in a closed one the groups already exist.
+  aliases: []
+tree-testing:
+  definition: Testing whether people can find something in a menu structure.
+  aliases: []
+affinity-mapping: Grouping research findings by how similar they are.
+thematic-analysis:
+  definition: Looking for repeated patterns in qualitative data.
+  aliases: []
+insight:
+  definition: A new understanding that explains the reason behind behavior.
+  aliases: []
+triangulation:
+  definition: Checking findings with several different methods.
+  aliases: []
+persona: A fictional character based on data that represents one group of users.
+proto-persona:
+  definition: A persona built from the team's assumptions that still has to be proven.
+  aliases: []
+jobs-to-be-done: Seeing a product as something people "hire" to get a job done.
+empathy-map:
+  definition: A summary of what users say, think, do, and feel.
+  aliases: []
+customer-journey-map:
+  definition: A picture of a user's steps, feelings, and problems from start to end.
+  aliases:
+  - User Journey
+service-blueprint:
+  definition: A map of a service that shows what happens in front of and behind the scenes.
+  aliases: []
+touchpoint:
+  definition: Every moment a user comes into contact with a product or service.
+  aliases: []
+pain-point:
+  definition: Something that makes things difficult or annoying for users.
+  aliases: []
+edge-case:
+  definition: A rare situation that still has to be handled.
+  aliases: []
+happy-path:
+  definition: The flow when everything goes as expected.
+  aliases: []
+unhappy-path:
+  definition: The flow when an error or unusual situation happens.
+  aliases: []
+information-architecture:
+  definition: How content is organized, named, and connected.
+  aliases:
+  - IA
+sitemap:
+  definition: A list or chart of all pages.
+  aliases: []
+taxonomy:
+  definition: A system for grouping and labeling content.
+  aliases: []
+findability:
+  definition: How easily people find what they are looking for.
+  aliases: []
+discoverability:
+  definition: How easily people notice that a feature exists.
+  aliases: []
+user-flow:
+  definition: A chart of the steps toward one goal.
+  aliases: []
+task-analysis:
+  definition: Breaking a user's work into small steps.
+  aliases: []
+task-flow:
+  definition: A single sequence of steps for one task, without branches.
+  aliases: []
+user-story:
+  definition: A need written as "as who, I want what, so that why".
+  aliases: []
+acceptance-criteria:
+  definition: The conditions for considering work finished.
+  aliases: []
+storyboard:
+  definition: A series of pictures that tells how a product is used.
+  aliases: []
+sketching: Drawing ideas quickly and roughly.
+wireframe:
+  definition: An outline of a screen's layout without color or decoration.
+  aliases: []
+low-fidelity: A rough design for discussing ideas quickly.
+high-fidelity: A design that is close to the final result.
+mockup:
+  definition: A still image of the final look.
+  aliases: []
+prototype-interaktif: A design that can be clicked for testing.
+wizard-of-oz-test:
+  definition: A system looks automatic but is actually run by a person.
+  aliases: []
+fake-door-test: Showing a feature that does not exist yet to measure interest.
+design-critique:
+  definition: A discussion of a design meant to improve it, not to judge the person.
+  aliases: []
+design-rationale:
+  definition: An explanation of why a decision was made.
+  aliases: []
+iteration:
+  definition: Improving a design little by little based on feedback.
+  aliases: []
+onboarding:
+  definition: The first experience that helps people get value quickly.
+  aliases: []
+customer-effort:
+  definition: The energy and time needed to complete something.
+  aliases: []
+research-repository:
+  definition: A place to keep findings so they can be found again.
+  aliases: []
+informed-consent:
+  definition: Participants understand and agree to how their data is used.
+  aliases: []
+leading-question:
+  definition: A question that steers participants toward a certain answer.
+  aliases: []
+sample-size:
+  definition: The number of participants needed for useful results.
+  aliases: []
+statistical-significance:
+  definition: Confidence that a difference is not just chance.
+  aliases: []

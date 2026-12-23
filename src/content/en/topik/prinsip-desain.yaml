@@ -1,0 +1,198 @@
+affordance:
+  summary: A visual sign that tells people what they can do with something.
+  keywords:
+  - looks clickable
+  - hint
+  - button sign
+  use:
+  - Every control
+  avoid:
+  - Decoration that looks like a button
+  a11y:
+  - The sign is more than color or hover.
+  body: An affordance is a possible action, while a signifier is its sign. Touch screens have no hover, so the sign must be visible from the start.
+alignment:
+  summary: Elements that share the same line look tidy and related.
+  keywords:
+  - left aligned
+  - parallel
+  - straight
+  - neat
+  use:
+  - Every layout
+  avoid:
+  - Centering long paragraphs
+  a11y:
+  - Left-aligned text is easier to read.
+  body: The fewer invisible lines there are, the calmer the layout. Round icons sometimes need a small shift to look aligned to the eye.
+color-60-30-10:
+  summary: 'A color ratio: dominant, supporting, and accent.'
+  keywords:
+  - color composition
+  - color ratio
+  - accent
+  use:
+  - Building palettes and themes
+  avoid:
+  - Following it as an exact number
+  a11y:
+  - The accent still has enough contrast with text.
+  body: An accent color draws attention because it is rare. If it is used everywhere, nothing stands out any more.
+color-contrast:
+  summary: The brightness difference between text and background that decides how readable it is.
+  keywords:
+  - wcag
+  - contrast ratio
+  - readable
+  - text color
+  - aa
+  - aaa
+  use:
+  - Checking every pair of text and background colors
+  - Setting design system color tokens
+  avoid:
+  - Relying on color alone to give meaning
+  a11y:
+  - Normal text needs at least 4.5 to 1.
+  - Large text and important icons need at least 3 to 1.
+  body: The ratio is calculated from the relative luminance of both colors. It runs from 1 (the same color) to 21 (black on white). The eye is more sensitive to green, so two colors that feel equally bright can have different ratios.
+  aliases:
+  - Contrast Ratio
+color-harmony:
+  summary: Color combinations based on their position on the color wheel.
+  keywords:
+  - color wheel
+  - matching colors
+  - complementary
+  - color combinations
+  use:
+  - Finding a starting point for a palette
+  avoid:
+  - Using them as they are without adjusting lightness and intensity
+  a11y:
+  - The result is still checked for contrast.
+  body: Complementary colors sit opposite each other with strong contrast. Analogous colors sit side by side and feel calm. OKLCH keeps the lightness of all colors balanced.
+consistency:
+  summary: The same thing always looks and works the same way.
+  keywords:
+  - uniform
+  - consistent
+  - does not change
+  use:
+  - Products with many pages
+  avoid:
+  - Forcing different things to look the same
+  a11y:
+  - Button order and names stay the same on every page.
+  body: People learn once and use it everywhere. Keep decisions in one place so consistency does not depend on memory.
+gestalt:
+  summary: How the eye arranges parts into a single whole.
+  keywords:
+  - visual perception
+  - similarity
+  - closure
+  - groups
+  - psychology of form
+  use:
+  - Grouping content without extra lines
+  avoid:
+  - Messages that depend on subtle interpretation
+  a11y:
+  - Groups are also expressed in the HTML structure.
+  body: Similar colors group objects that are far apart. Closure makes us see shapes whose outlines are incomplete. A common region is stronger than proximity.
+line-length:
+  summary: The line width and line spacing that make reading comfortable.
+  keywords:
+  - paragraph width
+  - line spacing
+  - hard to read
+  - text column
+  use:
+  - Articles and documentation
+  avoid:
+  - Short headings
+  a11y:
+  - Text is still readable when enlarged to 200 percent.
+  body: Lines that are too long make it hard for the eye to find the next one. A range of 45 to 75 characters is comfortable, and long lines need more line spacing.
+nested-radius:
+  summary: Inner corners that follow the outer ones so the gap looks even.
+  keywords:
+  - corners do not match
+  - inner curve
+  - nested radius
+  use:
+  - Cards and buttons inside a rounded container
+  avoid:
+  - Inner objects far from the corner
+  a11y:
+  - It has no effect on screen readers.
+  body: The inner radius equals the outer radius minus the gap. If both use the same number, the corner looks thicker.
+proximity:
+  summary: Elements close together are seen as one group, and distant ones as separate.
+  keywords:
+  - distance
+  - group
+  - spacing
+  - space
+  - closeness
+  - gestalt
+  use:
+  - Pairing labels with their fields
+  - Grouping menus without dividers
+  avoid:
+  - Using the same spacing everywhere
+  a11y:
+  - A visual group should also be a group in code, such as a fieldset.
+  body: 'Space inside a group must be clearly smaller than space between groups. A ratio of one to three already reads well without lines or boxes.
+
+
+    Make both values equal in the playground, and the labels start to look like they belong to the wrong field.'
+type-scale:
+  summary: A set of text sizes built from one ratio so they feel related.
+  keywords:
+  - font sizes
+  - typography
+  - font size
+  - ratio
+  - headings
+  use:
+  - Setting text sizes for a design system
+  - Tidying a page with random text sizes
+  avoid:
+  - Using every level on one screen
+  a11y:
+  - Use rem so sizes follow the browser setting.
+  body: The base size is multiplied by the ratio again and again. A ratio of 1.2 suits dense apps, while 1.333 and above feels editorial.
+visual-hierarchy:
+  summary: Using size, weight, and color so the eye knows what to read first.
+  keywords:
+  - reading order
+  - priority
+  - big heading
+  - emphasis
+  - focus
+  use:
+  - Any screen with more than one piece of information
+  - Highlighting one main action
+  avoid:
+  - Highlighting everything, because then nothing stands out
+  a11y:
+  - Visual hierarchy should match the heading levels in HTML.
+  body: 'There are three main tools: size, font weight, and color contrast. Use one or two at a time. When all three are used in many places, the difference is lost.
+
+
+    Test it by squinting. What you can still see is what will be read first.'
+whitespace:
+  summary: Empty space that groups content and gives it room to breathe.
+  keywords:
+  - empty space
+  - distance
+  - roomy
+  - cramped
+  use:
+  - Every layout
+  avoid:
+  - Wasting space on dense data screens
+  a11y:
+  - Space between buttons reduces wrong taps.
+  body: Space inside a group should be smaller than space between groups. If everything is equal, the eye cannot tell which things belong together.

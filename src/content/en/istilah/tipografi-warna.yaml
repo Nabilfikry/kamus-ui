@@ -1,0 +1,225 @@
+typography:
+  definition: The art of arranging type so it is readable and has character.
+  aliases: []
+typeface-dan-font:
+  definition: A typeface is the design of the letters, a font is a file or a particular style within it.
+  aliases:
+  - Font Family
+serif:
+  definition: Type with small strokes at the ends of its lines.
+  aliases: []
+sans-serif:
+  definition: Type without serifs, common in interfaces.
+  aliases: []
+slab-serif: Type with thick, square serifs.
+monospace: Type with equal widths, usually used for code.
+display-type:
+  definition: Type designed for large sizes.
+  aliases:
+  - Headline Type
+script-type:
+  definition: Type that imitates handwriting.
+  aliases: []
+blackletter: Heavy, angular type from medieval European manuscripts.
+grotesque: An early, neutral sans serif, such as Helvetica.
+geometric-sans:
+  definition: A sans serif built from circles and straight lines.
+  aliases: []
+humanist-sans:
+  definition: A sans serif whose shapes follow strokes of the hand.
+  aliases: []
+font-weight:
+  definition: How thick type is, from 100 to 900.
+  aliases: []
+italic-dan-oblique:
+  definition: Italic is drawn specially, while oblique is only slanted.
+  aliases: []
+variable-font:
+  definition: One font file whose weight and width can be adjusted freely.
+  aliases: []
+optical-size: Letter shapes adjusted for small or large sizes.
+system-font-stack: Using the device's own fonts without a download.
+fallback-font:
+  definition: The font used when the main font is not available.
+  aliases: []
+font-pairing:
+  definition: Combining two fonts that complement each other.
+  aliases: []
+kerning:
+  definition: Adjusting the space between two particular letters.
+  aliases: []
+tracking: Even spacing between all letters.
+leading: The distance between lines of text.
+measure:
+  definition: The width of a text column, usually counted in characters.
+  aliases:
+  - Line Length
+baseline-typography:
+  definition: The imaginary line that letters stand on.
+  aliases:
+  - Baseline
+x-height:
+  definition: The height of lowercase letters without their extenders. Fonts with a large x-height are easier to read at small sizes.
+  aliases: []
+cap-height:
+  definition: The height of capital letters from the baseline.
+  aliases: []
+ascender-dan-descender:
+  definition: The parts of letters that rise above the x-height or drop below the baseline.
+  aliases: []
+counter:
+  definition: The empty space inside letters such as o and e.
+  aliases: []
+terminal:
+  definition: The shape at the end of a letter's stroke.
+  aliases: []
+stem:
+  definition: The main vertical line of a letter.
+  aliases: []
+glyph:
+  definition: The drawing of one character in a font.
+  aliases: []
+ligature:
+  definition: Two or more letters joined into one shape.
+  aliases: []
+tabular-figures:
+  definition: Numbers of equal width so they line up in tables.
+  aliases: []
+old-style-figures:
+  definition: Numbers whose heights rise and fall like lowercase letters.
+  aliases: []
+small-caps:
+  definition: Capital letters drawn at the height of lowercase letters.
+  aliases: []
+drop-cap: The first letter of a paragraph made very large.
+pull-quote:
+  definition: A quote from the content shown at a large size.
+  aliases: []
+eyebrow: Small text above a heading.
+widow-dan-orphan:
+  definition: A single word or line left alone at the start or end.
+  aliases: []
+text-rag:
+  definition: The shape of the right edge in left-aligned text.
+  aliases: []
+justification:
+  definition: Text with two straight edges.
+  aliases:
+  - Justified Text
+vertical-rhythm: Vertical spacing that follows multiples of the same value.
+modular-scale:
+  definition: Text sizes that grow by a fixed ratio.
+  aliases: []
+legibility:
+  definition: How easily letters can be told apart.
+  aliases: []
+readability-score:
+  definition: How easily the content of a text is understood.
+  aliases:
+  - Readability
+em-dash-dan-en-dash:
+  definition: A long line for asides, and a medium line for number ranges.
+  aliases: []
+smart-quotes:
+  definition: Quotation marks that curve toward the text.
+  aliases:
+  - Curly Quotes
+lorem-ipsum:
+  definition: Meaningless text used to fill a design. Real content is better for testing a layout.
+  aliases:
+  - Placeholder Text
+color-wheel:
+  definition: Colors arranged in a circle to show how they relate.
+  aliases: []
+hue:
+  definition: The kind of color, such as red or green.
+  aliases: []
+saturation:
+  definition: How intense a color is compared to gray.
+  aliases: []
+lightness:
+  definition: How close a color is to white or black.
+  aliases: []
+chroma:
+  definition: The strength of a color in color spaces such as OKLCH.
+  aliases: []
+hsl: A way to write colors with hue, saturation, and lightness.
+hex-color: Writing colors with hexadecimal numbers.
+rgb:
+  definition: The color model for screens.
+  aliases:
+  - Red Green Blue
+cmyk:
+  definition: The ink color model for printing.
+  aliases:
+  - Print Colors
+pantone: A standard color system for print and brands.
+color-space:
+  definition: The rules that define what color values mean.
+  aliases: []
+gamut:
+  definition: All the colors a device can show.
+  aliases:
+  - Color Range
+tint-shade-tone:
+  definition: A color with white, black, or gray added.
+  aliases:
+  - Color Variations
+monochromatic-palette:
+  definition: A palette from one hue with different lightness.
+  aliases: []
+analogous-colors:
+  definition: Colors next to each other on the color wheel.
+  aliases: []
+complementary-colors:
+  definition: Colors opposite each other on the color wheel.
+  aliases: []
+triadic-colors:
+  definition: Three colors spaced evenly on the color wheel.
+  aliases: []
+neutral-color:
+  definition: Black, white, and gray, often with a slight hue.
+  aliases: []
+accent-hue:
+  definition: A color used sparingly to draw attention.
+  aliases:
+  - Accent Color
+semantic-color:
+  definition: A color named by its purpose, such as danger or success.
+  aliases: []
+color-ramp:
+  definition: A row of one color from light to dark.
+  aliases:
+  - Color Scale
+duotone:
+  definition: An image that uses only two colors.
+  aliases: []
+color-temperature:
+  definition: The warm or cool impression of a color.
+  aliases: []
+contrast-ratio:
+  definition: The brightness ratio of text and background, from 1 to 21.
+  aliases: []
+apca:
+  definition: A way to calculate contrast that considers text size and weight.
+  aliases:
+  - Perceptual Contrast
+dark-mode-palette:
+  definition: Colors made for a dark theme, not simply inverted light colors.
+  aliases: []
+iconography:
+  definition: A system of icons with a uniform style, size, and weight.
+  aliases: []
+pictogram:
+  definition: A simple picture that represents an object or action.
+  aliases: []
+icon-grid:
+  definition: A grid that keeps the visual size of all icons even.
+  aliases:
+  - Icon Keylines
+stroke-width:
+  definition: A uniform line thickness within an icon set.
+  aliases: []
+icon-font:
+  definition: Icons stored as a font.
+  replacedBy: SVG icons

@@ -1,0 +1,120 @@
+bundler: A tool that combines many modules into files ready to ship.
+vite: A build tool with a fast development server.
+webpack:
+  definition: An older, highly configurable bundler.
+  aliases: []
+rolldown: A Rust-based bundler used by Vite.
+turbopack:
+  definition: A Rust-based bundler for Next.js.
+  aliases:
+  - Next.js Bundler
+hot-module-replacement: Replacing changed code without reloading the page.
+fast-refresh: HMR for React that preserves component state.
+source-map:
+  definition: A file that connects built code to the original code.
+  aliases: []
+package-manager: A tool for installing and updating packages.
+lockfile: A record of the exact version of every package so installs are always the same.
+semantic-versioning: 'Version number rules: major for breaking changes, minor for features, patch for fixes.'
+peer-dependency: A package that the consuming project must provide.
+workspace: A feature for managing several packages in one repository.
+linter: A tool that finds mistakes and bad habits in code.
+formatter: A tool that tidies code style automatically.
+pre-commit-hook: Checks that run before changes are saved to Git.
+git-branch:
+  definition: A separate line of work for one change.
+  aliases: []
+trunk-based-development:
+  definition: Everyone merges small changes into the main branch often.
+  aliases:
+  - Short-lived Branches
+pull-request: A request to have changes reviewed and merged.
+code-review:
+  definition: A colleague checks the changes before they are merged.
+  aliases: []
+conventional-commits: A commit message format that machines can read.
+changelog: A record of the changes in each version.
+continuous-integration: Every change is tested and built automatically.
+continuous-deployment: Changes that pass the tests are released right away.
+preview-deployment: A temporary address for trying a change before release.
+staging:
+  definition: A copy of the app for final checks.
+  aliases:
+  - Test Environment
+environment-variable: A configuration value stored outside the code.
+feature-flag: A switch that turns a feature on without a new release.
+canary-release:
+  definition: A new version is given to a small share of users first.
+  aliases:
+  - Gradual Rollout
+blue-green-deployment:
+  definition: Two versions run side by side, then traffic is moved all at once.
+  aliases: []
+rollback:
+  definition: Returning to the previous release when something goes wrong.
+  aliases: []
+unit-test:
+  definition: A test for one function or small component.
+  aliases: []
+integration-test:
+  definition: A test of several parts working together.
+  aliases: []
+end-to-end-test: A test of a complete flow in a browser, like a real user.
+component-test:
+  definition: A test of a component from its user's point of view.
+  aliases: []
+snapshot-test:
+  definition: Comparing the rendered result with an earlier recording.
+  aliases: []
+visual-regression-test:
+  definition: Comparing screenshots to find changes in appearance.
+  aliases: []
+accessibility-test: An automated check for some accessibility problems.
+smoke-test:
+  definition: A quick check that the most important parts still work.
+  aliases: []
+test-driven-development: Writing the test first, then the code.
+mock: An artificial stand-in for a real service during tests.
+test-coverage:
+  definition: The percentage of code that the tests run.
+  aliases: []
+flaky-test:
+  definition: A test that sometimes passes and sometimes fails without any code change.
+  aliases: []
+testing-library: A testing library that finds elements the way users recognize them.
+playwright: A tool for running tests in real browsers.
+vitest: A test runner for JavaScript projects.
+mock-service-worker: A library that intercepts network requests for tests.
+storybook: A place to develop and document components in isolation.
+devtools: The browser's built-in developer tools.
+breakpoint-debugging:
+  definition: Pausing code at a certain line to inspect it.
+  aliases: []
+error-tracking: Collecting the errors that users run into.
+observability: The ability to understand a system's condition from the records it produces.
+browserslist:
+  definition: The list of browsers a project must support.
+  aliases:
+  - Browser Targets
+headless-browser:
+  definition: A browser controlled by a program without a window.
+  aliases: []
+codemod: A script that changes old code in bulk.
+scaffolding: A command that creates the starting structure of a project.
+technical-debt:
+  definition: A future burden caused by today's shortcuts.
+  aliases: []
+refactoring:
+  definition: Improving how code is organized without changing its result.
+  aliases: []
+dry: Each piece of knowledge is written in only one place.
+kiss-dan-yagni:
+  definition: Choose the simplest way and do not build what is not needed yet.
+  aliases:
+  - Keep It Simple
+bower:
+  definition: An old frontend package manager.
+  replacedBy: npm or pnpm
+create-react-app:
+  definition: An old tool for starting React projects.
+  replacedBy: Vite or a React framework

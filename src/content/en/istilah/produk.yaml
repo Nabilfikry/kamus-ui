@@ -1,0 +1,83 @@
+microcopy: Small text in an interface, such as button labels and error messages.
+voice-and-tone:
+  definition: A steady personality in writing, with a tone that adapts to the situation.
+  aliases: []
+plain-language:
+  definition: Writing that is understood the first time it is read.
+  aliases: []
+content-strategy:
+  definition: A plan for creating, organizing, and maintaining content.
+  aliases: []
+inverted-pyramid:
+  definition: Writing the most important thing first, then the details.
+  aliases: []
+content-first-design:
+  definition: Designing after the content is available.
+  aliases: []
+localization: Adapting a product to the local language and culture.
+internationalization: Preparing a product so it is easy to translate.
+above-the-fold:
+  definition: The part of a page visible before scrolling.
+  aliases:
+  - First Screen
+call-to-action: An invitation to take the main action.
+value-proposition:
+  definition: A short reason why people should choose a product.
+  aliases: []
+landing-page:
+  definition: A page with one goal, usually reached from an ad or a link.
+  aliases: []
+conversion-rate: The percentage of visitors who take the desired action.
+bounce-rate:
+  definition: The percentage of visits that leave without interacting.
+  aliases: []
+click-through-rate: The percentage of people who click after seeing something.
+retention:
+  definition: The percentage of users who return after a certain time.
+  aliases: []
+churn:
+  definition: The percentage of customers who stop.
+  aliases: []
+conversion-funnel:
+  definition: The stages toward a purchase or sign-up, and how many people remain at each stage.
+  aliases: []
+north-star-metric:
+  definition: The one number that best represents value for users.
+  aliases: []
+okr-dan-kpi:
+  definition: OKRs are goals with their key results, KPIs are measures tracked regularly.
+  aliases: []
+minimum-viable-product: The smallest version that can already teach you something from users.
+product-market-fit: The product strongly meets the needs of its market.
+aha-moment:
+  definition: The moment a user first feels a product's benefit.
+  aliases:
+  - Activation
+product-led-growth: Growth driven by use of the product itself.
+freemium:
+  definition: A free basic version with paid advanced features.
+  aliases: []
+paywall:
+  definition: A barrier that asks for payment to continue.
+  aliases: []
+backlog:
+  definition: A list of things to be done, ordered by priority.
+  aliases: []
+roadmap:
+  definition: A plan for a product's direction over the coming period.
+  aliases: []
+rice-dan-moscow:
+  definition: Ways to judge what should be done first.
+  aliases:
+  - Prioritization
+agile: Working in stages with frequent feedback.
+sprint:
+  definition: A short period of work, usually one or two weeks.
+  aliases: []
+definition-of-done: Shared conditions for calling work complete.
+seo: Making pages easy for search engines to find.
+generative-engine-optimization: Making content easy for AI answer engines to quote.
+dogfooding:
+  definition: A team uses its own product every day.
+  aliases: []
+vibe-coding: Making an app by describing what you want to an AI.

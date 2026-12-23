@@ -1,0 +1,243 @@
+action-sheet:
+  summary: A list of actions from the bottom of the screen for one object.
+  keywords:
+  - options from the bottom
+  - share
+  - cancel
+  - iphone menu
+  use:
+  - A few actions on a photo or message on a phone
+  avoid:
+  - More than eight actions
+  - Desktop, use a dropdown menu
+  a11y:
+  - There is always a cancel button.
+  - Dangerous actions are told apart in words.
+  body: The cancel button is separate from the list so it can be found without reading. The dark background signals that the page is waiting for a decision.
+bottom-sheet:
+  summary: A panel at the bottom of the screen that can be pulled to several heights.
+  keywords:
+  - bottom panel
+  - pull up
+  - half screen
+  - map
+  use:
+  - Details over a map or list
+  - Short choices on a phone
+  avoid:
+  - Long tasks with many fields
+  a11y:
+  - Provide a button besides the drag gesture.
+  - Focus moves into the panel if it is modal.
+  body: When released, the panel goes to the nearest stop, taking the speed of the finger into account and not just its position.
+fab:
+  summary: A round floating button for the most important action on the screen.
+  keywords:
+  - plus button
+  - bottom right corner
+  - floating
+  - compose
+  use:
+  - One main action used often, such as writing
+  avoid:
+  - Several equally important actions
+  - Covering important content
+  a11y:
+  - The action's name remains even when only the icon shows.
+  body: The button starts with its text, then shrinks to an icon as the user scrolls down so it does not cover the content.
+haptic-feedback:
+  summary: A short vibration that confirms an action on a touch screen.
+  keywords:
+  - vibrate
+  - felt touch
+  - physical feedback
+  use:
+  - Marking a limit, success, or failure
+  avoid:
+  - Every tap, because it quickly becomes annoying
+  a11y:
+  - Vibration is an extra, never the only signal.
+  - Respect the device settings.
+  body: The browser accepts a pattern as a list of vibration and pause durations. Safari on iPhone does not support it, so this example also draws the pattern.
+large-title:
+  summary: A large heading above a list that shrinks into the bar on scroll.
+  keywords:
+  - title shrinks
+  - iphone header
+  - title moves to the center
+  use:
+  - Main screens of iOS-style apps
+  avoid:
+  - Narrow detail screens
+  a11y:
+  - Screen readers only read one title.
+  body: The large title scrolls like normal content. When it has almost gone, a small title fades into the top bar.
+long-press:
+  summary: Holding a finger on an object to open extra actions.
+  keywords:
+  - press and hold
+  - hold
+  - photo menu
+  - vibrate
+  use:
+  - Shortcuts for actions on a photo or message
+  avoid:
+  - Main actions, because it is hidden
+  a11y:
+  - The same action is available with a button.
+  - The hold time is not too short.
+  body: A timer starts when the finger goes down and is canceled if it moves or lifts. The slowly shrinking object shows that the hold is being counted.
+pinch-zoom:
+  summary: Enlarging an image with two fingers or the mouse wheel.
+  keywords:
+  - pinch the screen
+  - zoom photo
+  - two fingers
+  - pan a map
+  use:
+  - Maps, floor plans, and detailed photos
+  avoid:
+  - Zooming the whole page, leave that to the browser
+  a11y:
+  - Provide zoom in and zoom out buttons.
+  - Do not disable page zoom.
+  body: The distance between two pointers is compared with their starting distance to get the scale. The mouse wheel and buttons change the same value.
+pull-to-refresh:
+  summary: Pulling a list down to load the latest content.
+  keywords:
+  - pull down
+  - reload
+  - refresh
+  - spinning circle
+  use:
+  - Feeds in mobile apps that change often
+  avoid:
+  - Content that rarely changes
+  - Maps or canvases that are also dragged
+  a11y:
+  - Provide a reload button.
+  - Announce when it is finished.
+  body: The pull gets heavier because its distance is divided. That resistance tells users there is a limit that will trigger something.
+safe-area:
+  summary: Room that keeps content clear of the notch, corners, and gesture bar.
+  keywords:
+  - screen notch
+  - rounded corners
+  - iphone bottom bar
+  - viewport-fit
+  use:
+  - Fullscreen web apps
+  - Bars attached to the screen edge
+  avoid:
+  - Adding space on every side without checking the need
+  a11y:
+  - Buttons do not overlap the system gesture area.
+  body: The background may fill the whole screen, but content follows env(safe-area-inset-*). Those values are only set when the viewport meta tag uses viewport-fit=cover.
+snackbar:
+  summary: A short message at the bottom of the screen with one action, usually undo.
+  keywords:
+  - undo
+  - bottom message
+  - deleted
+  - cancel
+  use:
+  - Letting people undo a minor action
+  avoid:
+  - Errors that must be fixed
+  - More than one action
+  a11y:
+  - role="status".
+  - Give enough time or pause the timer on focus.
+  body: Undo is friendlier than asking "Are you sure?" before every action. The time bar shows how long the chance lasts.
+stories:
+  summary: Fullscreen content that advances by itself with time bars at the top.
+  keywords:
+  - instagram stories
+  - top bars
+  - hold to pause
+  - tap right
+  use:
+  - Short visual sequences
+  - Introducing features
+  avoid:
+  - Information people need to read slowly or find again
+  a11y:
+  - Provide pause, next, and previous buttons.
+  - Stops when motion is reduced.
+  body: One animation drives the progress bar, and when it ends the next story begins. Holding a finger down pauses that animation.
+swipe-actions:
+  summary: Actions revealed when a row is swiped sideways.
+  keywords:
+  - swipe to delete
+  - swipe to archive
+  - email
+  - list row
+  use:
+  - Repeated actions on long lists
+  avoid:
+  - The only way to do an action
+  - Lists inside an area that also scrolls sideways
+  a11y:
+  - The same actions are available in a menu or button.
+  - Offer a way to undo.
+  body: The row is dragged over a colored layer. Released past the threshold, the action runs, and otherwise the row returns to its place.
+swipe-cards:
+  summary: A stack of cards swiped right or left to decide.
+  keywords:
+  - swipe right to like
+  - stacked cards
+  - like tinder
+  use:
+  - Quick decisions one at a time
+  - Sorting many things
+  avoid:
+  - Options that need comparing together
+  a11y:
+  - Provide like and skip buttons.
+  - Announce the next card.
+  body: The card's tilt follows the drag distance, so it feels like paper pulled from its edge. The speed of the throw counts too.
+tab-bar:
+  summary: Main navigation at the bottom of a phone screen with three to five destinations.
+  keywords:
+  - bottom menu
+  - mobile app
+  - bottom icons
+  - thumb
+  use:
+  - Three to five main sections opened often
+  avoid:
+  - More than five destinations
+  - One-time actions
+  a11y:
+  - Icons always come with labels.
+  - Leave safe area space at the bottom.
+  body: It sits at the bottom so the thumb can reach it easily. Padding of env(safe-area-inset-bottom) keeps icons clear of the phone's gesture bar.
+thumb-zone:
+  summary: A map of screen areas that are easy, harder, and hard to reach with a thumb.
+  keywords:
+  - thumb reach
+  - one hand
+  - green yellow red
+  use:
+  - Deciding where the main buttons go on a phone
+  avoid:
+  - Assuming everyone holds a phone the same way
+  a11y:
+  - Important actions can also be reached with the left hand.
+  body: The bottom and middle are the most comfortable to reach. That is why main actions go at the bottom, while rare ones can sit at the top.
+wheel-picker:
+  summary: Number wheels you spin to choose a time or date.
+  keywords:
+  - time wheel
+  - spin numbers
+  - iphone alarm
+  use:
+  - Choosing hours and minutes on a phone
+  - Short ordered lists
+  avoid:
+  - Ranges with hundreds of values
+  - Desktop with a mouse
+  a11y:
+  - Provide a select as an alternative.
+  - The active value is announced.
+  body: It is an ordinary list with scroll snap, with each row tilted by its distance from the center so it looks round.

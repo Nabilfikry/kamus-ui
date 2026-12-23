@@ -1,0 +1,81 @@
+core-web-vitals: 'The three main measures of page experience: LCP, INP, and CLS.'
+lcp: The time until the largest content on screen is visible. A good value is at most 2.5 seconds.
+inp: The delay from a user's interaction until the screen changes. A good value is at most 200 milliseconds.
+cls: How much the page content shifts by itself. A good value is at most 0.1.
+fid:
+  definition: The delay before the first interaction is processed.
+  replacedBy: INP
+fcp: The time until the first text or image is visible.
+ttfb: The time until the first byte from the server arrives.
+tbt: The total time the main thread is too busy to respond to the user.
+tti: The time until a page is truly ready to use.
+speed-index:
+  definition: A measure of how quickly the screen fills in visually.
+  aliases: []
+long-task:
+  definition: Work longer than 50 milliseconds that makes a page stutter.
+  aliases: []
+lighthouse: Google's tool for checking performance, accessibility, and SEO.
+lab-data-dan-field-data: Lab data is measured on a test machine, while field data comes from real users.
+real-user-monitoring: Measuring performance from real user visits.
+performance-budget:
+  definition: A limit on size or time that must not be exceeded.
+  aliases: []
+perceived-performance:
+  definition: How fast a page feels, which can differ from the actual numbers.
+  aliases: []
+critical-rendering-path:
+  definition: The browser's steps from HTML and CSS to an image on screen.
+  aliases: []
+render-blocking:
+  definition: Files that must finish loading before the page can appear.
+  aliases: []
+reflow: The browser recalculates the size and position of elements.
+repaint: The browser redraws pixels without calculating positions.
+compositing: Layers being combined by the graphics card. transform and opacity only need this stage.
+layout-thrashing: Reading and changing sizes in turn, so layout is calculated again and again.
+jank:
+  definition: Movement that is not smooth because frames are missed.
+  aliases:
+  - Stutter
+frame-rate: The number of frames per second. At 60 FPS, each frame has about 16.7 milliseconds.
+dropped-frame:
+  definition: A frame that was not painted in time.
+  aliases: []
+code-splitting:
+  definition: Dividing JavaScript into small files that load when needed.
+  aliases: []
+tree-shaking: Removing code that is never used at build time.
+minification: Removing spaces and shortening names to make files smaller.
+compression: Compressing files before they are sent.
+bundle-size:
+  definition: The total JavaScript that must be downloaded and run.
+  aliases: []
+lazy-load:
+  definition: Delaying a file's loading until it is almost visible.
+  aliases: []
+preload: Asks for an important file to be downloaded early.
+prefetch: Downloads files for the next page while idle.
+preconnect: Opens a connection to another server in advance.
+fetch-priority: Tells the browser which files to load first.
+defer-dan-async: Load scripts without stopping the HTML from being read. defer keeps the order, async does not.
+virtualization: Rendering only the list rows that are visible on screen.
+image-optimization: Choosing the right format, size, and quality for an image.
+lqip: A very small image used as a stand-in before the real image arrives.
+fout: Text appears briefly in a fallback font before the main font is ready.
+foit: Text is invisible while the font has not loaded.
+fouc: A page appears for a moment without styles.
+font-subsetting:
+  definition: Including only the letters in use so the font is smaller.
+  aliases: []
+bfcache: The browser keeps the whole page so the back button feels instant.
+cdn: A network of servers that sends files from the nearest location.
+edge-cache:
+  definition: A copy of a page kept on a server near the user.
+  aliases: []
+rail: A performance model centered on how users feel.
+transient-activation: A brief permission after the user touches the page, for example to play sound.
+network-throttling:
+  definition: Slowing down the connection in DevTools for testing.
+  aliases: []
+round-trip-time: The time for a message to travel to the server and back.

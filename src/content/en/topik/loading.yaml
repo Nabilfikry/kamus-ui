@@ -1,0 +1,184 @@
+blur-up-image:
+  summary: A tiny blurred image appears first, then the sharp one replaces it.
+  keywords:
+  - blurry photo becomes clear
+  - image preview
+  use:
+  - Large photos in galleries and articles
+  avoid:
+  - Icons and very small images
+  a11y:
+  - Alt text is available from the start.
+  body: A preview about a dozen pixels wide is only a few hundred bytes. The image's width and height are set so the page does not shift.
+circular-progress:
+  summary: A circle that fills as a process advances.
+  keywords:
+  - percent circle
+  - progress ring
+  use:
+  - Uploads and daily goals
+  avoid:
+  - Processes with unknown progress
+  a11y:
+  - Use the progressbar role with its value.
+  body: The SVG circle has a pathLength of 100, so dasharray can use percent directly. Rotate it 90 degrees to the left so it starts at the top.
+connection-status:
+  summary: A notice when the connection drops, reconnects, and recovers.
+  keywords:
+  - internet down
+  - reconnecting
+  - offline
+  use:
+  - Apps that save data live
+  avoid:
+  - Pages that are only read
+  a11y:
+  - Changes are announced with the status role.
+  body: Say what still works, not just that the connection is gone. The recovery message disappears by itself after a few seconds.
+indeterminate-progress:
+  summary: A progress line that keeps moving without an exact number.
+  keywords:
+  - line at the top of the page
+  - indefinite loading
+  use:
+  - Page changes
+  - Processes of unknown length
+  avoid:
+  - Processes whose progress can be measured
+  a11y:
+  - It has no aria-valuenow because the value is truly unknown.
+  body: The length of the line changes as it moves so it does not look like a repeating pattern. It sits at the top edge so it does not cover the content.
+infinite-loader:
+  summary: More data loads by itself near the end of a list.
+  keywords:
+  - keep scrolling for more
+  - never ends
+  use:
+  - Feeds and galleries without a specific goal
+  avoid:
+  - Search results people want to return to
+  - Pages with an important footer
+  a11y:
+  - Provide a load more button.
+  - Announce how many new items arrived.
+  body: A marker at the end of the list is watched with Intersection Observer. Loading starts before the marker is really visible so it feels seamless.
+lazy-loading:
+  summary: Images download only when they are about to be seen.
+  keywords:
+  - image appears on scroll
+  - load later
+  use:
+  - Images below the first screen
+  avoid:
+  - The main image on the first screen, because it slows LCP
+  a11y:
+  - Space for the image is reserved so the page does not shift.
+  body: The loading lazy attribute on an img element is enough in most cases. The counter in this example shows how many images have not been needed yet.
+optimistic-ui:
+  summary: The result is shown right away, before the server replies.
+  keywords:
+  - shows instantly
+  - feels fast
+  - send later
+  use:
+  - Likes, comments, and messages that almost always succeed
+  avoid:
+  - Payments and actions that cannot be undone
+  a11y:
+  - Failures are announced and the content is not lost.
+  body: A new item appears dimmed while it is being sent. If it fails, it is marked and can be sent again.
+preloader:
+  summary: An opening screen shown before a site is ready.
+  keywords:
+  - intro screen
+  - counting to 100
+  - before entering the site
+  use:
+  - Sites with large assets that really must be ready first
+  avoid:
+  - Content sites, shops, and everyday apps
+  a11y:
+  - Do not hold users longer than the real process takes.
+  body: The number should follow the actual loading. When it finishes, the screen lifts and the page title follows at once.
+shimmer:
+  summary: A shine sweeping across a content outline while data loads.
+  keywords:
+  - shimmering outline
+  - moving gray while loading
+  use:
+  - Cards, lists, and articles whose shape is known
+  avoid:
+  - Buttons and small processes
+  a11y:
+  - The container uses aria-busy.
+  - The outline is hidden from screen readers.
+  body: The gradient uses background-attachment fixed so the shine sweeps across all boxes as one surface instead of each on its own.
+spinner-variants:
+  summary: Different shapes that show the system is working.
+  keywords:
+  - three-dot loading
+  - bars going up and down
+  - pulse
+  - spinning
+  - rotating circle
+  - loading
+  use:
+  - Processes of one to ten seconds with unknown length
+  avoid:
+  - Processes under 300 milliseconds
+  - Processes with known progress
+  a11y:
+  - Use the status role with text that describes the process.
+  body: Pick one shape and use it everywhere. Show it after a short delay so quick processes do not flicker.
+step-loader:
+  summary: A list of stages that light up one by one during a long process.
+  keywords:
+  - process stages
+  - checking now
+  - loading steps
+  use:
+  - Processes over ten seconds with clear stages
+  avoid:
+  - Fake stages that do not reflect the process
+  a11y:
+  - Each new stage is announced once.
+  body: People are more patient when they know what is happening. The active stage stays in the middle while finished ones move up and dim.
+success-check:
+  summary: A loading circle that closes and becomes a check mark.
+  keywords:
+  - check mark being drawn
+  - success
+  - payment complete
+  use:
+  - Payments, sign-ups, and submissions
+  avoid:
+  - Small actions that happen often
+  a11y:
+  - The result is also written in words.
+  body: The spinning circle line is completed, then the check mark is drawn. This continuity feels better than swapping icons suddenly.
+undo-countdown:
+  summary: A short time to cancel before an action really happens.
+  keywords:
+  - cancel send
+  - countdown
+  - undo
+  use:
+  - Sending email and deleting data
+  avoid:
+  - Emergency actions that must be instant
+  a11y:
+  - The time is long enough and can be extended in settings.
+  body: It beats a confirmation dialog because it does not interrupt the work. The shrinking ring shows the time left.
+upload-progress:
+  summary: The progress of several files uploading at once.
+  keywords:
+  - file upload percent
+  - upload queue
+  use:
+  - Uploading large files or many files
+  avoid:
+  - Small files that finish instantly
+  a11y:
+  - Every file has a named progressbar.
+  - It can be canceled.
+  body: Show the size and status of each file, not just one combined percentage. Finished files are marked differently from those still running.

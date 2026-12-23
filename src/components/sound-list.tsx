@@ -1,11 +1,14 @@
+'use client'
 import { useEffect, useRef, useState } from 'react'
 import { Download, Play } from 'lucide-react'
 import { useInView } from 'motion/react'
 import { cn } from '@/lib/cn'
+import { useLang, useT } from '@/lib/i18n'
 import { playSound } from '@/lib/player'
 import { findSound, installPrompt, lengthOf, natural, render, soundCode, soundPrompt, toWav, tune, type Sound, type SoundGroup, type Tuning } from '@/lib/sounds'
 import type { Topic } from '@/lib/topic'
 import { soundEvents, suggestedSounds } from '@/lib/topic-sounds'
+import { topicTitle } from '@/lib/registry'
 import { CopyButton } from './code-block'
 import { Button } from './ui'
 
@@ -50,24 +53,27 @@ async function download(sound: Sound, tuning: Tuning) {
 }
 
 export function SoundRow({ sound, label, tuning = natural }: { sound: Sound; label?: string; tuning?: Tuning }) {
+  const t = useT()
+  const lang = useLang()
+  const name = sound.name[lang]
   return (
     <li className="flex flex-wrap items-center gap-x-4 gap-y-3 py-3.5">
-      <Button variant="secondary" size="icon" aria-label={`Putar ${sound.name}`} onClick={() => void playSound(sound, 0.7, tuning)}>
+      <Button variant="secondary" size="icon" aria-label={t(`Putar ${name}`, `Play ${name}`)} onClick={() => void playSound(sound, 0.7, tuning)}>
         <Play className="fill-current" />
       </Button>
       <Waveform sound={sound} tuning={tuning} />
       <div className="min-w-44 flex-1">
-        <p className="font-medium">{label ? `${label}: ${sound.name}` : sound.name}</p>
+        <p className="font-medium">{label ? `${label}: ${name}` : name}</p>
         <p className="text-sm text-muted-foreground">
-          {sound.use}, <span className="tabular-nums">{Math.round(lengthOf(tune(sound.layers, tuning)) * 1000)} ms</span>
+          {sound.use[lang]}, <span className="tabular-nums">{Math.round(lengthOf(tune(sound.layers, tuning)) * 1000)} ms</span>
         </p>
       </div>
       <div className="flex flex-wrap gap-1.5">
-        <Button variant="secondary" size="sm" onClick={() => void download(sound, tuning)} aria-label={`Unduh ${sound.name}`}>
+        <Button variant="secondary" size="sm" onClick={() => void download(sound, tuning)} aria-label={t(`Unduh ${name}`, `Download ${name}`)}>
           <Download /> WAV
         </Button>
         <CopyButton text={soundPrompt(sound, tuning)} label="Prompt" />
-        <CopyButton text={soundCode(sound, tuning)} label="Kode" />
+        <CopyButton text={soundCode(sound, tuning, lang)} label={t('Kode', 'Code')} />
       </div>
     </li>
   )
@@ -75,15 +81,17 @@ export function SoundRow({ sound, label, tuning = natural }: { sound: Sound; lab
 
 /** Suara yang dipakai demo sebuah topik. */
 export function SoundPanel({ topic }: { topic: Topic }) {
+  const t = useT()
+  const lang = useLang()
   const items = suggestedSounds(topic).flatMap(({ event, id }) => {
     const sound = findSound(id)
-    return sound ? [{ event: soundEvents[event], sound }] : []
+    return sound ? [{ event: soundEvents[event][lang], sound }] : []
   })
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-b px-4 py-2.5 text-sm">
-        <p className="text-muted-foreground">Suara yang dipakai demo ini.</p>
-        <CopyButton text={installPrompt(items, topic.title)} label="Prompt pasang suara" />
+        <p className="text-muted-foreground">{t('Suara yang dipakai demo ini.', 'Sounds used in this demo.')}</p>
+        <CopyButton text={installPrompt(items, topicTitle(topic, lang), lang)} label={t('Prompt pasang suara', 'Sound setup prompt')} />
       </div>
       <ul className="divide-y px-4">
         {items.map(({ event, sound }) => (

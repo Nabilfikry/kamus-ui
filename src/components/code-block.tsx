@@ -1,6 +1,8 @@
+'use client'
 import { useEffect, useState } from 'react'
 import { Check, Copy } from 'lucide-react'
 import { cn } from '@/lib/cn'
+import { useT } from '@/lib/i18n'
 import { Button } from './ui'
 
 /** Clipboard API bisa ditolak (izin, HTTP, tab tak aktif), jadi ada cara lama sebagai cadangan. */
@@ -20,7 +22,8 @@ async function copyText(text: string) {
   }
 }
 
-export function CopyButton({ text, label = 'Salin kode' }: { text: string; label?: string }) {
+export function CopyButton({ text, label }: { text: string; label?: string }) {
+  const t = useT()
   const [status, setStatus] = useState<'idle' | 'copied' | 'failed'>('idle')
   useEffect(() => {
     if (status === 'idle') return
@@ -39,7 +42,7 @@ export function CopyButton({ text, label = 'Salin kode' }: { text: string; label
       }
     >
       {status === 'copied' ? <Check /> : <Copy />}
-      <span aria-live="polite">{status === 'copied' ? 'Tersalin' : status === 'failed' ? 'Gagal menyalin' : label}</span>
+      <span aria-live="polite">{status === 'copied' ? t('Tersalin', 'Copied') : status === 'failed' ? t('Gagal menyalin', 'Copy failed') : (label ?? t('Salin kode', 'Copy code'))}</span>
     </Button>
   )
 }

@@ -1,9 +1,12 @@
+'use client'
 import { useEffect, useRef, useState } from 'react'
 import { Pause, Play } from 'lucide-react'
-import { useNavigate } from 'react-router'
+import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui'
 import { playSound } from '@/lib/player'
-import { findTopic } from '@/lib/registry'
+import { useLang, useT } from '@/lib/i18n'
+import { localPath } from '@/lib/lang'
+import { findTopic, topicTitle } from '@/lib/registry'
 import { soundEnabled, useTheme } from '@/lib/storage'
 import type { createStage } from './scene'
 
@@ -23,21 +26,24 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
   const [name, setName] = useState('')
   const [still] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches)
   const { theme } = useTheme()
-  const navigate = useNavigate()
-  const latest = useRef({ theme, navigate })
-  latest.current = { theme, navigate }
+  const router = useRouter()
+  const lang = useLang()
+  const t = useT()
+  const latest = useRef({ theme, router })
+  latest.current = { theme, router }
 
   useEffect(() => {
     let gone = false
     // Judul dan pencarian tampil dulu; Three.js menyusul saat browser senggang.
     const start = async () => {
-      const [{ createStage }] = await Promise.all([import('./scene'), document.fonts.load('600 16px "Geist Mono Variable"')])
+      const { createStage, monoFont } = await import('./scene')
+      await document.fonts.load(`600 16px ${monoFont()}`)
       if (gone || !canvas.current) return
       try {
         stage.current = createStage(canvas.current, latest.current.theme, still, {
           onPoint: (next) => {
             setSlug(next)
-            if (next) setName(findTopic(next)!.title)
+            if (next) setName(topicTitle(findTopic(next)!, lang))
           },
           onMove: (x, y) => {
             const el = label.current
@@ -45,7 +51,7 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
             const half = el.offsetWidth / 2 + 12, box = el.parentElement!
             el.style.transform = `translate(${Math.max(half, Math.min(box.clientWidth - half, x))}px, ${Math.min(box.clientHeight - 40, y)}px) translateX(-50%)`
           },
-          onOpen: (s) => latest.current.navigate(`/docs/${s}`),
+          onOpen: (s) => latest.current.router.push(localPath(lang, `/docs/${s}`)),
           onGrab: () => sound('ambil'),
           onThrow: () => sound('lempar'),
         })
@@ -62,7 +68,7 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
       stage.current?.dispose()
       stage.current = null
     }
-  }, [still])
+  }, [still, lang])
 
   useEffect(() => stage.current?.setTheme(theme), [theme])
 
@@ -98,8 +104,8 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
           variant="ghost"
           size="icon"
           onClick={() => onPausedChange(!paused)}
-          aria-label={paused ? 'Jalankan animasi' : 'Jeda animasi'}
-          title={paused ? 'Jalankan animasi' : 'Jeda animasi'}
+          aria-label={paused ? t('Jalankan animasi', 'Play animation') : t('Jeda animasi', 'Pause animation')}
+          title={paused ? t('Jalankan animasi', 'Play animation') : t('Jeda animasi', 'Pause animation')}
           className="absolute bottom-3 left-2 z-10 sm:left-4"
         >
           {paused ? <Play /> : <Pause />}

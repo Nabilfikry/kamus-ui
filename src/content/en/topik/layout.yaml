@@ -1,0 +1,164 @@
+auto-fit-grid:
+  summary: A grid whose number of columns adapts by itself without media queries.
+  keywords:
+  - automatic columns
+  - responsive grid
+  - auto fill
+  use:
+  - Lists of uniform cards
+  avoid:
+  - Layouts that need exact positions
+  a11y:
+  - The visual order matches the HTML order.
+  body: The browser fits in as many columns as it can without going below the minimum width. auto-fit stretches the existing cards, while auto-fill leaves empty columns.
+bento-grid:
+  summary: Boxes of different sizes packed together like a bento box.
+  keywords:
+  - boxes
+  - cards of different sizes
+  - apple
+  - features
+  - card arrangement
+  use:
+  - Summing up several features on one screen
+  - Dashboards with one main metric
+  avoid:
+  - Everything is equally important
+  - The content is only text, so box size means nothing
+  a11y:
+  - The order in code still makes sense when read in sequence.
+  body: 'It is based on CSS Grid with equal columns. More important boxes get a larger `col-span` or `row-span`.
+
+
+    Box size is a message. The largest box is read as the most important, so set your priorities before arranging the grid.'
+broken-grid:
+  summary: Elements deliberately leave the grid and overlap.
+  keywords:
+  - asymmetric
+  - overlapping
+  - out of line
+  use:
+  - Fashion, art, and portfolios
+  avoid:
+  - Pages whose content changes often
+  a11y:
+  - Text over images keeps its contrast.
+  body: There is still a grid, but some objects share the same columns. One or two violations are enough to create tension.
+container-queries:
+  summary: A component adapts to the width of its container instead of the screen.
+  keywords:
+  - responsive
+  - container width
+  - adaptive
+  - media query
+  - card adapts
+  use:
+  - Cards shown both in a sidebar and in main content
+  - Components for a design system
+  avoid:
+  - Setting the overall page structure
+  a11y:
+  - The arrangement may change but the reading order stays the same.
+  body: 'Give the container `container-type: inline-size`, then write rules with `@container`. In Tailwind, use the `@container` class and prefixes such as `@xs:`.
+
+
+    Drag the container width in the playground. The card rearranges even though the screen size stays the same.'
+full-bleed:
+  summary: Text has a limited width, but some images touch both edges of the screen.
+  keywords:
+  - full-width image
+  - breaks out of the text column
+  - edge to edge
+  use:
+  - Long articles and stories
+  avoid:
+  - Making every image full width
+  a11y:
+  - Line length stays comfortable.
+  body: One grid with named lines is enough. Normal content goes in the middle column, while images use the full width.
+holy-grail:
+  summary: Header, footer, content, and two side columns in one grid.
+  keywords:
+  - page skeleton
+  - three columns
+  - left and right sidebar
+  use:
+  - Documentation and web apps
+  avoid:
+  - Promotional pages
+  a11y:
+  - Every part uses a landmark element.
+  body: This layout used to be so hard to build that it was named the Holy Grail. Today grid-template-areas is enough.
+masonry:
+  summary: Columns of cards with different heights that fill the gaps like brickwork.
+  keywords:
+  - pinterest
+  - photo gallery
+  - different heights
+  - photo columns
+  - bricks
+  use:
+  - Photo galleries with mixed ratios
+  - Collections of notes or quotes
+  avoid:
+  - Left-to-right order matters
+  - Data that needs comparing
+  a11y:
+  - With CSS columns, tab order runs down each column.
+  body: 'The simplest way is CSS `columns`. Add `break-inside: avoid` so cards are not cut across columns.
+
+
+    The trade-off is that the second item sits below the first, not beside it. If order matters, distribute items to the columns with JavaScript.'
+split-screen:
+  summary: A screen divided into two equally important halves.
+  keywords:
+  - screen split in two
+  - left and right
+  - half and half
+  use:
+  - Two equal choices
+  - An image beside a form
+  avoid:
+  - One side is far more important
+  a11y:
+  - The reading order is clear when stacked.
+  body: An even split says that both sides are equal. Change the ratio if one side matters more.
+sticky-sidebar:
+  summary: A side column that stays visible while the main content scrolls.
+  keywords:
+  - sticks on scroll
+  - summary moves along
+  - side column
+  use:
+  - Order summaries and tables of contents
+  avoid:
+  - A side column taller than the screen
+  a11y:
+  - The column's content can still be reached with a keyboard.
+  body: Sticky fails if a parent uses overflow, or if the column stretches to the height of the content. Use align-self start to fix the second one.
+subgrid:
+  summary: Content in several cards lines up because it shares the parent's grid.
+  keywords:
+  - card titles do not line up
+  - rows aligned across cards
+  use:
+  - Price cards and product lists
+  avoid:
+  - Cards whose content really differs
+  a11y:
+  - Does not affect the reading order.
+  body: Without subgrid, each card works out its own title height. With subgrid, card rows follow the parent's rows so everything lines up.
+twelve-column-grid:
+  summary: A twelve-column grid that everything on the page lines up with.
+  keywords:
+  - 12 columns
+  - guides
+  - gutter
+  - margin
+  use:
+  - Keeping design and code aligned
+  avoid:
+  - Small components
+  a11y:
+  - Does not affect the reading order.
+  body: Twelve was chosen because it divides by 2, 3, 4, and 6. The space between columns is called the gutter, and the space at the edges is the margin.

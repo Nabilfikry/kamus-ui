@@ -1,0 +1,255 @@
+color-shift-scroll:
+  summary: The page background changes smoothly with the section in view.
+  keywords:
+  - background changes color on scroll
+  use:
+  - Story pages with a different mood per section
+  avoid:
+  - Work apps
+  a11y:
+  - The text color changes too and its contrast is checked at every stage.
+  body: Progress is mapped to a list of colors. Colors between two points are calculated automatically, so the change follows the speed of the finger.
+css-scroll-driven:
+  summary: Animation that follows scrolling with CSS only.
+  keywords:
+  - scroll animation without javascript
+  use:
+  - Simple reveal and progress effects
+  avoid:
+  - Old browsers without a fallback plan
+  a11y:
+  - Wrap it in supports and prefers-reduced-motion.
+  body: animation-timeline view ties keyframes to an element's position on the screen. The browser runs it outside the main thread, so it stays smooth when JavaScript is busy.
+footer-reveal:
+  summary: A page that lifts to reveal the footer behind it.
+  keywords:
+  - footer behind the page
+  - curtain rises
+  - page lifts
+  use:
+  - The ending of a brand or portfolio site
+  avoid:
+  - Footers taller than the screen
+  a11y:
+  - The footer can still be reached with Tab.
+  body: The footer sticks to the bottom of the screen on a lower layer. The main content has a full background, so the footer only shows once the content has passed.
+horizontal-scroll:
+  summary: Scrolling down moves the content sideways.
+  keywords:
+  - scroll goes right
+  - sideways gallery
+  use:
+  - Work galleries and timelines
+  avoid:
+  - Long main content
+  - Shops with many items
+  a11y:
+  - Panels can still be reached with Tab.
+  body: This section sticks, then its row moves by the width that is hidden. Scroll progress is turned directly into a horizontal position.
+image-sequence:
+  summary: A series of images played back and forth by scrolling.
+  keywords:
+  - video follows scroll
+  - rotating product
+  - Apple-style page
+  use:
+  - Showing a product from every side
+  avoid:
+  - Slow connections
+  - Pages that must open quickly
+  a11y:
+  - Provide one still image and a description.
+  body: Dozens of images load first and are then painted to a canvas by progress. Here each frame is drawn with code so the example needs no image files.
+parallax-columns:
+  summary: Gallery columns that move at different speeds and directions.
+  keywords:
+  - columns move in opposite directions
+  - moving gallery
+  use:
+  - Photo and work galleries
+  avoid:
+  - Items people want to compare side by side
+  a11y:
+  - The image order still makes sense.
+  body: Each column gets its own shift from the scroll progress. A small difference is enough to give a layered feel.
+parallax:
+  summary: Front and back layers move at different speeds on scroll, which creates depth.
+  keywords:
+  - scrolling
+  - scroll
+  - depth
+  - slow background
+  - layers
+  use:
+  - Story or campaign pages
+  - Adding depth to an opening image
+  avoid:
+  - Work pages and documentation
+  - Long text that must be read
+  a11y:
+  - It is a common cause of dizziness, so it must be off under reduced motion.
+  body: 'The scroll position becomes a shift of each layer. Distant layers almost follow the screen and look slow, while near layers move normally.
+
+
+    `useTransform` updates `transform` directly on the element without rendering the React component again.'
+scroll-clip-reveal:
+  summary: An image revealed through a shape that expands on scroll.
+  keywords:
+  - image opens from the center
+  - circular curtain
+  use:
+  - Dramatic changes between sections
+  avoid:
+  - Images that matter from the start
+  a11y:
+  - Content behind the shape is still read by screen readers.
+  body: clip-path cuts an element to a circle, box, or polygon. Only the shape is animated, so the layout does not shift.
+scroll-perspective:
+  summary: A product screen that starts lying down and slowly stands up to face the visitor.
+  keywords:
+  - laptop stands up on scroll
+  - flat card becomes upright
+  use:
+  - Product screenshots below a heading
+  avoid:
+  - Images that must be readable right away
+  a11y:
+  - The image has a description.
+  body: The rotateX angle falls to zero as the scale grows. The perspective value sets how strong the near and far effect is.
+scroll-pinning:
+  summary: A section sticks to the screen while its content changes on scroll.
+  keywords:
+  - section stays still on scroll
+  - sticky
+  - scrolling story
+  use:
+  - Explaining steps or features one by one
+  avoid:
+  - Content people want to find quickly
+  - More than six steps
+  a11y:
+  - All steps are present in a sensible order.
+  body: The container is much taller than the screen, while its content uses position sticky. Scroll progress decides which step is shown.
+scroll-progress-circle:
+  summary: A marker of how much of the page has been read.
+  keywords:
+  - reading bar at the top
+  - progress circle
+  - percent read
+  use:
+  - Articles and long documents
+  avoid:
+  - Short pages
+  - Apps
+  a11y:
+  - The marker is only an extra.
+  - The back to top button has a label.
+  body: Progress is the scroll position divided by the maximum scroll distance. The ring also works as a button to return to the top.
+scroll-reveal:
+  summary: An element that animates in when it enters the visible part of the screen.
+  keywords:
+  - appears on scroll
+  - scroll
+  - enters the screen
+  - fades in
+  use:
+  - Promotional pages with few sections
+  - Giving rhythm to a long story
+  avoid:
+  - Every single section of a page
+  - Content people want to find quickly
+  a11y:
+  - Make sure content is readable when JavaScript or animation is off.
+  body: '`whileInView` uses Intersection Observer, so the browser reports when an element is visible. The `amount` option sets how much of the element must show before the animation starts.
+
+
+    Turn on `once` on a real page so the animation does not repeat every time the user scrolls back.'
+scroll-scrub:
+  summary: An animation that moves forward and back exactly with the scroll position.
+  keywords:
+  - animation follows scroll
+  - forward and back
+  - slow scroll
+  use:
+  - Product reveals
+  - Illustrating a process
+  avoid:
+  - Animations that must finish in one go
+  a11y:
+  - Content is complete without the animation.
+  body: Unlike a triggered animation, its position here is tied to scrolling. A spring adds a little inertia so a mouse wheel does not feel jerky.
+scroll-snap:
+  summary: Scrolling always stops exactly at the start of a section.
+  keywords:
+  - scroll stops in place
+  - one screen per page
+  use:
+  - Galleries, carousels, and vertical video
+  avoid:
+  - Sections taller than the screen
+  a11y:
+  - Use proximity if content can be longer than the screen.
+  body: CSS provides it through scroll-snap-type and scroll-snap-align. mandatory always locks, while proximity only locks when it is close.
+scroll-velocity:
+  summary: Running text that speeds up when the page is scrolled fast.
+  keywords:
+  - text races on scroll
+  - tilts when scrolling fast
+  use:
+  - Dividers between sections on creative sites
+  avoid:
+  - Pages with dense content
+  a11y:
+  - Turn it off when the user prefers reduced motion.
+  body: Scroll speed is smoothed with a spring and added to a base speed. The scroll direction can reverse the text.
+scroll-zoom:
+  summary: A small image that grows to fill the screen on scroll.
+  keywords:
+  - image grows to full size
+  - into the photo
+  use:
+  - Moving from a heading to a video or product section
+  avoid:
+  - Several times on one page
+  a11y:
+  - Text over the image keeps its contrast after it grows.
+  body: The image sticks to the middle of the screen while its scale rises. Objects around it grow faster, so it feels like a camera moving forward.
+smooth-scroll:
+  summary: Scrolling that glides and slows to a stop.
+  keywords:
+  - smooth scrolling
+  - slippery
+  - flowing
+  use:
+  - Showcase sites with many scroll animations
+  avoid:
+  - Documentation, apps, and long pages
+  - Trackpads that are already smooth
+  a11y:
+  - Do not interfere with arrow keys, Find in Page, or the reduced motion setting.
+  body: The target position is stored, then the real position moves a few percent closer on every frame. This gradual approach is called lerp.
+stacking-cards:
+  summary: Cards that stack one by one on top of the previous card.
+  keywords:
+  - cards stack on scroll
+  - pile of cards
+  use:
+  - Three to six features or works
+  avoid:
+  - Cards taller than the screen
+  a11y:
+  - The reading order matches the card order.
+  body: Every card uses position sticky with a slightly different top offset. Older cards shrink so the stack has a sense of depth.
+tracing-beam:
+  summary: A line at the edge of the page that fills as you read.
+  keywords:
+  - line follows scroll
+  - glowing path
+  - timeline
+  use:
+  - Timelines and long articles
+  avoid:
+  - Short pages
+  a11y:
+  - The line is only decoration.
+  body: An SVG path is drawn with a pathLength equal to the scroll progress. A spring makes the tip chase the scroll gently.

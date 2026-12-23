@@ -1,0 +1,480 @@
+ascii-background:
+  summary: A moving picture or pattern made of characters.
+  keywords:
+  - picture made of letters
+  - terminal characters
+  use:
+  - Developer and art sites
+  avoid:
+  - Other text on top of it
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The brightness of each cell is mapped to characters from the emptiest to the densest.
+aurora:
+  summary: Soft curtains of light like an aurora in the night sky.
+  keywords:
+  - northern lights
+  - floating green and purple
+  use:
+  - Dark opening sections
+  avoid:
+  - Pages with a lot of small text
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Noise sets the height of each curtain of light, and its brightness fades upward. Three colors are blended by horizontal position.
+background-beams:
+  summary: Parallel curves with light traveling along them.
+  keywords:
+  - lines of light
+  - fiber optics
+  - lit cables
+  use:
+  - Networking and infrastructure sites
+  avoid:
+  - Next to line diagrams
+  a11y:
+  - Stops under reduced motion.
+  body: The base lines are very dim. A bright segment on the same line is moved with stroke-dashoffset at different delays.
+bokeh:
+  summary: Blurry circles of light, like city lights out of focus.
+  keywords:
+  - blurred lights
+  - light circles
+  - city at night
+  use:
+  - Night scenes, parties, and events
+  avoid:
+  - Long text on top of it
+  a11y:
+  - Stops under reduced motion.
+  body: Larger circles are blurrier and slower because they seem closer to the lens. The screen blend mode makes overlapping lights brighter.
+caustics:
+  summary: A net of light like the bottom of a swimming pool.
+  keywords:
+  - light on a pool floor
+  - clear water
+  - ripples
+  use:
+  - Sea, pool, and summer themes
+  avoid:
+  - Text directly on top of it
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Points are bent repeatedly by sine and cosine. Places where lines gather become bright, just as water acts like a lens and focuses light.
+clouds:
+  summary: Clouds or mist drifting slowly.
+  keywords:
+  - moving clouds
+  - fog
+  - smoke
+  use:
+  - Sky, weather, and calm moods
+  avoid:
+  - Low contrast with white text
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Several layers of noise are added at ever smaller sizes, a technique called fractal Brownian motion.
+dither:
+  summary: A gradient made from dots in only a few colors.
+  keywords:
+  - pixel dots
+  - retro
+  - old game
+  - black and white dots
+  use:
+  - Retro and technology styles
+  avoid:
+  - Photos that must be clear
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The brightness of each pixel is compared with a 4x4 Bayer pattern. The eye blends the dots into a gradient even though there are only a few colors.
+dot-pattern:
+  summary: Small, evenly spaced dots as a background texture.
+  keywords:
+  - dots
+  - dotted paper
+  - textured plain background
+  use:
+  - Canvases, whiteboards, and section backgrounds
+  avoid:
+  - High contrast behind text
+  a11y:
+  - The dots are dim enough to keep text clear.
+  body: One radial-gradient is repeated with background-size. A mask fades the edges so the pattern does not stop abruptly.
+fire-shader:
+  summary: Flames licking up from the bottom of the screen.
+  keywords:
+  - fire
+  - burning
+  - flames
+  use:
+  - Games, hot deals, and food
+  avoid:
+  - Health sites or bereavement
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Noise moves quickly downward so the shapes appear to rise. Brightness drops with height, then is mapped to ember colors.
+flickering-grid:
+  summary: A grid of small squares whose brightness changes at random.
+  keywords:
+  - small blinking squares
+  - LED screen
+  - pixel grid
+  use:
+  - Technology and data themes
+  avoid:
+  - Fast, high-contrast flashing
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The brightness of each square comes from a sine with a random phase, so no state is stored. Squares near the cursor light up too.
+flow-field:
+  summary: Hundreds of lines following an invisible current.
+  keywords:
+  - flowing lines
+  - generative art
+  - wind currents
+  use:
+  - Generative art and covers
+  avoid:
+  - Dense pages
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Every point on the plane has a direction given by a formula. Lines are made by following that direction step by step.
+geometric-pattern:
+  summary: Simple shapes repeated into a motif.
+  keywords:
+  - motif
+  - geometric batik
+  - tiles
+  - repeating pattern
+  use:
+  - Covers, packaging, and section backgrounds
+  avoid:
+  - Behind small text
+  a11y:
+  - The pattern has less contrast than the content.
+  body: Each tile picks a shape and color from a seed number. Changing the seed gives a new arrangement in the same visual language.
+gradient-noise:
+  summary: A smooth gradient with film-like grain.
+  keywords:
+  - film grain
+  - sandy texture
+  - rough gradient
+  use:
+  - Gradient backgrounds that show banding
+  avoid:
+  - Small screens with thin text
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The grain hides the bands that often appear in wide gradients. It should be strong enough to feel, not to distract.
+grid-pattern:
+  summary: A grid of lines with a few cells lit up.
+  keywords:
+  - squares
+  - graph paper
+  - grid lines
+  use:
+  - Technology, architecture, and tool sites
+  avoid:
+  - Next to tables or other lines
+  a11y:
+  - The lines are dim enough for content to stand out.
+  body: The lines come from two linear gradients. A touched cell lights up at once but fades slowly, so the cursor leaves a trail.
+halftone:
+  summary: Print dots that grow and shrink with brightness.
+  keywords:
+  - comic dots
+  - newspaper print
+  - large dots
+  use:
+  - Comic, poster, and magazine styles
+  avoid:
+  - Images that need detail
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The plane is divided into a rotated grid. The dot radius in each cell follows the wave value at its center.
+interactive-dot-grid:
+  summary: A dotted background that drifts slowly and shifts softly around the cursor.
+  keywords:
+  - dots
+  - dotted background that follows the cursor
+  - dots react to the mouse
+  - dots move away from the cursor
+  - interactive dot background
+  use:
+  - Hero and product page backgrounds
+  - Adding life without distracting
+  avoid:
+  - Behind long text
+  - Bright dots or fast movement
+  a11y:
+  - The canvas is hidden from screen readers.
+  - Dots stay still when the user reduces motion.
+  body: Dots sit on a grid and shift slightly in sine waves. The cursor position is not used directly but chased a little on every frame. Dots inside the radius are pushed away, harder the closer they are, so the shift feels soft.
+iridescence:
+  summary: Shimmering rainbow colors like oil on water.
+  keywords:
+  - rainbow
+  - hologram
+  - soap bubble
+  - pearl
+  use:
+  - Fashion, music, and digital products
+  avoid:
+  - Calm brands
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Colors come from three cosines with different phases. The reflection shifts with the cursor so the surface feels glossy.
+light-rays:
+  summary: Beams of light spreading from a single point.
+  keywords:
+  - sunbeams
+  - light shining through
+  - stage light
+  use:
+  - Product announcements
+  - Opening sections
+  avoid:
+  - Light backgrounds
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The brightness of each beam depends on its angle from the light source. Two layers of noise moving in opposite directions make it flicker gently.
+lightning:
+  summary: Branching bolts that strike now and then.
+  keywords:
+  - thunderbolt
+  - flash
+  - electricity
+  use:
+  - Games, energy, and dramatic moods
+  avoid:
+  - Users who are sensitive to flashes
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: A straight line is split in two again and again, and each midpoint is shifted at random. The shift gets smaller with every split.
+liquid-chrome:
+  summary: A liquid metal surface that reflects its surroundings.
+  keywords:
+  - liquid metal
+  - chrome
+  - mercury
+  use:
+  - Music, fashion, and Y2K style
+  avoid:
+  - Thin text on top of it
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The surface direction is calculated from the slope of the noise, then used to pick light and dark bands like reflections in a photo studio.
+matrix-rain:
+  summary: Columns of characters falling like a film's terminal screen.
+  keywords:
+  - falling green code
+  - matrix movie
+  - letters coming down
+  use:
+  - Hacker themes and special events
+  avoid:
+  - Everyday professional sites
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Each column has its own speed and tail length. The leading character is almost white so it looks lit.
+mesh-gradient:
+  summary: Several colors that melt together softly and move slowly.
+  keywords:
+  - mixed gradient
+  - melting colors
+  - Stripe background
+  use:
+  - Opening sections and large cards
+  avoid:
+  - Behind long text
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Coordinates are bent with noise before the colors are mixed. That is why the color borders curve naturally instead of being straight.
+metaballs:
+  summary: Liquid balls that merge when they come close.
+  keywords:
+  - merging balls
+  - liquid
+  - big drops
+  use:
+  - Opening illustrations
+  avoid:
+  - A lot of text on top of it
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Each ball adds a field that weakens with distance. The shape is drawn wherever the total passes a certain threshold.
+meteors:
+  summary: Slanted streaks of light like shooting stars.
+  keywords:
+  - shooting star
+  - meteor
+  - comet
+  use:
+  - A night sky in an opening section
+  avoid:
+  - More than twenty streaks
+  - Light backgrounds
+  a11y:
+  - Stops under reduced motion.
+  body: Each meteor is a dot with a gradient tail. Position, delay, and duration vary so the repetition is not visible.
+particle-network:
+  summary: Floating dots joined by lines when they are close.
+  keywords:
+  - dots connected by lines
+  - constellation
+  - network
+  use:
+  - Network and technology themes
+  avoid:
+  - Old phones
+  - Many dots
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The distance between every pair is calculated on every frame, so the number of dots strongly affects the load. Lines fade as the distance grows.
+plasma:
+  summary: Swirling color patterns like a digital lava lamp.
+  keywords:
+  - psychedelic
+  - flowing colors
+  - lava lamp
+  use:
+  - Music, events, and games
+  avoid:
+  - Calm sites
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Several sine waves in different directions are added together. The result is mapped to three colors in a loop.
+retro-grid:
+  summary: A checkered floor moving toward the horizon.
+  keywords:
+  - neon floor
+  - eighties
+  - retro sunset
+  use:
+  - Music, games, and eighties themes
+  avoid:
+  - Formal brands
+  a11y:
+  - Stops under reduced motion.
+  body: A grid plane is laid flat with rotateX inside a container with perspective. Only its background position moves, by one cell before repeating.
+ripple-background:
+  summary: Concentric circles spreading from one point.
+  keywords:
+  - spreading circles
+  - radar
+  - water waves
+  - sonar
+  use:
+  - Finding devices, locations, and incoming calls
+  avoid:
+  - Screens full of information
+  a11y:
+  - The status is written as text.
+  - Stops under reduced motion.
+  body: All rings share the same animation with even delays. As the outermost ring disappears, a new one appears in the center.
+silk:
+  summary: Smooth folds like moving silk fabric.
+  keywords:
+  - silk fabric
+  - folds
+  - shiny satin
+  use:
+  - Luxury and beauty products
+  avoid:
+  - Dense interfaces
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Sine waves are bent again and again. Light and dark are calculated from the slope so it looks like folds in fabric.
+snow-rain:
+  summary: Snow or rain falling across the whole screen.
+  keywords:
+  - falling snow
+  - rain
+  - weather
+  use:
+  - Seasonal and weather themes
+  avoid:
+  - Leaving it on all year
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Closer objects are larger and fall faster. That difference alone creates a sense of depth.
+starfield-warp:
+  summary: Stars rushing out from the center as if flying through space.
+  keywords:
+  - rushing stars
+  - outer space
+  - speed of light
+  use:
+  - Launches and space themes
+  avoid:
+  - Users who get dizzy easily
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: The plane is divided by angle, and each slice gets one streak of stars. Its distance grows with time and starts again from the center.
+topography:
+  summary: Contour lines like an elevation map that keeps shifting.
+  keywords:
+  - mountain map lines
+  - contours
+  - curves
+  use:
+  - Nature, map, and adventure sites
+  avoid:
+  - Behind tables and other lines
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Noise is treated as elevation. A line appears at every set interval, and fwidth keeps its thickness equal on steep and gentle slopes.
+voronoi:
+  summary: A plane divided into cells like stained glass.
+  keywords:
+  - cells
+  - stained glass
+  - cracks
+  - scales
+  use:
+  - Science illustrations
+  - Organic patterns
+  avoid:
+  - Behind tables
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Each pixel takes the color of its nearest point. The difference in distance between the two nearest points is used to draw the cell borders.
+wave-lines:
+  summary: Stacked lines that ripple like the surface of the sea.
+  keywords:
+  - wavy lines
+  - strings
+  - threads
+  use:
+  - Music, sound, and data
+  avoid:
+  - Behind tables
+  a11y:
+  - Purely decorative and hidden from screen readers.
+  - Stops under reduced motion.
+  body: Lines are drawn from back to front and filled with the background color, so each line covers the ones behind it.

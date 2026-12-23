@@ -4,10 +4,10 @@ Panduan menjalankan, mengubah, dan merilis proyek ini. Untuk mengenal Kamus UI, 
 
 ## Yang dibutuhkan
 
-- Node.js 22.22 atau lebih baru
+- Node.js 22.18 atau lebih baru
 - npm
 
-Tidak ada database, akun layanan, atau environment variable.
+Tidak ada database atau akun layanan. Environment variable hanya diperlukan saat situs dionlinekan.
 
 ## Menjalankan
 
@@ -18,16 +18,17 @@ npm install
 npm run dev
 ```
 
-Buka http://localhost:5173. Kalau port itu sedang dipakai, Vite memilih port lain dan menampilkan alamatnya di terminal.
+Buka http://localhost:3000. Versi Inggris ada di http://localhost:3000/en.
 
 ## Perintah
 
 | Perintah | Kegunaan |
 |---|---|
 | `npm run dev` | Menjalankan di komputer sendiri |
-| `npm test` | Menguji pencarian, isi, URL playground, suara, dan kode yang disalin |
-| `npm run build` | Memeriksa tipe lalu membuat versi produksi di `dist/` |
-| `npm run preview` | Melihat hasil build |
+| `npm test` | Menguji pencarian, isi, alamat dua bahasa, URL playground, suara, dan kode yang disalin |
+| `npm run build` | Memeriksa isi dan tipe, lalu membuat semua halaman sebagai HTML |
+| `npm start` | Melihat hasil build |
+| `npm run content` | Membuat ulang data dari `src/content/`. Sudah berjalan otomatis sebelum perintah di atas, kecuali `npm start` |
 | `npm run check:coverage` | Membandingkan isi dengan daftar rujukan. Tambahkan `-- --semua` untuk rinciannya |
 | `npm run sync:registries` | Memperbarui daftar registry shadcn |
 
@@ -38,12 +39,16 @@ Sebelum mengirim perubahan, jalankan `npm test` dan `npm run build`.
 | Lokasi | Isi |
 |---|---|
 | `src/content/` | Semua topik, istilah, sumber, tautan, dan prompt |
-| `src/pages/` | Halaman |
+| `src/content/en/` | Terjemahan Inggris |
+| `src/app/` | Alamat halaman. `(id)` untuk Indonesia, `en` untuk Inggris |
+| `src/views/` | Isi halaman, dipakai kedua bahasa |
 | `src/components/` | Komponen bersama, termasuk header, pencarian, dan panel kode |
 | `src/lib/` | Pencarian, playground, prompt, suara, dan penyimpanan di browser |
 | `src/hero/` | Hiasan 3D di beranda |
-| `plugins/topic-registry.ts` | Membaca dan memeriksa isi, lalu membuat HTML tiap topik dan istilah saat build |
-| `scripts/` | Pemeriksa kelengkapan dan pembaru registry |
+| `src/lib/read-content.ts` | Membaca dan memeriksa isi |
+| `src/lib/seo.tsx` | Judul, deskripsi, tautan antarbahasa, dan data terstruktur |
+| `src/generated/` | Dibuat otomatis, jangan diubah |
+| `scripts/` | Pembuat data, pemeriksa kelengkapan, dan pembaru registry |
 | `tests/` | Tes otomatis |
 
 ## Menambah topik
@@ -84,6 +89,23 @@ Semua suara dibuat dengan Web Audio dari resep di `sounds.ts`, jadi tidak ada be
 
 Kategori diatur di `src/lib/topic.ts`, nama situs dan tautan GitHub di `src/lib/site.ts`, dan warna di `src/index.css`.
 
+## Menerjemahkan ke Inggris
+
+Setiap isi baru perlu terjemahannya. Tanpa itu build gagal dan menyebutkan yang belum ada.
+
+| Isi | Berkas |
+|---|---|
+| Topik | `src/content/en/topik/<kategori>.yaml` |
+| Istilah | `src/content/en/istilah/<bidang>.yaml` |
+| Deskripsi sumber | `src/content/en/sumber.yaml` |
+| Teks di dalam demo | `src/content/en/demo.yaml` |
+| Template prompt AI | `src/content/en/prompts.ts` |
+| Tombol dan label situs | Langsung di komponennya, `t('Galeri', 'Gallery')` |
+
+Teks demo yang tidak ada di `demo.yaml` dibiarkan apa adanya dan tidak menggagalkan build, jadi periksa demo barunya di `/en`. Untuk terjemahan yang hanya berlaku di satu demo, tulis kuncinya sebagai `"slug: teks"`.
+
+Selagi menulis, jalankan `DRAFT=1 npm run dev` agar terjemahan yang belum ada tidak menghentikan server. Bagian itu tampil dalam bahasa Indonesia.
+
 ## Hiasan 3D di beranda
 
 Kodenya ada di `src/hero/`: `shapes.ts` berisi bentuk dan tempat tiap benda, `physics.ts` tumbukan dan tarikannya, dan `scene.ts` pengubah gambar 3D menjadi huruf ASCII. Animasinya berhenti saat di luar layar dan diam bila pengguna mengurangi gerakan.
@@ -95,9 +117,36 @@ Benda tanpa nilai `narrow` di `shapes.ts` tidak ditampilkan di layar sempit.
 | Gejala | Penyebab dan solusi |
 |---|---|
 | Build gagal dengan pesan "Isi bermasalah" | Ada topik, istilah, sumber, atau tautan yang tidak lengkap. Pesannya menyebutkan berkas dan field-nya |
-| `check:coverage` gagal membaca berkas `.ts` | Versi Node.js terlalu lama. Pakai 22.22 atau lebih baru |
+| Perintah gagal membaca berkas `.ts` | Versi Node.js terlalu lama. Pakai 22.18 atau lebih baru |
+| `@/generated/...` tidak ditemukan | Jalankan `npm run content` |
 | Hiasan 3D tidak muncul | WebGL mati atau tidak didukung. Bagian lain beranda tetap berfungsi |
 
 ## Deploy ke Vercel
 
-Impor repositori ini di Vercel. Pengaturannya sudah ada di `vercel.json`, dan tidak ada environment variable yang dibutuhkan.
+1. Impor repositori ini di Vercel. Next.js dikenali otomatis.
+2. Isi environment variable bila perlu, lalu deploy ulang supaya nilainya terpakai.
+
+| Variable | Kapan diisi |
+|---|---|
+| `NEXT_PUBLIC_SITE_URL` | Alamat resmi situs, misalnya `https://kamus-ui.example`. Wajib di luar Vercel. Di Vercel, alamat produksinya terbaca sendiri |
+| `GOOGLE_SITE_VERIFICATION` | Kode verifikasi dari Google Search Console |
+
+Alamat ini dipakai di canonical, sitemap, dan tautan antarbahasa. Kalau salah, Google mengindeks alamat yang salah.
+
+## Mendaftarkan ke Google Search Console
+
+Lakukan setelah situs online di alamat tetapnya.
+
+1. Buka [Google Search Console](https://search.google.com/search-console) dan tambahkan properti **Awalan URL** dengan alamat situs.
+2. Pilih verifikasi **Tag HTML**. Salin hanya nilai `content`-nya ke `GOOGLE_SITE_VERIFICATION`, deploy ulang, lalu tekan **Verifikasi**.
+3. Di menu **Peta Situs**, kirim `sitemap.xml`.
+4. Di **Inspeksi URL**, masukkan beranda, `/docs`, `/galeri`, dan `/istilah`, lalu tekan **Minta pengindeksan**.
+5. Setelah beberapa hari, buka laporan **Halaman** untuk melihat yang belum terindeks dan alasannya.
+
+Yang sudah disiapkan di kode: HTML lengkap untuk tiap halaman, judul dan deskripsi sendiri, canonical, hreflang Indonesia dan Inggris, data terstruktur, `sitemap.xml`, `robots.txt`, dan gambar pratinjau.
+
+Itu semua membantu Google memahami situs, tetapi tidak menjamin peringkat. Yang paling berpengaruh setelahnya:
+
+- Tautan dari situs lain, misalnya tulisan blog, komunitas, dan profil GitHub.
+- Isi topik yang makin dalam. Pakai laporan **Performa** untuk melihat kata yang dicari orang, lalu lengkapi halaman yang muncul di posisi 5 sampai 20.
+- Halaman istilah yang pendek mungkin tidak semuanya diindeks. Tambahkan contoh pada istilah yang sering dicari.

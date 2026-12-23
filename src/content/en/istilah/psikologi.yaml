@@ -1,0 +1,237 @@
+aesthetic-usability-effect:
+  definition: A beautiful design makes people think it is easier to use.
+  aliases: []
+choice-overload:
+  definition: Too many options make it hard for people to decide.
+  aliases: []
+chunking-information:
+  definition: Breaking content into small, meaningful groups.
+  aliases: []
+cognitive-bias:
+  definition: A thinking tendency that influences decisions.
+  aliases: []
+cognitive-load-theory:
+  definition: The amount of mental effort needed to use something.
+  aliases:
+  - Cognitive Load
+flow-state:
+  definition: A state of deep focus when challenge matches ability.
+  aliases: []
+law-of-common-region:
+  definition: Things inside the same boundary are seen as one group.
+  aliases: []
+law-of-proximity:
+  definition: Things that are close together are seen as related.
+  aliases: []
+law-of-pr-gnanz:
+  definition: The eye interprets complex shapes as the simplest possible form.
+  aliases:
+  - Law of Simplicity
+law-of-similarity:
+  definition: Things that look alike are seen as the same kind.
+  aliases: []
+law-of-uniform-connectedness:
+  definition: Things connected by lines or color are seen as related.
+  aliases: []
+mental-models:
+  definition: The picture in a user's head of how something works.
+  aliases: []
+occams-razor:
+  definition: Among equally good solutions, choose the simplest.
+  aliases: []
+paradox-of-the-active-user:
+  definition: People start using a product right away without reading the instructions.
+  aliases: []
+pareto-principle:
+  definition: A small share of causes often produces most of the effects.
+  aliases:
+  - 80/20 Rule
+parkinsons-law:
+  definition: Work expands to fill the time available.
+  aliases: []
+postels-law:
+  definition: Accept input loosely, but produce output carefully.
+  aliases:
+  - Robustness Principle
+selective-attention:
+  definition: People only notice things related to their goal.
+  aliases: []
+teslers-law:
+  definition: Every system has complexity that cannot be removed, only moved.
+  aliases:
+  - Law of Conservation of Complexity
+working-memory:
+  definition: Limited temporary memory for carrying out a task.
+  aliases: []
+gestalt-psychology:
+  definition: The theory that people see the whole before the parts.
+  aliases: []
+closure-principle:
+  definition: The eye fills in the missing parts of a shape.
+  aliases: []
+continuity-principle:
+  definition: The eye follows a line or curve that continues.
+  aliases: []
+figure-ground:
+  definition: The eye separates the main object from its background.
+  aliases: []
+common-fate:
+  definition: Things that move in the same direction are seen as one group.
+  aliases: []
+nielsens-heuristics: Ten general principles for judging an interface, written by Jakob Nielsen.
+visibility-of-system-status:
+  definition: Users always know what is going on through timely feedback.
+  aliases: []
+match-with-the-real-world:
+  definition: Using words and concepts that users know.
+  aliases: []
+user-control-and-freedom:
+  definition: There is always a clear way out, such as cancel and undo.
+  aliases: []
+consistency-and-standards:
+  definition: The same things use the same words and actions.
+  aliases: []
+error-prevention:
+  definition: Designing so that mistakes do not get a chance to happen.
+  aliases: []
+recognition-over-recall:
+  definition: Showing options so users do not have to memorize them.
+  aliases: []
+flexibility-and-efficiency:
+  definition: Offering shortcuts for skilled users without getting in the way of beginners.
+  aliases: []
+minimalist-design-heuristic:
+  definition: Showing only the information that is needed.
+  aliases: []
+error-recovery:
+  definition: Error messages explain the problem and how to fix it.
+  aliases: []
+help-and-documentation:
+  definition: Guidance that is easy to find and goes straight to the steps.
+  aliases: []
+progressive-disclosure:
+  definition: Showing the basics first and advanced things only on request.
+  aliases: []
+feedforward:
+  definition: Telling people what will happen before an action is taken.
+  aliases: []
+feedback-loop:
+  definition: A system's response to an action that influences the next action.
+  aliases: []
+constraints:
+  definition: Limiting options so mistakes are harder to make.
+  aliases: []
+mapping:
+  definition: The relationship between a control and its result feels natural.
+  aliases:
+  - Natural Mapping
+visual-weight:
+  definition: How strongly an element draws attention.
+  aliases: []
+balance:
+  definition: A distribution of visual weight that feels stable.
+  aliases: []
+rhythm:
+  definition: Repeated spaces and shapes that create a beat.
+  aliases: []
+emphasis:
+  definition: Making one element stand out the most.
+  aliases: []
+rule-of-thirds:
+  definition: Dividing an area into three parts and placing the focus on the lines.
+  aliases: []
+golden-ratio:
+  definition: A ratio of about 1 to 1.618 that is often used for proportions.
+  aliases: []
+signal-to-noise-ratio:
+  definition: The ratio of important information to unnecessary decoration.
+  aliases: []
+f-pattern:
+  definition: The habit of scanning a text page in the shape of the letter F.
+  aliases: []
+z-pattern:
+  definition: The habit of scanning a page with little text from left to right and then diagonally down.
+  aliases: []
+information-scent:
+  definition: Clues in a link that convince people they are heading to their goal.
+  aliases: []
+information-foraging:
+  definition: 'People look for information like animals look for food: as much as possible for as little effort as possible.'
+  aliases: []
+banner-blindness:
+  definition: People ignore areas that look like ads.
+  aliases: []
+change-blindness:
+  definition: People do not notice changes that happen outside their focus.
+  aliases: []
+inattentional-blindness:
+  definition: Something clearly visible can be missed when attention is elsewhere.
+  aliases: []
+decision-fatigue:
+  definition: The quality of decisions drops after many choices.
+  aliases: []
+anchoring:
+  definition: The first number seen influences later judgments.
+  aliases: []
+framing-effect:
+  definition: The way something is presented changes decisions even when the facts are the same.
+  aliases: []
+loss-aversion:
+  definition: A loss feels heavier than an equal gain.
+  aliases: []
+default-bias:
+  definition: People tend to leave the option that was chosen for them.
+  aliases: []
+social-proof:
+  definition: People follow what many others do.
+  aliases: []
+scarcity:
+  definition: Limited things feel more valuable.
+  aliases: []
+reciprocity:
+  definition: People tend to give back after receiving something.
+  aliases: []
+halo-effect:
+  definition: One good impression influences how other things are judged.
+  aliases: []
+confirmation-bias:
+  definition: Looking for evidence that supports your own beliefs.
+  aliases: []
+ikea-effect:
+  definition: People value something more when they helped make it.
+  aliases: []
+endowment-effect:
+  definition: Something feels more valuable once it is owned.
+  aliases: []
+variable-reward:
+  definition: Unpredictable results make people want to repeat an action.
+  aliases: []
+nudge:
+  definition: Steering a choice without forbidding other options.
+  aliases: []
+friction:
+  definition: Something that slows users down. It is sometimes added on purpose before a dangerous action.
+  aliases: []
+dark-pattern: A design that tricks people into doing something that harms them.
+confirmshaming:
+  definition: The decline option is worded to make people feel guilty.
+  aliases: []
+roach-motel:
+  definition: Easy to sign up but hard to leave.
+  aliases: []
+forced-continuity:
+  definition: A trial turns into a paid plan without a clear warning.
+  aliases: []
+hidden-cost: Extra charges only appear at the end of checkout.
+emotional-design:
+  definition: Designing for the first impression, the use, and the memory.
+  aliases: []
+delight:
+  definition: A pleasant touch after basic needs are met.
+  aliases: []
+uncanny-valley:
+  definition: Discomfort with figures that look almost human.
+  aliases: []
+skeuomorph:
+  definition: A digital element that imitates a physical object so it is easy to understand.
+  aliases: []

@@ -29,7 +29,7 @@ function write(key: string, value: string) {
 }
 
 export function useBookmarks(key: 'bookmarks' | 'sources' = 'bookmarks') {
-  const raw = useSyncExternalStore(subscribe, () => read(key))
+  const raw = useSyncExternalStore(subscribe, () => read(key), () => null)
   const slugs = raw ? raw.split(',') : []
   return {
     slugs,
@@ -39,7 +39,7 @@ export function useBookmarks(key: 'bookmarks' | 'sources' = 'bookmarks') {
 }
 
 export function useTheme() {
-  const theme: 'dark' | 'light' = useSyncExternalStore(subscribe, () => read('theme')) === 'light' ? 'light' : 'dark'
+  const theme: 'dark' | 'light' = useSyncExternalStore(subscribe, () => read('theme'), () => null) === 'light' ? 'light' : 'dark'
   return {
     theme,
     toggle: () => {
@@ -54,6 +54,6 @@ export function useTheme() {
 export const soundEnabled = () => read('suara') !== 'mati'
 
 export function useSoundSetting() {
-  const on = useSyncExternalStore(subscribe, soundEnabled)
+  const on = useSyncExternalStore(subscribe, soundEnabled, () => true)
   return { on, toggle: () => write('suara', on ? 'mati' : 'nyala') }
 }

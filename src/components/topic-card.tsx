@@ -1,19 +1,25 @@
+'use client'
 import { ArrowUpRight, SlidersHorizontal } from 'lucide-react'
-import { Link } from 'react-router'
-import { categoryLabel } from '@/lib/registry'
+import { buttonClass } from '@/lib/button-class'
+import { useLang, useT } from '@/lib/i18n'
+import { categoryLabel, topicTitle } from '@/lib/registry'
 import { cn } from '@/lib/cn'
 import type { Topic } from '@/lib/topic'
 import { LazyDemo } from './demo'
-import { BookmarkButton, buttonClass } from './ui'
+import { Link } from './link'
+import { BookmarkButton } from './ui'
 
-export function TopicCard({ topic, summary, className }: { topic: Topic; summary?: string; className?: string }) {
+export function TopicCard({ topic, summary, note, className }: { topic: Topic; summary?: string; note?: string; className?: string }) {
+  const t = useT()
+  const lang = useLang()
+  const title = topicTitle(topic, lang)
   return (
     <article className={cn('flex min-w-0 flex-col overflow-hidden rounded-2xl border bg-card transition-colors hover:border-input', className)}>
       {topic.hasDemo ? (
         <LazyDemo topic={topic} className="h-76 border-b bg-background" />
       ) : (
         <div className="flex h-76 flex-col justify-end gap-3 border-b bg-background p-5">
-          <p className="text-3xl font-semibold tracking-tight">{topic.title}</p>
+          <p className="text-3xl font-semibold tracking-tight">{title}</p>
           <p className="text-sm text-muted-foreground">{summary}</p>
         </div>
       )}
@@ -21,18 +27,18 @@ export function TopicCard({ topic, summary, className }: { topic: Topic; summary
         <div className="min-w-0 flex-1">
           <h3 className="truncate text-sm font-medium">
             <Link to={`/docs/${topic.slug}`} className="hover:text-link">
-              {topic.title}
+              {title}
             </Link>
           </h3>
-          <p className="truncate text-xs text-muted-foreground">{categoryLabel(topic.category)}</p>
+          {note ? <p className="line-clamp-2 min-h-[2.6em] text-xs leading-[1.3] text-pretty text-muted-foreground">{note}</p> : <p className="truncate text-xs text-muted-foreground">{categoryLabel(topic.category, lang)}</p>}
         </div>
-        <BookmarkButton id={topic.slug} name={topic.title} />
+        <BookmarkButton id={topic.slug} name={title} />
         {topic.hasControls && (
           <Link
             to={`/playground/${topic.slug}`}
             className={buttonClass('ghost', 'icon')}
-            aria-label={`Buka ${topic.title} di playground`}
-            title="Buka di playground"
+            aria-label={t(`Buka ${title} di playground`, `Open ${title} in the playground`)}
+            title={t('Buka di playground', 'Open in playground')}
           >
             <SlidersHorizontal />
           </Link>
@@ -40,8 +46,8 @@ export function TopicCard({ topic, summary, className }: { topic: Topic; summary
         <Link
           to={`/docs/${topic.slug}`}
           className={buttonClass('ghost', 'icon')}
-          aria-label={`Baca dokumentasi ${topic.title}`}
-          title="Baca dokumentasi"
+          aria-label={t(`Baca dokumentasi ${title}`, `Read the ${title} docs`)}
+          title={t('Baca dokumentasi', 'Read docs')}
         >
           <ArrowUpRight />
         </Link>

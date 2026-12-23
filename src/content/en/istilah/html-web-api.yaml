@@ -1,0 +1,168 @@
+semantic-html:
+  definition: Using elements for what their content means, such as nav for navigation and button for buttons. Browsers and screen readers can then understand the page structure.
+  aliases: []
+dom: The page represented as a tree of objects that JavaScript can read and change.
+virtual-dom: A light copy of the DOM in memory. The framework compares the old and new versions and then changes only the parts that differ.
+shadow-dom: A separate DOM tree inside an element. Its styles and structure do not mix with the page.
+web-components: A set of browser standards for creating your own HTML elements that work in any framework.
+custom-element:
+  definition: An HTML element you create yourself, whose name contains a hyphen, such as product-card.
+  aliases: []
+template-element: An element whose content is not shown until JavaScript copies it.
+slot: A place inside a component that its user fills.
+declarative-shadow-dom: A way to write shadow DOM directly in HTML so components can be rendered on the server.
+doctype: The first line of a document, which asks the browser to use standards mode.
+quirks-mode:
+  definition: A browser mode that imitates old behavior when the doctype is missing.
+  aliases: []
+metadata: Data about the page inside the head, such as the title, description, and viewport settings.
+viewport-meta-tag: A tag that makes the page width follow the device width instead of a shrunken desktop width.
+open-graph: Metadata that sets the title, image, and description when a link is shared on social media.
+structured-data: Structured data that helps search engines understand a page's content, such as a recipe or product.
+canonical-url: The main address of a page that can be opened through several addresses.
+favicon:
+  definition: The site's small icon in browser tabs and bookmarks.
+  aliases:
+  - Tab Icon
+web-app-manifest: A file with the name, icons, and display settings of a web app when it is installed on a device.
+pwa: A web app that can be installed, works offline, and feels like a native app.
+service-worker: A script that runs behind the page to store a cache, work offline, and receive notifications.
+web-worker: A script on a separate thread so heavy work does not freeze the display.
+shared-worker: A worker that several tabs from the same origin can share.
+worklet: A small script that takes part in the browser's rendering or audio process.
+popover-api: A built-in attribute for showing an element in the top layer without JavaScript.
+dialog-element: A built-in element for dialogs, complete with focus handling and a dark backdrop.
+top-layer:
+  definition: A special browser layer above every z-index, used by dialogs, popovers, and fullscreen.
+  aliases: []
+details-dan-summary: A pair of built-in elements for content that can be opened and closed.
+inert: An attribute that keeps part of a page from being focused, clicked, or read by screen readers.
+data-attribute: An attribute of your own that starts with data- and stores a small value on an element.
+boolean-attribute:
+  definition: An attribute that is on simply by being written, such as disabled or checked.
+  aliases: []
+void-element: An element with no content or closing tag, such as img, input, and br.
+block-level-content:
+  definition: An element that takes up a full line by default.
+  aliases:
+  - Block Element
+inline-level-content:
+  definition: An element that flows within a line of text.
+  aliases:
+  - Inline Element
+landmark-element: An element that marks a main area of the page so screen readers can jump to it easily.
+heading-hierarchy:
+  definition: The order of heading levels that forms the outline of a page. Choose levels by structure, not by text size.
+  aliases:
+  - h1 to h6
+fieldset: An element that groups several form fields under one title.
+constraint-validation:
+  definition: Built-in form checks through attributes such as required, pattern, and type.
+  aliases:
+  - Native Form Validation
+autocomplete-attribute: An attribute that tells the browser what kind of data a field holds so it can be filled in automatically.
+inputmode:
+  definition: An attribute that sets the type of on-screen keyboard on a phone, such as numbers or email.
+  aliases:
+  - Virtual Keyboard
+responsive-images: A way to offer several image sizes so the browser can choose the best one.
+picture-element: An element for offering different image crops or formats depending on the screen.
+iframe: An element that shows another page inside the page.
+sandbox-attribute: An attribute that limits what the content of an iframe may do.
+canvas-api: A pixel drawing area painted through JavaScript.
+svg: An image format made of lines and shapes that stays sharp at any size.
+viewbox: An attribute that defines the SVG coordinate system so the image can be scaled.
+webgl:
+  definition: An API for drawing 2D and 3D with the graphics card.
+  aliases:
+  - OpenGL ES for the Web
+webgpu: The successor to WebGL, closer to modern graphics cards and able to run general computation.
+intersection-observer: An API that reports when an element enters or leaves the screen.
+resize-observer: An API that reports changes in an element's size.
+mutation-observer: An API that reports changes to the DOM.
+performance-observer: An API for receiving page performance records as they happen.
+requestanimationframe: Asks the browser to run a function right before the next frame is painted.
+requestidlecallback: Runs light work when the browser is idle.
+event-bubbling: An event travels from the element that was touched up through all its parents.
+event-capturing: The stage before bubbling, when an event travels down from the document to its target.
+event-delegation:
+  definition: Attaching one listener to a parent to handle many children.
+  aliases: []
+passive-event-listener: A promise that a listener will not cancel scrolling, so scrolling stays smooth.
+pointer-events: One kind of event for mouse, touch, and pen.
+pointer-capture: Locks all pointer movement to one element while it is being dragged.
+drag-and-drop-api: A built-in API for dragging elements and files.
+clipboard-api: An API for reading and writing the clipboard with the user's permission.
+web-share-api: Opens the device's built-in share sheet.
+fullscreen-api: Shows an element across the whole screen.
+history-api: Changes the address in the browser without reloading the page.
+navigation-api: A newer API for handling page changes in single-page apps.
+fetch-api: The standard way to get data from a server with promises.
+xmlhttprequest:
+  definition: The old way to get data without reloading the page.
+  replacedBy: Fetch API
+abortcontroller: An object for canceling a request or asynchronous work.
+streams-api: Processing data bit by bit as it arrives, without waiting for all of it.
+formdata: An object that collects form fields and files for sending.
+file-api: An API for reading files the user has chosen.
+blob: An object that holds raw data such as an image or audio.
+local-storage: Small browser storage that remains after the browser is closed.
+session-storage: Small storage that disappears when the tab is closed.
+indexeddb: A database inside the browser for large, structured data.
+cache-api: A place to store pairs of requests and responses, usually used by a service worker.
+cookie: Small data kept by the browser and sent along to the server.
+broadcastchannel: A message channel between tabs from the same origin.
+postmessage: Sends messages between windows or iframes, including those from different origins.
+geolocation-api:
+  definition: An API for asking for the device's position with the user's permission.
+  aliases:
+  - User Location
+notifications-api:
+  definition: An API for showing system notifications.
+  aliases:
+  - Browser Notifications
+push-api: Receives messages from a server even when the page is not open.
+permissions-api: Checks which permissions have or have not been granted.
+web-audio-api: An API for creating, processing, and playing sound.
+web-speech-api: An API for recognizing speech and reading text aloud.
+webrtc: Technology for voice calls, video calls, and direct data between browsers.
+vibration-api: Vibrates devices that support it.
+web-animations-api: Runs animations equal to CSS ones through JavaScript.
+view-transition-api: An API for animating view changes or page navigation.
+speculation-rules: Rules that ask the browser to prepare the next page early.
+webassembly: A binary format that runs code from other languages at nearly native speed.
+trusted-types: A browser rule that rejects raw text in risky functions such as innerHTML.
+webauthn: An API for signing in with a fingerprint, face, or security key instead of a password.
+payment-request-api:
+  definition: An API for using payment details saved in the browser.
+  aliases:
+  - Browser Payments
+contenteditable: An attribute that lets people type directly into an element.
+entity: A way to write special characters in HTML, such as &amp; for an ampersand.
+marquee-element:
+  definition: An old element for running text.
+  replacedBy: CSS animation or the Marquee topic
+cssom: A tree of objects for all CSS rules that JavaScript can read.
+browser-engine: The engine that turns HTML and CSS into what you see.
+user-agent: The identity text a browser sends to the server.
+progressive-enhancement:
+  definition: Start with content that works anywhere, then add abilities for newer browsers.
+  aliases: []
+graceful-degradation:
+  definition: Modern features still have a simple version in old browsers.
+  aliases: []
+replaced-element: An element whose content comes from outside and is not styled by the page's CSS.
+soft-navigation: A page change inside an app without loading a new document.
+robots-txt: A file that tells search engines which parts of a site they may read.
+webvtt: A file format for video captions.
+mathml:
+  definition: A language for showing formulas on a page.
+  aliases:
+  - Math Formulas
+mime-type: A label for the type of a file, such as text/html or image/png.
+data-url: The contents of a file written directly inside an address.
+raster-image: An image made of pixels that breaks up when enlarged.
+lossy-dan-lossless:
+  definition: Lossy discards some detail to stay small, while lossless discards nothing.
+  aliases:
+  - Image Compression

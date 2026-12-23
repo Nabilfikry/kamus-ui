@@ -1,0 +1,459 @@
+3d-button:
+  summary: A thick button that sinks when pressed.
+  keywords:
+  - raised button
+  - button pushes in
+  - keycap
+  use:
+  - Games, learning apps, and cheerful brands
+  avoid:
+  - Dense work apps
+  a11y:
+  - The label keeps its contrast.
+  - The focus state is visible.
+  body: The body of the button is a darker layer below its surface. When pressed, the surface drops by that thickness.
+arrow-button:
+  summary: An arrow in a button that moves or swaps on hover.
+  keywords:
+  - arrow moves forward
+  - icon shifts
+  - arrow link
+  use:
+  - Links to another page
+  avoid:
+  - Buttons that do not change the page
+  a11y:
+  - The arrow is hidden from screen readers.
+  body: Two arrows sit next to each other. The first leaves to the top right as the second enters from the bottom left.
+border-beam:
+  summary: A beam of light traveling around the edge of a card.
+  keywords:
+  - glowing border
+  - light around a box
+  use:
+  - One card or button you want to highlight
+  avoid:
+  - Many cards at once
+  a11y:
+  - The normal border stays visible when animation is off.
+  body: A conic gradient rotates behind the card. Its angle is registered with @property so CSS can animate it.
+click-spark:
+  summary: Small line sparks right where you click.
+  keywords:
+  - sparks on click
+  - tiny fireworks
+  use:
+  - Games and playful sites
+  avoid:
+  - Every click in a work app
+  a11y:
+  - Purely decorative and does not block clicks.
+  body: Sparks are drawn with SVG at the click position and removed when finished. Their layer uses pointer-events none.
+copy-feedback:
+  summary: A copy button that briefly turns into a check mark.
+  keywords:
+  - copy button
+  - copied
+  - icon turns into a check
+  use:
+  - Code, links, and order numbers
+  avoid:
+  - Text that is easy to select yourself
+  a11y:
+  - The change is announced with aria-live.
+  body: Feedback appears where the user is already looking, so no toast is needed. The button keeps its size so nothing around it shifts.
+custom-cursor:
+  summary: A cursor whose shape and text change with what is under it.
+  keywords:
+  - mouse replaced by a circle
+  - cursor follower
+  - cursor with text
+  use:
+  - Showcase sites, galleries, and video players
+  avoid:
+  - Work apps and forms
+  a11y:
+  - The real cursor is still used on touch screens and when the user enlarges it.
+  body: The circle chases the cursor with a spring, so it lags a little. Its text comes from the element being hovered.
+day-night-toggle:
+  summary: A theme switch whose sun turns into a moon.
+  keywords:
+  - change theme
+  - sun and moon
+  - dark mode
+  use:
+  - Theme settings
+  avoid:
+  - Replacing the follow system option
+  a11y:
+  - Use the switch role with a clear name.
+  body: The crescent appears because a shadow circle slides over the sun. Clouds and stars take turns in the background.
+direction-aware-hover:
+  summary: A caption that enters from the side the cursor came from.
+  keywords:
+  - overlay follows mouse direction
+  - appears from the cursor's side
+  use:
+  - Grids of photos and work
+  avoid:
+  - Captions that must always be visible
+  a11y:
+  - The caption also appears on focus.
+  body: The angle between the cursor and the card's center decides the entry side. On leaving, the layer follows the side the cursor went to.
+drag-stack:
+  summary: Objects you can freely move, throw, and stack on the screen.
+  keywords:
+  - draggable photos
+  - polaroid
+  - throw cards
+  use:
+  - Idea boards, photos, and about pages
+  avoid:
+  - Content whose order matters
+  a11y:
+  - Content can be read without dragging.
+  body: Momentum carries the movement on after release, while the container's edges bounce it back. The touched card is raised to the top layer.
+elastic-slider:
+  summary: A slider that stretches when pulled past its limit.
+  keywords:
+  - rubber slider
+  - stretchy volume
+  - pull past the limit
+  use:
+  - Volume and brightness
+  avoid:
+  - Values that must be exact
+  a11y:
+  - It can still be set with arrow keys.
+  body: A pull past the limit is reduced with a logarithm, then used to stretch the track. When released, a spring brings it back.
+expanding-cards:
+  summary: A row of narrow images that widen when chosen.
+  keywords:
+  - image widens
+  - accordion gallery
+  use:
+  - Three to six choices with images
+  avoid:
+  - Narrow screens with many images
+  a11y:
+  - They can be chosen with a keyboard.
+  body: Every panel uses flex-grow. The active one gets a larger value and takes its space from the others.
+fill-button:
+  summary: Color fills a button from one side or from the cursor.
+  keywords:
+  - button fills with color
+  - circle grows inside a button
+  use:
+  - Secondary buttons on creative sites
+  avoid:
+  - Many buttons close together
+  a11y:
+  - Text contrast is safe before and after filling.
+  body: A small circle is created where the cursor enters, then grows until it covers the button. The text sits on a layer above it.
+flip-card:
+  summary: A card that turns over to show its back.
+  keywords:
+  - card flips
+  - front and back
+  - flashcard
+  use:
+  - Flashcards, teams, and games
+  avoid:
+  - Important information hidden on the back
+  a11y:
+  - It flips with a click and a keyboard, not only on hover.
+  body: Both sides are stacked with backface-visibility hidden, and the back starts out rotated 180 degrees.
+focus-animation:
+  summary: A focus ring that glides from one element to the next.
+  keywords:
+  - focus box moves
+  - outline when pressing Tab
+  use:
+  - Forms and grids of options
+  avoid:
+  - Very long jumps
+  a11y:
+  - The focus ring is always visible with at least 3 to 1 contrast.
+  body: One shared frame moves to the focused element. It must be quick so it does not fall behind when Tab is pressed rapidly.
+follow-tooltip:
+  summary: A small label that sticks to the cursor and follows it.
+  keywords:
+  - label follows cursor
+  - name follows mouse
+  use:
+  - Maps, charts, and images with many points
+  avoid:
+  - Hints that must be read
+  a11y:
+  - The same information is available on focus.
+  body: The label tilts slightly with the speed of the cursor. It keeps some distance so the pointer does not cover it.
+glare-hover:
+  summary: A reflection on a card that follows the cursor.
+  keywords:
+  - holographic card
+  - reflection
+  - shiny trading card
+  use:
+  - Collectible cards, tickets, and memberships
+  avoid:
+  - Cards full of text
+  a11y:
+  - Content stays readable at the brightest point.
+  body: 'Two layers are stacked: a rainbow with the color-dodge blend mode and a white spot that follows the cursor. The card tilts too so the reflection makes sense.'
+glow-button:
+  summary: A button with colored light spreading behind it.
+  keywords:
+  - glowing button
+  - light behind a button
+  - rainbow
+  use:
+  - One main button on a dark background
+  avoid:
+  - Light backgrounds
+  - More than one button
+  a11y:
+  - The button is clear without the light.
+  body: A copy of the gradient sits behind the button and is blurred. The gradient's hue rotates slowly so the light feels alive.
+hamburger-morph:
+  summary: Three menu lines that turn into a cross.
+  keywords:
+  - three lines become an x
+  - menu icon
+  use:
+  - The button that opens and closes a menu
+  avoid:
+  - Menus that can always be visible
+  a11y:
+  - Use aria-expanded and a label that changes with it.
+  body: The top and bottom lines move to the middle and rotate while the middle one disappears. The same icon seems to have two states.
+hold-to-confirm:
+  summary: A button that must be held until it fills before the action runs.
+  keywords:
+  - hold the button
+  - fill it first
+  - long press to confirm
+  use:
+  - Risky actions that are still used often
+  avoid:
+  - Ordinary actions
+  - The only way to confirm
+  a11y:
+  - Enter and Space can be held as well.
+  - Provide a dialog as an alternative.
+  body: It fills slowly but empties quickly on release. That difference in speed gives people time to change their mind.
+hover-image-reveal:
+  summary: An image that appears near the cursor when you point at a name in a list.
+  keywords:
+  - list of names shows a photo
+  - photo follows cursor
+  use:
+  - Lists of work, teams, and destinations
+  avoid:
+  - Touch screens without an alternative
+  a11y:
+  - The image is an extra, not the main information.
+  body: One image container chases the cursor with a spring. Its content scrolls to the image that matches the row.
+hover-lift:
+  summary: A card that rises slightly under the cursor.
+  keywords:
+  - card lifts
+  - shadow grows
+  use:
+  - Cards that can be clicked
+  avoid:
+  - Cards that cannot be clicked
+  a11y:
+  - Focus gives the same look.
+  - The lift is small.
+  body: Moving two to six pixels is enough. The shadow spreads and fades, because higher objects cast softer shadows.
+icon-hover:
+  summary: An icon that moves to match its meaning on hover.
+  keywords:
+  - living icon
+  - bell shakes
+  - gear turns
+  use:
+  - Side menus and icon buttons
+  avoid:
+  - All icons moving at once
+  a11y:
+  - The movement is short and does not repeat.
+  body: 'The right movement makes the meaning clearer: a bell swings, a gear turns, an arrow drops. The pivot point should match the object.'
+image-lens:
+  summary: A magnifying glass that follows the cursor over an image.
+  keywords:
+  - magnifier
+  - zoom product photo
+  use:
+  - Product photos, maps, and artwork
+  avoid:
+  - Low-resolution images
+  - Touch screens without another way
+  a11y:
+  - Provide a zoom button for keyboard and touch users.
+  body: The lens holds a larger copy of the image. It shifts in the opposite direction so the point under the cursor stays the same.
+image-trail:
+  summary: Images that pop up along the path of the cursor.
+  keywords:
+  - photos appear behind the mouse
+  - image trail
+  use:
+  - Opening pages of studios and portfolios
+  avoid:
+  - Pages with content that must be read
+  a11y:
+  - Purely decorative and does not cover buttons.
+  body: A new image is only created after the cursor travels a certain distance. Images are reused in turn so the number of elements stays small.
+like-button:
+  summary: A heart icon that grows and throws off dots when liked.
+  keywords:
+  - heart burst
+  - like button
+  - sparks
+  use:
+  - Likes, saves, and reactions
+  avoid:
+  - Serious actions
+  a11y:
+  - The state uses aria-pressed and the count is read out.
+  body: The heart shrinks for a moment then bounces while a ring and dots spread out. The lively animation plays only when liking, not when undoing it.
+magnetic-button:
+  summary: A button pulled slightly toward the cursor when it comes near.
+  keywords:
+  - magnet
+  - follows the cursor
+  - attracted
+  - moving button
+  use:
+  - One main call to action on a promotional page
+  - Portfolios that should feel alive
+  avoid:
+  - Buttons close together
+  - Forms and work apps
+  a11y:
+  - It has no effect with touch or a keyboard.
+  - Limit the distance so the target does not run from the cursor.
+  body: The cursor's distance from the center of the area is multiplied by the pull strength, then passed to a spring. The catch area is larger than the button, so the pull is felt before the cursor touches it.
+reaction-picker:
+  summary: A row of reactions that appears above a button and enlarges on hover.
+  keywords:
+  - choose a reaction
+  - hold like for emoji
+  use:
+  - Chats, comments, and video calls
+  avoid:
+  - Ratings that must be measured
+  a11y:
+  - Every reaction has a name.
+  - It can be opened with a click.
+  body: The icons appear one after another with a small bounce. The touched icon rises and grows from its base so a finger does not cover it.
+ripple:
+  summary: A circle spreading from the touch point to show the press was received.
+  keywords:
+  - ripple
+  - wave
+  - click effect
+  - material design
+  - touch
+  use:
+  - Apps used mostly on touch screens
+  - Large surfaces that are pressable all over
+  avoid:
+  - Products that already have another feedback style
+  - Elements that cannot be pressed
+  a11y:
+  - Purely decorative, so the button state must be clear without it.
+  body: The click position is calculated relative to the button, then a circle is placed there and grows as it fades. Once the animation ends, the element is removed so they do not pile up on the page.
+shake-error:
+  summary: A field that shakes left and right when its content is wrong.
+  keywords:
+  - shakes on error
+  - shaking head
+  - wrong password
+  use:
+  - A rejected password or code
+  avoid:
+  - Errors that need a long explanation
+  a11y:
+  - The error message is written out.
+  - The shake is off under reduced motion.
+  body: Shaking the head is a widely understood no. Two or three swings in half a second are enough.
+shine-button:
+  summary: A flash of light crossing a button on hover.
+  keywords:
+  - shiny button
+  - glint across a button
+  use:
+  - The main call to action
+  avoid:
+  - Every button on the page
+  a11y:
+  - Keyboard focus triggers the same effect.
+  body: A slanted, semi-transparent white band sits outside the button. On hover it slides across the button, which clips the excess.
+slide-to-confirm:
+  summary: A button you slide to the end to approve.
+  keywords:
+  - slide to pay
+  - slide to unlock
+  use:
+  - Payments and approvals on phones
+  avoid:
+  - Desktop
+  - Actions that are easy to undo
+  a11y:
+  - It works with arrow keys or Enter.
+  body: A handle released before the end goes back. The text fades as it slides so users know how far is left.
+spotlight-card:
+  summary: A soft light inside a card that follows the cursor.
+  keywords:
+  - card glows near the mouse
+  - highlight
+  use:
+  - Feature grids on dark backgrounds
+  avoid:
+  - Cards that cannot be clicked
+  a11y:
+  - The focus state still has a clear border.
+  body: The cursor position is stored as CSS variables on the grid container. That is why the edges of neighboring cards also light up as the cursor comes near.
+stateful-button:
+  summary: A button that shows progress, success, or failure in place.
+  keywords:
+  - button loads then shows a check
+  - button status
+  use:
+  - Saving, sending, and paying
+  avoid:
+  - Processes over ten seconds
+  a11y:
+  - The status is announced.
+  - The button cannot be pressed twice.
+  body: Users do not have to look for a message elsewhere. The old text leaves at the top as the new one enters from below, while the width adapts.
+tap-scale:
+  summary: A button that shrinks slightly while pressed.
+  keywords:
+  - button shrinks when tapped
+  - touch response
+  use:
+  - Almost any button or card that can be pressed
+  avoid:
+  - Tightly packed table rows
+  a11y:
+  - Touch areas are at least 44 pixels.
+  body: Feedback should be felt within 100 milliseconds. A scale of 0.96 to 0.98 is enough for buttons, and 0.99 for large objects.
+tilt-card:
+  summary: A card that tilts in 3D to follow the cursor.
+  keywords:
+  - tilted
+  - 3d
+  - card follows cursor
+  - perspective
+  - three-dimensional
+  use:
+  - Collectible cards or featured products
+  - Visual work you want to highlight
+  avoid:
+  - Cards with long text
+  - Lists with dozens of cards
+  a11y:
+  - Turn off the tilt under reduced motion.
+  body: 'The cursor position is converted to `rotateX` and `rotateY`. The `perspective` property sets the viewing distance: a small value is dramatic, a large one is subtle.'

@@ -1,0 +1,591 @@
+a-frame: Build 3D and VR experiences with HTML.
+ambientcg: PBR materials and textures.
+babylon-js: A 3D and game engine in the browser.
+blender: An app for 3D modeling, animation, and rendering.
+cesiumjs: 3D globes and maps in the browser.
+cobe: A WebGL globe of about 5 kB.
+drei: A collection of helpers for React Three Fiber.
+globe-gl: Data visualization on a 3D globe.
+gltfjsx: Turns GLTF models into React components.
+kenney: 2D and 3D game assets.
+lygia: A library of shader functions for several languages.
+meshy: Creates 3D models from text or images.
+mixamo: 3D characters and body motion animations.
+model-viewer: Shows 3D and AR models with one HTML element.
+ogl: A small WebGL library for custom effects.
+paper-shaders: A collection of ready-made background shaders.
+playcanvas: A web-based 3D engine and editor.
+poimandres: The community behind React Three Fiber, Drei, and Zustand.
+poly-haven: HDRIs, textures, and 3D models.
+poly-pizza: Low-poly 3D models.
+quaternius: Packs of low-poly 3D models.
+rapier: A fast 2D and 3D physics engine.
+react-postprocessing: Bloom, noise, and other effects for 3D scenes.
+react-three-fiber: Write Three.js scenes as React components.
+react-three-rapier: 3D physics for React Three Fiber.
+shadertoy: A shader community and editor in the browser.
+sketchfab: A library of 3D models that can be shown on the web.
+spline: A 3D design tool whose scenes can be embedded on the web.
+the-book-of-shaders: A step-by-step introduction to writing shaders.
+theatre-js: A timeline editor for web and 3D animation.
+three-js: The main 3D library for the web.
+three-js-examples: Hundreds of official Three.js examples with their code.
+three-js-journey: A Three.js course from the basics to advanced.
+threlte: Build Three.js scenes with Svelte components.
+tresjs: Build Three.js scenes with Vue components.
+triplex: A visual editor for React Three Fiber scenes.
+tripo: Creates 3D models from text or images.
+unicorn-studio: A visual tool for making WebGL effects.
+vanta-js: Animated 3D backgrounds that are easy to add.
+vectary: A 3D and AR design platform in the browser.
+womp: An easy-to-learn 3D design tool in the browser.
+zdog: Pseudo-3D drawing in a flat style.
+axe-devtools: Accessibility testing in the browser and CI.
+balsamiq: Quick wireframes in a sketch style.
+bundlephobia: Shows the size of npm packages.
+chromatic: Visual testing for Storybook.
+codesandbox: Write and share web projects.
+css-grid-generator: Build a CSS grid visually.
+cubic-bezier: Build and compare easing curves.
+easing-wizard: A generator for spring, bounce, and curve easing.
+easings-net: A collection of common easing functions.
+figjam: A collaborative whiteboard from Figma.
+figma: A collaborative design and prototyping tool.
+glassmorphism-generator: A generator for CSS glass effects.
+hotjar: Heatmaps and session recordings.
+layoutit-grid: An interactive CSS grid editor.
+linear-easing-generator: Turns easing functions into CSS linear().
+lyssna: Preference tests, five second tests, and card sorting.
+maze: Prototype testing and user research.
+microsoft-clarity: Heatmaps and session recordings from Microsoft.
+miro: A whiteboard for workshops and mapping.
+mjml: A language for building responsive emails.
+neumorphism-io: A generator for soft UI shadows.
+optimal-workshop: Card sorting and tree testing.
+pagespeed-insights: Measures performance and Core Web Vitals.
+paper: A design canvas based on HTML and CSS.
+playwright: Automated browser tests across engines.
+polypane: A browser for testing many screen sizes.
+principle: Animated prototypes for Mac.
+protopie: Advanced interactive prototypes.
+react-email: Build emails with React components.
+realfavicongenerator: Creates favicons for every device.
+regex101: Tests and explains regular expressions.
+responsively: View a page on many devices at once.
+sketch: An interface design app for Mac.
+squoosh: Compresses and compares image formats.
+stackblitz: A web development environment in the browser.
+svgomg: Shrinks SVG files in the browser.
+tinypng: Compresses images.
+transform: Converts SVG, JSON, and CSS to other formats.
+wappalyzer: Identifies the technology a site uses.
+wave: Checks a page's accessibility.
+webpagetest: In-depth performance tests from many locations.
+whatfont: Identifies fonts on a web page.
+whimsical: Diagrams, wireframes, and whiteboards.
+aceternity-ui: Eye-catching card, background, and hero effects.
+animata: Handmade animations to copy.
+animate-ui: Animated components and icons in the shadcn style.
+animate-css: A collection of ready-made CSS animation classes.
+anime-js: A light animation engine for the DOM, SVG, and objects.
+animista: A CSS animation editor with a live preview.
+aos: Scroll animations through HTML attributes.
+autoanimate: Automatic animation when elements are added, removed, or moved.
+barba-js: Smooth transitions between pages.
+canvas-confetti: A light confetti effect.
+cavalry: A procedural motion design app.
+codepen: A place to try and find pieces of frontend code.
+codrops: Tutorials and demos of experimental web effects.
+css-loaders: Hundreds of loading animations made with one element.
+fancy-components: Unusual text, physics, and image effects.
+gsap: An animation engine for timelines and scroll effects.
+hover-css: A collection of CSS hover effects.
+hover-dev: Animated components and page sections.
+indie-ui: Animated components for small products.
+jitter: A motion design tool in the browser.
+ldrs: Modern loading indicators as web components.
+lenis: Smooth scrolling that still uses native scrolling.
+locomotive-scroll: Smooth scrolling with parallax and element detection.
+lottie: Plays After Effects animations as JSON.
+lottiefiles: A library and tools for Lottie animations.
+lukacho-ui: A collection of components and moving effects.
+magic-ui: Animated components for promotional pages.
+matter-js: A 2D physics engine for the web.
+motion: An animation library with springs, layout, and gestures.
+motion-canvas: Create explanatory animations with code.
+motion-primitives: Small animation pieces that are easy to combine.
+motionsites: Prompts and templates of animated sites for AI builders.
+p5-js: A creative library for drawing and animation.
+pixijs: A fast 2D rendering engine.
+react-bits: Customizable text effects, backgrounds, and animated components.
+react-spring: Spring-based animation for React.
+remotion: Make videos with React components.
+rive: Interactive animation with state machines.
+scrollreveal: Reveals elements as they enter the screen.
+skiper-ui: Uncommon interactions for shadcn/ui.
+smoothui: Components with smooth movement based on Motion.
+spinkit: Simple CSS loading indicators.
+splitting: Splits text and images so they can be animated.
+swup: Page transitions for multi-page sites.
+syntax-ui: Animated components and effects with Tailwind.
+tailwind-animated: Extra classes and an animation editor for Tailwind.
+tsparticles: Particles, confetti, and fireworks.
+ui-layouts: Creative components, effects, and design tools.
+uiverse: UI elements shared by the community to copy.
+animated-lucide: Lucide icons that move on hover.
+blobmaker: An SVG blob shape generator.
+blush: Compose illustrations from artists' work.
+bootstrap-icons: SVG icons from Bootstrap.
+boring-avatars: Abstract SVG avatars made from names.
+boxicons: Simple web icons.
+burst: Stock photos from Shopify.
+coverr: Short videos for site backgrounds.
+dicebear: An avatar generator that works from text.
+drawkit: Sets of vector, 3D, and animated illustrations.
+feather: Simple line icons.
+fffuel: A collection of SVG generators for backgrounds and shapes.
+flaticon: Icon and sticker search.
+font-awesome: A popular icon set in many styles.
+freesound: An archive of Creative Commons sounds.
+get-waves: An SVG wave generator.
+haikei: A generator for SVG waves, blobs, and backgrounds.
+hero-patterns: Repeatable SVG background patterns.
+heroicons: Icons from the makers of Tailwind CSS.
+hugeicons: A large icon library in several styles.
+humaaans: Mix-and-match illustrations of people.
+iconify: One way to use hundreds of icon sets.
+iconoir: Line icons with a clean style.
+icons8: Icons, illustrations, photos, and design tools.
+ic-nes: An explorer for Iconify icon collections.
+ionicons: Icons for web and mobile apps.
+lucide: Consistent line icons that continue Feather.
+manypixels-gallery: An illustration gallery for products.
+material-sound: Interface sound examples from Google.
+material-symbols: Variable icons from Google.
+mixkit: Video, music, and sound effects.
+mockuuups-studio: Device mockups for presenting products.
+noun-project: Icons and photos from many creators.
+nucleo: An icon library and manager.
+open-doodles: Sketchy illustrations that are free to use.
+open-peeps: A library of hand-drawn people.
+openverse: Search for openly licensed works.
+ouch: Illustrations for app screens and sites.
+pattern-monster: A generator for seamless SVG patterns.
+pexels: Stock photos and videos.
+phosphor-icons: Icons in six weights.
+pixabay: Photos, videos, and music.
+radix-icons: Crisp 15 px icons.
+ray-so: Creates images from code snippets.
+react-icons: Many icon sets collected in one package.
+remix-icon: Neutral icons for interfaces.
+shots: Creates mockups from screenshots.
+simple-icons: SVG icons for popular brands.
+storyset: Illustrations that can be customized and animated.
+streamline: A large library of icons and illustrations.
+svg-backgrounds: Ready-made SVG backgrounds and patterns.
+svgl: A searchable collection of SVG logos.
+tabler-icons: Thousands of outline and filled icons.
+transparent-textures: Transparent textures for backgrounds.
+ui-faces: Avatars for design mockups.
+undraw: SVG illustrations with a color you can change.
+unsplash: High-resolution photos from the community.
+untitled-ui-icons: Neutral line icons for products.
+a-list-apart: Essays about design and web standards.
+ai-ux-playground: A catalog of AI interface patterns with demos.
+angular: The official Angular documentation.
+animations-on-the-web: An interface animation course by Emil Kowalski.
+astro: A framework for content-driven sites.
+can-i-use: Browser support for web features.
+css-tricks: CSS guides and references.
+every-layout: Flexible layouts without many breakpoints.
+figma-learn: The official Figma guides.
+flexbox-froggy: A game for learning Flexbox.
+frontend-mentor: Practice building interfaces from designs.
+grid-garden: A game for learning CSS Grid.
+growth-design: UX case studies in comic form.
+inclusive-components: Discussions of inclusive components.
+interaction-design-foundation: UX courses and an encyclopedia.
+javascript-info: A modern JavaScript tutorial.
+josh-w-comeau: Interactive explanations of CSS and React.
+laws-of-ux: A collection of psychology principles for design.
+material-motion: Motion guidelines from Material Design.
+mdn-web-docs: The main reference for web technology.
+modern-css: Modern CSS solutions to old problems.
+next-js: A React framework for full applications.
+nielsen-norman-group: User experience articles and research.
+react: The official React documentation.
+refactoring-ui: Design tactics for developers.
+roadmap-sh: Learning roadmaps for frontend and UX.
+shape-of-ai: UX patterns for AI-based products.
+smashing-magazine: In-depth articles about design and frontend.
+solidjs: The official Solid documentation.
+state-of-css: A yearly survey of CSS features and tools.
+state-of-javascript: A yearly survey of the JavaScript ecosystem.
+svelte: Svelte documentation and tutorials.
+tailwind-css: A utility-first CSS framework.
+the-a11y-project: Accessibility guides and a checklist.
+typescript-handbook: The official TypeScript guide.
+ux-collective: Writing by designers from many countries.
+ux-myths: Corrects common misconceptions about UX.
+vue-js: The official Vue documentation.
+wai-aria-apg: Keyboard and ARIA patterns for components.
+web-dev: Modern web and performance guides from Google.
+web-dev-baseline: Marks which web features are safe to use across browsers.
+webaim: Web accessibility guides and tools.
+antv: A family of chart, graph, and map libraries.
+apache-echarts: Extensive interactive charts for large data.
+apexcharts: Interactive charts with a simple API.
+billboard-js: D3-based charts with easy configuration.
+chart-js: Easy-to-use canvas charts.
+chartist: Small, responsive SVG charts.
+cytoscape-js: Graph analysis and visualization.
+d3-graph-gallery: Concise D3 chart examples.
+d3-js: The most flexible foundation for custom data visualization.
+data-viz-catalogue: A catalog of chart types and their uses.
+datawrapper: Create charts, maps, and tables for articles.
+deck-gl: Large-scale geographic data visualization.
+flourish: Create interactive visualizations and data stories.
+frappe-charts: Light charts without dependencies.
+from-data-to-viz: A guide to choosing a chart by the shape of your data.
+highcharts: Mature charts with an accessibility module.
+layerchart: Visualization components for Svelte.
+leaflet: Light interactive maps.
+lightweight-charts: Light financial charts from TradingView.
+mapbox-gl-js: Vector maps that can be styled.
+maplibre-gl-js: Open vector maps based on WebGL.
+mermaid: Creates diagrams from text.
+mui-x-charts: Charts for Material UI.
+nivo: React charts with many shapes and themes.
+observable-plot: Create concise charts from tabular data.
+plotly-js: Scientific, statistical, and 3D charts.
+rawgraphs: Turns spreadsheets into vector charts.
+react-graph-gallery: React and D3 chart examples.
+recharts: SVG-based React chart components.
+shadcn-charts: Copy-ready chart examples built on Recharts.
+sigma-js: Displays large graphs with WebGL.
+unovis: A chart framework that works across frameworks.
+uplot: Very fast time series charts.
+vega-lite: A grammar of interactive charts in JSON.
+victory: Chart components for web and mobile.
+visx: Low-level visualization parts from Airbnb.
+vue-chartjs: A Chart.js wrapper for Vue.
+adele: A comparison of design systems and pattern libraries.
+apple-human-interface-guidelines: Design guidelines for all Apple platforms.
+atlassian-design-system: Atlassian's foundations, components, and content guidelines.
+backpack: The Skyscanner design system.
+base-web: React components from Uber.
+carbon: IBM's open design system.
+cloudscape: A design system for cloud applications.
+decathlon-vitamin: A design system for sports retail.
+dell-design-system: The Dell design system.
+design-systems-database: Search design systems and their components.
+design-systems-repo: A directory of design systems.
+elastic-ui: Components for search and data apps.
+fluent-2: The Microsoft design system.
+garden: The Zendesk design system.
+geist-design-system: The Vercel design system.
+gestalt: The Pinterest design system.
+gov-uk-design-system: Public service patterns tested with users.
+grafana-saga: The Grafana design system.
+material-design-3: Google's design system for Android and the web.
+mozilla-protocol: The design system for Mozilla sites.
+nhs-design-system: Guidelines for digital health services.
+nord: A design system for healthcare software.
+pajamas: The GitLab design system.
+paste: Twilio's accessible design system.
+porsche-design-system: Porsche's web components and guidelines.
+primer: The GitHub design system.
+red-hat-patternfly: A design system for enterprise applications.
+salesforce-lightning: The design system for Salesforce apps.
+sap-fiori: Design guidelines for SAP apps.
+seeds: A design system for brand and product.
+shopify-polaris: A design system for apps in Shopify.
+singapore-government-design-system: Components for Singapore government services.
+spectrum: The Adobe design system.
+style-dictionary: Converts design tokens for many platforms.
+supernova: A design system documentation platform.
+tokens-studio: A design token manager for Figma.
+u-s-web-design-system: Components and guidelines for US government sites.
+wikimedia-codex: The Wikipedia design system.
+workday-canvas: A design system for enterprise apps.
+zeroheight: Design system documentation from Figma and code.
+adobe-color: A color wheel and contrast checker.
+adobe-fonts: A font library for Adobe subscribers.
+collletttivo: An open font collective from Italy.
+color-hunt: Color palettes chosen by the community.
+color-review: Checks text contrast visually.
+color-space: Palettes and gradients from one color.
+colorbrewer: Palettes for maps and data.
+coloring-for-colorblindness: Tests palettes for color blindness.
+contrast-checker: A contrast ratio checker from WebAIM.
+coolors: A fast color palette generator.
+css-gradient: A CSS gradient generator.
+font-squirrel: Commercially licensed fonts and a webfont generator.
+fontjoy: Creates font pairings with machine learning.
+fontpair: Examples of font pairings.
+fontshare: Fonts from Indian Type Foundry.
+fontsource: Open fonts as npm packages.
+geist: The type family from Vercel.
+google-fonts: An open web font library.
+happy-hues: Palettes with examples of their use.
+huemint: A palette generator based on design context.
+inter: A typeface designed for screens.
+khroma: Color combinations based on your taste.
+leonardo: Creates color scales by contrast ratio.
+mesh-gradient: A mesh gradient generator.
+modern-font-stacks: System font stacks grouped by style.
+myfonts: A font store with many foundries.
+oklch-color-picker: Pick and convert OKLCH colors.
+open-color: A color scheme for interfaces.
+open-foundry: A curated set of open fonts.
+paletton: Build color schemes from a color wheel.
+pangram-pangram: A foundry with contemporary typefaces.
+radix-colors: Color scales with a role for every step.
+realtime-colors: Try colors and fonts on a real page.
+tailwind-colors: The default Tailwind CSS palette.
+the-league-of-moveable-type: An open font foundry.
+tweakcn: A visual theme editor for shadcn/ui.
+type-scale: Calculates a scale of text sizes.
+ui-colors: Creates a Tailwind color scale from one color.
+uigradients: A collection of two-color gradients.
+uncut: A catalog of contemporary open fonts.
+utopia: Type and space scales that flow with the screen.
+v-fonts: A variable font explorer.
+velvetyne: Experimental open fonts.
+wakamai-fondue: Inspects the features inside a font file.
+webgradients: Copy-ready linear gradients.
+60fps: Animation examples from real apps.
+admire-the-web: A gallery of selected sites.
+are-na: A place to build collections of ideas and references.
+awwwards: Daily awards for sites with strong design.
+behance: Design portfolios and case studies.
+bento-grids: A collection of bento layout examples.
+brand-new: Reviews of new brand identities.
+brutalist-websites: A collection of brutalist sites.
+checklist-design: Checklists for common screens and components.
+collect-ui: UI examples grouped by daily challenge.
+cosmos: Visual collections for creative workers.
+css-design-awards: Awards for web design and development.
+css-winner: Site awards and a gallery.
+cta-gallery: A collection of call-to-action section examples.
+dark-design: A gallery of dark-themed sites.
+data-viz-project: A collection of visualization types and examples.
+deceptive-patterns: Types and examples of design patterns that mislead.
+design-spells: Small details that make products feel special.
+dribbble: A community for showing design work.
+emptystat-es: Examples of empty states in apps.
+fonts-in-use: An archive of type used in many media.
+footer-design: A collection of footer examples.
+game-ui-database: An archive of interfaces from thousands of games.
+goodux: Reviews of UX examples in real products.
+hoverstat-es: An archive of experimental sites.
+httpster: A curated set of simple, typographic sites.
+huds-plus-guis: Fictional interfaces from films and games.
+information-is-beautiful: Data visualization and infographics.
+interface-in-game: A collection of game interfaces.
+klikkentheke: An archive of sites with interesting typography.
+land-book: A gallery of landing pages and product sites.
+landingfolio: Landing page inspiration and components.
+lapa-ninja: A collection of landing page examples by category.
+little-big-details: An archive of careful design details.
+milled: A search engine for marketing emails.
+minimal-gallery: A curated set of minimal sites.
+mobbin: Screenshots and flows from real apps.
+muzli: A daily collection of design inspiration.
+navbar-gallery: A collection of navigation bar examples.
+nicelydone: A library of SaaS product screens and flows.
+one-page-love: A gallery and templates of one-page sites.
+orpetron: Web design awards and a gallery.
+page-flows: Recordings of user flows from real products.
+pinterest: Boards for collecting visual references.
+product-hunt: New product launches every day.
+really-good-emails: A gallery of email designs.
+rebrand-gallery: A collection of rebranding examples.
+recent-design: A curated set of sites with current design.
+refero: Searchable references of product screens and flows.
+saas-landing-page: Landing page examples for SaaS products.
+saasframe: Examples of SaaS pages and product screens.
+saaspo: A gallery of SaaS sites and page sections.
+savee: Visual inspiration boards for designers.
+screensdesign: A library of mobile app screens and flows.
+siteinspire: A site gallery with filters for style and type.
+spotted-in-prod: Interesting interaction details from apps.
+the-fwa: Awards for innovative digital work.
+typewolf: Examples of fonts used on real sites.
+ui-garage: UI pattern examples by type.
+8bitcn: shadcn components in an 8-bit pixel style.
+98-css: A Windows 98 interface style for HTML.
+ag-grid: A high-performance data table for large data.
+ai-elements: shadcn-style AI interface components from Vercel.
+angular-material: The official Material Design components for Angular.
+ant-design: A dense component system for internal and enterprise apps.
+ant-design-vue: The Vue version of Ant Design.
+ariakit: Unstyled base components with thorough examples.
+ark-ui: Unstyled components based on state machines for four frameworks.
+assistant-ui: AI chat components with streaming and attachments.
+awesome-shadcn-ui: A list of resources around shadcn/ui.
+base-ui: Unstyled primitives from the makers of Radix, Floating UI, and Material UI.
+bits-ui: Unstyled primitives for Svelte.
+blocknote: A block-based editor like Notion.
+blueprint: Components for data-dense desktop interfaces.
+bootstrap: The classic CSS framework with a grid and components.
+bulma: A modern CSS framework without JavaScript.
+carbon-components: React components from IBM's design system.
+carbon-components-svelte: IBM's design system for Svelte.
+catalyst: An application kit from the Tailwind team as a starting point.
+chakra-ui: Themed components with style props and tokens.
+clarity: A design system and components for enterprise apps.
+cmdk: An unstyled command menu.
+component-gallery: A comparison of component names and examples from many design systems.
+copilotkit: A framework for embedding AI assistants in apps.
+corvu: Drawer, dialog, and other primitives for SolidJS.
+coss-ui: A copy-and-paste component collection on top of Base UI.
+coss-ui-particles: Examples of combined components ready to copy.
+craft-js: A framework for building drag-and-drop editors.
+cult-ui: Animated components and AI blocks in the shadcn style.
+daisyui: Component classes for Tailwind that do not depend on a framework.
+dice-ui: Accessible complex components, such as mention and kanban.
+dnd-kit: Customizable drag and drop.
+eldora-ui: Animated components and blocks for landing pages.
+element-plus: Vue 3 components for business apps.
+embla-carousel: A light carousel foundation with smooth gestures.
+excalidraw: An embeddable whiteboard with a hand-drawn style.
+float-ui: Tailwind components and templates for promotional sites.
+floating-ui: Calculates positions for tooltips, popovers, and menus.
+flowbite: Tailwind components and blocks with data attributes.
+flowbite-svelte: Flowbite components for Svelte.
+fluent-ui: Components in the style of Microsoft products.
+fomantic-ui: The community continuation of Semantic UI.
+foundation: A responsive framework for sites and emails.
+framework7: Mobile app components in iOS and Material styles.
+glide-data-grid: A canvas-based data grid for millions of rows.
+gluestack-ui: Copy-and-paste components for React Native and the web.
+handsontable: A grid that works like a spreadsheet.
+headless-ui: Unstyled menus, dialogs, and selects from the Tailwind CSS team.
+heroui: Polished components based on React Aria and Tailwind.
+hyperui: Tailwind HTML snippets for marketing, apps, and shops.
+inspira-ui: Animated components for Vue and Nuxt.
+intent-ui: Copy-and-paste components on top of React Aria.
+ionic: Mobile components that adapt to iOS and Android.
+jollyui: shadcn-style components that use React Aria.
+keen-slider: A touch slider without dependencies.
+kibo-ui: Advanced shadcn-style components such as Gantt, Kanban, and editors.
+kobalte: Unstyled primitives for SolidJS.
+konsta-ui: iOS and Material components with Tailwind.
+launch-ui: Landing page sections in the shadcn style.
+lexical: A text editor framework from Meta.
+lit: A small library for building web components.
+mantine: Hundreds of components and hooks, from forms to text editors.
+material-tailwind: Material-style components with Tailwind classes.
+material-ui: A Material Design implementation with extensive data components.
+material-web: Material Design 3 web components from Google.
+media-chrome: Media player controls as HTML elements.
+melt-ui: Accessible component builders for Svelte.
+meraki-ui: Tailwind components that support right-to-left.
+naive-ui: Vue components with TypeScript themes.
+nativewind: Tailwind classes for React Native.
+neobrutalism-components: shadcn components in a neobrutalist style.
+nes-css: An 8-bit style for HTML.
+ng-zorro: The Angular version of Ant Design.
+novel: A Notion-style editor with AI completion.
+nuxt-ui: The official Nuxt components based on Reka UI and Tailwind.
+open-props: A collection of ready-made CSS variables.
+oruga: Light Vue components that are easy to style.
+pico-css: Tidy default styles for semantic HTML.
+plate: A rich text editor framework with shadcn components.
+pragmatic-drag-and-drop: Light drag and drop from Atlassian.
+preline-ui: Components, blocks, and JavaScript plugins for Tailwind.
+primeng: The Angular version of the Prime family.
+primereact: A large component collection with tables and charts.
+primevue: An extensive Vue component collection with an unstyled mode.
+prompt-kit: Components for prompt input, messages, and reasoning.
+puck: A visual page editor based on React components.
+quasar: A Vue framework for web, desktop, and mobile.
+radix-primitives: Unstyled primitives with complete keyboard and ARIA behavior.
+radix-themes: Ready-made components on top of Radix Primitives with a theme system.
+react-aria: Unstyled hooks and components from Adobe, strong in accessibility and languages.
+react-daypicker: The date picker behind the shadcn calendar.
+react-flow: Node-based editors and interactive diagrams.
+react-hook-form: A form manager with few re-renders.
+react-native-elements: A collection of cross-platform components.
+react-native-paper: Material Design components for React Native.
+react-native-reusables: The React Native version of shadcn/ui.
+react-spectrum: The implementation of Adobe's Spectrum design system.
+reka-ui: Unstyled Vue primitives, the successor to Radix Vue.
+retroui: Neobrutalist components for React.
+reui: Components, blocks, and app patterns in the shadcn style.
+shadcn-studio: Component variants, blocks, and a theme editor for shadcn.
+shadcn-svelte: The Svelte version of shadcn/ui.
+shadcn-vue: The Vue version of shadcn/ui.
+shadcn-ui: Components whose code is copied into your project and free to change.
+shadcnblocks: Page blocks and components for shadcn/ui.
+shoelace: Web components that work in any framework.
+skeleton: A Tailwind design system for Svelte and React.
+solid-ui: The Solid version of shadcn/ui.
+sonner: A toast component that stacks neatly.
+spartan-ui: The Angular version of shadcn/ui.
+splide: A light slider that cares about accessibility.
+storybook: A place to build, test, and document components.
+subframe: A visual design tool that outputs React components.
+suid: Material UI ported to SolidJS.
+swiper: A touch slider with many effects.
+taiga-ui: A modular Angular component collection.
+tailark: Promotional site blocks for shadcn/ui.
+tailwind-plus: Official blocks and templates from the makers of Tailwind.
+tamagui: Styles and components for React Native and the web.
+tanstack-form: A form manager with strict types.
+tanstack-table: 'Unstyled table logic: sort, filter, and group.'
+tiptap: An unstyled text editor framework based on ProseMirror.
+tldraw: An infinite whiteboard SDK.
+tremor: Dashboard and chart components for React.
+ui-kitten: React Native components based on Eva Design.
+uikit: A light, modular interface framework.
+untitled-ui-react: React components that match the Untitled UI Figma kit.
+vant: Vue components for phone screens.
+vaul: A draggable drawer for React.
+vidstack: A video and audio player with composable components.
+vuetify: A Material Design component framework for Vue.
+web-awesome: General-purpose web components, the successor to Shoelace.
+21st-dev: A marketplace of React components and an AI UI builder.
+anima: Turns designs into React, Vue, or HTML code.
+astro-themes: A directory of themes for Astro.
+bolt: Build and run full apps in the browser with AI.
+bricks: A visual site builder for WordPress.
+builder-io: A visual editor and design-to-code converter.
+carrd: A one-page site builder.
+creative-tim: Dashboard templates and UI kits.
+cruip: Tailwind landing page and dashboard templates.
+figma-community: Kits, plugins, and design files from the community.
+figma-make: Create interactive prototypes from prompts in Figma.
+framer: A visual site builder with animation.
+google-stitch: A Google tool for creating UI designs from prompts.
+html5-up: Responsive HTML templates.
+locofy: Turns Figma designs into frontend code.
+lovable: A web app builder that works through conversation.
+magic-patterns: Create UI prototypes in your own product's style.
+magic-ui-pro: Animated landing page sections and templates.
+mobirise: A drag-and-drop site builder.
+once-ui: A design system and templates for Next.js.
+page-ui: Landing page sections that can be copied.
+penpot: An open design tool based on web standards.
+plasmic: A visual page builder for React apps.
+react-admin: An admin panel framework on top of REST or GraphQL.
+readdy: A site builder that works from prompts.
+refine: A framework for admin panels and internal apps.
+relume: Creates sitemaps and wireframes from a component library.
+replit: An online coding environment with an AI agent.
+saas-ui: Components for subscription apps on top of Chakra UI.
+squarespace: A site builder with ready-made templates.
+tailwind-awesome: A collection of Tailwind templates and components.
+tailwind-flex: Tailwind components and templates from the community.
+tailwind-ui-templates: Site templates from the Tailwind team.
+themeforest: A marketplace of site themes and templates.
+ui8: A marketplace of UI kits and design assets.
+uizard: Turns sketches and prompts into designs.
+untitled-ui: A UI kit and design system for Figma.
+ux-pilot: Create wireframes and UI designs with AI.
+v0: An interface and app builder that works from prompts.
+vercel-templates: Project starting points for many frameworks.
+webflow: A visual site builder with CSS control.
+windy-toolbox: Tailwind templates, plugins, and tools.
+wix-studio: A site builder for agencies and designers.

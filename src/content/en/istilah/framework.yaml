@@ -1,0 +1,144 @@
+component:
+  definition: An independent piece of interface that can be reused.
+  aliases: []
+jsx: HTML-like syntax inside JavaScript.
+props: Values passed from a parent component to its child.
+state:
+  definition: Data owned by a component that changes the display when its value changes.
+  aliases: []
+derived-state: A value calculated from other state, so it does not need to be stored separately.
+prop-drilling:
+  definition: Passing props through many components that do not use them.
+  aliases: []
+context: Provides a value to every component below without passing props.
+lifting-state-up:
+  definition: Moving state to a shared parent so several children can use it.
+  aliases: []
+controlled-component:
+  definition: A form field whose value is controlled by state.
+  aliases: []
+uncontrolled-component: A form field whose value is kept by the DOM.
+hook: A React function for using state and other features in function components.
+custom-hook:
+  definition: A hook you write yourself to share logic.
+  aliases:
+  - useName
+rules-of-hooks:
+  definition: Hooks are only called at the top level of a component and always in the same order.
+  aliases: []
+useeffect: Synchronizes a component with things outside React, such as a data subscription.
+usememo-dan-usecallback: Keep a value or function between renders.
+useref: Stores a value that does not trigger a render, or a reference to a DOM element.
+usereducer: Manages complex state through actions and one updating function.
+dependency-array: The list of values that decides when an effect runs again.
+stale-closure:
+  definition: A function that still uses values from an old render.
+  aliases: []
+re-render:
+  definition: A component runs again because its state, props, or parent changed.
+  aliases: []
+reconciliation: The process of comparing the old and new display to find what changed.
+key-prop: A unique mark that lets the framework recognize each list item.
+react-fiber: The way React splits rendering into small parts that can be interrupted.
+concurrent-rendering: Rendering that can be postponed for more urgent interactions.
+suspense: Shows a temporary replacement until the content inside is ready.
+error-boundary:
+  definition: A component that shows a fallback when its children fail to render.
+  aliases: []
+react-server-components: Components that run only on the server and send no JavaScript to the browser.
+client-component: A component that runs in the browser and can be interactive.
+server-actions: Server functions that can be called directly from a component.
+react-compiler: A compiler that adds memoization automatically.
+portal: Renders an element elsewhere in the DOM while it still belongs to its original component.
+fragment: Wraps several elements without adding an element to the DOM.
+render-props: A component that accepts a function to decide its contents.
+higher-order-component: A function that wraps a component to add abilities. Hooks have mostly replaced it.
+class-component:
+  definition: The old way of writing React components with classes.
+  replacedBy: Function components and hooks
+compound-components:
+  definition: A set of components that work together, such as Tabs, Tabs.List, and Tabs.Panel.
+  aliases: []
+headless-component: A component that provides behavior and accessibility without any styling.
+aschild: Passes a component's behavior to a child element of your choice.
+polymorphic-component: A component whose HTML element can be changed.
+presentational-component: A component that only displays data from props.
+container-component: A component that handles data and passes it to display components.
+strict-mode-react: A development mode that runs components twice to find side effects.
+batching: Combining several state changes into one render.
+optimistic-update: Showing the result before the server answers.
+state-management: How data used by many parts of an app is stored.
+global-state: State that can be read from anywhere.
+server-state: Data owned by the server that is copied to the browser and needs refreshing.
+url-state: Keeping state such as filters in the address so it can be shared.
+flux: A one-way data flow pattern from action, to store, to view.
+atom: A small piece of state that can be combined with others.
+finite-state-machine: Describes an interface as valid states and the transitions between them.
+signals:
+  definition: Reactive values that only update the parts that read them.
+  aliases: []
+fine-grained-reactivity:
+  definition: Changes go straight to the related DOM without running the component again.
+  aliases: []
+one-way-data-flow: Data flows from parent to child, and changes are sent back through events.
+two-way-binding: A form value and its state update each other automatically.
+lifecycle:
+  definition: The stages of a component from being mounted and updated to being removed.
+  aliases: []
+mount-dan-unmount:
+  definition: When a component enters the DOM and when it leaves.
+  aliases: []
+cleanup-function:
+  definition: A function that stops subscriptions or timers when a component is removed.
+  aliases: []
+next-js: A React framework for server rendering, routing, and image optimization.
+react-router: A React router that also provides data loading and server rendering.
+tanstack-start: A React framework with fully type-checked routes.
+expo: A set of tools for building Android and iOS apps with React Native.
+react-native: Building native Android and iOS apps with React.
+vue: An interface framework with templates and built-in reactivity.
+composition-api: A way to write Vue logic in functions that can be reused.
+options-api: A way to write Vue components with an object of fixed options.
+single-file-component: One file that holds the template, logic, and styles.
+composable:
+  definition: A Vue function that wraps reactive logic for reuse.
+  aliases:
+  - useName in Vue
+directive: A special attribute in a template that adds behavior.
+nuxt: A Vue framework for server rendering and file-based routes.
+svelte: A framework that turns components into compact JavaScript at build time.
+runes: Reactivity markers in Svelte 5.
+sveltekit: An application framework for Svelte.
+angular: A complete framework from Google with TypeScript and dependency injection.
+rxjs: A library for working with streams of events.
+zone-js:
+  definition: The old way Angular knew when to check the display again.
+  replacedBy: Signals and zoneless mode
+solidjs: A React-like framework that uses signals and does not run components again.
+qwik: A framework that delays almost all JavaScript until it is needed.
+preact:
+  definition: A very small alternative to React.
+  aliases:
+  - Lightweight React
+lit: A light library for building Web Components.
+astro: A framework for content sites that sends no JavaScript by default.
+htmx: A library that lets HTML request pieces of a page from the server.
+alpine-js:
+  definition: A small library for light interaction directly in HTML.
+  aliases:
+  - JavaScript in Attributes
+jquery:
+  definition: An old library for changing the DOM and requesting data.
+  replacedBy: Built-in DOM APIs or a framework
+file-based-routing:
+  definition: Page addresses follow the folder structure.
+  aliases: []
+nested-routes: Routes inside routes that share a layout.
+dynamic-route: A route with a part that changes, such as a product id.
+route-guard: A check before a page may be opened.
+loader: A function that fetches data before a page renders.
+hydration-mismatch:
+  definition: The HTML from the server differs from the first render in the browser.
+  aliases: []
+react-hook-form: A React form library that reduces repeated renders.
+shadcn-registry: A set of components copied into a project through a CLI instead of installed as a package.

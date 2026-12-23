@@ -1,6 +1,6 @@
 import { transformWithOxc } from 'vite'
 import { describe, expect, test } from 'vitest'
-import topics from 'virtual:content/topics'
+import { topics } from '@/lib/registry'
 import { findSound, lengthOf, soundCode, soundPrompt, sounds, toWav, tune } from '@/lib/sounds'
 import { soundsOf, suggestedSounds } from '@/lib/topic-sounds'
 

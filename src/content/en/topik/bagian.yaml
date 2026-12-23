@@ -1,0 +1,325 @@
+blog-grid:
+  summary: A list of articles with one larger lead story.
+  keywords:
+  - article list
+  - latest news
+  - post cards
+  use:
+  - Blogs, media, and learning centers
+  avoid:
+  - Search results that need quick scanning
+  a11y:
+  - The title is the link.
+  - Dates use the time element.
+  body: A larger lead article gives readers a place to start. Without it, every post looks equally important.
+changelog:
+  summary: A record of product changes ordered by date.
+  keywords:
+  - release notes
+  - what's new
+  - updates
+  use:
+  - Products that change often
+  avoid:
+  - Listing every small fix without an explanation
+  a11y:
+  - Dates use the time element.
+  - The type of change is written out.
+  body: Write about the effect on users, not the commit. Group entries into new, changed, and fixed.
+coming-soon:
+  summary: A temporary page before a product or site opens.
+  keywords:
+  - launching soon
+  - waitlist
+  - not open yet
+  use:
+  - Products with a definite date
+  avoid:
+  - Replacing a site that is already running
+  a11y:
+  - The countdown is not read out every second.
+  body: Say when it opens and what people can do now. A page without either just makes them leave.
+comparison-table:
+  summary: A table that compares options row by row.
+  keywords:
+  - comparison table
+  - us versus them
+  - plan differences
+  use:
+  - People choosing between several options
+  avoid:
+  - Dishonest comparisons
+  a11y:
+  - Uses a real table.
+  - Check marks have alternative text.
+  body: Keep the column headings and row names visible while scrolling. Include what your product does not have, too.
+contact-section:
+  summary: A message form beside other ways to get in touch.
+  keywords:
+  - contact us
+  - send a message
+  - office address
+  use:
+  - Local businesses and services
+  avoid:
+  - Problems a help center can answer
+  a11y:
+  - Every field has a label.
+  - Errors are explained in text.
+  body: Ask only for what you need to reply. Say when they will get an answer so people do not send it twice.
+cta-section:
+  summary: One more clear invitation to act before the page ends.
+  keywords:
+  - call to action
+  - sign-up button
+  - end of page
+  - get started
+  use:
+  - The end of a promotional page
+  avoid:
+  - After every section
+  a11y:
+  - The button text explains where it leads.
+  body: Repeat one main promise, then give one button. The small line below it should remove the last doubt, such as cost or time.
+faq-section:
+  summary: Common questions and their answers.
+  keywords:
+  - q and a
+  - common questions
+  - quick help
+  use:
+  - Answering doubts before a purchase
+  avoid:
+  - Replacing full documentation
+  a11y:
+  - Questions can be opened with a keyboard.
+  - Answers can still be found with page search.
+  body: Take the questions from real conversations with customers. The details element is enough to open and close them, and its content can still be found with page search.
+feature-alternating:
+  summary: Images and text swapping sides on every row.
+  keywords:
+  - alternating
+  - zigzag
+  - image left text right
+  use:
+  - Explaining two to four things in depth
+  avoid:
+  - More than four rows
+  a11y:
+  - The reading order in HTML stays text then image.
+  body: Switching sides gives scrolling a rhythm. On phones, every row should return to the same order.
+feature-grid:
+  summary: Product capabilities in a grid that is easy to scan.
+  keywords:
+  - feature list
+  - benefits
+  - product strengths
+  use:
+  - Explaining three to six capabilities
+  avoid:
+  - A dozen features with equal weight
+  a11y:
+  - Decorative icons are hidden.
+  - Headings use the right level.
+  body: Start with what users can do, not the name of the technology. The most important feature deserves a larger section of its own.
+hero-section:
+  summary: The first section of a page, which explains the product and invites action.
+  keywords:
+  - top section
+  - site opening
+  - big headline
+  - welcome
+  use:
+  - Home pages
+  - Campaign pages
+  avoid:
+  - Work screens inside an app
+  a11y:
+  - There is only one h1.
+  - Text over images keeps its contrast.
+  body: 'Within a few seconds visitors should know what the product is, who it is for, and what to do next. One main button is stronger than three equal choices.
+
+
+    A split layout suits an important image. A centered layout suits a strong sentence. A full image suits places and moods.'
+how-it-works:
+  summary: An explanation of how something works in a few ordered steps.
+  keywords:
+  - how it works
+  - three steps
+  - ordering process
+  use:
+  - Services with an unfamiliar process
+  avoid:
+  - Things whose order does not matter
+  a11y:
+  - The steps use an ordered list.
+  body: Numbers only help when the order is real. Three or four steps are enough, and each one starts with a verb.
+integrations-section:
+  summary: Services that can be connected, shown around the product.
+  keywords:
+  - connects to other apps
+  - integrations
+  - connectors
+  use:
+  - Products that gain value from connections
+  avoid:
+  - Having only two integrations
+  a11y:
+  - Every service name is available as text.
+  body: Group them by task, not alphabetically. Connecting lines show where data goes without a long sentence.
+login-page:
+  summary: A sign-in or sign-up page with the form on one side.
+  keywords:
+  - sign-in page
+  - create account
+  - forgot password
+  use:
+  - Apps that need an account
+  avoid:
+  - Asking people to sign in before they see anything
+  a11y:
+  - Fields use autocomplete.
+  - The password can be shown.
+  body: Let password managers fill in the fields and never block pasting. A failure message should not reveal whether the email is registered.
+logo-cloud:
+  summary: A row of customer, partner, or media logos.
+  keywords:
+  - company logos
+  - trusted by
+  - our clients
+  use:
+  - Right below the opening section
+  avoid:
+  - Logos used without permission
+  a11y:
+  - Every logo has a name.
+  - Movement can be stopped.
+  body: Match the visual weight of the logos, not their height. A single color keeps the row calm.
+newsletter-signup:
+  summary: An invitation to subscribe by email with a single field.
+  keywords:
+  - email subscription
+  - join the list
+  - weekly newsletter
+  use:
+  - Blogs, media, and products not yet released
+  avoid:
+  - Covering the page as soon as it opens
+  a11y:
+  - The field has a label.
+  - The success message is announced.
+  body: Say what you will send and how often. A clear promise is more convincing than the word subscribe on its own.
+not-found-page:
+  summary: The page shown when an address does not exist.
+  keywords:
+  - missing page
+  - wrong address
+  - broken link
+  use:
+  - Every site
+  avoid:
+  - Quietly replacing it with the home page
+  a11y:
+  - The heading explains the situation.
+  - There is a clear way out.
+  body: Explain what happened, then offer search or likely links. The server should still return a 404 status.
+pricing-table:
+  summary: A comparison of price plans and what each includes.
+  keywords:
+  - price list
+  - subscription plans
+  - monthly yearly
+  - cost
+  use:
+  - Products with two to four plans
+  avoid:
+  - Prices that differ for every customer
+  a11y:
+  - Old and new prices are told apart in text.
+  - The selected plan is not marked by color alone.
+  body: Say who each plan is for, not just its features. Show the full yearly charge so there is no surprise at payment.
+product-hero:
+  summary: An opening section that shows what the app really looks like.
+  keywords:
+  - product screenshot
+  - tilted app
+  - dashboard example
+  use:
+  - Web apps and work tools
+  avoid:
+  - Products with no real interface yet
+  a11y:
+  - The app image has a description.
+  body: People want to see the product, not an abstract illustration. Crop the screenshot to the part that is easiest to understand.
+product-page:
+  summary: 'The main part of a product page: photos, options, price, and buy button.'
+  keywords:
+  - item page
+  - choose size and color
+  - add to cart
+  use:
+  - Online shops
+  avoid:
+  - Products sold through consultation
+  a11y:
+  - Options use radio buttons.
+  - Sold-out items are explained in text.
+  body: Price, options, and the buy button should be visible without scrolling. Sold-out options stay visible so people know the size exists.
+site-footer:
+  summary: The bottom of a site, with links, contact details, and legal information.
+  keywords:
+  - page bottom
+  - end of the site
+  - bottom links
+  - copyright
+  use:
+  - Every public site
+  avoid:
+  - Single-screen apps
+  a11y:
+  - Uses the footer element.
+  - Link groups have names.
+  body: Many people scroll straight to the bottom for contact details and locations. Put those there, not only in the menu.
+stats-section:
+  summary: A few large numbers that show results or scale.
+  keywords:
+  - achievement numbers
+  - company statistics
+  - number of customers
+  use:
+  - Annual reports and about pages
+  avoid:
+  - Numbers whose origin you cannot explain
+  a11y:
+  - Every number has a caption.
+  - Uses dl, dt, and dd.
+  body: Three numbers with context are stronger than eight without. Name the period and the source.
+team-section:
+  summary: An introduction to the people behind a product or company.
+  keywords:
+  - our team
+  - staff photos
+  - who we are
+  use:
+  - About pages and small studios
+  avoid:
+  - Large companies without a filter
+  a11y:
+  - Photos have names.
+  - Profile links can be told apart.
+  body: Use the same background and lighting so photos from different places look like a set.
+testimonials:
+  summary: Customer quotes that give people a reason to trust you.
+  keywords:
+  - customer reviews
+  - what they say
+  - praise
+  - social proof
+  use:
+  - Home and pricing pages
+  avoid:
+  - Quotes without a name, or invented ones
+  a11y:
+  - Quotes use blockquote.
+  - The person quoted is named.
+  body: A quote that mentions a real result is more convincing than general praise. Only use genuine reviews you have permission to share.

@@ -1,9 +1,11 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { defaultsOf, packagesOf, readValues, toSnippet, type Controls } from '@/lib/controls'
-import { loadDemo, topics } from '@/lib/registry'
-import { searchTopics } from '@/lib/search'
+import { loadDemo } from '@/lib/load-demo'
+import { topics } from '@/lib/registry'
+import { loadSearch } from '@/lib/search'
 
+const { searchTopics } = await loadSearch('id')
 const top = (q: string, n = 3) => searchTopics(q).slice(0, n).map((t) => t.slug)
 
 describe('pencarian', () => {

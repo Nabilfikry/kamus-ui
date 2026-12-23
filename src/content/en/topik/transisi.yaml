@@ -1,0 +1,176 @@
+crossfade:
+  summary: Old content fades out while new content appears in the same place.
+  keywords:
+  - fade
+  - dissolve
+  - replace content
+  - opacity
+  - alternate
+  use:
+  - Changing the content of a panel that keeps its size
+  - A replacement for movement under reduced motion
+  avoid:
+  - Changes with a forward and backward direction
+  - Old and new content differ a lot in size
+  a11y:
+  - Safe for most users because nothing changes position.
+  body: 'React removes an element as soon as it is no longer rendered, so its exit animation would never be seen. `AnimatePresence` keeps the old element until its animation ends.
+
+
+    A little `blur` helps hide the moment when both contents overlap.'
+curtain-transition:
+  summary: Colored panels close over the screen, then open on a new page.
+  keywords:
+  - curtain covers the screen
+  - stairs
+  - columns drop
+  use:
+  - Page changes on creative sites
+  avoid:
+  - Apps where people change pages often
+  a11y:
+  - The new page's title is announced.
+  body: The page is swapped just when the screen is fully covered, so loading is not visible. The delay between columns gives a staircase rhythm.
+fade-through:
+  summary: Old content disappears first, then new content appears and grows slightly.
+  keywords:
+  - content fades and changes
+  - gone then back
+  use:
+  - Switching between tabs with unrelated content
+  avoid:
+  - Content related by direction or parent
+  a11y:
+  - Focus moves to the new content if the whole page changes.
+  body: Unlike a crossfade, the two contents are never shown together. That way old and new text do not collide.
+iris-wipe:
+  summary: A new screen opens from a growing circle.
+  keywords:
+  - circle grows to cover the screen
+  - change theme from a button
+  use:
+  - Changing the theme
+  - Opening a screen from a button
+  avoid:
+  - Very frequent page changes
+  a11y:
+  - The theme choice works without animation.
+  body: The center of the circle comes from the click position. Its final radius must reach the farthest corner so the whole screen is covered.
+liquid-transition:
+  summary: A liquid wave rises over the screen and then changes its content.
+  keywords:
+  - rising wave
+  - flooded screen
+  - liquid
+  use:
+  - Fullscreen menus and site openings
+  avoid:
+  - Frequent changes
+  a11y:
+  - New content is available to screen readers at once.
+  body: The rising shape is a path with a curved edge. The curve appears midway and flattens on reaching the top.
+page-curl:
+  summary: Pages turned like the leaves of a book.
+  keywords:
+  - turn a page
+  - sheet of paper
+  - magazine
+  use:
+  - Digital books, catalogs, and albums
+  avoid:
+  - Long reading on small screens
+  a11y:
+  - Previous and next buttons are available.
+  body: Each sheet turns on its left edge and has two faces. A shadow that changes with it makes the paper seem to curve.
+pixel-transition:
+  summary: An image changes behind squares that close and then open.
+  keywords:
+  - squares cover it
+  - pixels
+  - mosaic
+  use:
+  - Work cards and games
+  avoid:
+  - Ordinary page changes
+  a11y:
+  - Content on both sides can be read by screen readers.
+  body: A grid of squares covers the screen in random order, the content is swapped behind it, then the squares disappear in the same order.
+shared-element:
+  summary: The same element moves from one view to the next so the context is not lost.
+  keywords:
+  - image enlarges
+  - thumbnail to detail
+  - element moves
+  - card to detail
+  use:
+  - A list leading to details
+  - A photo gallery leading to a full view
+  avoid:
+  - The target view does not contain the same element
+  - The path crosses the whole screen
+  a11y:
+  - Return focus to the original item after the detail closes.
+  body: 'Two elements share the same `layoutId`, one in the list and one in the detail. When one disappears and the other appears, Motion animates the difference in position and size.
+
+
+    The View Transitions API offers a similar result directly from the browser with the CSS property `view-transition-name`.'
+skeleton-to-content:
+  summary: A gray outline becomes content without a jump.
+  keywords:
+  - outline becomes content
+  - loading to content
+  use:
+  - Data that takes over 300 milliseconds
+  avoid:
+  - Data that arrives instantly
+  a11y:
+  - Use aria-busy while loading.
+  body: The outline must be the same size as the real content. If it differs, the layout shifts and the CLS score gets worse.
+slide-transition:
+  summary: A new view pushes the old one aside in the forward or backward direction.
+  keywords:
+  - slide pages
+  - next and back
+  - steps
+  - wizard
+  - change page
+  use:
+  - Multi-step forms
+  - Hierarchical navigation in mobile apps
+  avoid:
+  - Moving between equal pages
+  - Very tall content
+  a11y:
+  - Announce the current step to screen readers.
+  - Use a crossfade instead under reduced motion.
+  body: 'The direction tells users where they are in the flow. Going forward brings new content from the right, going back from the left.
+
+
+    The direction is passed through the `custom` prop so the leaving element also uses the latest direction, not the one from when it first appeared.'
+view-transition:
+  summary: The browser's own animation when content or a page changes.
+  keywords:
+  - image moves to the detail page
+  - page transition
+  use:
+  - From a list to details
+  - Page changes
+  avoid:
+  - Old browsers without a fallback
+  a11y:
+  - Navigation still works without animation.
+  body: The browser captures the old and new states, then animates the difference. Elements with the same view-transition-name are treated as one object that moves.
+zoom-transition:
+  summary: Zoom in to go deeper into content, zoom out to leave it.
+  keywords:
+  - go inside
+  - zoom in
+  - open a folder
+  use:
+  - Moving between a parent and its details
+  avoid:
+  - Equal pages
+  a11y:
+  - There is always a back button.
+  - Zoom less under reduced motion.
+  body: 'The zoom direction has a meaning: in is more detailed, out is more general. A consistent direction helps users know where they are.'

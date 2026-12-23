@@ -4,7 +4,9 @@
 
 **Tahu bentuknya, lupa namanya?** Kamus UI membantu Anda menemukan nama komponen, animasi, chart, dan istilah frontend lewat ciri-cirinya. Lihat contohnya bergerak, atur nilainya, lalu salin kode atau prompt AI-nya.
 
-Untuk frontend developer dan desainer UI/UX, seluruhnya berbahasa Indonesia.
+Untuk frontend developer dan desainer UI/UX. Bahasa utamanya Indonesia, dengan versi Inggris di `/en`.
+
+*Kamus UI is a UI/UX and frontend dictionary in Indonesian and English: describe what you saw, learn its name, try it live, then copy the code or an AI prompt.*
 
 ## Masalah yang diselesaikan
 
@@ -58,11 +60,11 @@ Demo bisa dilihat dalam ukuran HP, tablet, dan desktop. Situsnya punya tema gela
 
 Cara menjalankan proyek, menambah isi, dan deploy ada di [setup.md](setup.md).
 
-Dibangun dengan React, TypeScript, Vite, Tailwind CSS, MDX, Motion, dan Three.js.
+Dibangun dengan Next.js, React, TypeScript, Tailwind CSS, Motion, dan Three.js.
 
 ## Lisensi
 
-Belum ditentukan.
+[MIT](LICENSE). Kode, isi, dan suara boleh dipakai, diubah, dan disebarkan, termasuk untuk keperluan komersial, selama pemberitahuan hak ciptanya disertakan. Situs dan library yang ditautkan punya lisensinya sendiri.
 
 ---
 

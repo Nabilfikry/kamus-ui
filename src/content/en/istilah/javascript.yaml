@@ -1,0 +1,260 @@
+variable-scope:
+  definition: The area of code where a variable can be used.
+  aliases: []
+hoisting:
+  definition: Declarations are processed before code runs, so a function can be called before it is written.
+  aliases: []
+temporal-dead-zone: The span when a let or const variable exists but cannot be read yet.
+let-dan-const:
+  definition: let for values that change, const for values that are not reassigned.
+  aliases:
+  - Modern Declarations
+var:
+  definition: A variable declaration with function scope that often causes surprises.
+  aliases: []
+  replacedBy: let and const
+closure:
+  definition: A function that still remembers the variables from where it was created.
+  aliases: []
+lexical-scope: A variable's scope is decided by where the code is written.
+arrow-function: A short way to write functions that have no this of their own.
+this:
+  definition: The object that is running a function. Its value depends on how the function is called.
+  aliases:
+  - Call Context
+callback-function:
+  definition: A function handed to another function to be run later.
+  aliases: []
+higher-order-function: A function that accepts or returns a function.
+first-class-function:
+  definition: Functions can be stored and passed around like any other value.
+  aliases:
+  - Functions as Values
+pure-function:
+  definition: A function whose result depends only on its input and that changes nothing outside.
+  aliases: []
+side-effect:
+  definition: A change outside a function, such as sending data or changing the DOM.
+  aliases: []
+immutability:
+  definition: Making a new copy instead of changing old data.
+  aliases:
+  - Immutable
+currying:
+  definition: Splitting a function with many arguments into a chain of one-argument functions.
+  aliases: []
+function-composition: Combining small functions so the result of one becomes the input of the next.
+memoization:
+  definition: Storing a calculated result so it is not calculated again for the same input.
+  aliases: []
+recursion:
+  definition: A function that calls itself until a stopping condition is met.
+  aliases: []
+iife: A function that runs as soon as it is written.
+prototype: An object that is the source of properties for other objects.
+class: A template for creating objects with the same properties and methods.
+private-field:
+  definition: A class property that cannot be read from outside.
+  aliases:
+  - '#name'
+getter-dan-setter: Methods used like ordinary properties when reading or writing.
+symbol: A unique value often used as an object key.
+map-dan-set: Map stores pairs of keys and values, Set stores values without duplicates.
+weakmap: Storage that does not prevent objects from being cleared from memory.
+destructuring:
+  definition: Taking the contents of an object or array straight into several variables.
+  aliases: []
+spread-syntax: Spreads the contents of an array or object into another place.
+rest-parameters: Collects the remaining arguments into one array.
+template-literal: Text in backticks that can include values.
+tagged-template: A function that processes a template literal.
+optional-chaining: Reads nested properties without an error when one of them is empty.
+nullish-coalescing: Gives a fallback value only when the value is null or undefined.
+truthy-dan-falsy:
+  definition: Values treated as true or false when they are checked.
+  aliases: []
+strict-equality: Compares value and type without conversion.
+type-coercion:
+  definition: JavaScript silently changes the type of a value when needed.
+  aliases: []
+short-circuit-evaluation:
+  definition: Stops checking once the result is certain.
+  aliases:
+  - '&& and ||'
+nan: The result of an invalid number calculation.
+null-dan-undefined:
+  definition: null means empty on purpose, while undefined means no value has been given yet.
+  aliases:
+  - Empty Values
+bigint:
+  definition: A type for whole numbers beyond the normal number limit.
+  aliases:
+  - Large Integers
+primitive:
+  definition: A basic value such as text, a number, or a boolean that is copied when passed.
+  aliases:
+  - Primitive Type
+reference-type: Objects and arrays that are shared by reference instead of copied.
+shallow-copy:
+  definition: A copy whose contents still point to the same objects.
+  aliases: []
+deep-copy: A full copy down to the deepest contents.
+garbage-collection: Automatic cleanup of memory that is no longer used.
+memory-leak:
+  definition: Memory that is never released, for example because a listener was not removed.
+  aliases: []
+iterator: An object that gives out its contents one at a time.
+generator: A function that can pause and continue later.
+array-methods: Built-in methods for transforming, filtering, and summarizing arrays.
+regular-expression: A pattern for finding and replacing text.
+json: A text format for exchanging data.
+serialization:
+  definition: Turning data into a form that can be stored or sent.
+  aliases: []
+promise:
+  definition: An object that represents the result of unfinished work.
+  aliases: []
+async-await:
+  definition: Writing asynchronous code that reads in order like ordinary code.
+  aliases:
+  - Async Function
+top-level-await:
+  definition: Using await directly in a module without a wrapping function.
+  aliases: []
+promise-all: Waiting for several promises at once with different rules.
+callback-hell:
+  definition: Nested callbacks that are hard to read.
+  replacedBy: async/await
+event-loop:
+  definition: The mechanism that takes tasks from a queue one by one after the running code finishes.
+  aliases: []
+call-stack:
+  definition: The list of functions that are currently running.
+  aliases: []
+microtask: A small task that runs right after the current code, before the browser paints.
+macrotask: An ordinary task that waits its turn in the event loop.
+main-thread:
+  definition: Where JavaScript, layout, and most painting happen.
+  aliases: []
+race-condition:
+  definition: A wrong result because two tasks finish in an unexpected order.
+  aliases: []
+debounce:
+  definition: Running a function after an event has paused for a moment, for example while typing.
+  aliases: []
+throttle:
+  definition: Running a function at most once in a certain interval.
+  aliases: []
+polling:
+  definition: Checking the server again and again for changes.
+  aliases: []
+event-driven-programming:
+  definition: A program that runs in response to events.
+  aliases: []
+observer-pattern: One source notifies many listeners when something changes.
+singleton:
+  definition: A pattern that makes sure only one object exists for the whole app.
+  aliases:
+  - Single Instance
+factory-function:
+  definition: A function that returns a new object.
+  aliases: []
+dependency-injection: What a part needs is given from outside instead of being created by itself.
+proxy: A wrapper object that intercepts reads and writes.
+module: A file that can export and import pieces of code.
+commonjs:
+  definition: The old module system in Node.js.
+  replacedBy: ES Modules
+dynamic-import: Loading a module only when it is needed.
+import-map: A list that maps module names to file addresses in the browser.
+barrel-file: A file that re-exports many modules. Handy, but it can slow down the build.
+circular-dependency:
+  definition: Two modules that import each other.
+  aliases:
+  - Circular Import
+strict-mode: A mode that rejects code patterns that easily go wrong.
+polyfill:
+  definition: Code that adds a new feature to old browsers.
+  aliases: []
+transpiler: A tool that turns new code into code that old browsers understand.
+ecmascript: The official standard of the JavaScript language.
+tc39: The committee that discusses new JavaScript features in stages.
+temporal-api:
+  definition: A new date and time API that understands time zones and calendars.
+  aliases:
+  - Date Replacement
+intl: A built-in API for formatting numbers, dates, and currency by language.
+try-catch: Catches errors so the program does not stop suddenly.
+eval:
+  definition: Runs text as code, which is dangerous and slow.
+  aliases: []
+  replacedBy: A parser or an ordinary function
+typescript: JavaScript with types that are checked before it runs.
+type-inference:
+  definition: TypeScript works out a type from a value without it being written.
+  aliases: []
+interface: The shape an object must follow in TypeScript.
+union-type:
+  definition: A type that may be one of several options.
+  aliases:
+  - A or B
+intersection-type:
+  definition: A type that combines all the properties of several types.
+  aliases:
+  - A and B
+generics: Types that act as parameters so one function can be used for many types.
+discriminated-union: A union whose members each have a marker so they are easy to tell apart.
+type-narrowing: Narrowing a type after checking it with an if.
+type-assertion: Making TypeScript trust the type you state.
+literal-type: A type that may only hold one specific value.
+utility-types: Built-in types for changing the shape of other types.
+mapped-type: Creates a new type from every key of another type.
+conditional-type: A type whose result depends on a condition.
+satisfies: Checks that a type matches without losing the details of the value.
+any-dan-unknown:
+  definition: any turns checking off, while unknown makes you check first.
+  aliases: []
+declaration-file: A file that only holds types for JavaScript code.
+enum:
+  definition: A set of named values. Many projects now use a union of strings instead.
+  aliases:
+  - Enumeration
+schema-validation: Checks data while the program runs and produces its types too.
+asynchronous:
+  definition: Work that runs without stopping the code after it.
+  aliases:
+  - Async
+synchronous:
+  definition: Work that must finish before the next line runs.
+  aliases:
+  - Sync
+array:
+  definition: An ordered list of values.
+  aliases: []
+object:
+  definition: A collection of name and value pairs.
+  aliases: []
+string:
+  definition: The data type for text.
+  aliases:
+  - Text
+boolean:
+  definition: A data type that only holds true or false.
+  aliases:
+  - True or False
+argument-dan-parameter:
+  definition: A parameter is the name in a function's definition, an argument is the value that is passed.
+  aliases: []
+global-object: The top object that can be read from anywhere.
+just-in-time-compilation: The JavaScript engine turns code into machine code while it runs.
+dynamic-typing: Types are checked while running, not beforehand.
+object-oriented-programming: A way to build programs from objects that have data and behavior.
+encapsulation:
+  definition: Hiding details inside one part.
+  aliases: []
+syntax-error:
+  definition: Code cannot run because it is written incorrectly.
+  aliases: []
+camel-case: Styles of writing names without spaces.
+node-js: An environment for running JavaScript outside the browser.
+uuid: A random identifier that is almost certainly unique.

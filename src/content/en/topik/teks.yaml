@@ -1,0 +1,471 @@
+blur-text:
+  summary: Words that start blurry and slowly become sharp.
+  keywords:
+  - blurry text becomes clear
+  - camera focus
+  use:
+  - Calm or cinematic headings
+  avoid:
+  - Weak devices with a lot of text
+  a11y:
+  - Text is readable when animation is off.
+  body: Blur, opacity, and a little movement are animated together. The blur filter is fairly heavy, so use it on only a few words.
+circular-text:
+  summary: Text arranged in a circle that turns slowly.
+  keywords:
+  - round text
+  - rotating stamp
+  - round badge
+  use:
+  - Small badges
+  - An invitation to scroll
+  avoid:
+  - Main information
+  - Sentences over 30 letters
+  a11y:
+  - Label it with the normal sentence.
+  body: Each letter is rotated around the same center with the angle split evenly. It slows down as the cursor comes near so it can be read.
+count-up:
+  summary: A number that climbs from zero to its final value.
+  keywords:
+  - number goes up
+  - running statistics
+  - counting
+  use:
+  - Achievement statistics that appear on scroll
+  avoid:
+  - Numbers people are looking for
+  a11y:
+  - The final value is available to screen readers from the start.
+  body: Slowing down at the end gives the eye time to read the real value. One to two seconds is enough.
+curved-loop:
+  summary: Running text that follows a curved line.
+  keywords:
+  - curved moving text
+  - text follows a line
+  use:
+  - Dividers between sections
+  - Campaigns
+  avoid:
+  - Information that must be read quickly
+  a11y:
+  - Screen readers get the text once.
+  body: The textPath element places letters along an SVG line. The startOffset value keeps moving, then returns to the start after exactly one repetition.
+extruded-text:
+  summary: Stacked shadows that make letters look thick and raised.
+  keywords:
+  - thick retro letters
+  - long shadow
+  - raised text
+  use:
+  - Posters, food, and retro brands
+  avoid:
+  - Small text and paragraphs
+  a11y:
+  - Contrast is measured from the face color of the letters.
+  body: Dozens of text-shadows without blur are stacked, each one pixel further. You do not need Three.js if the letters do not rotate.
+falling-text:
+  summary: Words that fall and pile up under gravity.
+  keywords:
+  - words dropping
+  - pile of letters
+  - gravity
+  use:
+  - Error pages
+  - Small surprises
+  avoid:
+  - Content that must stay readable
+  a11y:
+  - The original text can be restored.
+  - It does not start by itself.
+  body: 'This example uses simple physics: gravity, bounce, and a pile per column. For truly accurate collisions, use a physics engine such as Matter.js.'
+flip-text:
+  summary: Letters that turn in three-dimensional space, one after another.
+  keywords:
+  - cube letters
+  - 3D rotating text
+  - turning letters
+  use:
+  - Buttons and headings that need attention
+  avoid:
+  - Long text
+  a11y:
+  - Give screen readers a single copy.
+  body: Each letter is a block with two faces. The second face sits below, rotated 90 degrees, and then the whole block turns.
+glitch-text:
+  summary: Text that shifts and splits its colors like a broken signal.
+  keywords:
+  - broken text
+  - signal error
+  - broken TV
+  - cyberpunk
+  use:
+  - Music, games, and events
+  avoid:
+  - Long reading
+  - Users who are sensitive to flashing
+  a11y:
+  - Do not flash more than three times per second.
+  - Turn it off when the user prefers reduced motion.
+  body: Two colored copies sit under the original text and are cut with a clip-path that keeps moving. The movement uses steps so it looks jerky.
+gradient-text:
+  summary: Text filled with a moving color gradient.
+  keywords:
+  - colorful moving text
+  - gradient on letters
+  use:
+  - One important word in a large heading
+  avoid:
+  - Small text
+  - A whole page
+  a11y:
+  - Every color in the gradient needs enough contrast with the background.
+  body: The gradient is set as a background and clipped with background-clip text. The movement only shifts the background position.
+handwriting-text:
+  summary: Handwriting drawn stroke by stroke.
+  keywords:
+  - signature
+  - handwriting
+  - line drawing
+  use:
+  - Greetings, signatures, and personal brands
+  avoid:
+  - Text that changes often
+  a11y:
+  - The writing is named with aria-label.
+  body: Each letter is a line, not a filled shape. The visible length grows from zero to full, in the order of writing.
+highlighter:
+  summary: A marker stroke or scribble drawn over an important word.
+  keywords:
+  - highlighter
+  - hand-drawn underline
+  - scribble
+  - circle a word
+  use:
+  - Marking one or two important words
+  avoid:
+  - Too many words
+  - Very formal designs
+  a11y:
+  - The emphasis also uses a mark or strong element.
+  body: The shape is an SVG path drawn from start to end. A slightly uneven line makes it feel handmade.
+image-text:
+  summary: An image or video visible only inside the shape of letters.
+  keywords:
+  - photo inside letters
+  - textured text
+  - see-through text
+  use:
+  - Very large, bold headings
+  avoid:
+  - Thin type
+  - Busy, low-contrast images
+  a11y:
+  - The text is real text, not an image.
+  body: Any background can be cut to the shape of letters with background-clip text. For video, use an SVG mask or a blend mode.
+karaoke-text:
+  summary: Words that light up exactly when they are spoken.
+  keywords:
+  - running lyrics
+  - short video subtitles
+  - words light up with sound
+  use:
+  - Lyrics, video captions, and reading together
+  avoid:
+  - Text without sound or timing
+  a11y:
+  - Provide a pause and large enough text.
+  body: Every word has a start time. The active word grows slightly, while earlier words stay bright so they are easy to follow.
+link-underline:
+  summary: A link underline that moves on hover.
+  keywords:
+  - underline appears
+  - link effect
+  - underline left to right
+  use:
+  - Links in menus and paragraphs
+  avoid:
+  - Links without an underline inside a paragraph
+  a11y:
+  - The effect also appears on keyboard focus.
+  body: The line is a background whose width is animated. Changing its origin on leaving makes the line pass through instead of retreating.
+liquid-text:
+  summary: Text that wobbles as if seen through water.
+  keywords:
+  - underwater text
+  - wobbly text
+  - distortion
+  use:
+  - Headings about water, dreams, or music
+  avoid:
+  - Small text and reading
+  a11y:
+  - The movement can be turned off.
+  body: feTurbulence makes a random pattern, then feDisplacementMap uses it to shift the text's pixels. Changing its frequency little by little creates ripples.
+masked-reveal:
+  summary: Lines of text that rise from behind an invisible edge.
+  keywords:
+  - text appears from below a line
+  - agency site heading
+  use:
+  - Portfolio and editorial headings
+  avoid:
+  - Text with line height so tight that descenders are cut
+  a11y:
+  - The full sentence is given with aria-label.
+  body: Each line has a wrapper with overflow hidden. Only the content moves, so the text seems to come out of a slot.
+neon-text:
+  summary: Text that glows like a neon light, sometimes flickering.
+  keywords:
+  - neon light
+  - glowing text
+  - bar sign
+  use:
+  - Entertainment, music, and night moods
+  avoid:
+  - Light backgrounds
+  - Long text
+  a11y:
+  - Flickering is rare and can be turned off.
+  body: The glow is made of several text-shadows of growing width. The core of the letters is almost white so it looks like a gas tube.
+number-ticker:
+  summary: A number that rolls to its new value like an odometer.
+  keywords:
+  - rolling number
+  - digits scroll
+  - changing price
+  use:
+  - Prices, balances, and changing amounts
+  avoid:
+  - Numbers that must be compared quickly in a table
+  a11y:
+  - The full number is available as text.
+  - Use tabular-nums.
+  body: Each digit is a column of 0 to 9 that moves to the target number. Digits on the right can move first so it feels natural.
+outline-fill-text:
+  summary: Outlined letters that fill with color from left to right.
+  keywords:
+  - hollow text then filled
+  - letter outline
+  use:
+  - Large menus
+  - Lyric players
+  - Reading progress
+  avoid:
+  - Small text
+  a11y:
+  - The text is not read twice.
+  body: Two layers of text are stacked. The lower one is only an outline, while the upper one is colored and revealed with clip-path.
+particle-text:
+  summary: Thousands of small dots that gather to form text.
+  keywords:
+  - dots form letters
+  - text turns to sand
+  use:
+  - Opening pages
+  - Announcements
+  avoid:
+  - Weak devices
+  - Long text
+  a11y:
+  - The original text is available outside the canvas.
+  body: The text is drawn once on a hidden canvas, then its pixels are read to place the dots. The cursor pushes the dots and a spring pulls them back.
+rotating-words:
+  summary: One word in a sentence that keeps changing.
+  keywords:
+  - changing word
+  - heading that changes
+  - rolling words
+  use:
+  - Showing a range of users or benefits
+  avoid:
+  - More than five words
+  - Words of very different lengths
+  a11y:
+  - All word options are read out at once.
+  - Provide a pause if it runs longer than five seconds.
+  body: The old word leaves at the top while the new one enters from below. The wrapper's width is animated too so the sentence does not jump.
+scramble-text:
+  summary: Random letters that slowly settle into the real text.
+  keywords:
+  - random letters
+  - code unlocked
+  - hacker effect
+  - matrix
+  use:
+  - Technology, game, and security sites
+  avoid:
+  - Long text
+  - Gentle brand tones
+  a11y:
+  - The original text is always available to screen readers.
+  body: Each step locks a few letters from the left and scrambles the rest. Use a monospace font so the width does not jump.
+scroll-text-reveal:
+  summary: Words that light up one by one with scrolling.
+  keywords:
+  - text lights up on scroll
+  - word by word
+  - read while scrolling
+  use:
+  - A short statement to be read slowly
+  avoid:
+  - Articles
+  - More than one or two sentences
+  a11y:
+  - The full text is always on the page.
+  body: Scroll progress is divided evenly across the words. The text section sticks to the screen until every word is done.
+shiny-text:
+  summary: A glint of light that sweeps across text from left to right.
+  keywords:
+  - shimmering text
+  - passing glint
+  - thinking
+  use:
+  - A processing status
+  - A new feature label
+  avoid:
+  - A lot of text at once
+  a11y:
+  - The base color still meets contrast.
+  - The status is also written in words.
+  body: A mostly gray gradient with one bright band moves continuously. The effect is often used while AI is thinking.
+sparkles-text:
+  summary: Small sparkles that appear and vanish around a word.
+  keywords:
+  - little stars on text
+  - twinkling
+  - glittering
+  use:
+  - Special features
+  - Congratulations
+  avoid:
+  - More than one place on a page
+  a11y:
+  - Sparkles are hidden from screen readers.
+  body: The position and size of each sparkle is set once at random. Each one grows, turns a little, and shrinks with a different delay.
+split-flap:
+  summary: A mechanical letter board that flips until it finds the right letter.
+  keywords:
+  - airport board
+  - train board
+  - flipping letters
+  use:
+  - Schedules, counts, and travel themes
+  avoid:
+  - Text that changes quickly and often
+  a11y:
+  - The change is announced once when finished.
+  body: Each tile goes through the alphabet in order until it reaches its letter. A center line and a short fold make it feel mechanical.
+split-text:
+  summary: Text split into letters, words, or lines that appear one by one.
+  keywords:
+  - letters appear one by one
+  - words rise
+  - text splits
+  - heading enters
+  use:
+  - Main headings
+  - Opening sentences
+  avoid:
+  - Long paragraphs
+  - Text that must be read right away
+  a11y:
+  - Add an aria-label with the full sentence so screen readers do not spell it out.
+  body: Every piece uses the same animation with a slightly different delay. Splitting by letter feels playful, by word feels calm, and by line feels editorial.
+spotlight-text:
+  summary: Dim text that is bright only around the cursor.
+  keywords:
+  - flashlight
+  - text lights up near the cursor
+  - spotlight
+  use:
+  - Large quotes
+  - Opening pages
+  avoid:
+  - Content that must be read
+  a11y:
+  - Dim text still meets minimum contrast if it is important.
+  body: The bright layer uses a circular mask whose position follows the cursor through CSS variables. React does not need to render again.
+text-morph:
+  summary: One word melting into another.
+  keywords:
+  - melting text
+  - letters turn into another word
+  use:
+  - Playful opening headings
+  avoid:
+  - Small or long text
+  a11y:
+  - Every word is available as plain text.
+  body: Two words are blurred in turn in the same place. An SVG filter then raises the contrast of their transparency, so the blurry parts merge like liquid.
+text-pressure:
+  summary: The weight of each letter changes with its distance from the cursor.
+  keywords:
+  - letters get bolder near the cursor
+  - variable font
+  use:
+  - Interactive headings
+  - Typography showcases
+  avoid:
+  - Fonts without a variable axis
+  - Long text
+  a11y:
+  - The effect is decorative and the text is always readable.
+  body: A variable font stores every weight in one file, so changes are smooth. Distance is measured from the center of each letter.
+text-roll:
+  summary: Letters that roll up and are replaced by a copy on hover.
+  keywords:
+  - rolling letters
+  - agency button
+  - text changes upward
+  use:
+  - Menus and buttons on creative sites
+  avoid:
+  - Work apps with many buttons
+  a11y:
+  - The text is not read twice.
+  body: A second copy sits right below the original as a text shadow. Both move together inside a container that clips the excess.
+typewriter:
+  summary: Text that appears letter by letter as if typed.
+  keywords:
+  - typing machine
+  - types by itself
+  - blinking cursor
+  - text typed one letter at a time
+  use:
+  - Example commands
+  - Headings with changing words
+  avoid:
+  - Important information people have to wait for
+  a11y:
+  - Give screen readers the full text.
+  - Stop the repetition when the user prefers reduced motion.
+  body: A slightly uneven speed feels more human. Deleting is usually faster than typing.
+variable-stretch:
+  summary: Letters that widen and narrow in turn to fill one line.
+  keywords:
+  - stretchy letters
+  - moving typography
+  - elastic text
+  use:
+  - Digital posters, music, and events
+  avoid:
+  - Functional text
+  a11y:
+  - Provide plain text.
+  - Turn it off when the user prefers reduced motion.
+  body: The total width of the line always stays the same. When one letter widens the others give way, so the line feels like rubber.
+wavy-text:
+  summary: Letters that rise and fall in turn like a wave.
+  keywords:
+  - wavy letters
+  - dancing text
+  - up and down
+  use:
+  - A relaxed waiting status
+  - Children's headings
+  avoid:
+  - Long or serious text
+  a11y:
+  - Movement stops when the user prefers reduced motion.
+  body: All letters share one animation. A negative delay lets the wave start right away without waiting.

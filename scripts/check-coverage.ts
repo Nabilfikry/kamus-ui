@@ -1,7 +1,7 @@
 /** Membandingkan isi kamus dengan daftar rujukan di scripts/coverage. Jalankan: npm run check:coverage */
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { readContent } from '../plugins/topic-registry.ts'
+import { readContent } from '../src/lib/read-content.ts'
 
 const read = <T>(file: string): T => JSON.parse(readFileSync(join(import.meta.dirname, 'coverage', file), 'utf8'))
 const lists = read<Record<string, string[]>>('daftar.json')
