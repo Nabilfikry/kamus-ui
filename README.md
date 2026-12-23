@@ -2,11 +2,15 @@
 
 # Kamus UI
 
+**[kamus-ui.navysaas.my.id](https://kamus-ui.navysaas.my.id)** · [English](https://kamus-ui.navysaas.my.id/en)
+
 **Tahu bentuknya, lupa namanya?** Kamus UI membantu Anda menemukan nama komponen, animasi, chart, dan istilah frontend lewat ciri-cirinya. Lihat contohnya bergerak, atur nilainya, lalu salin kode atau prompt AI-nya.
 
-Untuk frontend developer dan desainer UI/UX. Bahasa utamanya Indonesia, dengan versi Inggris di `/en`.
+Untuk frontend developer dan desainer UI/UX. Bahasa utamanya Indonesia, dengan versi [Inggris](https://kamus-ui.navysaas.my.id/en).
 
 *Kamus UI is a UI/UX and frontend dictionary in Indonesian and English: describe what you saw, learn its name, try it live, then copy the code or an AI prompt.*
+
+[![Beranda Kamus UI dengan kotak pencarian dan benda 3D dari huruf ASCII](public/landing-page.png)](https://kamus-ui.navysaas.my.id)
 
 ## Masalah yang diselesaikan
 
@@ -27,6 +31,16 @@ Kamus UI bukan pengganti shadcn/ui, Magic UI, atau React Bits. Kamus UI adalah p
 | Cara memakai | Pasang paket atau salin kode | Salin kode atau prompt AI |
 
 Kalau Anda butuh satu set komponen siap pakai dengan pembaruan versi, pakailah library UI. Bagian Sumber di Kamus UI membantu memilihnya.
+
+## Tampilannya
+
+Setiap topik dibuka dengan contoh yang bisa langsung dicoba, lengkap dengan kode, prompt AI, dan suaranya.
+
+[![Halaman topik Multi-step Form dengan demo, tombol playground, dan tab kode](public/docs-1.png)](https://kamus-ui.navysaas.my.id/docs/multi-step-form)
+
+Di bawahnya ada cara kerja, kapan dipakai dan dihindari, aksesibilitas, serta tautan ke versi di library lain.
+
+[![Bagian penjelasan topik: cara kerja, kapan dipakai, aksesibilitas, dan library lain](public/docs-2.png)](https://kamus-ui.navysaas.my.id/docs/tree-view)
 
 ## Isinya
 
