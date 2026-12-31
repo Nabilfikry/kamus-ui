@@ -879,3 +879,17 @@ word-cloud:
   a11y:
   - Provide a list of the words with their counts.
   body: Long words look more important than short ones with the same count. Use it as an opener, then show the numbers.
+violin-plot:
+  summary: "The shape of each group's distribution, mirrored like a violin."
+  keywords: ["violin shape", "mirrored distribution", "spread"]
+  use: ["Comparing distributions, including ones with two peaks"]
+  avoid: ["Very little data", "Readers unfamiliar with density curves"]
+  a11y: ["State each median as text."]
+  body: "The width shows how much data sits around that value. Unlike a box plot, two peaks stay visible."
+horizon-chart:
+  summary: "An area chart folded into layers so many series fit in little space."
+  keywords: ["layered area", "many series", "compact"]
+  use: ["Watching many time series at once"]
+  avoid: ["A general audience", "Only one or two series"]
+  a11y: ["Provide a table or a numeric summary."]
+  body: "The area is cut into bands one row high, then stacked. Darker color means a higher value."

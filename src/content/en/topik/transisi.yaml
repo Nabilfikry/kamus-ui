@@ -174,3 +174,10 @@ zoom-transition:
   - There is always a back button.
   - Zoom less under reduced motion.
   body: 'The zoom direction has a meaning: in is more detailed, out is more general. A consistent direction helps users know where they are.'
+starting-style:
+  summary: "Animate an element as it first appears, using only @starting-style."
+  keywords: ["smooth appear", "enter animation", "no javascript"]
+  use: ["Newly added cards, toasts, or dialogs"]
+  avoid: ["Complex animation sequences"]
+  a11y: ["Turn motion off when the user asks."]
+  body: "`@starting-style` sets the state before an element first renders, then a normal transition takes it to the final state. Tailwind exposes it as the `starting:` variant."
