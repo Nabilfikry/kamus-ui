@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useState } from 'react'
+import { TextQuote } from 'lucide-react'
 import { cn } from '@/lib/cn'
 import { useT } from '@/lib/i18n'
 
@@ -18,14 +19,16 @@ export function TableOfContents({ sections }: { sections: { id: string; label: s
   }, [ids])
   return (
     <aside className="sticky top-14 hidden h-fit py-10 xl:block">
-      <p className="mb-2 text-xs text-muted-foreground">{t('Di halaman ini', 'On this page')}</p>
-      <ul className="space-y-0.5 text-sm">
+      <p className="mb-3 flex items-center gap-2 text-sm font-medium">
+        <TextQuote aria-hidden className="size-4" />
+        {t('Di halaman ini', 'On this page')}</p>
+      <ul className="border-l text-sm">
         {sections.map((s) => (
           <li key={s.id}>
             <a
               href={`#${s.id}`}
               aria-current={active === s.id ? 'location' : undefined}
-              className={cn('block py-1 transition-colors hover:text-foreground', active === s.id ? 'text-link' : 'text-muted-foreground')}
+              className={cn('-ml-px block border-l py-1.5 pl-3 transition-colors hover:text-foreground', active === s.id ? 'border-link font-medium text-link' : 'border-transparent text-muted-foreground')}
             >
               {s.label}
             </a>

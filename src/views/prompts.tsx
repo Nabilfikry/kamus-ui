@@ -1,9 +1,9 @@
 'use client'
 import { useState } from 'react'
+import { Picker } from '@/components/ui'
 import { Page } from '@/components/page'
 import { CopyButton } from '@/components/code-block'
 import { Link } from '@/components/link'
-import { Select } from '@/components/ui'
 import templatesEn from '@/content/en/prompts'
 import templatesId from '@/content/prompts'
 import { cn } from '@/lib/cn'
@@ -28,20 +28,13 @@ export function Prompts() {
         </Link>
         .</>}>
       <div className="mt-8 grid gap-8 lg:grid-cols-[18rem_minmax(0,1fr)]">
-        <Select
+        <Picker
           aria-label={t('Pilih prompt', 'Choose a prompt')}
           value={selected.title}
-          onChange={(e) => filters.set('pilih', e.target.value)}
-          className="h-11 w-full lg:hidden"
-        >
-          {groups.map(([group, items]) => (
-            <optgroup key={group} label={group}>
-              {items.map(({ title }) => (
-                <option key={title}>{title}</option>
-              ))}
-            </optgroup>
-          ))}
-        </Select>
+          onChange={(v) => filters.set('pilih', v)}
+          options={groups.map(([group, items]) => ({ label: group, options: items.map(({ title }) => ({ value: title, label: title })) }))}
+          className="h-11! w-full lg:hidden"
+        />
         <div className="hidden space-y-6 lg:block">
           {groups.map(([group, items]) => (
             <div key={group}>

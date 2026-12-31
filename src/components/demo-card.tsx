@@ -1,6 +1,6 @@
 'use client'
 import { lazy, Suspense, useState } from 'react'
-import { RotateCcw, SlidersHorizontal } from 'lucide-react'
+import { Code2, RotateCcw, SlidersHorizontal, Sparkles, Volume2 } from 'lucide-react'
 import { buttonClass } from '@/lib/button-class'
 import { cn } from '@/lib/cn'
 import { packagesOf } from '@/lib/controls'
@@ -11,7 +11,9 @@ import { CodeBlock, CopyButton } from './code-block'
 import { defaultDevice, DevicePicker, DevicePreview, useDemo, type DeviceId } from './demo'
 import { Link } from './link'
 import { PromptPanel } from './prompt-panel'
-import { Button, Chip } from './ui'
+import { Button } from './ui'
+import { Card } from './ui/card'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs'
 
 const SoundPanel = lazy(async () => ({ default: (await import('./sound-list')).SoundPanel }))
 
@@ -24,10 +26,10 @@ export function DemoCard({ topic, detail, code }: Props) {
   const [device, setDevice] = useState<DeviceId>(() => defaultDevice(topic))
   const [tab, setTab] = useState<'code' | 'prompt' | 'sound'>('code')
   return (
-    <section aria-label="Demo" className="mt-8 overflow-hidden rounded-2xl border bg-card">
+    <Card role="region" aria-label="Demo" className="mt-8 gap-0 overflow-hidden py-0">
       <DevicePreview key={`${device}-${run}`} topic={topic} device={device} className="min-h-88 bg-background" />
       <div className="flex flex-wrap items-center gap-2 border-y px-3 py-2">
-        <Button variant="ghost" size="sm" onClick={() => setRun((r) => r + 1)}>
+        <Button variant="outline" size="sm" onClick={() => setRun((r) => r + 1)}>
           <RotateCcw /> {t('Ulangi', 'Replay')}
         </Button>
         {topic.hasControls && (
@@ -39,21 +41,27 @@ export function DemoCard({ topic, detail, code }: Props) {
           <DevicePicker value={device} onChange={setDevice} />
         </div>
       </div>
-      <div role="group" aria-label={t('Isi panel', 'Panel content')} className="flex gap-1.5 border-b px-3 py-2">
-        <Chip active={tab === 'code'} onClick={() => setTab('code')}>
-          {t('Kode', 'Code')}
-        </Chip>
-        <Chip active={tab === 'prompt'} onClick={() => setTab('prompt')}>
-          {t('Prompt AI', 'AI prompt')}
-        </Chip>
-        <Chip active={tab === 'sound'} onClick={() => setTab('sound')}>
-          {t('Suara', 'Sound')}
-        </Chip>
-      </div>
-      <Suspense fallback={<div className="h-48" />}>
-        {tab === 'code' ? <Code code={code} /> : tab === 'prompt' ? <Prompt topic={topic} detail={detail} code={code} /> : <SoundPanel topic={topic} />}
-      </Suspense>
-    </section>
+      <Tabs value={tab} onValueChange={(v) => setTab(v as typeof tab)} className="gap-0">
+        <div className="border-b px-3 py-2">
+          <TabsList aria-label={t('Isi panel', 'Panel content')}>
+            <TabsTrigger value="code">
+              <Code2 /> {t('Kode', 'Code')}
+            </TabsTrigger>
+            <TabsTrigger value="prompt">
+              <Sparkles /> {t('Prompt AI', 'AI prompt')}
+            </TabsTrigger>
+            <TabsTrigger value="sound">
+              <Volume2 /> {t('Suara', 'Sound')}
+            </TabsTrigger>
+          </TabsList>
+        </div>
+        <TabsContent value={tab}>
+          <Suspense fallback={<div className="h-48" />}>
+            {tab === 'code' ? <Code code={code} /> : tab === 'prompt' ? <Prompt topic={topic} detail={detail} code={code} /> : <SoundPanel topic={topic} />}
+          </Suspense>
+        </TabsContent>
+      </Tabs>
+    </Card>
   )
 }
 

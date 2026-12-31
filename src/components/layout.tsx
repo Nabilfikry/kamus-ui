@@ -1,7 +1,6 @@
 'use client'
 import { createContext, lazy, Suspense, useContext, useEffect, useState, type ReactNode } from 'react'
-import { Menu, Moon, Search, Sun, Volume2, VolumeX, X } from 'lucide-react'
-import { Dialog } from 'radix-ui'
+import { Menu, Moon, Search, Sun, Volume2, VolumeX } from 'lucide-react'
 import { usePathname, useSearchParams } from 'next/navigation'
 import { buttonClass } from '@/lib/button-class'
 import { cn } from '@/lib/cn'
@@ -13,6 +12,9 @@ import { notifyFilters } from '@/lib/use-filters'
 import { Link, NavLink } from './link'
 import { GitHubMark, LogoMark } from './logo'
 import { Button } from './ui'
+import { Kbd } from './ui/kbd'
+import { Separator } from './ui/separator'
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from './ui/sheet'
 
 const loadPalette = () => import('./search-palette')
 const SearchPalette = lazy(loadPalette)
@@ -73,28 +75,15 @@ function MobileMenu() {
   const pathname = usePathname()
   useEffect(() => setOpen(false), [pathname])
   return (
-    <Dialog.Root open={open} onOpenChange={setOpen}>
-      <Dialog.Trigger asChild>
+    <Sheet open={open} onOpenChange={setOpen}>
+      <SheetTrigger asChild>
         <Button variant="ghost" size="icon" className="-ml-2 lg:hidden" aria-label={t('Buka menu', 'Open menu')}>
           <Menu />
         </Button>
-      </Dialog.Trigger>
-      <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-black/65" />
-        <Dialog.Content
-          aria-describedby={undefined}
-          data-scroll
-          className="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] overflow-y-auto overscroll-contain border-r bg-background p-4 outline-none"
-        >
-          <div className="mb-4 flex items-center justify-between">
-            <Dialog.Title className="sr-only">Menu</Dialog.Title>
-            <Logo />
-            <Dialog.Close asChild>
-              <Button variant="ghost" size="icon" aria-label={t('Tutup menu', 'Close menu')}>
-                <X />
-              </Button>
-            </Dialog.Close>
-          </div>
+      </SheetTrigger>
+      <SheetContent side="left" closeLabel={t('Tutup menu', 'Close menu')} data-scroll aria-describedby={undefined} className="block w-72 max-w-[85vw] overflow-y-auto overscroll-contain p-4">
+          <SheetTitle className="sr-only">Menu</SheetTitle>
+          <Logo className="mb-4" />
           <nav aria-label={t('Halaman', 'Pages')} className="mb-6 grid gap-1">
             {nav.map((n) => (
               <NavLink key={n.to} to={n.to} onClick={() => setOpen(false)} className={(isActive) => cn('rounded-lg px-2.5 py-2 font-medium', isActive ? 'bg-primary text-primary-foreground' : 'hover:bg-muted')}>
@@ -105,9 +94,8 @@ function MobileMenu() {
           <Suspense fallback={null}>
             <TopicNav />
           </Suspense>
-        </Dialog.Content>
-      </Dialog.Portal>
-    </Dialog.Root>
+      </SheetContent>
+    </Sheet>
   )
 }
 
@@ -178,7 +166,7 @@ export function Layout({ children }: { children: ReactNode }) {
                 to={n.to}
                 className={(isActive) =>
                   cn(
-                    'rounded-full px-2 py-1.5 text-sm xl:px-3 font-medium transition-colors',
+                    'rounded-md px-2 py-1.5 text-sm xl:px-3 font-medium transition-colors',
                     isActive ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:bg-muted hover:text-foreground',
                   )
                 }
@@ -194,12 +182,13 @@ export function Layout({ children }: { children: ReactNode }) {
               onPointerEnter={() => preload(lang)}
               aria-label={t('Cari topik, istilah, dan sumber', 'Search topics, terms, and resources')}
               aria-keyshortcuts="Control+K Meta+K"
-              className="flex h-9 items-center gap-2 rounded-full bg-muted px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:w-52 lg:w-9 lg:justify-center lg:px-0 xl:w-52 xl:justify-start xl:px-3"
+              className="flex h-9 items-center gap-2 rounded-md border bg-muted/50 px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:w-52 lg:w-9 lg:justify-center lg:px-0 xl:w-52 xl:justify-start xl:px-3"
             >
               <Search className="size-4" />
               <span className="hidden flex-1 text-left sm:block lg:hidden xl:block">{t('Cari…', 'Search…')}</span>
-              <kbd className="hidden font-mono text-xs sm:block lg:hidden xl:block">Ctrl K</kbd>
+              <Kbd className="hidden sm:inline-flex lg:hidden xl:inline-flex">Ctrl K</Kbd>
             </button>
+            <Separator orientation="vertical" className="mx-1 h-5! max-sm:hidden" />
             <a href={site.repo} target="_blank" rel="noreferrer" aria-label={t('Kode sumber di GitHub', 'Source code on GitHub')} title="GitHub" className={buttonClass('ghost', 'icon')}>
               <GitHubMark />
             </a>

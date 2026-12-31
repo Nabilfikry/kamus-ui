@@ -1,13 +1,16 @@
 'use client'
-import { Suspense, useEffect, useId, useState, type CSSProperties } from 'react'
-import { BookOpen, RotateCcw, Undo2 } from 'lucide-react'
-import { Switch } from 'radix-ui'
+import { Suspense, useEffect, useId, useState } from 'react'
+import { BookOpen, Code2, RotateCcw, Sparkles, Undo2 } from 'lucide-react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { CodeBlock, CopyButton } from '@/components/code-block'
 import { defaultDevice, DevicePicker, DevicePreview, useDemo } from '@/components/demo'
 import { Link } from '@/components/link'
 import { PromptPanel } from '@/components/prompt-panel'
-import { Button, Chip, Select } from '@/components/ui'
+import { Button, Picker } from '@/components/ui'
+import { Slider } from '@/components/ui/slider'
+import { Switch } from '@/components/ui/switch'
+import { Card } from '@/components/ui/card'
+import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { buttonClass } from '@/lib/button-class'
 import { defaultsOf, packagesOf, readValues, toSnippet, type Control, type Value } from '@/lib/controls'
 import { useLang, useT } from '@/lib/i18n'
@@ -28,24 +31,15 @@ export function Playground(props: Props) {
   const mounted = useMounted()
   return (
       <div className="min-w-0 pt-6 pb-20 lg:pt-8">
-        <Select
+        <Picker
           aria-label={t('Pilih topik', 'Choose a topic')}
           value={topic.slug}
-          onChange={(e) => router.push(localPath(lang, `/playground/${e.target.value}`))}
-          className="mb-5 h-11 w-full lg:hidden"
-        >
-          {topicsByCategory.map((c) => (
-            <optgroup key={c.id} label={c.label[lang]}>
-              {c.topics
-                .filter((other) => other.hasControls)
-                .map((other) => (
-                  <option key={other.slug} value={other.slug}>
-                    {topicTitle(other, lang)}
-                  </option>
-                ))}
-            </optgroup>
-          ))}
-        </Select>
+          onChange={(v) => router.push(localPath(lang, `/playground/${v}`))}
+          options={topicsByCategory
+            .map((c) => ({ label: c.label[lang], options: c.topics.filter((other) => other.hasControls).map((other) => ({ value: other.slug, label: topicTitle(other, lang) })) }))
+            .filter((g) => g.options.length > 0)}
+          className="mb-5 h-11! w-full lg:hidden"
+        />
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h1 className="text-2xl font-semibold tracking-tight">{topicTitle(topic, lang)}</h1>
           <Link to={`/docs/${topic.slug}`} className={buttonClass('secondary', 'sm')}>
@@ -88,7 +82,7 @@ function Workbench({ topic, source, detail }: Props) {
       <div className="mt-3 w-fit">
         <DevicePicker value={device} onChange={setDevice} />
       </div>
-      <div className="mt-3 overflow-hidden rounded-2xl border bg-card md:grid md:grid-cols-[minmax(0,1fr)_17rem]">
+      <Card className="mt-3 block gap-0 overflow-hidden py-0 md:grid md:grid-cols-[minmax(0,1fr)_17rem]">
         <DevicePreview key={`${device}-${run}`} topic={topic} device={device} values={values} className="min-h-88 bg-background md:min-h-112" />
         <section aria-label={t('Properti', 'Properties')} className="flex flex-col border-t md:border-t-0 md:border-l">
           <div className="flex-1 space-y-5 p-5">
@@ -110,16 +104,18 @@ function Workbench({ topic, source, detail }: Props) {
             </Button>
           </div>
         </section>
-      </div>
+      </Card>
       <section aria-label={t('Kode dan prompt', 'Code and prompt')} className="mt-4 overflow-hidden rounded-2xl border bg-card">
-        <div role="group" aria-label={t('Isi panel', 'Panel content')} className="flex gap-1.5 border-b px-3 py-2">
-          <Chip active={tab === 'kode'} onClick={() => setTab('kode')}>
-            {t('Kode', 'Code')}
-          </Chip>
-          <Chip active={tab === 'prompt'} onClick={() => setTab('prompt')}>
-            {t('Prompt AI', 'AI prompt')}
-          </Chip>
-        </div>
+        <Tabs value={tab} onValueChange={(v) => setTab(v as typeof tab)} className="border-b px-3 py-2">
+          <TabsList aria-label={t('Isi panel', 'Panel content')}>
+            <TabsTrigger value="kode">
+              <Code2 /> {t('Kode', 'Code')}
+            </TabsTrigger>
+            <TabsTrigger value="prompt">
+              <Sparkles /> {t('Prompt AI', 'AI prompt')}
+            </TabsTrigger>
+          </TabsList>
+        </Tabs>
         {tab === 'prompt' ? (
           <PromptPanel detail={detail} controls={controls} values={values} code={code} />
         ) : (
@@ -155,16 +151,15 @@ function Field({ control, value, onChange }: { control: Control; value: Value; o
             {control.unit}
           </output>
         </div>
-        <input
+        <Slider
           id={id}
-          type="range"
+          aria-label={control.label}
           min={control.min}
           max={control.max}
           step={control.step}
-          value={value as number}
-          onChange={(e) => onChange(Number(e.target.value))}
-          style={{ '--fill': `${(((value as number) - control.min) / (control.max - control.min)) * 100}%` } as CSSProperties}
-          className="slider block w-full cursor-pointer"
+          value={[value as number]}
+          onValueChange={([next]) => onChange(next)}
+          className="py-1.5"
         />
       </div>
     )
@@ -172,16 +167,7 @@ function Field({ control, value, onChange }: { control: Control; value: Value; o
     return (
       <div>
         <div className="mb-2">{label}</div>
-        <Select
-          id={id}
-          value={value as string}
-          onChange={(e) => onChange(e.target.value)}
-          className="w-full"
-        >
-          {control.options.map((option) => (
-            <option key={option}>{option}</option>
-          ))}
-        </Select>
+        <Picker id={id} value={value as string} onChange={onChange} options={control.options.map((o) => ({ value: o, label: o }))} className="w-full" />
       </div>
     )
   if (control.type === 'color')
@@ -200,14 +186,7 @@ function Field({ control, value, onChange }: { control: Control; value: Value; o
   return (
     <div className="flex items-center justify-between">
       {label}
-      <Switch.Root
-        id={id}
-        checked={value as boolean}
-        onCheckedChange={onChange}
-        className="h-6 w-10 rounded-full bg-input p-0.5 transition-colors data-[state=checked]:bg-primary"
-      >
-        <Switch.Thumb className="block size-5 rounded-full bg-white transition-transform data-[state=checked]:translate-x-4" />
-      </Switch.Root>
+      <Switch id={id} checked={value as boolean} onCheckedChange={onChange} />
     </div>
   )
 }

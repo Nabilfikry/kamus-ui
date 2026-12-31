@@ -1,11 +1,15 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
-import { ChevronRight } from 'lucide-react'
+import { ChevronRight, Search } from 'lucide-react'
 import { useParams } from 'next/navigation'
 import { cn } from '@/lib/cn'
 import { useLang, useT } from '@/lib/i18n'
 import { categoriesByGroup, findTopic, topicTitle } from '@/lib/registry'
+import { CategoryIcon } from './category-icon'
 import { NavLink } from './link'
+import { Badge } from './ui/badge'
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from './ui/collapsible'
+import { InputGroup, InputGroupAddon, InputGroupInput } from './ui/input-group'
 
 type Props = { base?: '/docs' | '/playground' }
 
@@ -40,14 +44,12 @@ export function TopicNav({ base = '/docs' }: Props) {
 
   return (
     <nav ref={nav} aria-label={t('Topik', 'Topics')}>
-      <input
-        type="search"
-        value={filter}
-        onChange={(e) => setFilter(e.target.value)}
-        placeholder={t('Saring topik…', 'Filter topics…')}
-        aria-label={t('Saring topik di menu', 'Filter topics in the menu')}
-        className="mb-5 h-9 w-full rounded-full border border-input bg-transparent px-3.5 text-base placeholder:text-muted-foreground lg:text-sm"
-      />
+      <InputGroup className="mb-5">
+        <InputGroupAddon>
+          <Search />
+        </InputGroupAddon>
+        <InputGroupInput type="search" value={filter} onChange={(e) => setFilter(e.target.value)} placeholder={t('Saring topik…', 'Filter topics…')} aria-label={t('Saring topik di menu', 'Filter topics in the menu')} />
+      </InputGroup>
       <div className="space-y-5">
         {categoriesByGroup.map((group) => {
           const visible = group.categories
@@ -58,36 +60,30 @@ export function TopicNav({ base = '/docs' }: Props) {
               <div key={group.id}>
                 <p className="mb-1 px-2.5 text-xs text-muted-foreground">{group.label[lang]}</p>
                 {visible.map((category) => (
-                  <details
-                    key={category.id}
-                    open={q !== '' || opened.has(category.id)}
-                    // Saat disaring semua kategori dibuka paksa; itu bukan pilihan pengguna.
-                    onToggle={(e) => q === '' && toggle(category.id, e.currentTarget.open)}
-                    className="group/cat"
-                  >
-                    <summary className="flex cursor-pointer list-none items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-medium hover:bg-muted [&::-webkit-details-marker]:hidden">
+                  <Collapsible key={category.id} open={q !== '' || opened.has(category.id)} onOpenChange={(open) => q === '' && toggle(category.id, open)} className="group/cat">
+                    <CollapsibleTrigger className="flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm font-medium hover:bg-muted">
+                      <CategoryIcon id={category.id} className="size-4 shrink-0 text-muted-foreground" />
                       <span className="flex-1">{category.label[lang]}</span>
-                      <span className="text-xs text-muted-foreground tabular-nums">{category.topics.length}</span>
-                      <ChevronRight className="size-3.5 text-muted-foreground transition-transform group-open/cat:rotate-90" />
-                    </summary>
-                    <ul className="mt-0.5 mb-2 ml-3.5 border-l pl-1.5">
-                      {category.topics.map((topic) => (
-                        <li key={topic.slug}>
-                          <NavLink
-                            to={`${base}/${topic.slug}`}
-                            className={(isActive) =>
-                              cn(
-                                'block rounded-lg px-2.5 py-1 text-sm transition-colors',
-                                isActive ? 'bg-accent font-medium text-link' : 'text-muted-foreground hover:text-foreground',
-                              )
-                            }
-                          >
-                            {topicTitle(topic, lang)}
-                          </NavLink>
-                        </li>
-                      ))}
-                    </ul>
-                  </details>
+                      <Badge variant="secondary" className="tabular-nums">{category.topics.length}</Badge>
+                      <ChevronRight className="size-3.5 text-muted-foreground transition-transform group-data-[state=open]/cat:rotate-90" />
+                    </CollapsibleTrigger>
+                    <CollapsibleContent>
+                      <ul className="mt-0.5 mb-2 ml-4 border-l pl-2">
+                        {category.topics.map((topic) => (
+                          <li key={topic.slug}>
+                            <NavLink
+                              to={`${base}/${topic.slug}`}
+                              className={(isActive) =>
+                                cn('block rounded-md px-2 py-1.5 text-sm transition-colors', isActive ? 'bg-accent font-medium text-link' : 'text-muted-foreground hover:bg-muted hover:text-foreground')
+                              }
+                            >
+                              {topicTitle(topic, lang)}
+                            </NavLink>
+                          </li>
+                        ))}
+                      </ul>
+                    </CollapsibleContent>
+                  </Collapsible>
                 ))}
               </div>
             )

@@ -2,7 +2,7 @@
 import { useDeferredValue, useMemo } from 'react'
 import { Page } from '@/components/page'
 import { TopicCard } from '@/components/topic-card'
-import { Button, Chip, SearchField, Select } from '@/components/ui'
+import { Button, Chip, SearchField, Picker } from '@/components/ui'
 import { topicsByCategory } from '@/lib/registry'
 import { useLang, useT } from '@/lib/i18n'
 import { useSearch } from '@/lib/search'
@@ -36,20 +36,13 @@ export function Gallery() {
 
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <SearchField value={query} onChange={(v) => filters.set('q', v)} label={t('Saring topik…', 'Filter topics…')} />
-        <Select
+        <Picker
           aria-label={t('Kategori', 'Category')}
           value={category}
-          onChange={(e) => filters.set('kategori', e.target.value)}
-          className="h-10"
-        >
-          <option value="">{t('Semua kategori', 'All categories')}</option>
-          {topicsByCategory.map((c) => (
-            <option key={c.id} value={c.id}>
-              {c.label[lang]} ({c.topics.length})
-            </option>
-          ))}
-          <option value="tersimpan">{t('Tersimpan', 'Saved')} ({saved.length})</option>
-        </Select>
+          onChange={(v) => filters.set('kategori', v)}
+          options={[{ value: '', label: t('Semua kategori', 'All categories') }, ...topicsByCategory.map((c) => ({ value: c.id, label: `${c.label[lang]} (${c.topics.length})` }))]}
+          className="h-10!"
+        />
       </div>
 
       <div className="mt-5 space-y-2.5">

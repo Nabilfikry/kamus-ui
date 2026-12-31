@@ -1,11 +1,15 @@
 import { Fragment, type ReactNode } from 'react'
 import { ArrowLeft, ArrowRight, Check, ExternalLink, X } from 'lucide-react'
 import type { Metadata } from 'next'
+import { CategoryIcon } from '@/components/category-icon'
 import { DemoCard } from '@/components/demo-card'
 import { Link } from '@/components/link'
 import { PromptPanel } from '@/components/prompt-panel'
 import { TableOfContents } from '@/components/table-of-contents'
 import { BookmarkButton } from '@/components/ui'
+import { Badge } from '@/components/ui/badge'
+import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from '@/components/ui/breadcrumb'
+import { Separator } from '@/components/ui/separator'
 import { buttonClass } from '@/lib/button-class'
 import { cn } from '@/lib/cn'
 import { content, demoSource } from '@/lib/content'
@@ -86,36 +90,58 @@ function Doc({ lang, slug }: { lang: Lang; slug: string }) {
           ],
         }}
       />
-      <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_12rem] xl:gap-12">
-        <article className="mx-auto w-full max-w-3xl min-w-0 py-10">
-          <div className="flex items-start justify-between gap-4">
-            <div>
-              <Link to={`/kategori/${topic.category}`} className="text-sm text-link hover:underline">
-                {categoryLabel(topic.category, lang)}
-              </Link>
-              <h1 className="mt-1 text-3xl font-semibold tracking-tight">{title}</h1>
-            </div>
-            <div className="flex">
+      <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_13rem] xl:gap-10">
+        <article className="mx-auto w-full max-w-4xl min-w-0 py-8">
+          <Breadcrumb>
+            <BreadcrumbList>
+              <BreadcrumbItem>
+                <BreadcrumbLink asChild>
+                  <Link to="/docs">{t('Dokumentasi', 'Docs')}</Link>
+                </BreadcrumbLink>
+              </BreadcrumbItem>
+              <BreadcrumbSeparator />
+              <BreadcrumbItem>
+                <BreadcrumbLink asChild>
+                  <Link to={`/kategori/${topic.category}`}>
+                    <CategoryIcon id={topic.category} className="mr-1.5 inline size-3.5 align-[-2px]" />
+                    {categoryLabel(topic.category, lang)}
+                  </Link>
+                </BreadcrumbLink>
+              </BreadcrumbItem>
+              <BreadcrumbSeparator />
+              <BreadcrumbItem>
+                <BreadcrumbPage>{title}</BreadcrumbPage>
+              </BreadcrumbItem>
+            </BreadcrumbList>
+          </Breadcrumb>
+          <div className="mt-4 flex items-start justify-between gap-4">
+            <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h1>
+            <div className="flex gap-1">
               <BookmarkButton id={slug} name={title} />
               {previous && (
-                <Link to={`/docs/${previous.slug}`} className={buttonClass('ghost', 'icon')} aria-label={`${t('Sebelumnya', 'Previous')}: ${topicTitle(previous, lang)}`}>
+                <Link to={`/docs/${previous.slug}`} className={buttonClass('outline', 'icon')} aria-label={`${t('Sebelumnya', 'Previous')}: ${topicTitle(previous, lang)}`}>
                   <ArrowLeft />
                 </Link>
               )}
               {next && (
-                <Link to={`/docs/${next.slug}`} className={buttonClass('ghost', 'icon')} aria-label={`${t('Berikutnya', 'Next')}: ${topicTitle(next, lang)}`}>
+                <Link to={`/docs/${next.slug}`} className={buttonClass('outline', 'icon')} aria-label={`${t('Berikutnya', 'Next')}: ${topicTitle(next, lang)}`}>
                   <ArrowRight />
                 </Link>
               )}
             </div>
           </div>
-          <p className="mt-3 max-w-[60ch] text-lg leading-relaxed text-pretty text-muted-foreground">{summary}</p>
+          <p className="mt-3 max-w-[65ch] text-lg leading-relaxed text-pretty text-muted-foreground">{summary}</p>
           {aliases.length > 0 && (
-            <p className="mt-3 text-sm">
-              <span className="text-muted-foreground">{t('Disebut juga', 'Also called')} </span>
-              {aliases.join(', ')}
-            </p>
+            <div className="mt-4 flex flex-wrap items-center gap-1.5 text-sm">
+              <span className="mr-1 text-muted-foreground">{t('Disebut juga', 'Also called')}</span>
+              {aliases.map((alias) => (
+                <Badge key={alias} variant="secondary">
+                  {alias}
+                </Badge>
+              ))}
+            </div>
           )}
+          <Separator className="mt-6" />
 
           {topic.hasDemo && <DemoCard key={slug} topic={topic} detail={promptDetail} code={code} />}
 
@@ -190,6 +216,21 @@ function Doc({ lang, slug }: { lang: Lang; slug: string }) {
               </>
             )}
           </div>
+          <nav aria-label={t('Topik sebelumnya dan berikutnya', 'Previous and next topic')} className="mt-12 grid gap-3 sm:grid-cols-2">
+            {[previous, next].map(
+              (other, i) =>
+                other && (
+                  <Link key={other.slug} to={`/docs/${other.slug}`} className={cn('rounded-xl border bg-card p-4 transition-colors hover:border-input', i === 1 && 'text-right sm:col-start-2')}>
+                    <span className={cn('flex items-center gap-1.5 text-xs text-muted-foreground', i === 1 && 'justify-end')}>
+                      {i === 0 && <ArrowLeft className="size-3.5" />}
+                      {i === 0 ? t('Sebelumnya', 'Previous') : t('Berikutnya', 'Next')}
+                      {i === 1 && <ArrowRight className="size-3.5" />}
+                    </span>
+                    <span className="mt-1 block font-medium">{topicTitle(other, lang)}</span>
+                  </Link>
+                ),
+            )}
+          </nav>
         </article>
         <TableOfContents sections={sections} />
       </div>
