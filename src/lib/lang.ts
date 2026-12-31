@@ -9,7 +9,7 @@ export type Text = Record<Lang, string>
 export const translate = (lang: Lang) => (id: string, en: string) => (lang === 'en' ? en : id)
 
 const english: Record<string, string> = {
-  galeri: 'gallery', istilah: 'glossary', sumber: 'resources', prompt: 'prompts', suara: 'sounds', kategori: 'category', pratinjau: 'preview',
+  galeri: 'gallery', tren: 'trends', istilah: 'glossary', sumber: 'resources', prompt: 'prompts', suara: 'sounds', kategori: 'category', pratinjau: 'preview',
 }
 
 /** Alamat ditulis dalam bahasa Indonesia di seluruh kode, lalu diubah di sini untuk versi Inggris. */

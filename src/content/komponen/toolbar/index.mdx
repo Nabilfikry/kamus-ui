@@ -9,5 +9,23 @@ avoid: ["Navigasi antarhalaman", "Ikon asing tanpa keterangan"]
 a11y: ["Satu Tab masuk ke toolbar, lalu panah berpindah alat.", "Tombol nyala mati memakai aria-pressed."]
 libraries: ["Radix UI", "Base UI"]
 refs: [{"label": "WAI-ARIA APG: Toolbar", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/"}]
+en:
+  aliases: ["Action Bar","Formatting Toolbar","Floating Toolbar"]
+  summary: A row of tools for working on the open content.
+  keywords:
+    - toolbar
+    - bold and italic
+    - text formatting
+    - editor icons
+  use:
+    - Text or image editors
+    - Actions used again and again
+  avoid:
+    - Navigation between pages
+    - Unfamiliar icons without a label
+  a11y:
+    - One Tab enters the toolbar, then arrow keys move between tools.
+    - On and off buttons use aria-pressed.
+  body: Tools are grouped by function with thin dividers. The roving tabindex pattern saves keyboard users from pressing Tab a dozen times.
 ---
 Alat dikelompokkan menurut fungsi dan dipisah garis tipis. Pola roving tabindex membuat pengguna keyboard tidak perlu menekan Tab belasan kali.

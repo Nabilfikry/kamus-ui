@@ -95,9 +95,12 @@ interface Item {
 export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: boolean, events: StageEvents) {
   const host = canvas.parentElement!
   const renderer = new WebGLRenderer({ canvas, alpha: true, powerPreference: 'high-performance' })
+  // Sebagian GPU HP gagal mengompilasi shader tanpa melempar error; ditangkap di sini supaya gambar cadangan tampil.
+  let broken = false
+  renderer.debug.onShaderError = () => (broken = true)
   const scene = new Scene()
   const camera = new PerspectiveCamera(28, 1, 1, 60)
-  const target = new WebGLRenderTarget(1, 1, { samples: 4 })
+  const target = new WebGLRenderTarget(1, 1, { samples: matchMedia('(pointer: coarse)').matches ? 0 : 4 })
   const tints = Object.fromEntries((['blue', 'sky', 'ink', 'orange', 'teal', 'pink'] as const).map((t) => [t, { value: new Vector3() }])) as Record<Tint, { value: Vector3 }>
   const world: World = {
     bodies: [], center: new Vector3(), time: 0, grab: null,
@@ -320,6 +323,10 @@ export function createStage(canvas: HTMLCanvasElement, theme: Theme, still: bool
   // Susunan awal yang sudah tenang untuk pengguna yang mengurangi gerakan.
   if (still) for (let i = 0; i < 200; i++) advance(world, 0.05)
   draw()
+  if (broken) {
+    renderer.dispose()
+    throw new Error('Shader gagal dikompilasi')
+  }
   observer.observe(host)
 
   return {

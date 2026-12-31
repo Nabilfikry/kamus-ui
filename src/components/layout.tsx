@@ -27,6 +27,7 @@ export const useOpenSearch = () => useContext(SearchContext)
 const nav = [
   { to: '/docs', label: { id: 'Dokumentasi', en: 'Docs' } },
   { to: '/galeri', label: { id: 'Galeri', en: 'Gallery' } },
+  { to: '/tren', label: { id: 'Tren', en: 'Trends' } },
   { to: '/playground', label: { id: 'Playground', en: 'Playground' } },
   { to: '/istilah', label: { id: 'Istilah', en: 'Glossary' } },
   { to: '/sumber', label: { id: 'Sumber', en: 'Resources' } },
@@ -82,6 +83,7 @@ function MobileMenu() {
         <Dialog.Overlay className="fixed inset-0 z-50 bg-black/65" />
         <Dialog.Content
           aria-describedby={undefined}
+          data-scroll
           className="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] overflow-y-auto overscroll-contain border-r bg-background p-4 outline-none"
         >
           <div className="mb-4 flex items-center justify-between">
@@ -95,7 +97,7 @@ function MobileMenu() {
           </div>
           <nav aria-label={t('Halaman', 'Pages')} className="mb-6 grid gap-1">
             {nav.map((n) => (
-              <NavLink key={n.to} to={n.to} onClick={() => setOpen(false)} className="rounded-lg px-2.5 py-2 font-medium hover:bg-muted">
+              <NavLink key={n.to} to={n.to} onClick={() => setOpen(false)} className={(isActive) => cn('rounded-lg px-2.5 py-2 font-medium', isActive ? 'bg-primary text-primary-foreground' : 'hover:bg-muted')}>
                 {n.label[lang]}
               </NavLink>
             ))}
@@ -169,15 +171,15 @@ export function Layout({ children }: { children: ReactNode }) {
           <MobileMenu />
           {/* Di HP tempatnya dipakai tautan GitHub; logo tetap ada di menu dan kaki halaman. */}
           <Logo className="max-sm:hidden" />
-          <nav aria-label={t('Utama', 'Main')} className="ml-3 hidden items-center gap-1 lg:flex">
+          <nav aria-label={t('Utama', 'Main')} className="hidden items-center lg:flex xl:ml-3 xl:gap-1">
             {nav.map((n) => (
               <NavLink
                 key={n.to}
                 to={n.to}
                 className={(isActive) =>
                   cn(
-                    'rounded-full px-3 py-1.5 text-sm font-medium transition-colors hover:text-foreground',
-                    isActive ? 'bg-muted text-foreground' : 'text-muted-foreground',
+                    'rounded-full px-2 py-1.5 text-sm xl:px-3 font-medium transition-colors',
+                    isActive ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:bg-muted hover:text-foreground',
                   )
                 }
               >
@@ -192,11 +194,11 @@ export function Layout({ children }: { children: ReactNode }) {
               onPointerEnter={() => preload(lang)}
               aria-label={t('Cari topik, istilah, dan sumber', 'Search topics, terms, and resources')}
               aria-keyshortcuts="Control+K Meta+K"
-              className="flex h-9 items-center gap-2 rounded-full bg-muted px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:w-52 lg:w-36 xl:w-52"
+              className="flex h-9 items-center gap-2 rounded-full bg-muted px-3 text-sm text-muted-foreground transition-colors hover:text-foreground sm:w-52 lg:w-9 lg:justify-center lg:px-0 xl:w-52 xl:justify-start xl:px-3"
             >
               <Search className="size-4" />
-              <span className="hidden flex-1 text-left sm:block">{t('Cari…', 'Search…')}</span>
-              <kbd className="hidden font-mono text-xs sm:block">Ctrl K</kbd>
+              <span className="hidden flex-1 text-left sm:block lg:hidden xl:block">{t('Cari…', 'Search…')}</span>
+              <kbd className="hidden font-mono text-xs sm:block lg:hidden xl:block">Ctrl K</kbd>
             </button>
             <a href={site.repo} target="_blank" rel="noreferrer" aria-label={t('Kode sumber di GitHub', 'Source code on GitHub')} title="GitHub" className={buttonClass('ghost', 'icon')}>
               <GitHubMark />

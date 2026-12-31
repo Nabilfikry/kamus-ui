@@ -10,6 +10,29 @@ a11y: [Ganti gerakan dengan perubahan opasitas atau warna., Hindari kedipan lebi
 libraries: [CSS, Motion]
 related: [parallax, crossfade, focus-visible]
 refs: [{label: "MDN: prefers-reduced-motion", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion"}]
+en:
+  summary: Less movement for users who ask for it in their device settings.
+  keywords:
+    - dizzy
+    - nausea
+    - vestibular
+    - turn off animation
+    - motion sensitivity
+  use:
+    - Any site that uses animation
+    - Parallax and large movements
+  avoid:
+    - Removing all feedback until changes go unnoticed
+  a11y:
+    - Replace movement with a change in opacity or color.
+    - Avoid flashing more than three times per second.
+  body: |-
+    The setting is read with the `prefers-reduced-motion` media query. In Motion, wrap the app in `MotionConfig` and set `reducedMotion="user"`. Transforms are skipped while opacity keeps running.
+
+    This site follows your device setting. The demo above imitates it with a button.
+  aliases:
+    - prefers-reduced-motion
+    - Reduce Motion
 ---
 Pengaturan ini dibaca lewat media query `prefers-reduced-motion`. Di Motion, bungkus aplikasi dengan `MotionConfig` dan setel `reducedMotion="user"`. Transform akan dilewati, sedangkan opasitas tetap berjalan.
 

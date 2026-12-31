@@ -9,5 +9,23 @@ avoid: ["Pengaturan yang langsung berlaku, pakai switch", "Hanya boleh satu pili
 a11y: ["Kelompok dibungkus fieldset dengan legend.", "Area klik mencakup labelnya."]
 libraries: ["Radix UI", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Checkbox", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/"}]
+en:
+  aliases: ["Tick Box","Indeterminate Checkbox"]
+  summary: A tick box for choosing none, one, or many options.
+  keywords:
+    - tick
+    - select all
+    - agree
+    - checklist box
+  use:
+    - Choosing several things
+    - Agreeing to something before submitting
+  avoid:
+    - Settings that apply at once, use a switch
+    - Only one choice is allowed
+  a11y:
+    - The group is wrapped in a fieldset with a legend.
+    - The click area includes the label.
+  body: The indeterminate state appears when only some children are selected. It can only be set through JavaScript, not with an HTML attribute.
 ---
 Keadaan setengah (indeterminate) muncul ketika sebagian anak terpilih. Keadaan itu hanya bisa diatur lewat JavaScript, tidak lewat atribut HTML.

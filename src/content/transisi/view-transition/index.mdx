@@ -9,5 +9,19 @@ avoid: ["Browser lama tanpa cadangan"]
 a11y: ["Navigasi tetap berhasil tanpa animasi."]
 libraries: ["View Transitions API", "React", "Astro"]
 refs: [{"label": "MDN: View Transition API", "url": "https://developer.mozilla.org/docs/Web/API/View_Transition_API"}]
+en:
+  aliases: ["View Transitions API","Page Transition","Shared Element"]
+  summary: The browser's own animation when content or a page changes.
+  keywords:
+    - image moves to the detail page
+    - page transition
+  use:
+    - From a list to details
+    - Page changes
+  avoid:
+    - Old browsers without a fallback
+  a11y:
+    - Navigation still works without animation.
+  body: The browser captures the old and new states, then animates the difference. Elements with the same view-transition-name are treated as one object that moves.
 ---
 Browser memotret keadaan lama dan baru, lalu menganimasikan selisihnya. Elemen dengan view-transition-name yang sama dianggap benda yang sama dan berpindah tempat.

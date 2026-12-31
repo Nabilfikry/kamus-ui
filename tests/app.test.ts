@@ -21,6 +21,18 @@ describe('pencarian', () => {
   ])('"%s" menemukan %s di urutan pertama', (query, slug) => {
     expect(top(query, 1)).toEqual([slug])
   })
+  // Cerita dengan bahasa santai dan tidak lengkap.
+  it.each([
+    ['itu loh yang kalau kita pencet tombol terus muncul kotak di tengah layar', 'dialog'],
+    ['notif kecil di pojok yang nongol trus ilang sendiri', 'toast'],
+    ['tulisan yang keliatan kaya lagi diketik', 'typewriter'],
+    ['kotak abu abu kedip sebelum datanya muncul', 'skeleton'],
+    ['background burem kayak kaca gitu', 'glassmorphism'],
+    ['yg muter muter pas lagi loading', 'spinner-variants'],
+    ['gue lagi nyari tombol yang nempel di pojok kanan bawah', 'fab'],
+  ])('cerita "%s" menemukan %s di tiga teratas', (query, slug) => {
+    expect(top(query)).toContain(slug)
+  })
   it('mengembalikan kosong untuk kata acak', () => expect(searchTopics('zxqwvk')).toEqual([]))
   it('mengembalikan semua topik saat kosong', () => expect(searchTopics(' ')).toHaveLength(topics.length))
 })

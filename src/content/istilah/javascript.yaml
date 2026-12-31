@@ -1,442 +1,1063 @@
-- name: "Variable Scope"
-  aliases: ["Ruang Lingkup"]
-  definition: "Wilayah kode tempat sebuah variabel bisa dipakai."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Scope"
-- name: "Hoisting"
-  aliases: ["Pengangkatan Deklarasi"]
-  definition: "Deklarasi diproses sebelum kode dijalankan, sehingga fungsi bisa dipanggil sebelum ditulis."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Hoisting"
-- name: "Temporal Dead Zone"
-  aliases: ["TDZ"]
-  definition: "Rentang ketika variabel let atau const sudah ada tetapi belum boleh dibaca."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let"
-- name: "let dan const"
-  aliases: ["Deklarasi Modern"]
-  definition: "let untuk nilai yang berubah, const untuk nilai yang tidak diganti."
-- name: "var"
-  aliases: ["Deklarasi Lama"]
-  definition: "Deklarasi variabel dengan lingkup fungsi yang sering menimbulkan kejutan."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var"
-  replacedBy: "let dan const"
-- name: "Closure"
-  aliases: ["Penutupan"]
-  definition: "Fungsi yang tetap mengingat variabel di tempat ia dibuat."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Closure"
-  homonym: true
-- name: "Lexical Scope"
-  aliases: ["Static Scope"]
-  definition: "Lingkup variabel ditentukan oleh letak penulisan kode."
-- name: "Arrow Function"
-  aliases: ["() =>"]
-  definition: "Penulisan fungsi yang ringkas dan tidak memiliki this sendiri."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions"
-- name: "this"
-  aliases: ["Konteks Pemanggilan"]
-  definition: "Objek yang sedang menjalankan fungsi. Nilainya bergantung pada cara fungsi dipanggil."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this"
-- name: "Callback Function"
-  aliases: ["Fungsi Balik"]
-  definition: "Fungsi yang diserahkan ke fungsi lain untuk dijalankan nanti."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Callback_function"
-- name: "Higher-order Function"
-  aliases: ["HOF"]
-  definition: "Fungsi yang menerima atau mengembalikan fungsi."
-- name: "First-class Function"
-  aliases: ["Fungsi sebagai Nilai"]
-  definition: "Fungsi bisa disimpan dan dikirim seperti nilai lain."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function"
-- name: "Pure Function"
-  aliases: ["Fungsi Murni"]
-  definition: "Fungsi yang hasilnya hanya bergantung pada masukan dan tidak mengubah hal di luar."
-- name: "Side Effect"
-  aliases: ["Efek Samping"]
-  definition: "Perubahan di luar fungsi, misalnya mengirim data atau mengubah DOM."
-- name: "Immutability"
-  aliases: ["Tidak Berubah"]
-  definition: "Membuat salinan baru alih-alih mengubah data lama."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Immutable"
-- name: "Currying"
-  aliases: ["Fungsi Bertahap"]
-  definition: "Memecah fungsi banyak argumen menjadi rangkaian fungsi satu argumen."
-- name: "Function Composition"
-  aliases: ["pipe", "compose"]
-  definition: "Menggabungkan fungsi kecil sehingga hasil satu fungsi menjadi masukan fungsi berikutnya."
-- name: "Memoization"
-  aliases: ["Memoisasi"]
-  definition: "Menyimpan hasil perhitungan supaya tidak dihitung ulang untuk masukan yang sama."
-- name: "Recursion"
-  aliases: ["Rekursi"]
-  definition: "Fungsi yang memanggil dirinya sendiri sampai syarat berhenti terpenuhi."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Recursion"
-- name: "IIFE"
-  aliases: ["Immediately Invoked Function Expression"]
-  definition: "Fungsi yang langsung dijalankan setelah ditulis."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/IIFE"
-- name: "Prototype"
-  aliases: ["Prototype Chain"]
-  definition: "Objek yang menjadi sumber sifat bagi objek lain."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Prototype"
-- name: "Class"
-  aliases: ["ES6 Class"]
-  definition: "Cetakan untuk membuat objek dengan sifat dan metode yang sama."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes"
-- name: "Private Field"
-  aliases: ["#nama"]
-  definition: "Sifat class yang tidak bisa dibaca dari luar."
-- name: "Getter dan Setter"
-  aliases: ["get", "set"]
-  definition: "Metode yang dipakai seperti sifat biasa saat membaca atau menulis."
-- name: "Symbol"
-  aliases: ["Unique Key"]
-  definition: "Nilai unik yang sering dipakai sebagai kunci objek."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Symbol"
-- name: "Map dan Set"
-  aliases: ["Collection"]
-  definition: "Map menyimpan pasangan kunci dan nilai, Set menyimpan nilai tanpa duplikat."
-- name: "WeakMap"
-  aliases: ["WeakRef"]
-  definition: "Penyimpanan yang tidak menghalangi objek dibersihkan dari memori."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap"
-- name: "Destructuring"
-  aliases: ["Penguraian"]
-  definition: "Mengambil isi objek atau array langsung ke beberapa variabel."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring"
-- name: "Spread Syntax"
-  aliases: ["..."]
-  definition: "Menguraikan isi array atau objek ke tempat lain."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax"
-- name: "Rest Parameters"
-  aliases: ["...args"]
-  definition: "Mengumpulkan sisa argumen menjadi satu array."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters"
-- name: "Template Literal"
-  aliases: ["Backtick String"]
-  definition: "Teks dengan backtick yang bisa menyisipkan nilai."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals"
-- name: "Tagged Template"
-  aliases: ["css``", "gql``"]
-  definition: "Fungsi yang mengolah template literal."
-- name: "Optional Chaining"
-  aliases: ["?."]
-  definition: "Membaca sifat bertingkat tanpa galat saat salah satunya kosong."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining"
-- name: "Nullish Coalescing"
-  aliases: ["??"]
-  definition: "Memberi nilai cadangan hanya bila nilainya null atau undefined."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing"
-- name: "Truthy dan Falsy"
-  aliases: ["Nilai Benar Semu"]
-  definition: "Nilai yang dianggap benar atau salah ketika diperiksa."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Truthy"
-- name: "Strict Equality"
-  aliases: ["==="]
-  definition: "Membandingkan nilai dan tipe tanpa konversi."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality"
-- name: "Type Coercion"
-  aliases: ["Konversi Tipe Otomatis"]
-  definition: "JavaScript mengubah tipe nilai secara diam-diam saat dibutuhkan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion"
-- name: "Short-circuit Evaluation"
-  aliases: ["&& dan ||"]
-  definition: "Berhenti memeriksa ketika hasilnya sudah pasti."
-- name: "NaN"
-  aliases: ["Not a Number"]
-  definition: "Hasil perhitungan angka yang tidak sah."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/NaN"
-- name: "null dan undefined"
-  aliases: ["Nilai Kosong"]
-  definition: "null berarti sengaja kosong, sedangkan undefined berarti belum diberi nilai."
-- name: "BigInt"
-  aliases: ["Bilangan Besar"]
-  definition: "Tipe untuk bilangan bulat yang melebihi batas angka biasa."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/BigInt"
-- name: "Primitive"
-  aliases: ["Tipe Primitif"]
-  definition: "Nilai dasar seperti teks, angka, dan boolean yang disalin saat dipindahkan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Primitive"
-- name: "Reference Type"
-  aliases: ["Pass by Reference"]
-  definition: "Objek dan array yang dibagikan lewat acuan, bukan disalin."
-- name: "Shallow Copy"
-  aliases: ["Salinan Dangkal"]
-  definition: "Salinan yang isinya masih merujuk ke objek yang sama."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy"
-- name: "Deep Copy"
-  aliases: ["structuredClone"]
-  definition: "Salinan penuh sampai ke isi paling dalam."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Deep_copy"
-- name: "Garbage Collection"
-  aliases: ["GC"]
-  definition: "Pembersihan otomatis memori yang tidak lagi dipakai."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Garbage_collection"
-- name: "Memory Leak"
-  aliases: ["Kebocoran Memori"]
-  definition: "Memori yang tidak pernah dilepas, misalnya karena pendengar lupa dihapus."
-- name: "Iterator"
-  aliases: ["Iterable"]
-  definition: "Objek yang memberikan isinya satu per satu."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols"
-- name: "Generator"
-  aliases: ["function*", "yield"]
-  definition: "Fungsi yang bisa berhenti sementara dan dilanjutkan lagi."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator"
-- name: "Array Methods"
-  aliases: ["map", "filter", "reduce"]
-  definition: "Metode bawaan untuk mengubah, menyaring, dan meringkas array."
-- name: "Regular Expression"
-  aliases: ["Regex"]
-  definition: "Pola untuk mencari dan mengganti teks."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions"
-- name: "JSON"
-  aliases: ["JavaScript Object Notation"]
-  definition: "Format teks untuk bertukar data."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/JSON"
-- name: "Serialization"
-  aliases: ["Serialisasi"]
-  definition: "Mengubah data menjadi bentuk yang bisa disimpan atau dikirim."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Serialization"
-- name: "Promise"
-  aliases: ["Janji"]
-  definition: "Objek yang mewakili hasil pekerjaan yang belum selesai."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Promise"
-- name: "async/await"
-  aliases: ["Fungsi Asinkron"]
-  definition: "Menulis kode asinkron yang urutannya terbaca seperti kode biasa."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function"
-- name: "Top-level Await"
-  aliases: ["await di Modul"]
-  definition: "Memakai await langsung di modul tanpa fungsi pembungkus."
-- name: "Promise.all"
-  aliases: ["allSettled", "race", "any"]
-  definition: "Menunggu beberapa promise sekaligus dengan aturan yang berbeda."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all"
-- name: "Callback Hell"
-  aliases: ["Pyramid of Doom"]
-  definition: "Callback bertingkat yang sulit dibaca."
-  replacedBy: "async/await"
-- name: "Event Loop"
-  aliases: ["Perulangan Peristiwa"]
-  definition: "Mekanisme yang mengambil tugas dari antrean satu per satu setelah kode berjalan selesai."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model"
-- name: "Call Stack"
-  aliases: ["Tumpukan Panggilan"]
-  definition: "Daftar fungsi yang sedang berjalan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Call_stack"
-- name: "Microtask"
-  aliases: ["queueMicrotask"]
-  definition: "Tugas kecil yang dijalankan segera setelah kode saat ini, sebelum browser menggambar."
-- name: "Macrotask"
-  aliases: ["Task Queue", "setTimeout"]
-  definition: "Tugas biasa yang menunggu giliran di event loop."
-- name: "Main Thread"
-  aliases: ["Utas Utama"]
-  definition: "Tempat JavaScript, tata letak, dan sebagian besar gambar dikerjakan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Main_thread"
-- name: "Race Condition"
-  aliases: ["Balapan Permintaan"]
-  definition: "Hasil salah karena dua pekerjaan selesai dengan urutan yang tidak terduga."
-- name: "Debounce"
-  aliases: ["Tunda sampai Tenang"]
-  definition: "Menjalankan fungsi setelah peristiwa berhenti sejenak, misalnya saat mengetik."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Debounce"
-- name: "Throttle"
-  aliases: ["Batasi Frekuensi"]
-  definition: "Menjalankan fungsi paling banyak sekali dalam selang waktu tertentu."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Throttle"
-- name: "Polling"
-  aliases: ["Tanya Berkala"]
-  definition: "Memeriksa server berulang kali untuk melihat perubahan."
-- name: "Event-driven Programming"
-  aliases: ["Berbasis Peristiwa"]
-  definition: "Program berjalan sebagai tanggapan atas peristiwa."
-- name: "Observer Pattern"
-  aliases: ["Pub/Sub"]
-  definition: "Satu sumber memberi tahu banyak pendengar ketika ada perubahan."
-- name: "Singleton"
-  aliases: ["Satu Instans"]
-  definition: "Pola yang memastikan hanya ada satu objek untuk seluruh aplikasi."
-- name: "Factory Function"
-  aliases: ["Fungsi Pembuat"]
-  definition: "Fungsi yang mengembalikan objek baru."
-- name: "Dependency Injection"
-  aliases: ["DI"]
-  definition: "Kebutuhan sebuah bagian diberikan dari luar, bukan dibuat sendiri."
-- name: "Proxy"
-  aliases: ["Reactive Proxy"]
-  definition: "Objek pembungkus yang mencegat pembacaan dan penulisan."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy"
-- name: "Module"
-  aliases: ["ES Modules", "ESM"]
-  definition: "Berkas yang bisa mengekspor dan mengimpor bagian kode."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules"
-- name: "CommonJS"
-  aliases: ["require", "CJS"]
-  definition: "Sistem modul lama di Node.js."
-  replacedBy: "ES Modules"
-- name: "Dynamic Import"
-  aliases: ["import()"]
-  definition: "Memuat modul hanya ketika dibutuhkan."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import"
-- name: "Import Map"
-  aliases: ["Bare Specifier"]
-  definition: "Daftar yang memetakan nama modul ke alamat file di browser."
-- name: "Barrel File"
-  aliases: ["index.ts re-export"]
-  definition: "Berkas yang mengekspor ulang banyak modul. Praktis, tetapi bisa memperlambat build."
-- name: "Circular Dependency"
-  aliases: ["Impor Melingkar"]
-  definition: "Dua modul yang saling mengimpor."
-- name: "Strict Mode"
-  aliases: ["use strict"]
-  definition: "Mode yang menolak penulisan yang rawan salah."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Strict_mode"
-- name: "Polyfill"
-  aliases: ["Penambal Fitur"]
-  definition: "Kode yang menambahkan fitur baru ke browser lama."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Polyfill"
-- name: "Transpiler"
-  aliases: ["Babel", "SWC"]
-  definition: "Alat yang mengubah kode baru menjadi kode yang dipahami browser lama."
-- name: "ECMAScript"
-  aliases: ["ES6", "ES2015+"]
-  definition: "Standar resmi bahasa JavaScript."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/ECMAScript"
-- name: "TC39"
-  aliases: ["Proposal Stage"]
-  definition: "Komite yang membahas fitur baru JavaScript secara bertahap."
-- name: "Temporal API"
-  aliases: ["Date Pengganti"]
-  definition: "API tanggal dan waktu baru yang memahami zona waktu dan kalender."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal"
-- name: "Intl"
-  aliases: ["Internationalization API"]
-  definition: "API bawaan untuk memformat angka, tanggal, dan mata uang menurut bahasa."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl"
-- name: "Try Catch"
-  aliases: ["Error Handling"]
-  definition: "Menangkap galat supaya program tidak berhenti mendadak."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch"
-- name: "eval"
-  aliases: ["Menjalankan Teks"]
-  definition: "Menjalankan teks sebagai kode, yang berbahaya dan lambat."
-  url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval"
-  replacedBy: "Parser atau fungsi biasa"
-- name: "TypeScript"
-  aliases: ["TS"]
-  definition: "JavaScript dengan tipe yang diperiksa sebelum dijalankan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/TypeScript"
-- name: "Type Inference"
-  aliases: ["Inferensi Tipe"]
-  definition: "TypeScript menebak tipe dari nilai tanpa ditulis."
-- name: "Interface"
-  aliases: ["type vs interface"]
-  definition: "Bentuk yang harus dipenuhi sebuah objek di TypeScript."
-- name: "Union Type"
-  aliases: ["A atau B"]
-  definition: "Tipe yang boleh berupa salah satu dari beberapa pilihan."
-- name: "Intersection Type"
-  aliases: ["A dan B"]
-  definition: "Tipe yang menggabungkan semua sifat dari beberapa tipe."
-- name: "Generics"
-  aliases: ["<T>"]
-  definition: "Tipe yang menjadi parameter sehingga satu fungsi bisa dipakai untuk banyak tipe."
-- name: "Discriminated Union"
-  aliases: ["Tagged Union"]
-  definition: "Union yang setiap anggotanya punya penanda sehingga mudah dibedakan."
-- name: "Type Narrowing"
-  aliases: ["Type Guard"]
-  definition: "Mempersempit tipe setelah diperiksa dengan if."
-- name: "Type Assertion"
-  aliases: ["as"]
-  definition: "Memaksa TypeScript mempercayai tipe yang Anda sebutkan."
-- name: "Literal Type"
-  aliases: ["as const"]
-  definition: "Tipe yang hanya boleh berisi satu nilai tertentu."
-- name: "Utility Types"
-  aliases: ["Partial", "Pick", "Omit"]
-  definition: "Tipe bawaan untuk mengubah bentuk tipe lain."
-- name: "Mapped Type"
-  aliases: ["keyof"]
-  definition: "Membuat tipe baru dari setiap kunci tipe lain."
-- name: "Conditional Type"
-  aliases: ["infer"]
-  definition: "Tipe yang hasilnya bergantung pada syarat."
-- name: "satisfies"
-  aliases: ["satisfies Operator"]
-  definition: "Memeriksa kecocokan tipe tanpa menghilangkan rincian nilainya."
-- name: "any dan unknown"
-  aliases: ["Tipe Bebas"]
-  definition: "any mematikan pemeriksaan, sedangkan unknown memaksa Anda memeriksa dulu."
-- name: "Declaration File"
-  aliases: [".d.ts"]
-  definition: "Berkas yang hanya berisi tipe untuk kode JavaScript."
-- name: "Enum"
-  aliases: ["Enumerasi"]
-  definition: "Kumpulan nilai bernama. Banyak proyek kini memakai union teks sebagai gantinya."
-- name: "Schema Validation"
-  aliases: ["Zod", "Valibot"]
-  definition: "Memeriksa data saat program berjalan sekaligus menghasilkan tipenya."
-- name: "Asynchronous"
-  aliases: ["Asinkron"]
-  definition: "Pekerjaan yang berjalan tanpa menghentikan kode berikutnya."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Asynchronous"
-- name: "Synchronous"
-  aliases: ["Sinkron"]
-  definition: "Pekerjaan yang harus selesai sebelum baris berikutnya berjalan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Synchronous"
-- name: "Array"
-  aliases: ["Larik"]
-  definition: "Daftar nilai yang berurutan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Array"
-- name: "Object"
-  aliases: ["Objek"]
-  definition: "Kumpulan pasangan nama dan nilai."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Object"
-- name: "String"
-  aliases: ["Teks"]
-  definition: "Tipe data untuk tulisan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/String"
-- name: "Boolean"
-  aliases: ["Benar Salah"]
-  definition: "Tipe data yang hanya berisi true atau false."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Boolean"
-- name: "Argument dan Parameter"
-  aliases: ["Argumen"]
-  definition: "Parameter adalah nama di definisi fungsi, argumen adalah nilai yang dikirim."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Argument"
-- name: "Global Object"
-  aliases: ["window", "globalThis"]
-  definition: "Objek teratas yang bisa dibaca dari mana saja."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Global_object"
-- name: "Just-in-time Compilation"
-  aliases: ["JIT", "V8"]
-  definition: "Mesin JavaScript mengubah kode menjadi kode mesin saat berjalan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Just_In_Time_Compilation"
-- name: "Dynamic Typing"
-  aliases: ["Static Typing"]
-  definition: "Tipe diperiksa saat berjalan, bukan sebelumnya."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Dynamic_typing"
-- name: "Object-oriented Programming"
-  aliases: ["OOP"]
-  definition: "Cara menyusun program dari objek yang punya data dan perilaku."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/OOP"
-- name: "Encapsulation"
-  aliases: ["Pembungkusan"]
-  definition: "Menyembunyikan rincian di dalam satu bagian."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Encapsulation"
-- name: "Syntax Error"
-  aliases: ["Galat Penulisan"]
-  definition: "Kode tidak bisa dijalankan karena penulisannya salah."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Syntax_error"
-- name: "Camel Case"
-  aliases: ["kebab-case", "snake_case", "PascalCase"]
-  definition: "Gaya menulis nama tanpa spasi."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Camel_case"
-- name: "Node.js"
-  aliases: ["Deno", "Bun"]
-  definition: "Lingkungan untuk menjalankan JavaScript di luar browser."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Node.js"
-- name: "UUID"
-  aliases: ["Unique ID"]
-  definition: "Tanda pengenal acak yang hampir pasti unik."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/UUID"
+items:
+  - name: Variable Scope
+    aliases:
+      - Ruang Lingkup
+    definition: Wilayah kode tempat sebuah variabel bisa dipakai.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Scope
+    en:
+      definition: The area of code where a variable can be used.
+      aliases: []
+  - name: Hoisting
+    aliases:
+      - Pengangkatan Deklarasi
+    definition: Deklarasi diproses sebelum kode dijalankan, sehingga fungsi bisa dipanggil sebelum ditulis.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+    en:
+      definition: Declarations are processed before code runs, so a function can be called before it is written.
+      aliases: []
+  - name: Temporal Dead Zone
+    aliases:
+      - TDZ
+    definition: Rentang ketika variabel let atau const sudah ada tetapi belum boleh dibaca.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let
+    en:
+      definition: The span when a let or const variable exists but cannot be read yet.
+      aliases:
+        - TDZ
+  - name: let dan const
+    aliases:
+      - Deklarasi Modern
+    definition: let untuk nilai yang berubah, const untuk nilai yang tidak diganti.
+    en:
+      definition: let for values that change, const for values that are not reassigned.
+      aliases:
+        - Modern Declarations
+  - name: var
+    aliases:
+      - Deklarasi Lama
+    definition: Deklarasi variabel dengan lingkup fungsi yang sering menimbulkan kejutan.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var
+    replacedBy: let dan const
+    en:
+      definition: A variable declaration with function scope that often causes surprises.
+      aliases: []
+      replacedBy: let and const
+  - name: Closure
+    aliases:
+      - Penutupan
+    definition: Fungsi yang tetap mengingat variabel di tempat ia dibuat.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Closure
+    homonym: true
+    en:
+      definition: A function that still remembers the variables from where it was created.
+      aliases: []
+  - name: Lexical Scope
+    aliases:
+      - Static Scope
+    definition: Lingkup variabel ditentukan oleh letak penulisan kode.
+    en:
+      definition: A variable's scope is decided by where the code is written.
+      aliases:
+        - Static Scope
+  - name: Arrow Function
+    aliases:
+      - () =>
+    definition: Penulisan fungsi yang ringkas dan tidak memiliki this sendiri.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+    en:
+      definition: A short way to write functions that have no this of their own.
+      aliases:
+        - () =>
+  - name: this
+    aliases:
+      - Konteks Pemanggilan
+    definition: Objek yang sedang menjalankan fungsi. Nilainya bergantung pada cara fungsi dipanggil.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+    en:
+      definition: The object that is running a function. Its value depends on how the function is called.
+      aliases:
+        - Call Context
+  - name: Callback Function
+    aliases:
+      - Fungsi Balik
+    definition: Fungsi yang diserahkan ke fungsi lain untuk dijalankan nanti.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Callback_function
+    en:
+      definition: A function handed to another function to be run later.
+      aliases: []
+  - name: Higher-order Function
+    aliases:
+      - HOF
+    definition: Fungsi yang menerima atau mengembalikan fungsi.
+    en:
+      definition: A function that accepts or returns a function.
+      aliases:
+        - HOF
+  - name: First-class Function
+    aliases:
+      - Fungsi sebagai Nilai
+    definition: Fungsi bisa disimpan dan dikirim seperti nilai lain.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function
+    en:
+      definition: Functions can be stored and passed around like any other value.
+      aliases:
+        - Functions as Values
+  - name: Pure Function
+    aliases:
+      - Fungsi Murni
+    definition: Fungsi yang hasilnya hanya bergantung pada masukan dan tidak mengubah hal di luar.
+    en:
+      definition: A function whose result depends only on its input and that changes nothing outside.
+      aliases: []
+  - name: Side Effect
+    aliases:
+      - Efek Samping
+    definition: Perubahan di luar fungsi, misalnya mengirim data atau mengubah DOM.
+    en:
+      definition: A change outside a function, such as sending data or changing the DOM.
+      aliases: []
+  - name: Immutability
+    aliases:
+      - Tidak Berubah
+    definition: Membuat salinan baru alih-alih mengubah data lama.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Immutable
+    en:
+      definition: Making a new copy instead of changing old data.
+      aliases:
+        - Immutable
+  - name: Currying
+    aliases:
+      - Fungsi Bertahap
+    definition: Memecah fungsi banyak argumen menjadi rangkaian fungsi satu argumen.
+    en:
+      definition: Splitting a function with many arguments into a chain of one-argument functions.
+      aliases: []
+  - name: Function Composition
+    aliases:
+      - pipe
+      - compose
+    definition: Menggabungkan fungsi kecil sehingga hasil satu fungsi menjadi masukan fungsi berikutnya.
+    en:
+      definition: Combining small functions so the result of one becomes the input of the next.
+      aliases:
+        - pipe
+        - compose
+  - name: Memoization
+    aliases:
+      - Memoisasi
+    definition: Menyimpan hasil perhitungan supaya tidak dihitung ulang untuk masukan yang sama.
+    en:
+      definition: Storing a calculated result so it is not calculated again for the same input.
+      aliases: []
+  - name: Recursion
+    aliases:
+      - Rekursi
+    definition: Fungsi yang memanggil dirinya sendiri sampai syarat berhenti terpenuhi.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Recursion
+    en:
+      definition: A function that calls itself until a stopping condition is met.
+      aliases: []
+  - name: IIFE
+    aliases:
+      - Immediately Invoked Function Expression
+    definition: Fungsi yang langsung dijalankan setelah ditulis.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/IIFE
+    en:
+      definition: A function that runs as soon as it is written.
+      aliases:
+        - Immediately Invoked Function Expression
+  - name: Prototype
+    aliases:
+      - Prototype Chain
+    definition: Objek yang menjadi sumber sifat bagi objek lain.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Prototype
+    en:
+      definition: An object that is the source of properties for other objects.
+      aliases:
+        - Prototype Chain
+  - name: Class
+    aliases:
+      - ES6 Class
+    definition: Cetakan untuk membuat objek dengan sifat dan metode yang sama.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+    en:
+      definition: A template for creating objects with the same properties and methods.
+      aliases:
+        - ES6 Class
+  - name: Private Field
+    aliases:
+      - "#nama"
+    definition: Sifat class yang tidak bisa dibaca dari luar.
+    en:
+      definition: A class property that cannot be read from outside.
+      aliases:
+        - "#name"
+  - name: Getter dan Setter
+    aliases:
+      - get
+      - set
+    definition: Metode yang dipakai seperti sifat biasa saat membaca atau menulis.
+    en:
+      definition: Methods used like ordinary properties when reading or writing.
+      aliases:
+        - get
+        - set
+  - name: Symbol
+    aliases:
+      - Unique Key
+    definition: Nilai unik yang sering dipakai sebagai kunci objek.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Symbol
+    en:
+      definition: A unique value often used as an object key.
+      aliases:
+        - Unique Key
+  - name: Map dan Set
+    aliases:
+      - Collection
+    definition: Map menyimpan pasangan kunci dan nilai, Set menyimpan nilai tanpa duplikat.
+    en:
+      definition: Map stores pairs of keys and values, Set stores values without duplicates.
+      aliases:
+        - Collection
+  - name: WeakMap
+    aliases:
+      - WeakRef
+    definition: Penyimpanan yang tidak menghalangi objek dibersihkan dari memori.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap
+    en:
+      definition: Storage that does not prevent objects from being cleared from memory.
+      aliases:
+        - WeakRef
+  - name: Destructuring
+    aliases:
+      - Penguraian
+    definition: Mengambil isi objek atau array langsung ke beberapa variabel.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring
+    en:
+      definition: Taking the contents of an object or array straight into several variables.
+      aliases: []
+  - name: Spread Syntax
+    aliases:
+      - ...
+    definition: Menguraikan isi array atau objek ke tempat lain.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax
+    en:
+      definition: Spreads the contents of an array or object into another place.
+      aliases:
+        - ...
+  - name: Rest Parameters
+    aliases:
+      - ...args
+    definition: Mengumpulkan sisa argumen menjadi satu array.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters
+    en:
+      definition: Collects the remaining arguments into one array.
+      aliases:
+        - ...args
+  - name: Template Literal
+    aliases:
+      - Backtick String
+    definition: Teks dengan backtick yang bisa menyisipkan nilai.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+    en:
+      definition: Text in backticks that can include values.
+      aliases:
+        - Backtick String
+  - name: Tagged Template
+    aliases:
+      - css``
+      - gql``
+    definition: Fungsi yang mengolah template literal.
+    en:
+      definition: A function that processes a template literal.
+      aliases:
+        - css``
+        - gql``
+  - name: Optional Chaining
+    aliases:
+      - ?.
+    definition: Membaca sifat bertingkat tanpa galat saat salah satunya kosong.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining
+    en:
+      definition: Reads nested properties without an error when one of them is empty.
+      aliases:
+        - ?.
+  - name: Nullish Coalescing
+    aliases:
+      - ??
+    definition: Memberi nilai cadangan hanya bila nilainya null atau undefined.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing
+    en:
+      definition: Gives a fallback value only when the value is null or undefined.
+      aliases:
+        - ??
+  - name: Truthy dan Falsy
+    aliases:
+      - Nilai Benar Semu
+    definition: Nilai yang dianggap benar atau salah ketika diperiksa.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Truthy
+    en:
+      definition: Values treated as true or false when they are checked.
+      aliases: []
+  - name: Strict Equality
+    aliases:
+      - ===
+    definition: Membandingkan nilai dan tipe tanpa konversi.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality
+    en:
+      definition: Compares value and type without conversion.
+      aliases:
+        - ===
+  - name: Type Coercion
+    aliases:
+      - Konversi Tipe Otomatis
+    definition: JavaScript mengubah tipe nilai secara diam-diam saat dibutuhkan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Type_coercion
+    en:
+      definition: JavaScript silently changes the type of a value when needed.
+      aliases: []
+  - name: Short-circuit Evaluation
+    aliases:
+      - "&& dan ||"
+    definition: Berhenti memeriksa ketika hasilnya sudah pasti.
+    en:
+      definition: Stops checking once the result is certain.
+      aliases:
+        - "&& and ||"
+  - name: NaN
+    aliases:
+      - Not a Number
+    definition: Hasil perhitungan angka yang tidak sah.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/NaN
+    en:
+      definition: The result of an invalid number calculation.
+      aliases:
+        - Not a Number
+  - name: null dan undefined
+    aliases:
+      - Nilai Kosong
+    definition: null berarti sengaja kosong, sedangkan undefined berarti belum diberi nilai.
+    en:
+      definition: null means empty on purpose, while undefined means no value has been given yet.
+      aliases:
+        - Empty Values
+  - name: BigInt
+    aliases:
+      - Bilangan Besar
+    definition: Tipe untuk bilangan bulat yang melebihi batas angka biasa.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/BigInt
+    en:
+      definition: A type for whole numbers beyond the normal number limit.
+      aliases:
+        - Large Integers
+  - name: Primitive
+    aliases:
+      - Tipe Primitif
+    definition: Nilai dasar seperti teks, angka, dan boolean yang disalin saat dipindahkan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Primitive
+    en:
+      definition: A basic value such as text, a number, or a boolean that is copied when passed.
+      aliases:
+        - Primitive Type
+  - name: Reference Type
+    aliases:
+      - Pass by Reference
+    definition: Objek dan array yang dibagikan lewat acuan, bukan disalin.
+    en:
+      definition: Objects and arrays that are shared by reference instead of copied.
+      aliases:
+        - Pass by Reference
+  - name: Shallow Copy
+    aliases:
+      - Salinan Dangkal
+    definition: Salinan yang isinya masih merujuk ke objek yang sama.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Shallow_copy
+    en:
+      definition: A copy whose contents still point to the same objects.
+      aliases: []
+  - name: Deep Copy
+    aliases:
+      - structuredClone
+    definition: Salinan penuh sampai ke isi paling dalam.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Deep_copy
+    en:
+      definition: A full copy down to the deepest contents.
+      aliases:
+        - structuredClone
+  - name: Garbage Collection
+    aliases:
+      - GC
+    definition: Pembersihan otomatis memori yang tidak lagi dipakai.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Garbage_collection
+    en:
+      definition: Automatic cleanup of memory that is no longer used.
+      aliases:
+        - GC
+  - name: Memory Leak
+    aliases:
+      - Kebocoran Memori
+    definition: Memori yang tidak pernah dilepas, misalnya karena pendengar lupa dihapus.
+    en:
+      definition: Memory that is never released, for example because a listener was not removed.
+      aliases: []
+  - name: Iterator
+    aliases:
+      - Iterable
+    definition: Objek yang memberikan isinya satu per satu.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols
+    en:
+      definition: An object that gives out its contents one at a time.
+      aliases:
+        - Iterable
+  - name: Generator
+    aliases:
+      - function*
+      - yield
+    definition: Fungsi yang bisa berhenti sementara dan dilanjutkan lagi.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator
+    en:
+      definition: A function that can pause and continue later.
+      aliases:
+        - function*
+        - yield
+  - name: Array Methods
+    aliases:
+      - map
+      - filter
+      - reduce
+    definition: Metode bawaan untuk mengubah, menyaring, dan meringkas array.
+    en:
+      definition: Built-in methods for transforming, filtering, and summarizing arrays.
+      aliases:
+        - map
+        - filter
+        - reduce
+  - name: Regular Expression
+    aliases:
+      - Regex
+    definition: Pola untuk mencari dan mengganti teks.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions
+    en:
+      definition: A pattern for finding and replacing text.
+      aliases:
+        - Regex
+  - name: JSON
+    aliases:
+      - JavaScript Object Notation
+    definition: Format teks untuk bertukar data.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/JSON
+    en:
+      definition: A text format for exchanging data.
+      aliases:
+        - JavaScript Object Notation
+  - name: Serialization
+    aliases:
+      - Serialisasi
+    definition: Mengubah data menjadi bentuk yang bisa disimpan atau dikirim.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Serialization
+    en:
+      definition: Turning data into a form that can be stored or sent.
+      aliases: []
+  - name: Promise
+    aliases:
+      - Janji
+    definition: Objek yang mewakili hasil pekerjaan yang belum selesai.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Promise
+    en:
+      definition: An object that represents the result of unfinished work.
+      aliases: []
+  - name: async/await
+    aliases:
+      - Fungsi Asinkron
+    definition: Menulis kode asinkron yang urutannya terbaca seperti kode biasa.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+    en:
+      definition: Writing asynchronous code that reads in order like ordinary code.
+      aliases:
+        - Async Function
+  - name: Top-level Await
+    aliases:
+      - await di Modul
+    definition: Memakai await langsung di modul tanpa fungsi pembungkus.
+    en:
+      definition: Using await directly in a module without a wrapping function.
+      aliases: []
+  - name: Promise.all
+    aliases:
+      - allSettled
+      - race
+      - any
+    definition: Menunggu beberapa promise sekaligus dengan aturan yang berbeda.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
+    en:
+      definition: Waiting for several promises at once with different rules.
+      aliases:
+        - allSettled
+        - race
+        - any
+  - name: Callback Hell
+    aliases:
+      - Pyramid of Doom
+    definition: Callback bertingkat yang sulit dibaca.
+    replacedBy: async/await
+    en:
+      definition: Nested callbacks that are hard to read.
+      replacedBy: async/await
+      aliases:
+        - Pyramid of Doom
+  - name: Event Loop
+    aliases:
+      - Perulangan Peristiwa
+    definition: Mekanisme yang mengambil tugas dari antrean satu per satu setelah kode berjalan selesai.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model
+    en:
+      definition: The mechanism that takes tasks from a queue one by one after the running code finishes.
+      aliases: []
+  - name: Call Stack
+    aliases:
+      - Tumpukan Panggilan
+    definition: Daftar fungsi yang sedang berjalan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Call_stack
+    en:
+      definition: The list of functions that are currently running.
+      aliases: []
+  - name: Microtask
+    aliases:
+      - queueMicrotask
+    definition: Tugas kecil yang dijalankan segera setelah kode saat ini, sebelum browser menggambar.
+    en:
+      definition: A small task that runs right after the current code, before the browser paints.
+      aliases:
+        - queueMicrotask
+  - name: Macrotask
+    aliases:
+      - Task Queue
+      - setTimeout
+    definition: Tugas biasa yang menunggu giliran di event loop.
+    en:
+      definition: An ordinary task that waits its turn in the event loop.
+      aliases:
+        - Task Queue
+        - setTimeout
+  - name: Main Thread
+    aliases:
+      - Utas Utama
+    definition: Tempat JavaScript, tata letak, dan sebagian besar gambar dikerjakan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Main_thread
+    en:
+      definition: Where JavaScript, layout, and most painting happen.
+      aliases: []
+  - name: Race Condition
+    aliases:
+      - Balapan Permintaan
+    definition: Hasil salah karena dua pekerjaan selesai dengan urutan yang tidak terduga.
+    en:
+      definition: A wrong result because two tasks finish in an unexpected order.
+      aliases: []
+  - name: Debounce
+    aliases:
+      - Tunda sampai Tenang
+    definition: Menjalankan fungsi setelah peristiwa berhenti sejenak, misalnya saat mengetik.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Debounce
+    en:
+      definition: Running a function after an event has paused for a moment, for example while typing.
+      aliases: []
+  - name: Throttle
+    aliases:
+      - Batasi Frekuensi
+    definition: Menjalankan fungsi paling banyak sekali dalam selang waktu tertentu.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Throttle
+    en:
+      definition: Running a function at most once in a certain interval.
+      aliases: []
+  - name: Polling
+    aliases:
+      - Tanya Berkala
+    definition: Memeriksa server berulang kali untuk melihat perubahan.
+    en:
+      definition: Checking the server again and again for changes.
+      aliases: []
+  - name: Event-driven Programming
+    aliases:
+      - Berbasis Peristiwa
+    definition: Program berjalan sebagai tanggapan atas peristiwa.
+    en:
+      definition: A program that runs in response to events.
+      aliases: []
+  - name: Observer Pattern
+    aliases:
+      - Pub/Sub
+    definition: Satu sumber memberi tahu banyak pendengar ketika ada perubahan.
+    en:
+      definition: One source notifies many listeners when something changes.
+      aliases:
+        - Pub/Sub
+  - name: Singleton
+    aliases:
+      - Satu Instans
+    definition: Pola yang memastikan hanya ada satu objek untuk seluruh aplikasi.
+    en:
+      definition: A pattern that makes sure only one object exists for the whole app.
+      aliases:
+        - Single Instance
+  - name: Factory Function
+    aliases:
+      - Fungsi Pembuat
+    definition: Fungsi yang mengembalikan objek baru.
+    en:
+      definition: A function that returns a new object.
+      aliases: []
+  - name: Dependency Injection
+    aliases:
+      - DI
+    definition: Kebutuhan sebuah bagian diberikan dari luar, bukan dibuat sendiri.
+    en:
+      definition: What a part needs is given from outside instead of being created by itself.
+      aliases:
+        - DI
+  - name: Proxy
+    aliases:
+      - Reactive Proxy
+    definition: Objek pembungkus yang mencegat pembacaan dan penulisan.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy
+    en:
+      definition: A wrapper object that intercepts reads and writes.
+      aliases:
+        - Reactive Proxy
+  - name: Module
+    aliases:
+      - ES Modules
+      - ESM
+    definition: Berkas yang bisa mengekspor dan mengimpor bagian kode.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+    en:
+      definition: A file that can export and import pieces of code.
+      aliases:
+        - ES Modules
+        - ESM
+  - name: CommonJS
+    aliases:
+      - require
+      - CJS
+    definition: Sistem modul lama di Node.js.
+    replacedBy: ES Modules
+    en:
+      definition: The old module system in Node.js.
+      replacedBy: ES Modules
+      aliases:
+        - require
+        - CJS
+  - name: Dynamic Import
+    aliases:
+      - import()
+    definition: Memuat modul hanya ketika dibutuhkan.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import
+    en:
+      definition: Loading a module only when it is needed.
+      aliases:
+        - import()
+  - name: Import Map
+    aliases:
+      - Bare Specifier
+    definition: Daftar yang memetakan nama modul ke alamat file di browser.
+    en:
+      definition: A list that maps module names to file addresses in the browser.
+      aliases:
+        - Bare Specifier
+  - name: Barrel File
+    aliases:
+      - index.ts re-export
+    definition: Berkas yang mengekspor ulang banyak modul. Praktis, tetapi bisa memperlambat build.
+    en:
+      definition: A file that re-exports many modules. Handy, but it can slow down the build.
+      aliases:
+        - index.ts re-export
+  - name: Circular Dependency
+    aliases:
+      - Impor Melingkar
+    definition: Dua modul yang saling mengimpor.
+    en:
+      definition: Two modules that import each other.
+      aliases:
+        - Circular Import
+  - name: Strict Mode
+    aliases:
+      - use strict
+    definition: Mode yang menolak penulisan yang rawan salah.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Strict_mode
+    en:
+      definition: A mode that rejects code patterns that easily go wrong.
+      aliases:
+        - use strict
+  - name: Polyfill
+    aliases:
+      - Penambal Fitur
+    definition: Kode yang menambahkan fitur baru ke browser lama.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Polyfill
+    en:
+      definition: Code that adds a new feature to old browsers.
+      aliases: []
+  - name: Transpiler
+    aliases:
+      - Babel
+      - SWC
+    definition: Alat yang mengubah kode baru menjadi kode yang dipahami browser lama.
+    en:
+      definition: A tool that turns new code into code that old browsers understand.
+      aliases:
+        - Babel
+        - SWC
+  - name: ECMAScript
+    aliases:
+      - ES6
+      - ES2015+
+    definition: Standar resmi bahasa JavaScript.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/ECMAScript
+    en:
+      definition: The official standard of the JavaScript language.
+      aliases:
+        - ES6
+        - ES2015+
+  - name: TC39
+    aliases:
+      - Proposal Stage
+    definition: Komite yang membahas fitur baru JavaScript secara bertahap.
+    en:
+      definition: The committee that discusses new JavaScript features in stages.
+      aliases:
+        - Proposal Stage
+  - name: Temporal API
+    aliases:
+      - Date Pengganti
+    definition: API tanggal dan waktu baru yang memahami zona waktu dan kalender.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal
+    en:
+      definition: A new date and time API that understands time zones and calendars.
+      aliases:
+        - Date Replacement
+  - name: Intl
+    aliases:
+      - Internationalization API
+    definition: API bawaan untuk memformat angka, tanggal, dan mata uang menurut bahasa.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl
+    en:
+      definition: A built-in API for formatting numbers, dates, and currency by language.
+      aliases:
+        - Internationalization API
+  - name: Try Catch
+    aliases:
+      - Error Handling
+    definition: Menangkap galat supaya program tidak berhenti mendadak.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+    en:
+      definition: Catches errors so the program does not stop suddenly.
+      aliases:
+        - Error Handling
+  - name: eval
+    aliases:
+      - Menjalankan Teks
+    definition: Menjalankan teks sebagai kode, yang berbahaya dan lambat.
+    url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval
+    replacedBy: Parser atau fungsi biasa
+    en:
+      definition: Runs text as code, which is dangerous and slow.
+      aliases: []
+      replacedBy: A parser or an ordinary function
+  - name: TypeScript
+    aliases:
+      - TS
+    definition: JavaScript dengan tipe yang diperiksa sebelum dijalankan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/TypeScript
+    en:
+      definition: JavaScript with types that are checked before it runs.
+      aliases:
+        - TS
+  - name: Type Inference
+    aliases:
+      - Inferensi Tipe
+    definition: TypeScript menebak tipe dari nilai tanpa ditulis.
+    en:
+      definition: TypeScript works out a type from a value without it being written.
+      aliases: []
+  - name: Interface
+    aliases:
+      - type vs interface
+    definition: Bentuk yang harus dipenuhi sebuah objek di TypeScript.
+    en:
+      definition: The shape an object must follow in TypeScript.
+      aliases:
+        - type vs interface
+  - name: Union Type
+    aliases:
+      - A atau B
+    definition: Tipe yang boleh berupa salah satu dari beberapa pilihan.
+    en:
+      definition: A type that may be one of several options.
+      aliases:
+        - A or B
+  - name: Intersection Type
+    aliases:
+      - A dan B
+    definition: Tipe yang menggabungkan semua sifat dari beberapa tipe.
+    en:
+      definition: A type that combines all the properties of several types.
+      aliases:
+        - A and B
+  - name: Generics
+    aliases:
+      - <T>
+    definition: Tipe yang menjadi parameter sehingga satu fungsi bisa dipakai untuk banyak tipe.
+    en:
+      definition: Types that act as parameters so one function can be used for many types.
+      aliases:
+        - <T>
+  - name: Discriminated Union
+    aliases:
+      - Tagged Union
+    definition: Union yang setiap anggotanya punya penanda sehingga mudah dibedakan.
+    en:
+      definition: A union whose members each have a marker so they are easy to tell apart.
+      aliases:
+        - Tagged Union
+  - name: Type Narrowing
+    aliases:
+      - Type Guard
+    definition: Mempersempit tipe setelah diperiksa dengan if.
+    en:
+      definition: Narrowing a type after checking it with an if.
+      aliases:
+        - Type Guard
+  - name: Type Assertion
+    aliases:
+      - as
+    definition: Memaksa TypeScript mempercayai tipe yang Anda sebutkan.
+    en:
+      definition: Making TypeScript trust the type you state.
+      aliases:
+        - as
+  - name: Literal Type
+    aliases:
+      - as const
+    definition: Tipe yang hanya boleh berisi satu nilai tertentu.
+    en:
+      definition: A type that may only hold one specific value.
+      aliases:
+        - as const
+  - name: Utility Types
+    aliases:
+      - Partial
+      - Pick
+      - Omit
+    definition: Tipe bawaan untuk mengubah bentuk tipe lain.
+    en:
+      definition: Built-in types for changing the shape of other types.
+      aliases:
+        - Partial
+        - Pick
+        - Omit
+  - name: Mapped Type
+    aliases:
+      - keyof
+    definition: Membuat tipe baru dari setiap kunci tipe lain.
+    en:
+      definition: Creates a new type from every key of another type.
+      aliases:
+        - keyof
+  - name: Conditional Type
+    aliases:
+      - infer
+    definition: Tipe yang hasilnya bergantung pada syarat.
+    en:
+      definition: A type whose result depends on a condition.
+      aliases:
+        - infer
+  - name: satisfies
+    aliases:
+      - satisfies Operator
+    definition: Memeriksa kecocokan tipe tanpa menghilangkan rincian nilainya.
+    en:
+      definition: Checks that a type matches without losing the details of the value.
+      aliases:
+        - satisfies Operator
+  - name: any dan unknown
+    aliases:
+      - Tipe Bebas
+    definition: any mematikan pemeriksaan, sedangkan unknown memaksa Anda memeriksa dulu.
+    en:
+      definition: any turns checking off, while unknown makes you check first.
+      aliases: []
+  - name: Declaration File
+    aliases:
+      - .d.ts
+    definition: Berkas yang hanya berisi tipe untuk kode JavaScript.
+    en:
+      definition: A file that only holds types for JavaScript code.
+      aliases:
+        - .d.ts
+  - name: Enum
+    aliases:
+      - Enumerasi
+    definition: Kumpulan nilai bernama. Banyak proyek kini memakai union teks sebagai gantinya.
+    en:
+      definition: A set of named values. Many projects now use a union of strings instead.
+      aliases:
+        - Enumeration
+  - name: Schema Validation
+    aliases:
+      - Zod
+      - Valibot
+    definition: Memeriksa data saat program berjalan sekaligus menghasilkan tipenya.
+    en:
+      definition: Checks data while the program runs and produces its types too.
+      aliases:
+        - Zod
+        - Valibot
+  - name: Asynchronous
+    aliases:
+      - Asinkron
+    definition: Pekerjaan yang berjalan tanpa menghentikan kode berikutnya.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Asynchronous
+    en:
+      definition: Work that runs without stopping the code after it.
+      aliases:
+        - Async
+  - name: Synchronous
+    aliases:
+      - Sinkron
+    definition: Pekerjaan yang harus selesai sebelum baris berikutnya berjalan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Synchronous
+    en:
+      definition: Work that must finish before the next line runs.
+      aliases:
+        - Sync
+  - name: Array
+    aliases:
+      - Larik
+    definition: Daftar nilai yang berurutan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Array
+    en:
+      definition: An ordered list of values.
+      aliases: []
+  - name: Object
+    aliases:
+      - Objek
+    definition: Kumpulan pasangan nama dan nilai.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Object
+    en:
+      definition: A collection of name and value pairs.
+      aliases: []
+  - name: String
+    aliases:
+      - Teks
+    definition: Tipe data untuk tulisan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/String
+    en:
+      definition: The data type for text.
+      aliases:
+        - Text
+  - name: Boolean
+    aliases:
+      - Benar Salah
+    definition: Tipe data yang hanya berisi true atau false.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Boolean
+    en:
+      definition: A data type that only holds true or false.
+      aliases:
+        - True or False
+  - name: Argument dan Parameter
+    aliases:
+      - Argumen
+    definition: Parameter adalah nama di definisi fungsi, argumen adalah nilai yang dikirim.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Argument
+    en:
+      definition: A parameter is the name in a function's definition, an argument is the value that is passed.
+      aliases: []
+  - name: Global Object
+    aliases:
+      - window
+      - globalThis
+    definition: Objek teratas yang bisa dibaca dari mana saja.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Global_object
+    en:
+      definition: The top object that can be read from anywhere.
+      aliases:
+        - window
+        - globalThis
+  - name: Just-in-time Compilation
+    aliases:
+      - JIT
+      - V8
+    definition: Mesin JavaScript mengubah kode menjadi kode mesin saat berjalan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Just_In_Time_Compilation
+    en:
+      definition: The JavaScript engine turns code into machine code while it runs.
+      aliases:
+        - JIT
+        - V8
+  - name: Dynamic Typing
+    aliases:
+      - Static Typing
+    definition: Tipe diperiksa saat berjalan, bukan sebelumnya.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Dynamic_typing
+    en:
+      definition: Types are checked while running, not beforehand.
+      aliases:
+        - Static Typing
+  - name: Object-oriented Programming
+    aliases:
+      - OOP
+    definition: Cara menyusun program dari objek yang punya data dan perilaku.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/OOP
+    en:
+      definition: A way to build programs from objects that have data and behavior.
+      aliases:
+        - OOP
+  - name: Encapsulation
+    aliases:
+      - Pembungkusan
+    definition: Menyembunyikan rincian di dalam satu bagian.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Encapsulation
+    en:
+      definition: Hiding details inside one part.
+      aliases: []
+  - name: Syntax Error
+    aliases:
+      - Galat Penulisan
+    definition: Kode tidak bisa dijalankan karena penulisannya salah.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Syntax_error
+    en:
+      definition: Code cannot run because it is written incorrectly.
+      aliases: []
+  - name: Camel Case
+    aliases:
+      - kebab-case
+      - snake_case
+      - PascalCase
+    definition: Gaya menulis nama tanpa spasi.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Camel_case
+    en:
+      definition: Styles of writing names without spaces.
+      aliases:
+        - kebab-case
+        - snake_case
+        - PascalCase
+  - name: Node.js
+    aliases:
+      - Deno
+      - Bun
+    definition: Lingkungan untuk menjalankan JavaScript di luar browser.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Node.js
+    en:
+      definition: An environment for running JavaScript outside the browser.
+      aliases:
+        - Deno
+        - Bun
+  - name: UUID
+    aliases:
+      - Unique ID
+    definition: Tanda pengenal acak yang hampir pasti unik.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/UUID
+    en:
+      definition: A random identifier that is almost certainly unique.
+      aliases:
+        - Unique ID

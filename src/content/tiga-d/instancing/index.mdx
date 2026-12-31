@@ -9,5 +9,19 @@ use: ["Rumput, kerumunan, dan visualisasi data"]
 avoid: ["Benda yang semuanya berbeda bentuk"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["Three.js", "React Three Fiber", "drei"]
+en:
+  aliases: ["InstancedMesh","GPU Instancing","Mass Rendering"]
+  summary: Thousands of similar objects drawn with one command.
+  keywords:
+    - thousands of boxes
+    - many light objects
+  use:
+    - Grass, crowds, and data visualization
+  avoid:
+    - Objects that all have different shapes
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: The GPU receives one shape and a list of positions, so there is still only one draw call. Without this, thousands of objects would make the frame rate drop.
 ---
 GPU menerima satu bentuk dan daftar posisi, sehingga jumlah perintah gambar tetap satu. Tanpa ini, ribuan benda akan membuat frame rate jatuh.

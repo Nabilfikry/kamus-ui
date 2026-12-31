@@ -10,5 +10,25 @@ a11y: [Teks biasa minimal 4.5 banding 1., Teks besar dan ikon penting minimal 3 
 libraries: [Colord, Culori]
 related: [visual-hierarchy, glassmorphism, focus-visible]
 refs: [{label: "WCAG 1.4.3: Contrast (Minimum)", url: "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"}]
+en:
+  summary: The brightness difference between text and background that decides how readable it is.
+  keywords:
+    - wcag
+    - contrast ratio
+    - readable
+    - text color
+    - aa
+    - aaa
+  use:
+    - Checking every pair of text and background colors
+    - Setting design system color tokens
+  avoid:
+    - Relying on color alone to give meaning
+  a11y:
+    - Normal text needs at least 4.5 to 1.
+    - Large text and important icons need at least 3 to 1.
+  body: The ratio is calculated from the relative luminance of both colors. It runs from 1 (the same color) to 21 (black on white). The eye is more sensitive to green, so two colors that feel equally bright can have different ratios.
+  aliases:
+    - Contrast Ratio
 ---
 Rasio dihitung dari luminans relatif kedua warna. Nilainya dari 1 (warna sama) sampai 21 (hitam di atas putih). Mata lebih peka pada hijau, sehingga dua warna yang terasa sama terang bisa punya rasio berbeda.

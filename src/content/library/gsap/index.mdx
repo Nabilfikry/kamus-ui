@@ -9,6 +9,26 @@ a11y: [Pakai gsap.matchMedia untuk menyediakan versi reduced motion.]
 libraries: []
 related: [motion, parallax, scroll-reveal]
 refs: [{label: Dokumentasi GSAP, url: "https://gsap.com/docs/v3/"}]
+en:
+  aliases: ["GreenSock","GreenSock Animation Platform"]
+  summary: A general-purpose animation library with very detailed timeline control.
+  keywords:
+    - timeline
+    - sequence
+    - scrolltrigger
+    - svg animation
+    - greensock
+  use:
+    - Long animation sequences that must stay in sync
+    - Scroll-based stories and SVG animation
+  avoid:
+    - React apps that only need component transitions
+  a11y:
+    - Use gsap.matchMedia to provide a reduced motion version.
+  body: |-
+    GSAP controls animation imperatively: you arrange movement on a `timeline`, then play, pause, or tie it to the scroll position with the ScrollTrigger plugin.
+
+    In React, use the `useGSAP` hook from `@gsap/react` so animations are cleaned up when a component unmounts. Check its license page before using it in a commercial product.
 ---
 GSAP mengatur animasi secara imperatif: kamu menyusun urutan gerak di sebuah `timeline`, lalu memutar, menjeda, atau menghubungkannya ke posisi gulir lewat plugin ScrollTrigger.
 

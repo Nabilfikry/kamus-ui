@@ -9,5 +9,20 @@ use: ["Situs developer dan seni"]
 avoid: ["Benda dengan rincian halus"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["Three.js", "React Three Fiber", "drei"]
+en:
+  aliases: ["ASCII Renderer","Terminal 3D","Text Shader"]
+  summary: A 3D object drawn with characters.
+  keywords:
+    - donut of letters
+    - 3D in a terminal
+    - characters
+  use:
+    - Developer and art sites
+  avoid:
+    - Objects with fine detail
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: The scene is rendered to a small image, then the brightness of each cell is replaced with a character of matching density. Dark parts use dots and bright parts use dense letters.
 ---
 Adegan dirender ke gambar kecil, lalu terang setiap petaknya diganti dengan huruf yang kepadatannya sesuai. Bagian gelap memakai titik dan bagian terang memakai huruf yang padat.

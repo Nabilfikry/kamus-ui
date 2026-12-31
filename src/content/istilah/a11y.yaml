@@ -1,153 +1,385 @@
-- name: "Accessibility"
-  aliases: ["a11y", "Aksesibilitas"]
-  definition: "Membuat produk bisa dipakai semua orang, termasuk penyandang disabilitas."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility"
-- name: "WCAG"
-  aliases: ["Web Content Accessibility Guidelines"]
-  definition: "Pedoman internasional aksesibilitas web dengan tingkat A, AA, dan AAA."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/WCAG"
-- name: "POUR"
-  aliases: ["Perceivable", "Operable", "Understandable", "Robust"]
-  definition: "Empat dasar WCAG: terlihat, bisa dioperasikan, dipahami, dan tangguh."
-- name: "WAI-ARIA"
-  aliases: ["ARIA", "aria-*"]
-  definition: "Atribut yang menjelaskan peran dan keadaan elemen kepada teknologi bantu."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/ARIA"
-- name: "ARIA Role"
-  aliases: ["role"]
-  definition: "Peran elemen, misalnya dialog atau tab."
-  url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles"
-- name: "ARIA State"
-  aliases: ["aria-expanded", "aria-selected"]
-  definition: "Keadaan elemen saat ini."
-  url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes"
-- name: "First Rule of ARIA"
-  aliases: ["HTML Dulu"]
-  definition: "Pakai elemen HTML bawaan bila ada, sebelum menambahkan ARIA."
-- name: "Accessibility Tree"
-  aliases: ["Pohon Aksesibilitas"]
-  definition: "Versi halaman yang dibaca oleh teknologi bantu."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility_tree"
-- name: "Accessible Name"
-  aliases: ["Nama Aksesibel"]
-  definition: "Teks yang dibacakan sebagai nama sebuah elemen."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Accessible_name"
-- name: "Accessible Description"
-  aliases: ["aria-describedby"]
-  definition: "Keterangan tambahan yang dibacakan setelah nama."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Accessible_description"
-- name: "Assistive Technology"
-  aliases: ["Teknologi Bantu"]
-  definition: "Alat yang membantu orang memakai komputer, misalnya pembaca layar."
-- name: "Screen Reader"
-  aliases: ["NVDA", "VoiceOver", "TalkBack"]
-  definition: "Program yang membacakan isi layar."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Screen_reader"
-- name: "Screen Magnifier"
-  aliases: ["Pembesar Layar"]
-  definition: "Program yang memperbesar sebagian layar."
-- name: "Switch Control"
-  aliases: ["Switch Access"]
-  definition: "Mengendalikan perangkat dengan satu atau beberapa tombol."
-- name: "Voice Control"
-  aliases: ["Kendali Suara"]
-  definition: "Mengoperasikan perangkat dengan ucapan."
-- name: "Braille Display"
-  aliases: ["Layar Braille"]
-  definition: "Alat yang mengubah teks menjadi huruf braille."
-- name: "Visually Hidden"
-  aliases: ["sr-only"]
-  definition: "Teks yang tidak terlihat tetapi tetap dibacakan."
-- name: "Skip Navigation"
-  aliases: ["Bypass Blocks"]
-  definition: "Tautan untuk melewati bagian yang berulang."
-- name: "Tab Order"
-  aliases: ["Focus Order"]
-  definition: "Urutan perpindahan fokus saat menekan Tab."
-- name: "tabindex"
-  aliases: ["tabindex 0", "-1"]
-  definition: "Atribut yang mengatur apakah elemen bisa difokus."
-  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/tabindex"
-- name: "Focus Ring"
-  aliases: ["Focus Indicator"]
-  definition: "Tanda visual pada elemen yang sedang difokus."
-- name: "Roving Tabindex"
-  aliases: ["Fokus Berpindah"]
-  definition: "Hanya satu butir dalam kelompok yang bisa dicapai Tab, sisanya dengan tombol panah."
-- name: "aria-activedescendant"
-  aliases: ["Fokus Semu"]
-  definition: "Fokus tetap di kolom isian sementara pilihan aktif ditandai lewat atribut."
-- name: "Keyboard Trap"
-  aliases: ["Terjebak Fokus"]
-  definition: "Fokus tidak bisa keluar dari suatu bagian dengan keyboard."
-- name: "Focus Restoration"
-  aliases: ["Mengembalikan Fokus"]
-  definition: "Fokus kembali ke tombol pembuka setelah dialog ditutup."
-- name: "Text Resize"
-  aliases: ["Zoom 200%"]
-  definition: "Halaman tetap berguna saat teks diperbesar dua kali."
-- name: "Reflow WCAG"
-  aliases: ["Zoom 400%"]
-  definition: "Isi tetap terbaca di lebar 320 piksel tanpa gulir ke samping."
-- name: "Text Spacing"
-  aliases: ["Jarak Teks Pengguna"]
-  definition: "Tampilan tetap utuh saat pengguna memperlebar jarak huruf dan baris."
-- name: "Captions"
-  aliases: ["Subtitle", "Takarir"]
-  definition: "Teks untuk ucapan dan suara penting dalam video."
-- name: "Transcript"
-  aliases: ["Transkrip"]
-  definition: "Naskah lengkap dari audio atau video."
-- name: "Audio Description"
-  aliases: ["Deskripsi Audio"]
-  definition: "Narasi tambahan tentang hal yang terlihat di video."
-- name: "Photosensitivity"
-  aliases: ["Tiga Kilatan"]
-  definition: "Kilatan lebih dari tiga kali per detik bisa memicu kejang."
-- name: "Vestibular Disorder"
-  aliases: ["Mabuk Gerak"]
-  definition: "Gangguan keseimbangan yang bisa dipicu gerakan besar di layar."
-- name: "Dyslexia"
-  aliases: ["Disleksia"]
-  definition: "Kesulitan membaca yang terbantu oleh jarak lega dan bahasa sederhana."
-- name: "Cognitive Accessibility"
-  aliases: ["Aksesibilitas Kognitif"]
-  definition: "Membuat isi mudah dipahami dan diingat."
-- name: "Situational Disability"
-  aliases: ["Disabilitas Situasional"]
-  definition: "Keterbatasan sementara, misalnya memegang bayi atau layar silau."
-- name: "Inclusive Design"
-  aliases: ["Desain Inklusif"]
-  definition: "Melibatkan kebutuhan beragam orang sejak awal."
-- name: "Curb-cut Effect"
-  aliases: ["Efek Trotoar Landai"]
-  definition: "Fitur untuk disabilitas yang ternyata membantu semua orang."
-- name: "Error Identification"
-  aliases: ["Penanda Galat Form"]
-  definition: "Kesalahan dijelaskan dengan teks dan dihubungkan ke kolomnya."
-- name: "Dragging Alternative"
-  aliases: ["Pengganti Geser"]
-  definition: "Setiap gerakan seret punya cara lain, misalnya tombol."
-- name: "lang Attribute"
-  aliases: ["Bahasa Halaman"]
-  definition: "Atribut yang membuat pembaca layar memakai pengucapan yang tepat."
-  url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang"
-- name: "VPAT"
-  aliases: ["ACR"]
-  definition: "Dokumen yang melaporkan tingkat aksesibilitas produk."
-- name: "Accessibility Overlay"
-  aliases: ["Widget Aksesibilitas"]
-  definition: "Skrip tambahan yang mengaku memperbaiki aksesibilitas otomatis."
-  replacedBy: "Perbaikan langsung di kode"
-- name: "RTL"
-  aliases: ["Right-to-left"]
-  definition: "Arah tulisan kanan ke kiri, misalnya bahasa Arab."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/RTL"
-- name: "Reading Order"
-  aliases: ["Urutan Baca"]
-  definition: "Urutan isi yang dibacakan, yang mengikuti HTML dan bukan letaknya di layar."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Reading_order"
-- name: "Bidirectional Text"
-  aliases: ["BiDi"]
-  definition: "Teks yang mencampur arah kiri ke kanan dan kanan ke kiri."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/BiDi"
+items:
+  - name: Accessibility
+    aliases:
+      - a11y
+      - Aksesibilitas
+    definition: Membuat produk bisa dipakai semua orang, termasuk penyandang disabilitas.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Accessibility
+    en:
+      definition: Making a product usable by everyone, including people with disabilities.
+      aliases:
+        - a11y
+  - name: WCAG
+    aliases:
+      - Web Content Accessibility Guidelines
+    definition: Pedoman internasional aksesibilitas web dengan tingkat A, AA, dan AAA.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/WCAG
+    en:
+      definition: International web accessibility guidelines with levels A, AA, and AAA.
+      aliases:
+        - Web Content Accessibility Guidelines
+  - name: POUR
+    aliases:
+      - Perceivable
+      - Operable
+      - Understandable
+      - Robust
+    definition: "Empat dasar WCAG: terlihat, bisa dioperasikan, dipahami, dan tangguh."
+    en:
+      definition: "The four foundations of WCAG: perceivable, operable, understandable, and robust."
+      aliases:
+        - Perceivable
+        - Operable
+        - Understandable
+        - Robust
+  - name: WAI-ARIA
+    aliases:
+      - ARIA
+      - aria-*
+    definition: Atribut yang menjelaskan peran dan keadaan elemen kepada teknologi bantu.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/ARIA
+    en:
+      definition: Attributes that describe the role and state of elements to assistive technology.
+      aliases:
+        - ARIA
+        - aria-*
+  - name: ARIA Role
+    aliases:
+      - role
+    definition: Peran elemen, misalnya dialog atau tab.
+    url: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles
+    en:
+      definition: The role of an element, such as dialog or tab.
+      aliases:
+        - role
+  - name: ARIA State
+    aliases:
+      - aria-expanded
+      - aria-selected
+    definition: Keadaan elemen saat ini.
+    url: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes
+    en:
+      definition: The current state of an element.
+      aliases:
+        - aria-expanded
+        - aria-selected
+  - name: First Rule of ARIA
+    aliases:
+      - HTML Dulu
+    definition: Pakai elemen HTML bawaan bila ada, sebelum menambahkan ARIA.
+    en:
+      definition: Use a built-in HTML element when one exists before adding ARIA.
+      aliases:
+        - HTML First
+  - name: Accessibility Tree
+    aliases:
+      - Pohon Aksesibilitas
+    definition: Versi halaman yang dibaca oleh teknologi bantu.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Accessibility_tree
+    en:
+      definition: The version of the page that assistive technology reads.
+      aliases: []
+  - name: Accessible Name
+    aliases:
+      - Nama Aksesibel
+    definition: Teks yang dibacakan sebagai nama sebuah elemen.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Accessible_name
+    en:
+      definition: The text announced as the name of an element.
+      aliases: []
+  - name: Accessible Description
+    aliases:
+      - aria-describedby
+    definition: Keterangan tambahan yang dibacakan setelah nama.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Accessible_description
+    en:
+      definition: Extra information announced after the name.
+      aliases:
+        - aria-describedby
+  - name: Assistive Technology
+    aliases:
+      - Teknologi Bantu
+    definition: Alat yang membantu orang memakai komputer, misalnya pembaca layar.
+    en:
+      definition: Tools that help people use computers, such as screen readers.
+      aliases:
+        - AT
+  - name: Screen Reader
+    aliases:
+      - NVDA
+      - VoiceOver
+      - TalkBack
+    definition: Program yang membacakan isi layar.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Screen_reader
+    en:
+      definition: A program that reads the content of the screen aloud.
+      aliases:
+        - NVDA
+        - VoiceOver
+        - TalkBack
+  - name: Screen Magnifier
+    aliases:
+      - Pembesar Layar
+    definition: Program yang memperbesar sebagian layar.
+    en:
+      definition: A program that enlarges part of the screen.
+      aliases: []
+  - name: Switch Control
+    aliases:
+      - Switch Access
+    definition: Mengendalikan perangkat dengan satu atau beberapa tombol.
+    en:
+      definition: Controlling a device with one or a few switches.
+      aliases:
+        - Switch Access
+  - name: Voice Control
+    aliases:
+      - Kendali Suara
+    definition: Mengoperasikan perangkat dengan ucapan.
+    en:
+      definition: Operating a device by speaking.
+      aliases: []
+  - name: Braille Display
+    aliases:
+      - Layar Braille
+    definition: Alat yang mengubah teks menjadi huruf braille.
+    en:
+      definition: A device that turns text into braille characters.
+      aliases: []
+  - name: Visually Hidden
+    aliases:
+      - sr-only
+    definition: Teks yang tidak terlihat tetapi tetap dibacakan.
+    en:
+      definition: Text that cannot be seen but is still announced.
+      aliases:
+        - sr-only
+  - name: Skip Navigation
+    aliases:
+      - Bypass Blocks
+    definition: Tautan untuk melewati bagian yang berulang.
+    en:
+      definition: A link that skips repeated sections.
+      aliases:
+        - Bypass Blocks
+  - name: Tab Order
+    aliases:
+      - Focus Order
+    definition: Urutan perpindahan fokus saat menekan Tab.
+    en:
+      definition: The order in which focus moves when Tab is pressed.
+      aliases:
+        - Focus Order
+  - name: tabindex
+    aliases:
+      - tabindex 0
+      - "-1"
+    definition: Atribut yang mengatur apakah elemen bisa difokus.
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/tabindex
+    en:
+      definition: An attribute that controls whether an element can receive focus.
+      aliases:
+        - tabindex 0
+        - "-1"
+  - name: Focus Ring
+    aliases:
+      - Focus Indicator
+    definition: Tanda visual pada elemen yang sedang difokus.
+    en:
+      definition: The visual mark on the element that has focus.
+      aliases:
+        - Focus Indicator
+  - name: Roving Tabindex
+    aliases:
+      - Fokus Berpindah
+    definition: Hanya satu butir dalam kelompok yang bisa dicapai Tab, sisanya dengan tombol panah.
+    en:
+      definition: Only one item in a group can be reached with Tab, the rest with arrow keys.
+      aliases: []
+  - name: aria-activedescendant
+    aliases:
+      - Fokus Semu
+    definition: Fokus tetap di kolom isian sementara pilihan aktif ditandai lewat atribut.
+    en:
+      definition: Focus stays in the text field while the active option is marked through an attribute.
+      aliases:
+        - Virtual Focus
+  - name: Keyboard Trap
+    aliases:
+      - Terjebak Fokus
+    definition: Fokus tidak bisa keluar dari suatu bagian dengan keyboard.
+    en:
+      definition: Focus cannot leave a section with the keyboard.
+      aliases: []
+  - name: Focus Restoration
+    aliases:
+      - Mengembalikan Fokus
+    definition: Fokus kembali ke tombol pembuka setelah dialog ditutup.
+    en:
+      definition: Focus returns to the opening button after a dialog closes.
+      aliases:
+        - Return Focus
+  - name: Text Resize
+    aliases:
+      - Zoom 200%
+    definition: Halaman tetap berguna saat teks diperbesar dua kali.
+    en:
+      definition: The page stays useful when text is enlarged to twice its size.
+      aliases:
+        - Zoom 200%
+  - name: Reflow WCAG
+    aliases:
+      - Zoom 400%
+    definition: Isi tetap terbaca di lebar 320 piksel tanpa gulir ke samping.
+    en:
+      definition: Content stays readable at 320 pixels wide without sideways scrolling.
+      aliases:
+        - Zoom 400%
+  - name: Text Spacing
+    aliases:
+      - Jarak Teks Pengguna
+    definition: Tampilan tetap utuh saat pengguna memperlebar jarak huruf dan baris.
+    en:
+      definition: The layout stays intact when users widen letter and line spacing.
+      aliases: []
+  - name: Captions
+    aliases:
+      - Subtitle
+      - Takarir
+    definition: Teks untuk ucapan dan suara penting dalam video.
+    en:
+      definition: Text for speech and important sounds in a video.
+      aliases:
+        - Subtitles
+  - name: Transcript
+    aliases:
+      - Transkrip
+    definition: Naskah lengkap dari audio atau video.
+    en:
+      definition: The full script of audio or video.
+      aliases: []
+  - name: Audio Description
+    aliases:
+      - Deskripsi Audio
+    definition: Narasi tambahan tentang hal yang terlihat di video.
+    en:
+      definition: Extra narration about what can be seen in a video.
+      aliases: []
+  - name: Photosensitivity
+    aliases:
+      - Tiga Kilatan
+    definition: Kilatan lebih dari tiga kali per detik bisa memicu kejang.
+    en:
+      definition: Flashing more than three times per second can trigger seizures.
+      aliases:
+        - Three Flashes
+  - name: Vestibular Disorder
+    aliases:
+      - Mabuk Gerak
+    definition: Gangguan keseimbangan yang bisa dipicu gerakan besar di layar.
+    en:
+      definition: A balance disorder that large movement on screen can trigger.
+      aliases:
+        - Motion Sickness
+  - name: Dyslexia
+    aliases:
+      - Disleksia
+    definition: Kesulitan membaca yang terbantu oleh jarak lega dan bahasa sederhana.
+    en:
+      definition: A reading difficulty that is eased by generous spacing and plain language.
+      aliases: []
+  - name: Cognitive Accessibility
+    aliases:
+      - Aksesibilitas Kognitif
+    definition: Membuat isi mudah dipahami dan diingat.
+    en:
+      definition: Making content easy to understand and remember.
+      aliases: []
+  - name: Situational Disability
+    aliases:
+      - Disabilitas Situasional
+    definition: Keterbatasan sementara, misalnya memegang bayi atau layar silau.
+    en:
+      definition: A temporary limitation, such as holding a baby or glare on the screen.
+      aliases: []
+  - name: Inclusive Design
+    aliases:
+      - Desain Inklusif
+    definition: Melibatkan kebutuhan beragam orang sejak awal.
+    en:
+      definition: Including the needs of many kinds of people from the start.
+      aliases: []
+  - name: Curb-cut Effect
+    aliases:
+      - Efek Trotoar Landai
+    definition: Fitur untuk disabilitas yang ternyata membantu semua orang.
+    en:
+      definition: A feature made for disability that turns out to help everyone.
+      aliases: []
+  - name: Error Identification
+    aliases:
+      - Penanda Galat Form
+    definition: Kesalahan dijelaskan dengan teks dan dihubungkan ke kolomnya.
+    en:
+      definition: Errors are described in text and connected to their field.
+      aliases: []
+  - name: Dragging Alternative
+    aliases:
+      - Pengganti Geser
+    definition: Setiap gerakan seret punya cara lain, misalnya tombol.
+    en:
+      definition: Every drag gesture has another way to do it, such as a button.
+      aliases: []
+  - name: lang Attribute
+    aliases:
+      - Bahasa Halaman
+    definition: Atribut yang membuat pembaca layar memakai pengucapan yang tepat.
+    url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang
+    en:
+      definition: An attribute that lets screen readers use the right pronunciation.
+      aliases:
+        - Page Language
+  - name: VPAT
+    aliases:
+      - ACR
+    definition: Dokumen yang melaporkan tingkat aksesibilitas produk.
+    en:
+      definition: A document that reports how accessible a product is.
+      aliases:
+        - ACR
+  - name: Accessibility Overlay
+    aliases:
+      - Widget Aksesibilitas
+    definition: Skrip tambahan yang mengaku memperbaiki aksesibilitas otomatis.
+    replacedBy: Perbaikan langsung di kode
+    en:
+      definition: An added script that claims to fix accessibility automatically.
+      aliases:
+        - Accessibility Widget
+      replacedBy: Direct fixes in the code
+  - name: RTL
+    aliases:
+      - Right-to-left
+    definition: Arah tulisan kanan ke kiri, misalnya bahasa Arab.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/RTL
+    en:
+      definition: Writing direction from right to left, as in Arabic.
+      aliases:
+        - Right-to-left
+  - name: Reading Order
+    aliases:
+      - Urutan Baca
+    definition: Urutan isi yang dibacakan, yang mengikuti HTML dan bukan letaknya di layar.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Reading_order
+    en:
+      definition: The order in which content is read aloud, which follows the HTML and not its position on screen.
+      aliases: []
+  - name: Bidirectional Text
+    aliases:
+      - BiDi
+    definition: Teks yang mencampur arah kiri ke kanan dan kanan ke kiri.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/BiDi
+    en:
+      definition: Text that mixes left-to-right and right-to-left directions.
+      aliases:
+        - BiDi

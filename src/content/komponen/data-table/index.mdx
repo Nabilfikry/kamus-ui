@@ -9,5 +9,25 @@ avoid: ["Data kurang dari lima baris tanpa kebutuhan urut", "Tata letak halaman"
 a11y: ["Pakai elemen table asli.", "aria-sort ada di judul kolom yang aktif.", "Angka rata kanan agar mudah dibandingkan."]
 libraries: ["TanStack Table", "AG Grid", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Table", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/table/"}]
+en:
+  aliases: ["Data Grid","Sortable Table"]
+  summary: A table whose rows can be sorted, filtered, and selected.
+  keywords:
+    - data table
+    - sort columns
+    - filter
+    - select rows
+    - pagination
+  use:
+    - Comparing a lot of data with the same columns
+    - Working with rows one by one or together
+  avoid:
+    - Fewer than five rows with no need to sort
+    - Page layout
+  a11y:
+    - Use a real table element.
+    - aria-sort is on the active column heading.
+    - Numbers align right so they are easy to compare.
+  body: Column headings become buttons that reverse the sort order. Numbers use tabular-nums so digits line up, and a summary of the selection appears below.
 ---
 Judul kolom menjadi tombol yang membalik arah urutan. Angka memakai tabular-nums supaya digitnya sejajar, dan ringkasan pilihan muncul di bawah.

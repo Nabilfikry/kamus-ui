@@ -1,0 +1,91 @@
+# Tren gaya desain. Urutan di berkas ini = urutan tampil. status: naik | mapan | mereda
+updated: 2026-12-31
+items:
+  - name: Sentuhan buatan tangan
+    nameEn: Human-made texture
+    status: naik
+    since: "2026"
+    summary: Coretan, tekstur kertas, butiran, dan kolase sebagai tanda ada manusia di baliknya.
+    summaryEn: Doodles, paper texture, grain, and collage as a sign that a person made it.
+    topics:
+      - hand-drawn
+      - grainy-gradient
+      - scrapbook
+    ref: https://pros.squarespace.com/blog/design-trends
+  - name: Warna berani
+    nameEn: Bold color
+    status: naik
+    since: "2026"
+    summary: Palet cerah dan jenuh mulai menggantikan netral lembut.
+    summaryEn: Bright, saturated palettes are replacing soft neutrals.
+    topics:
+      - dopamine-design
+      - maximalism
+    ref: https://pros.squarespace.com/blog/design-trends
+  - name: Liquid Glass
+    nameEn: Liquid Glass
+    status: naik
+    since: "2025"
+    summary: Permukaan kaca yang membiaskan latar, dipopulerkan Apple. Perhatikan keterbacaan teks.
+    summaryEn: Glass surfaces that refract the background, popularized by Apple. Watch text legibility.
+    topics:
+      - liquid-glass
+      - glassmorphism
+    ref: https://artofstyleframe.com/blog/ui-design-trends-2027/
+  - name: Gerak bawaan browser
+    nameEn: Browser-native motion
+    status: naik
+    since: "2025"
+    summary: Animasi gulir dan transisi halaman pindah dari JavaScript ke CSS.
+    summaryEn: Scroll-driven animation and page transitions are moving from JavaScript to CSS.
+    topics:
+      - css-scroll-driven
+      - view-transition
+      - starting-style
+    ref: https://strictthemes.com/guides/web-design-trends-2027/
+  - name: Neobrutalism
+    nameEn: Neobrutalism
+    status: mapan
+    since: "2022"
+    summary: Garis tebal, bayangan keras, dan warna mencolok. Cocok untuk portofolio dan produk kecil.
+    summaryEn: Thick borders, hard shadows, and loud color. Suits portfolios and small products.
+    topics:
+      - neobrutalism
+      - web-brutalism
+    ref: https://artofstyleframe.com/blog/ui-design-trends-2027/
+  - name: Bento Grid
+    nameEn: Bento Grid
+    status: mapan
+    since: "2023"
+    summary: Kotak berbeda ukuran yang menunjukkan hierarki isi.
+    summaryEn: Differently sized boxes that show the hierarchy of content.
+    topics:
+      - bento-grid
+    ref: https://artofstyleframe.com/blog/ui-design-trends-2027/
+  - name: Scrollytelling
+    nameEn: Scrollytelling
+    status: mapan
+    since: "2020"
+    summary: Cerita yang bergerak mengikuti guliran.
+    summaryEn: A story that moves with the scroll.
+    topics:
+      - scrollytelling
+      - scroll-pinning
+    ref: https://strictthemes.com/guides/web-design-trends-2027/
+  - name: Glassmorphism
+    nameEn: Glassmorphism
+    status: mapan
+    since: "2021"
+    summary: Kaca buram di atas latar berwarna. Sudah menjadi pilihan biasa, bukan hal baru.
+    summaryEn: Frosted glass over a colorful background. An ordinary choice now, no longer new.
+    topics:
+      - glassmorphism
+    ref: https://artofstyleframe.com/blog/ui-design-trends-2027/
+  - name: Neumorphism
+    nameEn: Neumorphism
+    status: mereda
+    since: "2020"
+    summary: Elemen timbul dengan bayangan lembut. Kontrasnya sering terlalu rendah.
+    summaryEn: Raised elements with soft shadows. Contrast is often too low.
+    topics:
+      - neumorphism

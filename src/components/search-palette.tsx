@@ -32,6 +32,7 @@ function start(lang: Lang): Group[] {
       heading: t('Halaman', 'Pages'),
       rows: [
         { id: 'p-galeri', name: t('Galeri', 'Gallery'), text: t('Cari lewat contoh yang bergerak', 'Browse live examples'), note: '', path: '/galeri' },
+        { id: 'p-tren', name: t('Tren desain', 'Design trends'), text: t('Gaya visual yang sedang naik', 'Rising visual styles'), note: '', path: '/tren' },
         { id: 'p-istilah', name: t('Istilah', 'Glossary'), text: t('Arti istilah frontend dan UI/UX', 'Frontend and UI/UX terms explained'), note: '', path: '/istilah' },
         { id: 'p-sumber', name: t('Sumber', 'Resources'), text: t('Library, inspirasi, dan alat bantu', 'Libraries, inspiration, and tools'), note: '', path: '/sumber' },
         { id: 'p-prompt', name: t('Prompt', 'Prompts'), text: t('Template prompt untuk AI', 'Prompt templates for AI'), note: '', path: '/prompt' },

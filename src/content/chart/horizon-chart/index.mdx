@@ -1,0 +1,29 @@
+---
+title: "Horizon Chart"
+summary: "Grafik area yang dilipat berlapis agar banyak deret muat di ruang sempit."
+aliases: ["Grafik Horizon"]
+keywords: ["area berlapis", "deret banyak", "ringkas"]
+tags: ["data"]
+use: ["Memantau banyak deret waktu sekaligus"]
+avoid: ["Pembaca awam", "Hanya satu atau dua deret"]
+a11y: ["Sediakan tabel atau ringkasan angka."]
+libraries: ["D3", "Observable Plot"]
+related: ["area-chart", "small-multiples"]
+refs: [{"label": "Observable Plot: horizon chart", "url": "https://observablehq.com/@observablehq/plot-horizon"}]
+en:
+  aliases: ["Grafik Horizon"]
+  summary: An area chart folded into layers so many series fit in little space.
+  keywords:
+    - layered area
+    - many series
+    - compact
+  use:
+    - Watching many time series at once
+  avoid:
+    - A general audience
+    - Only one or two series
+  a11y:
+    - Provide a table or a numeric summary.
+  body: The area is cut into bands one row high, then stacked. Darker color means a higher value.
+---
+Area dipotong menjadi beberapa pita setinggi baris, lalu ditumpuk. Warna yang makin pekat berarti nilainya makin tinggi.

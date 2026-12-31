@@ -10,6 +10,27 @@ a11y: [Pantulan besar bisa mengganggu sehingga hormati reduced motion.]
 libraries: [Motion, React Spring, GSAP]
 related: [shape-morphing, magnetic-button, tabs]
 refs: [{label: "Motion: transitions", url: "https://motion.dev/docs/react-transitions"}]
+en:
+  aliases: ["Spring Physics","Elastic","Bouncy"]
+  summary: Movement that imitates a spring, so elements settle naturally and may bounce a little.
+  keywords:
+    - spring
+    - bouncy
+    - elastic
+    - physics
+    - rebound
+  use:
+    - Elements that users drag or throw
+    - Animations that can be interrupted
+  avoid:
+    - Serious interfaces with excessive bounce
+    - Changes in color or opacity
+  a11y:
+    - A large bounce can be uncomfortable, so respect reduced motion.
+  body: |-
+    A spring has no fixed duration. Its movement comes from `stiffness`, `damping`, and `mass`. Low damping makes it bounce for longer.
+
+    Its strength shows when the direction changes suddenly. A spring carries on with its current speed, while an animation with a fixed duration feels like it jerks.
 ---
 Pegas tidak punya durasi tetap. Geraknya ditentukan oleh `stiffness` (kekakuan), `damping` (redaman), dan `mass` (berat benda). Redaman kecil membuatnya memantul lebih lama.
 

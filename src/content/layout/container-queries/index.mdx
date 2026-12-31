@@ -10,6 +10,26 @@ a11y: [Susunan boleh berubah tetapi urutan bacanya harus tetap sama.]
 libraries: [CSS, Tailwind CSS]
 related: [bento-grid, masonry, type-scale]
 refs: [{label: "MDN: CSS container queries", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_queries"}]
+en:
+  aliases: ["Element Queries","Component-level Responsive"]
+  summary: A component adapts to the width of its container instead of the screen.
+  keywords:
+    - responsive
+    - container width
+    - adaptive
+    - media query
+    - card adapts
+  use:
+    - Cards shown both in a sidebar and in main content
+    - Components for a design system
+  avoid:
+    - Setting the overall page structure
+  a11y:
+    - The arrangement may change but the reading order stays the same.
+  body: |-
+    Give the container `container-type: inline-size`, then write rules with `@container`. In Tailwind, use the `@container` class and prefixes such as `@xs:`.
+
+    Drag the container width in the playground. The card rearranges even though the screen size stays the same.
 ---
 Beri wadahnya `container-type: inline-size`, lalu tulis aturan dengan `@container`. Di Tailwind cukup pakai kelas `@container` dan awalan seperti `@xs:`.
 

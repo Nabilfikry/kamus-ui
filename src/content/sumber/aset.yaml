@@ -1,271 +1,464 @@
-- name: "Animated Lucide"
-  url: https://lucide-animated.com
-  stack: [React]
-  description: "Ikon Lucide yang bergerak saat disentuh kursor."
-  access: [open-source, gratis]
-- name: "Blobmaker"
-  url: https://www.blobmaker.app
-  stack: [Pola]
-  description: "Pembuat bentuk gumpalan SVG."
-  access: [gratis]
-- name: "Blush"
-  url: https://blush.design
-  stack: [Ilustrasi]
-  description: "Menyusun ilustrasi dari karya seniman."
-  access: [gratis, berbayar]
-- name: "Bootstrap Icons"
-  url: https://icons.getbootstrap.com
-  stack: [Semua]
-  description: "Ikon SVG dari Bootstrap."
-  access: [open-source, gratis]
-- name: "Boring Avatars"
-  url: https://boringavatars.com
-  stack: [Avatar, React]
-  description: "Avatar SVG abstrak dari nama."
-  access: [open-source]
-- name: "Boxicons"
-  url: https://boxicons.com
-  stack: [Semua]
-  description: "Ikon web sederhana."
-  access: [gratis, berbayar]
-- name: "Burst"
-  url: https://www.shopify.com/stock-photos
-  stack: [Foto]
-  description: "Foto stok dari Shopify."
-  access: [gratis, berbayar]
-- name: "Coverr"
-  url: https://coverr.co
-  stack: [Video]
-  description: "Video pendek untuk latar situs."
-  access: [gratis, berbayar]
-- name: "DiceBear"
-  url: https://www.dicebear.com
-  stack: [Avatar]
-  description: "Pembuat avatar dari teks."
-  access: [open-source, gratis]
-- name: "DrawKit"
-  url: https://www.drawkit.com
-  stack: [Ilustrasi]
-  description: "Set ilustrasi vektor, 3D, dan animasi."
-  access: [gratis, berbayar]
-- name: "Feather"
-  url: https://feathericons.com
-  stack: [Semua]
-  description: "Ikon garis sederhana."
-  access: [open-source]
-- name: "fffuel"
-  url: https://www.fffuel.co
-  stack: [Pola]
-  description: "Kumpulan pembuat SVG untuk latar dan bentuk."
-  access: [gratis]
-- name: "Flaticon"
-  url: https://www.flaticon.com
-  stack: [Desain]
-  description: "Pencarian ikon dan stiker."
-- name: "Font Awesome"
-  url: https://fontawesome.com
-  stack: [Semua]
-  description: "Set ikon populer dalam banyak gaya."
-  access: [open-source, gratis]
-- name: "Freesound"
-  url: https://freesound.org
-  stack: [Suara]
-  description: "Arsip suara berlisensi Creative Commons."
-  access: [gratis]
-- name: "Get Waves"
-  url: https://getwaves.io
-  stack: [Pola]
-  description: "Pembuat gelombang SVG."
-  access: [gratis]
-- name: "Haikei"
-  url: https://haikei.app
-  stack: [Pola]
-  description: "Pembuat gelombang, gumpalan, dan latar SVG."
-- name: "Hero Patterns"
-  url: https://heropatterns.com
-  stack: [Pola]
-  description: "Pola latar SVG yang bisa diulang."
-  access: [gratis]
-- name: "Heroicons"
-  url: https://heroicons.com
-  stack: [React, Vue, "HTML & CSS"]
-  description: "Ikon dari pembuat Tailwind CSS."
-  access: [open-source]
-- name: "Hugeicons"
-  url: https://hugeicons.com
-  stack: [Semua]
-  description: "Pustaka ikon besar dengan beberapa gaya."
-  access: [open-source, gratis, berbayar]
-- name: "Humaaans"
-  url: https://www.humaaans.com
-  stack: [Ilustrasi]
-  description: "Ilustrasi orang yang bisa dirangkai."
-  access: [gratis]
-- name: "Iconify"
-  url: https://iconify.design
-  stack: [Semua]
-  description: "Satu cara memakai ratusan set ikon."
-  access: [open-source]
-- name: "Iconoir"
-  url: https://iconoir.com
-  stack: [Semua]
-  description: "Ikon garis dengan gaya bersih."
-  access: [open-source, gratis]
-- name: "Icons8"
-  url: https://icons8.com
-  stack: [Desain]
-  description: "Ikon, ilustrasi, foto, dan alat desain."
-  access: [gratis, berbayar]
-- name: "Icônes"
-  url: https://icones.js.org
-  stack: [Semua]
-  description: "Penjelajah koleksi ikon Iconify."
-- name: "Ionicons"
-  url: https://ionic.io/ionicons
-  stack: [Semua]
-  description: "Ikon untuk aplikasi web dan mobile."
-  access: [open-source]
-- name: "Lucide"
-  url: https://lucide.dev
-  stack: [React, Vue, Svelte, "HTML & CSS"]
-  description: "Ikon garis konsisten, kelanjutan Feather."
-- name: "ManyPixels Gallery"
-  url: https://www.manypixels.co/gallery
-  stack: [Ilustrasi]
-  description: "Galeri ilustrasi untuk produk."
-  access: [gratis, berbayar]
-- name: "Material Sound"
-  url: https://m2.material.io/design/sound/sound-resources.html
-  stack: [Suara]
-  description: "Contoh suara antarmuka dari Google."
-- name: "Material Symbols"
-  url: https://fonts.google.com/icons
-  stack: [Semua]
-  description: "Ikon variabel dari Google."
-- name: "Mixkit"
-  url: https://mixkit.co
-  stack: [Video]
-  description: "Video, musik, dan efek suara."
-  access: [gratis, berbayar]
-- name: "Mockuuups Studio"
-  url: https://mockuuups.studio
-  stack: [Mockup]
-  description: "Mockup perangkat untuk presentasi produk."
-  access: [gratis, berbayar]
-- name: "Noun Project"
-  url: https://thenounproject.com
-  stack: [Desain]
-  description: "Ikon dan foto dari banyak pembuat."
-  access: [gratis, berbayar]
-- name: "Nucleo"
-  url: https://nucleoapp.com
-  stack: [Desain]
-  description: "Pustaka dan pengelola ikon."
-  access: [gratis, berbayar]
-- name: "Open Doodles"
-  url: https://www.opendoodles.com
-  stack: [Ilustrasi]
-  description: "Ilustrasi sketsa yang bebas dipakai."
-  access: [gratis]
-- name: "Open Peeps"
-  url: https://www.openpeeps.com
-  stack: [Ilustrasi]
-  description: "Pustaka ilustrasi orang gambar tangan."
-  access: [gratis]
-- name: "Openverse"
-  url: https://openverse.org
-  stack: [Foto]
-  description: "Pencarian karya berlisensi terbuka."
-- name: "Ouch!"
-  url: https://icons8.com/illustrations
-  stack: [Ilustrasi]
-  description: "Ilustrasi untuk layar aplikasi dan situs."
-  access: [gratis, berbayar]
-- name: "Pattern Monster"
-  url: https://pattern.monster
-  stack: [Pola]
-  description: "Pembuat pola SVG tanpa sambungan."
-  access: [berbayar]
-- name: "Pexels"
-  url: https://www.pexels.com
-  stack: [Foto, Video]
-  description: "Foto dan video stok."
-- name: "Phosphor Icons"
-  url: https://phosphoricons.com
-  stack: [React, Vue, "HTML & CSS"]
-  description: "Ikon dalam enam ketebalan."
-- name: "Pixabay"
-  url: https://pixabay.com
-  stack: [Foto, Video]
-  description: "Foto, video, dan musik."
-- name: "Radix Icons"
-  url: https://www.radix-ui.com/icons
-  stack: [React]
-  description: "Ikon 15 px yang tajam."
-  access: [open-source]
-- name: "ray.so"
-  url: https://ray.so
-  stack: [Mockup]
-  description: "Membuat gambar dari potongan kode."
-- name: "React Icons"
-  url: https://react-icons.github.io/react-icons
-  stack: [React]
-  description: "Kumpulan banyak set ikon dalam satu paket."
-  access: [gratis]
-- name: "Remix Icon"
-  url: https://remixicon.com
-  stack: [Semua]
-  description: "Ikon netral untuk antarmuka."
-- name: "Shots"
-  url: https://shots.so
-  stack: [Mockup]
-  description: "Membuat mockup dari tangkapan layar."
-  access: [gratis]
-- name: "Simple Icons"
-  url: https://simpleicons.org
-  stack: [Semua]
-  description: "Ikon SVG untuk merek populer."
-- name: "Storyset"
-  url: https://storyset.com
-  stack: [Ilustrasi]
-  description: "Ilustrasi yang bisa disesuaikan dan dianimasikan."
-  access: [gratis]
-- name: "Streamline"
-  url: https://www.streamlinehq.com
-  stack: [Desain]
-  description: "Pustaka besar ikon dan ilustrasi."
-- name: "SVG Backgrounds"
-  url: https://www.svgbackgrounds.com
-  stack: [Pola]
-  description: "Latar dan pola SVG siap pakai."
-- name: "SVGL"
-  url: https://svgl.app
-  stack: [Semua]
-  description: "Kumpulan logo SVG yang bisa dicari."
-- name: "Tabler Icons"
-  url: https://tabler.io/icons
-  stack: [React, Vue, Svelte, "HTML & CSS"]
-  description: "Ribuan ikon garis dan isi."
-  access: [open-source, gratis, berbayar]
-- name: "Transparent Textures"
-  url: https://www.transparenttextures.com
-  stack: [Pola]
-  description: "Tekstur transparan untuk latar."
-- name: "UI Faces"
-  url: https://uifaces.co
-  stack: [Avatar]
-  description: "Avatar untuk rancangan desain."
-- name: "unDraw"
-  url: https://undraw.co
-  stack: [Ilustrasi]
-  description: "Ilustrasi SVG dengan warna yang bisa diubah."
-  access: [gratis]
-- name: "Unsplash"
-  url: https://unsplash.com
-  stack: [Foto]
-  description: "Foto resolusi tinggi dari komunitas."
-- name: "Untitled UI Icons"
-  url: https://www.untitledui.com/free-icons
-  stack: [Figma, React]
-  description: "Ikon garis netral untuk produk."
-  access: [open-source, gratis, berbayar]
+items:
+  - name: Animated Lucide
+    url: https://lucide-animated.com
+    stack:
+      - React
+    description: Ikon Lucide yang bergerak saat disentuh kursor.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: Lucide icons that move on hover.
+  - name: Blobmaker
+    url: https://www.blobmaker.app
+    stack:
+      - Pola
+    description: Pembuat bentuk gumpalan SVG.
+    access:
+      - gratis
+    descriptionEn: An SVG blob shape generator.
+  - name: Blush
+    url: https://blush.design
+    stack:
+      - Ilustrasi
+    description: Menyusun ilustrasi dari karya seniman.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Compose illustrations from artists' work.
+  - name: Bootstrap Icons
+    url: https://icons.getbootstrap.com
+    stack:
+      - Semua
+    description: Ikon SVG dari Bootstrap.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: SVG icons from Bootstrap.
+  - name: Boring Avatars
+    url: https://boringavatars.com
+    stack:
+      - Avatar
+      - React
+    description: Avatar SVG abstrak dari nama.
+    access:
+      - open-source
+    descriptionEn: Abstract SVG avatars made from names.
+  - name: Boxicons
+    url: https://boxicons.com
+    stack:
+      - Semua
+    description: Ikon web sederhana.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Simple web icons.
+  - name: Burst
+    url: https://www.shopify.com/stock-photos
+    stack:
+      - Foto
+    description: Foto stok dari Shopify.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Stock photos from Shopify.
+  - name: Coverr
+    url: https://coverr.co
+    stack:
+      - Video
+    description: Video pendek untuk latar situs.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Short videos for site backgrounds.
+  - name: DiceBear
+    url: https://www.dicebear.com
+    stack:
+      - Avatar
+    description: Pembuat avatar dari teks.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: An avatar generator that works from text.
+  - name: DrawKit
+    url: https://www.drawkit.com
+    stack:
+      - Ilustrasi
+    description: Set ilustrasi vektor, 3D, dan animasi.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Sets of vector, 3D, and animated illustrations.
+  - name: Feather
+    url: https://feathericons.com
+    stack:
+      - Semua
+    description: Ikon garis sederhana.
+    access:
+      - open-source
+    descriptionEn: Simple line icons.
+  - name: fffuel
+    url: https://www.fffuel.co
+    stack:
+      - Pola
+    description: Kumpulan pembuat SVG untuk latar dan bentuk.
+    access:
+      - gratis
+    descriptionEn: A collection of SVG generators for backgrounds and shapes.
+  - name: Flaticon
+    url: https://www.flaticon.com
+    stack:
+      - Desain
+    description: Pencarian ikon dan stiker.
+    descriptionEn: Icon and sticker search.
+  - name: Font Awesome
+    url: https://fontawesome.com
+    stack:
+      - Semua
+    description: Set ikon populer dalam banyak gaya.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: A popular icon set in many styles.
+  - name: Freesound
+    url: https://freesound.org
+    stack:
+      - Suara
+    description: Arsip suara berlisensi Creative Commons.
+    access:
+      - gratis
+    descriptionEn: An archive of Creative Commons sounds.
+  - name: Get Waves
+    url: https://getwaves.io
+    stack:
+      - Pola
+    description: Pembuat gelombang SVG.
+    access:
+      - gratis
+    descriptionEn: An SVG wave generator.
+  - name: Haikei
+    url: https://haikei.app
+    stack:
+      - Pola
+    description: Pembuat gelombang, gumpalan, dan latar SVG.
+    descriptionEn: A generator for SVG waves, blobs, and backgrounds.
+  - name: Hero Patterns
+    url: https://heropatterns.com
+    stack:
+      - Pola
+    description: Pola latar SVG yang bisa diulang.
+    access:
+      - gratis
+    descriptionEn: Repeatable SVG background patterns.
+  - name: Heroicons
+    url: https://heroicons.com
+    stack:
+      - React
+      - Vue
+      - HTML & CSS
+    description: Ikon dari pembuat Tailwind CSS.
+    access:
+      - open-source
+    descriptionEn: Icons from the makers of Tailwind CSS.
+  - name: Hugeicons
+    url: https://hugeicons.com
+    stack:
+      - Semua
+    description: Pustaka ikon besar dengan beberapa gaya.
+    access:
+      - open-source
+      - gratis
+      - berbayar
+    descriptionEn: A large icon library in several styles.
+  - name: Humaaans
+    url: https://www.humaaans.com
+    stack:
+      - Ilustrasi
+    description: Ilustrasi orang yang bisa dirangkai.
+    access:
+      - gratis
+    descriptionEn: Mix-and-match illustrations of people.
+  - name: Iconify
+    url: https://iconify.design
+    stack:
+      - Semua
+    description: Satu cara memakai ratusan set ikon.
+    access:
+      - open-source
+    descriptionEn: One way to use hundreds of icon sets.
+  - name: Iconoir
+    url: https://iconoir.com
+    stack:
+      - Semua
+    description: Ikon garis dengan gaya bersih.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: Line icons with a clean style.
+  - name: Icons8
+    url: https://icons8.com
+    stack:
+      - Desain
+    description: Ikon, ilustrasi, foto, dan alat desain.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Icons, illustrations, photos, and design tools.
+  - name: Icônes
+    url: https://icones.js.org
+    stack:
+      - Semua
+    description: Penjelajah koleksi ikon Iconify.
+    descriptionEn: An explorer for Iconify icon collections.
+  - name: Ionicons
+    url: https://ionic.io/ionicons
+    stack:
+      - Semua
+    description: Ikon untuk aplikasi web dan mobile.
+    access:
+      - open-source
+    descriptionEn: Icons for web and mobile apps.
+  - name: Lucide
+    url: https://lucide.dev
+    stack:
+      - React
+      - Vue
+      - Svelte
+      - HTML & CSS
+    description: Ikon garis konsisten, kelanjutan Feather.
+    descriptionEn: Consistent line icons that continue Feather.
+  - name: ManyPixels Gallery
+    url: https://www.manypixels.co/gallery
+    stack:
+      - Ilustrasi
+    description: Galeri ilustrasi untuk produk.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: An illustration gallery for products.
+  - name: Material Sound
+    url: https://m2.material.io/design/sound/sound-resources.html
+    stack:
+      - Suara
+    description: Contoh suara antarmuka dari Google.
+    descriptionEn: Interface sound examples from Google.
+  - name: Material Symbols
+    url: https://fonts.google.com/icons
+    stack:
+      - Semua
+    description: Ikon variabel dari Google.
+    descriptionEn: Variable icons from Google.
+  - name: Mixkit
+    url: https://mixkit.co
+    stack:
+      - Video
+    description: Video, musik, dan efek suara.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Video, music, and sound effects.
+  - name: Mockuuups Studio
+    url: https://mockuuups.studio
+    stack:
+      - Mockup
+    description: Mockup perangkat untuk presentasi produk.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Device mockups for presenting products.
+  - name: Noun Project
+    url: https://thenounproject.com
+    stack:
+      - Desain
+    description: Ikon dan foto dari banyak pembuat.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Icons and photos from many creators.
+  - name: Nucleo
+    url: https://nucleoapp.com
+    stack:
+      - Desain
+    description: Pustaka dan pengelola ikon.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: An icon library and manager.
+  - name: Open Doodles
+    url: https://www.opendoodles.com
+    stack:
+      - Ilustrasi
+    description: Ilustrasi sketsa yang bebas dipakai.
+    access:
+      - gratis
+    descriptionEn: Sketchy illustrations that are free to use.
+  - name: Open Peeps
+    url: https://www.openpeeps.com
+    stack:
+      - Ilustrasi
+    description: Pustaka ilustrasi orang gambar tangan.
+    access:
+      - gratis
+    descriptionEn: A library of hand-drawn people.
+  - name: Openverse
+    url: https://openverse.org
+    stack:
+      - Foto
+    description: Pencarian karya berlisensi terbuka.
+    descriptionEn: Search for openly licensed works.
+  - name: Ouch!
+    url: https://icons8.com/illustrations
+    stack:
+      - Ilustrasi
+    description: Ilustrasi untuk layar aplikasi dan situs.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Illustrations for app screens and sites.
+  - name: Pattern Monster
+    url: https://pattern.monster
+    stack:
+      - Pola
+    description: Pembuat pola SVG tanpa sambungan.
+    access:
+      - berbayar
+    descriptionEn: A generator for seamless SVG patterns.
+  - name: Pexels
+    url: https://www.pexels.com
+    stack:
+      - Foto
+      - Video
+    description: Foto dan video stok.
+    descriptionEn: Stock photos and videos.
+  - name: Phosphor Icons
+    url: https://phosphoricons.com
+    stack:
+      - React
+      - Vue
+      - HTML & CSS
+    description: Ikon dalam enam ketebalan.
+    descriptionEn: Icons in six weights.
+  - name: Pixabay
+    url: https://pixabay.com
+    stack:
+      - Foto
+      - Video
+    description: Foto, video, dan musik.
+    descriptionEn: Photos, videos, and music.
+  - name: Radix Icons
+    url: https://www.radix-ui.com/icons
+    stack:
+      - React
+    description: Ikon 15 px yang tajam.
+    access:
+      - open-source
+    descriptionEn: Crisp 15 px icons.
+  - name: ray.so
+    url: https://ray.so
+    stack:
+      - Mockup
+    description: Membuat gambar dari potongan kode.
+    descriptionEn: Creates images from code snippets.
+  - name: React Icons
+    url: https://react-icons.github.io/react-icons
+    stack:
+      - React
+    description: Kumpulan banyak set ikon dalam satu paket.
+    access:
+      - gratis
+    descriptionEn: Many icon sets collected in one package.
+  - name: Remix Icon
+    url: https://remixicon.com
+    stack:
+      - Semua
+    description: Ikon netral untuk antarmuka.
+    descriptionEn: Neutral icons for interfaces.
+  - name: Shots
+    url: https://shots.so
+    stack:
+      - Mockup
+    description: Membuat mockup dari tangkapan layar.
+    access:
+      - gratis
+    descriptionEn: Creates mockups from screenshots.
+  - name: Simple Icons
+    url: https://simpleicons.org
+    stack:
+      - Semua
+    description: Ikon SVG untuk merek populer.
+    descriptionEn: SVG icons for popular brands.
+  - name: Storyset
+    url: https://storyset.com
+    stack:
+      - Ilustrasi
+    description: Ilustrasi yang bisa disesuaikan dan dianimasikan.
+    access:
+      - gratis
+    descriptionEn: Illustrations that can be customized and animated.
+  - name: Streamline
+    url: https://www.streamlinehq.com
+    stack:
+      - Desain
+    description: Pustaka besar ikon dan ilustrasi.
+    descriptionEn: A large library of icons and illustrations.
+  - name: SVG Backgrounds
+    url: https://www.svgbackgrounds.com
+    stack:
+      - Pola
+    description: Latar dan pola SVG siap pakai.
+    descriptionEn: Ready-made SVG backgrounds and patterns.
+  - name: SVGL
+    url: https://svgl.app
+    stack:
+      - Semua
+    description: Kumpulan logo SVG yang bisa dicari.
+    descriptionEn: A searchable collection of SVG logos.
+  - name: Tabler Icons
+    url: https://tabler.io/icons
+    stack:
+      - React
+      - Vue
+      - Svelte
+      - HTML & CSS
+    description: Ribuan ikon garis dan isi.
+    access:
+      - open-source
+      - gratis
+      - berbayar
+    descriptionEn: Thousands of outline and filled icons.
+  - name: Transparent Textures
+    url: https://www.transparenttextures.com
+    stack:
+      - Pola
+    description: Tekstur transparan untuk latar.
+    descriptionEn: Transparent textures for backgrounds.
+  - name: UI Faces
+    url: https://uifaces.co
+    stack:
+      - Avatar
+    description: Avatar untuk rancangan desain.
+    descriptionEn: Avatars for design mockups.
+  - name: unDraw
+    url: https://undraw.co
+    stack:
+      - Ilustrasi
+    description: Ilustrasi SVG dengan warna yang bisa diubah.
+    access:
+      - gratis
+    descriptionEn: SVG illustrations with a color you can change.
+  - name: Unsplash
+    url: https://unsplash.com
+    stack:
+      - Foto
+    description: Foto resolusi tinggi dari komunitas.
+    descriptionEn: High-resolution photos from the community.
+  - name: Untitled UI Icons
+    url: https://www.untitledui.com/free-icons
+    stack:
+      - Figma
+      - React
+    description: Ikon garis netral untuk produk.
+    access:
+      - open-source
+      - gratis
+      - berbayar
+    descriptionEn: Neutral line icons for products.

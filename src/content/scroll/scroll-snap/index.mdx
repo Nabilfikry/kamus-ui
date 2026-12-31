@@ -9,5 +9,18 @@ use: ["Galeri, korsel, dan video vertikal"]
 avoid: ["Bagian yang lebih tinggi daripada layar"]
 a11y: ["Pakai proximity bila isi bisa lebih panjang dari layar."]
 libraries: ["CSS"]
+en:
+  aliases: ["Snap Scrolling","Full Page Scroll","Section Snap"]
+  summary: Scrolling always stops exactly at the start of a section.
+  keywords:
+    - scroll stops in place
+    - one screen per page
+  use:
+    - Galleries, carousels, and vertical video
+  avoid:
+    - Sections taller than the screen
+  a11y:
+    - Use proximity if content can be longer than the screen.
+  body: CSS provides it through scroll-snap-type and scroll-snap-align. mandatory always locks, while proximity only locks when it is close.
 ---
 CSS sudah menyediakannya lewat scroll-snap-type dan scroll-snap-align. Mode mandatory selalu mengunci, sedangkan proximity hanya mengunci ketika sudah dekat.

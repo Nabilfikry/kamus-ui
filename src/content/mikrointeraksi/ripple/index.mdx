@@ -10,5 +10,23 @@ a11y: [Hanya hiasan sehingga status tombol tetap harus jelas tanpanya.]
 libraries: [Material UI, Material Web, Motion]
 related: [magnetic-button, doherty-threshold, spotlight]
 refs: [{label: "Material Design 3: States", url: "https://m3.material.io/foundations/interaction/states/overview"}]
+en:
+  aliases: ["Ink Ripple","Touch Ripple"]
+  summary: A circle spreading from the touch point to show the press was received.
+  keywords:
+    - ripple
+    - wave
+    - click effect
+    - material design
+    - touch
+  use:
+    - Apps used mostly on touch screens
+    - Large surfaces that are pressable all over
+  avoid:
+    - Products that already have another feedback style
+    - Elements that cannot be pressed
+  a11y:
+    - Purely decorative, so the button state must be clear without it.
+  body: The click position is calculated relative to the button, then a circle is placed there and grows as it fades. Once the animation ends, the element is removed so they do not pile up on the page.
 ---
 Posisi klik dihitung relatif terhadap tombol, lalu sebuah lingkaran diletakkan di titik itu dan diperbesar sambil memudar. Setelah animasinya selesai, elemennya dihapus agar tidak menumpuk di halaman.

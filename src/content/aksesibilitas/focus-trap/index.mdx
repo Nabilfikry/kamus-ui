@@ -9,5 +9,20 @@ avoid: ["Tooltip dan panel yang tidak memblokir halaman"]
 a11y: ["Escape menutup dialog.", "Fokus kembali ke tombol pembuka."]
 libraries: ["Radix UI", "focus-trap", "elemen dialog"]
 refs: [{"label": "APG: Dialog", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"}]
+en:
+  aliases: ["Focus Management","Modal Focus","Inert"]
+  summary: Keyboard focus kept inside a dialog until it closes.
+  keywords:
+    - tab leaves the dialog
+    - lost focus
+    - keyboard
+  use:
+    - Dialogs, drawers, and fullscreen menus
+  avoid:
+    - Tooltips and panels that do not block the page
+  a11y:
+    - Escape closes the dialog.
+    - Focus returns to the button that opened it.
+  body: A dialog element opened with showModal already traps focus and makes the page behind it inactive. Turn the option off and press Tab to see the difference.
 ---
 Elemen dialog dengan showModal sudah menahan fokus dan membuat halaman di belakangnya tidak aktif. Matikan pilihan itu dan tekan Tab untuk melihat bedanya.

@@ -8,5 +8,20 @@ use: ["Jawaban yang butuh beberapa detik"]
 avoid: ["Teks yang sudah tersedia lengkap"]
 a11y: ["Umumkan setelah selesai atau per kalimat, bukan tiap kata.", "Gulir otomatis berhenti saat pengguna menggulir ke atas."]
 libraries: ["AI SDK", "Streamdown", "AI Elements"]
+en:
+  aliases: ["Token Streaming","Typing Response","Progressive Text"]
+  summary: An AI answer that appears bit by bit as it is generated.
+  keywords:
+    - flowing text
+    - typing by itself
+    - chatgpt answer appearing
+  use:
+    - Answers that take several seconds
+  avoid:
+    - Text that is already complete
+  a11y:
+    - Announce it when finished or per sentence, not per word.
+    - Auto-scroll stops when the user scrolls up.
+  body: The server sends small chunks that are added to the view. Fading in each word hides how unevenly the chunks arrive.
 ---
 Server mengirim potongan kecil yang ditambahkan ke tampilan. Memudarkan setiap kata menyamarkan kedatangan potongan yang tidak rata.

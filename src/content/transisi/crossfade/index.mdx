@@ -10,6 +10,27 @@ a11y: [Aman bagi sebagian besar pengguna karena tidak ada perpindahan posisi.]
 libraries: [Motion, View Transitions API, CSS]
 related: [slide-transition, shared-element, reduced-motion]
 refs: [{label: "Motion: AnimatePresence", url: "https://motion.dev/docs/react-animate-presence"}]
+en:
+  aliases: ["Fade Transition","Dissolve"]
+  summary: Old content fades out while new content appears in the same place.
+  keywords:
+    - fade
+    - dissolve
+    - replace content
+    - opacity
+    - alternate
+  use:
+    - Changing the content of a panel that keeps its size
+    - A replacement for movement under reduced motion
+  avoid:
+    - Changes with a forward and backward direction
+    - Old and new content differ a lot in size
+  a11y:
+    - Safe for most users because nothing changes position.
+  body: |-
+    React removes an element as soon as it is no longer rendered, so its exit animation would never be seen. `AnimatePresence` keeps the old element until its animation ends.
+
+    A little `blur` helps hide the moment when both contents overlap.
 ---
 React langsung membuang elemen yang tidak lagi dirender, sehingga animasi keluarnya tidak sempat terlihat. `AnimatePresence` menahan elemen lama sampai animasinya selesai.
 

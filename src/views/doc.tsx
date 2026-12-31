@@ -2,7 +2,6 @@ import { Fragment, type ReactNode } from 'react'
 import { ArrowLeft, ArrowRight, Check, ExternalLink, X } from 'lucide-react'
 import type { Metadata } from 'next'
 import { DemoCard } from '@/components/demo-card'
-import { DocsShell } from '@/components/docs-shell'
 import { Link } from '@/components/link'
 import { PromptPanel } from '@/components/prompt-panel'
 import { TableOfContents } from '@/components/table-of-contents'
@@ -64,7 +63,7 @@ function Doc({ lang, slug }: { lang: Lang; slug: string }) {
   ].filter((s) => s !== false)
 
   return (
-    <DocsShell>
+    <>
       <JsonLd
         data={{
           '@graph': [
@@ -194,7 +193,7 @@ function Doc({ lang, slug }: { lang: Lang; slug: string }) {
         </article>
         <TableOfContents sections={sections} />
       </div>
-    </DocsShell>
+    </>
   )
 }
 

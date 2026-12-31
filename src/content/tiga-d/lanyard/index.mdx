@@ -8,5 +8,20 @@ use: ["Acara, konferensi, dan profil"]
 avoid: ["Banyak benda berayun sekaligus"]
 a11y: ["Isi kartu tersedia sebagai teks.", "Gerakan hanya terjadi saat ditarik."]
 libraries: ["React Bits", "Rapier", "React Three Fiber"]
+en:
+  aliases: ["Swinging Badge","Hanging Card","Rope Physics","ID Card Physics"]
+  summary: An ID card hanging from a strap that can be pulled.
+  keywords:
+    - hanging card
+    - name badge strap
+    - swing
+  use:
+    - Events, conferences, and profiles
+  avoid:
+    - Many swinging objects at once
+  a11y:
+    - The card's content is available as text.
+    - It only moves when pulled.
+  body: The strap is made of several points kept at a fixed distance, a technique called Verlet integration. The card follows the last two points.
 ---
 Tali terdiri dari beberapa titik yang jaraknya dijaga tetap, teknik yang disebut verlet integration. Kartu mengikuti dua titik terakhir.

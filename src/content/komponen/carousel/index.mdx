@@ -2,12 +2,31 @@
 title: "Carousel"
 summary: "Deretan isi yang digeser satu per satu."
 aliases: ["Slider", "Slideshow", "Image Slider"]
-keywords: ["gambar geser", "korsel", "panah kiri kanan", "titik"]
+keywords: ["gambar geser", "geser ke samping", "korsel", "panah kiri kanan", "titik"]
 tags: ["geser", "gambar", "bergerak"]
 use: ["Foto dari satu produk", "Isi sejenis yang boleh terlewat"]
 avoid: ["Informasi yang wajib dibaca", "Hero yang berganti sendiri"]
 a11y: ["Sediakan tombol sebelumnya dan berikutnya.", "Gerakan otomatis harus bisa dihentikan.", "Beri nama setiap slide."]
 libraries: ["Embla", "Swiper", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Carousel", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/"}]
+en:
+  aliases: ["Slider","Slideshow","Image Slider"]
+  summary: A row of content that moves one item at a time.
+  keywords:
+    - sliding images
+    - slideshow
+    - left and right arrows
+    - dots
+  use:
+    - Photos of one product
+    - Similar content people may skip
+  avoid:
+    - Information that must be read
+    - A hero that changes by itself
+  a11y:
+    - Provide previous and next buttons.
+    - Automatic movement can be stopped.
+    - Name every slide.
+  body: CSS scroll snap handles the sliding and stops in the right place, so touch, trackpad, and keyboard work without a library. JavaScript only drives the buttons.
 ---
 CSS scroll snap menangani geser dan berhenti di posisi yang tepat, sehingga gestur sentuh, trackpad, dan keyboard bekerja tanpa library. JavaScript hanya menggerakkan tombol.

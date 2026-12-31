@@ -4,11 +4,7 @@ import type { Lang } from './lang'
 import { categoryLabel, topics, topicTitle } from './registry'
 import type { Source, Term, Topic, TopicText } from './topic'
 import { preload, useLoaded } from './use-loaded'
-
-const stopwords = {
-  id: new Set('yang dan di ke dari untuk pada saat jadi menjadi dengan atau ini itu kalau pas buat bisa ada adalah cara seperti ketika apa sebuah satu'.split(' ')),
-  en: new Set('the a an and or of to in on at for from with by is are be when while that this it its as into like how what you your'.split(' ')),
-}
+import { tokenize } from './query'
 
 /** Mencari per kata lalu menjumlahkan skornya, supaya kalimat deskriptif tetap ketemu. */
 function createSearch<T>(lang: Lang, items: T[], keys: FuseOptionKey<T>[], names: (item: T) => string[]) {
@@ -23,25 +19,30 @@ function createSearch<T>(lang: Lang, items: T[], keys: FuseOptionKey<T>[], names
   return (query: string): T[] => {
     const q = query.trim().toLowerCase()
     if (!q) return items
-    const words = q.split(/[\s,./]+/).filter(Boolean)
-    const meaningful = words.filter((w) => !stopwords[lang].has(w))
-    const tokens = meaningful.length ? meaningful : words
-
+    const tokens = tokenize(q, lang)
     const hits = new Map<T, { score: number; matched: number }>()
-    for (const token of tokens)
-      for (const { item, score = 1 } of fuse.search(token)) {
+    for (const forms of tokens) {
+      // Satu kata dihitung sekali per hasil, memakai bentuk yang paling cocok.
+      const best = new Map<T, number>()
+      for (const { text, weight } of forms)
+        for (const { item, score = 1 } of fuse.search(text)) best.set(item, Math.max(best.get(item) ?? 0, (1 - score) * weight))
+      // Kata yang jarang ("skeleton") lebih menentukan daripada kata yang ada di mana-mana ("tombol").
+      const rarity = Math.log(1 + items.length / Math.max(best.size, 1))
+      for (const [item, score] of best) {
         const hit = hits.get(item) ?? { score: 0, matched: 0 }
-        hit.score += 1 - score
+        hit.score += score * rarity
         hit.matched += 1
         hits.set(item, hit)
       }
+    }
     const bonus = (item: T) => {
       const all = names(item).map((n) => n.toLowerCase())
       const starts = all.filter((n) => n.startsWith(q))
       // Nama yang lebih pendek lebih dekat dengan kata yang dicari.
       return all[0] === q ? 12 : all.includes(q) ? 10 : starts.length ? 3 + (3 * q.length) / Math.min(...starts.map((n) => n.length)) : 0
     }
-    const needed = Math.ceil(tokens.length / 2)
+    // Cerita panjang memuat banyak kata sampingan, jadi tiga kata yang cocok sudah cukup.
+    const needed = Math.min(Math.ceil(tokens.length / 2), 3)
     return [...hits]
       .filter(([, h]) => h.matched >= needed)
       .map(([item, h]) => ({ item, total: h.score + h.matched * 0.5 + bonus(item) }))

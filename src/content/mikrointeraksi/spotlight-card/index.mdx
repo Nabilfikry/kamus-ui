@@ -8,5 +8,18 @@ use: ["Kisi fitur di latar gelap"]
 avoid: ["Kartu yang tidak bisa diklik"]
 a11y: ["Status fokus tetap punya garis tepi yang jelas."]
 libraries: ["Magic UI", "Aceternity UI", "React Bits"]
+en:
+  aliases: ["Magic Card","Glow Card","Hover Glow","Mouse-follow Gradient"]
+  summary: A soft light inside a card that follows the cursor.
+  keywords:
+    - card glows near the mouse
+    - highlight
+  use:
+    - Feature grids on dark backgrounds
+  avoid:
+    - Cards that cannot be clicked
+  a11y:
+    - The focus state still has a clear border.
+  body: The cursor position is stored as CSS variables on the grid container. That is why the edges of neighboring cards also light up as the cursor comes near.
 ---
 Posisi kursor disimpan sebagai variabel CSS pada wadah kisi. Karena itu tepi kartu tetangga ikut menyala ketika kursor mendekat.

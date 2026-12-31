@@ -9,5 +9,20 @@ use: ["Semua situs"]
 avoid: ["Menggantinya diam-diam dengan halaman utama"]
 a11y: ["Judul menjelaskan keadaan.", "Ada jalan keluar yang jelas."]
 libraries: ["Next.js", "React Router"]
+en:
+  aliases: ["Not Found","Error Page","Broken Link Page"]
+  summary: The page shown when an address does not exist.
+  keywords:
+    - missing page
+    - wrong address
+    - broken link
+  use:
+    - Every site
+  avoid:
+    - Quietly replacing it with the home page
+  a11y:
+    - The heading explains the situation.
+    - There is a clear way out.
+  body: Explain what happened, then offer search or likely links. The server should still return a 404 status.
 ---
 Jelaskan apa yang terjadi, lalu berikan pencarian atau tautan yang mungkin dicari. Server tetap harus mengirim status 404.

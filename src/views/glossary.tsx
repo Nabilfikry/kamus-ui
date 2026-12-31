@@ -1,5 +1,6 @@
 'use client'
 import { useDeferredValue, useMemo } from 'react'
+import { Page } from '@/components/page'
 import { Link } from '@/components/link'
 import { Chip, SearchField } from '@/components/ui'
 import { useLang, useT } from '@/lib/i18n'
@@ -24,9 +25,7 @@ export function Glossary() {
   const sections = deferred.trim() ? [['', results] as const] : [...Map.groupBy(results, initial)]
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pt-10 pb-24 sm:px-6">
-      <h1 className="text-3xl font-semibold tracking-tight">{t('Istilah', 'Glossary')}</h1>
-      <p className="mt-2 text-muted-foreground">{t(`${terms.length} istilah frontend dan UI/UX, dijelaskan singkat.`, `${terms.length} frontend and UI/UX terms, briefly explained.`)}</p>
+    <Page narrow title={t('Istilah', 'Glossary')} description={<>{t(`${terms.length} istilah frontend dan UI/UX, dijelaskan singkat.`, `${terms.length} frontend and UI/UX terms, briefly explained.`)}</>}>
       <div className="mt-6">
         <SearchField value={query} onChange={(v) => filters.set('q', v)} label={t('Cari istilah…', 'Search terms…')} />
       </div>
@@ -71,6 +70,6 @@ export function Glossary() {
           </dl>
         </section>
       ))}
-    </div>
+    </Page>
   )
 }

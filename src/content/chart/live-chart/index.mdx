@@ -8,5 +8,20 @@ use: ["Pemantauan sistem, sensor, dan harga"]
 avoid: ["Data yang hanya berubah beberapa kali sehari"]
 a11y: ["Sediakan tombol jeda.", "Jangan umumkan setiap nilai baru."]
 libraries: ["Apache ECharts", "Lightweight Charts", "uPlot"]
+en:
+  aliases: ["Real-time Chart","Streaming Chart","Monitoring Graph"]
+  summary: A chart that keeps moving as new data comes in.
+  keywords:
+    - real-time chart
+    - heartbeat
+    - server monitoring
+  use:
+    - Monitoring systems, sensors, and prices
+  avoid:
+    - Data that changes only a few times a day
+  a11y:
+    - Provide a pause button.
+    - Do not announce every new value.
+  body: The whole line slides left with a linear animation for one step, then the data shifts by one place. It moves smoothly without redrawing on every frame.
 ---
 Seluruh garis digeser ke kiri dengan animasi linear selama satu langkah, lalu datanya digeser satu tempat. Gerakannya mulus tanpa menggambar ulang setiap frame.

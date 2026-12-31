@@ -9,5 +9,19 @@ avoid: ["Gerakan linear untuk benda yang berpindah"]
 a11y: ["Durasi singkat dan hormati pilihan gerak minimal."]
 libraries: ["CSS", "Motion", "GSAP"]
 refs: [{"label": "Easings.net", "url": "https://easings.net"}]
+en:
+  aliases: ["Timing Function","Cubic Bezier","Ease Out","Ease In Out"]
+  summary: How a movement speeds up and slows down.
+  keywords:
+    - speed curve
+    - smooth movement
+    - bezier
+  use:
+    - All interface movement
+  avoid:
+    - Linear movement for objects that change place
+  a11y:
+    - Keep durations short and respect reduced motion.
+  body: Entering objects suit ease-out because it responds at once. Leaving objects use ease-in, while movement across the screen uses ease-in-out.
 ---
 Benda yang masuk cocok memakai ease-out karena langsung merespons. Benda yang keluar memakai ease-in, sedangkan perpindahan di layar memakai ease-in-out.

@@ -90,6 +90,23 @@ export interface TopicDetail {
   refs?: { label: string; url: string }[]
 }
 
+export const trendStatuses = [
+  { id: 'naik', label: { id: 'Sedang naik', en: 'Rising' } },
+  { id: 'mapan', label: { id: 'Mapan', en: 'Established' } },
+  { id: 'mereda', label: { id: 'Mulai mereda', en: 'Fading' } },
+] as const
+
+export interface Trend {
+  name: string
+  nameEn?: string
+  status: (typeof trendStatuses)[number]['id']
+  since?: string
+  summary: string
+  summaryEn: string
+  topics?: string[]
+  ref?: string
+}
+
 export const fields = [
   { id: 'html-web-api', label: { id: 'HTML & Web API', en: 'HTML & Web APIs' } },
   { id: 'css', label: { id: 'CSS', en: 'CSS' } },

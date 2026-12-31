@@ -34,12 +34,25 @@ Buka http://localhost:3000. Versi Inggris ada di http://localhost:3000/en.
 
 Sebelum mengirim perubahan, jalankan `npm test` dan `npm run build`.
 
+## Mengelola isi lewat panel admin
+
+Jalankan `npm run dev`, lalu buka http://localhost:3000/keystatic. Panel ini (Keystatic) mengubah topik, istilah, sumber, dan tren desain langsung di `src/content/`. Setelah menyimpan, periksa dengan `npm test`, lalu commit seperti biasa.
+
+- Panel hanya hidup di komputer sendiri. Di build production alamatnya menjawab 404.
+- Teks Inggris diisi di bagian **English** pada entri yang sama. Jumlah butir "Cocok untuk", "Hindari ketika", dan "Aksesibilitas" harus sama.
+- Demo (`demo.tsx`) tetap ditulis di editor. Menghapus atau mengganti slug topik lewat panel tidak ikut memindahkan `demo.tsx`; urus berkas itu sendiri.
+- Kolom baru di konten harus ditambahkan juga di `keystatic.config.ts`.
+
+## Memperbarui tren desain
+
+Buka **Tren desain** di panel admin (atau `src/content/tren.yaml`). Tambahkan tren, pilih statusnya (naik, mapan, mereda), kaitkan dengan slug topik, lalu ubah tanggal **Terakhir diperbarui**. Halamannya ada di `/tren` dan `/en/trends`.
+
 ## Susunan folder
 
 | Lokasi | Isi |
 |---|---|
 | `src/content/` | Semua topik, istilah, sumber, tautan, dan prompt |
-| `src/content/en/` | Terjemahan Inggris |
+| `src/content/en/` | Terjemahan teks demo, prompt, dan nama framework. Terjemahan topik, istilah, dan sumber ada di berkasnya masing-masing |
 | `src/app/` | Alamat halaman. `(id)` untuk Indonesia, `en` untuk Inggris |
 | `src/views/` | Isi halaman, dipakai kedua bahasa |
 | `src/components/` | Komponen bersama, termasuk header, pencarian, dan panel kode |
@@ -79,8 +92,8 @@ Kata di `keywords` menentukan apakah topik bisa ditemukan lewat ciri-cirinya, ja
 
 | Isi | Berkas |
 |---|---|
-| Istilah | `src/content/istilah/<bidang>.yaml` |
-| Sumber | `src/content/sumber/<jenis>.yaml` |
+| Istilah | `src/content/istilah/<bidang>.yaml`, di bawah `items:` |
+| Sumber | `src/content/sumber/<jenis>.yaml`, di bawah `items:` |
 | Tautan ke komponen di library lain | `src/content/tautan.yaml` |
 | Template prompt AI | `src/content/prompts.ts` |
 | Efek suara | `src/lib/sounds.ts`, dan pemakaiannya per topik di `src/lib/topic-sounds.ts` |
@@ -95,9 +108,9 @@ Setiap isi baru perlu terjemahannya. Tanpa itu build gagal dan menyebutkan yang 
 
 | Isi | Berkas |
 |---|---|
-| Topik | `src/content/en/topik/<kategori>.yaml` |
-| Istilah | `src/content/en/istilah/<bidang>.yaml` |
-| Deskripsi sumber | `src/content/en/sumber.yaml` |
+| Topik | blok `en` di frontmatter `index.mdx` |
+| Istilah | kolom `en` pada tiap istilah di `src/content/istilah/<bidang>.yaml` |
+| Deskripsi sumber | kolom `descriptionEn` di `src/content/sumber/<jenis>.yaml` |
 | Teks di dalam demo | `src/content/en/demo.yaml` |
 | Template prompt AI | `src/content/en/prompts.ts` |
 | Tombol dan label situs | Langsung di komponennya, `t('Galeri', 'Gallery')` |

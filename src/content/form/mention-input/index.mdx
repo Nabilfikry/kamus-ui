@@ -8,5 +8,21 @@ use: ["Komentar tim", "Perintah cepat di editor"]
 avoid: ["Isian tanpa orang atau perintah yang bisa dipilih"]
 a11y: ["Daftar mengikuti pola combobox.", "Esc menutup daftar tanpa menghapus teks."]
 libraries: ["Tiptap", "Dice UI"]
+en:
+  aliases: ["@mention","Slash Command","Autocomplete Trigger"]
+  summary: An input that lists people after you type @.
+  keywords:
+    - mention a name
+    - tag a friend
+    - slash commands
+  use:
+    - Team comments
+    - Quick commands in an editor
+  avoid:
+    - Fields without people or commands to choose from
+  a11y:
+    - The list follows the combobox pattern.
+    - Esc closes the list without deleting text.
+  body: The last word before the cursor is checked. If it starts with @, the rest becomes the search term, and the chosen option replaces that part.
 ---
 Kata terakhir sebelum kursor diperiksa. Bila diawali @, sisanya menjadi kata kunci, dan pilihan menggantikan potongan itu.

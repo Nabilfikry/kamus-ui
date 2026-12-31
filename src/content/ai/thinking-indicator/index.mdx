@@ -8,5 +8,21 @@ use: ["Jeda antara mengirim dan jawaban pertama"]
 avoid: ["Setelah jawaban mulai muncul"]
 a11y: ["Status diumumkan sekali dengan role=\"status\".", "Teks biasa menggantikan kilau saat gerakan dikurangi."]
 libraries: ["AI Elements", "Motion Primitives"]
+en:
+  aliases: ["Shimmer Text","Typing Indicator","Loading Dots","Thinking State"]
+  summary: A sign that AI is working before the first answer appears.
+  keywords:
+    - thinking
+    - three dots
+    - text shimmer
+    - waiting for an answer
+  use:
+    - The gap between sending and the first answer
+  avoid:
+    - After the answer has started to appear
+  a11y:
+    - The status is announced once with role="status".
+    - Plain text replaces the shimmer when motion is reduced.
+  body: The moving shine comes from a gradient clipped to the letters. Name the work that is really happening so the wait feels reasonable.
 ---
 Kilau bergerak dari gradien yang dipotong mengikuti bentuk huruf. Sebutkan pekerjaan yang benar-benar dilakukan supaya menunggunya terasa masuk akal.

@@ -10,5 +10,20 @@ avoid: ["Ribuan benda rumit tanpa percepatan"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["Three.js", "React Three Fiber", "drei"]
 refs: [{"label": "Three.js: Raycaster", "url": "https://threejs.org/docs/#api/en/core/Raycaster"}]
+en:
+  aliases: ["3D Hover","Object Picking","Pointer Events 3D","Mouse Picking"]
+  summary: How to tell which 3D object the cursor points at.
+  keywords:
+    - click a 3D object
+    - touch an object
+    - select a box
+  use:
+    - 3D objects that can be selected
+  avoid:
+    - Thousands of complex objects without acceleration
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: A line is cast from the camera through the cursor position. The first object it hits is the one being pointed at. React Three Fiber offers this as onPointerOver and onClick.
 ---
 Sebuah garis ditembakkan dari kamera melewati posisi kursor. Benda pertama yang tertembus adalah yang ditunjuk. React Three Fiber menyediakannya sebagai onPointerOver dan onClick.
