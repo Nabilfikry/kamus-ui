@@ -7,7 +7,7 @@ import { absolute, alternatesOf } from '@/lib/seo'
 /** Playground dan pratinjau tidak ikut: isinya sudah diwakili halaman topik. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
-    ...['/', '/docs', '/galeri', '/istilah', '/sumber', '/prompt', '/suara'],
+    ...['/', '/docs', '/galeri', '/tren', '/istilah', '/sumber', '/prompt', '/suara'],
     ...topicsByCategory.map((c) => `/kategori/${c.id}`),
     ...topics.map((t) => `/docs/${t.slug}`),
     ...content('id').terms.map((t) => `/istilah/${t.slug}`),

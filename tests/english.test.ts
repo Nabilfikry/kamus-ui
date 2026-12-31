@@ -10,7 +10,7 @@ const id = await loadSearch('id')
 const en = await loadSearch('en')
 
 describe('alamat dua bahasa', () => {
-  const paths = ['/', '/docs', '/docs/dialog', '/galeri', '/istilah/closure', '/sumber', '/prompt', '/suara', '/playground/dialog', '/pratinjau/dialog', ...categories.map((c) => `/kategori/${c.id}`)]
+  const paths = ['/', '/docs', '/docs/dialog', '/galeri', '/tren', '/istilah/closure', '/sumber', '/prompt', '/suara', '/playground/dialog', '/pratinjau/dialog', ...categories.map((c) => `/kategori/${c.id}`)]
   it.each(paths)('%s kembali ke alamat asalnya', (path) => {
     expect(localPath('id', path)).toBe(path)
     expect(localPath('en', path)).toMatch(/^\/en(\/|$)/)

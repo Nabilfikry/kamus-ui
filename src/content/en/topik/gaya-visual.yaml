@@ -299,3 +299,24 @@ y2k:
   a11y:
   - Chrome text keeps a dark outline.
   body: The chrome effect comes from a gradient with a sharp, dark horizon line in the middle. Four-pointed stars and circling ellipses complete it.
+dopamine-design:
+  summary: "Bright color, big shapes, and a cheerful mood that energizes."
+  keywords: ["loud colors", "cheerful", "very bright"]
+  use: ["Lifestyle products and youth campaigns"]
+  avoid: ["Work apps used for hours"]
+  a11y: ["Check text contrast against the background."]
+  body: "Use two or three saturated colors that clash, very round corners, and heavy type."
+hand-drawn:
+  summary: "Uneven lines and handwritten notes that feel human-made."
+  keywords: ["hand sketch", "doodle", "looks drawn"]
+  use: ["Personal sites, education, and brand stories"]
+  avoid: ["Data interfaces that need precision"]
+  a11y: ["Check text contrast against the background."]
+  body: "Irregular corners come from two-value `border-radius` per corner. Use doodles as accents, not on everything."
+grainy-gradient:
+  summary: "A soft gradient with grain like film or paper."
+  keywords: ["speckled gradient", "paper texture", "noise"]
+  use: ["Hero and cover backgrounds that should not feel flat"]
+  avoid: ["Behind small text"]
+  a11y: ["Check text contrast against the background."]
+  body: "The grain comes from an SVG `feTurbulence` filter over a gradient, so no image file is needed."

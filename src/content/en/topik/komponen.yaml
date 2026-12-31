@@ -813,3 +813,17 @@ video-player:
   - Every control works with a keyboard.
   - Do not play sound automatically.
   body: The controls read and change the video element's playback time. This example uses an animation in place of a video file, with the same control logic.
+anchored-popover:
+  summary: "A popover pinned to its trigger using only HTML and CSS."
+  keywords: ["stick to a button", "no javascript", "native popover"]
+  use: ["Small menus or hints attached to a button"]
+  avoid: ["Old browsers must be supported with no fallback"]
+  a11y: ["The popover attribute already handles Esc and outside clicks.", "Name the popover content."]
+  body: "The `popover` attribute opens an element in the top layer, and `position-area` places it relative to the trigger. Check browser support on MDN before dropping your positioning library."
+css-carousel:
+  summary: "A carousel with browser-generated dots and no JavaScript."
+  keywords: ["carousel without javascript", "automatic dots", "scroll snap"]
+  use: ["A simple, light gallery"]
+  avoid: ["Autoplay or complex controls are needed"]
+  a11y: ["Content stays scrollable by keyboard."]
+  body: "`scroll-snap` makes slides stop in place, and `::scroll-marker` creates the dots. Browsers without support show no dots, but the slides still scroll."

@@ -1,0 +1,14 @@
+---
+title: "Anchored Popover"
+summary: "Popover yang menempel ke pemicunya hanya dengan HTML dan CSS."
+aliases: ["CSS Anchor Positioning", "Popover API"]
+keywords: ["menempel ke tombol", "tanpa javascript", "popover bawaan"]
+tags: ["klik", "muncul", "menu"]
+use: ["Menu kecil atau keterangan yang menempel pada tombol"]
+avoid: ["Harus mendukung browser lama tanpa cadangan"]
+a11y: ["Atribut popover sudah mengurus Esc dan klik di luar.", "Beri nama pada isi popover."]
+libraries: ["Floating UI"]
+related: ["popover", "tooltip", "dropdown-menu"]
+refs: [{"label": "MDN: CSS anchor positioning", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_anchor_positioning"}, {"label": "MDN: Popover API", "url": "https://developer.mozilla.org/en-US/docs/Web/API/Popover_API"}]
+---
+Atribut `popover` membuka elemen di lapisan teratas, sedangkan `position-area` menaruhnya relatif terhadap tombol pemicu. Periksa dukungan browser di MDN sebelum melepas pustaka posisi.

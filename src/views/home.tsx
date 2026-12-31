@@ -28,6 +28,7 @@ const featured: [slug: string, span: string][] = [
   ['aurora', 'lg:col-span-4'],
 ]
 const pages = [
+  { to: '/tren', title: { id: 'Tren desain', en: 'Design trends' }, text: { id: 'Gaya visual yang sedang naik, mapan, dan mereda, lengkap dengan contohnya.', en: 'Visual styles that are rising, established, or fading, with examples.' } },
   { to: '/istilah', title: { id: 'Istilah', en: 'Glossary' }, count: counts.terms, text: { id: 'Arti singkat istilah CSS, JavaScript, performa, riset UX, dan lainnya.', en: 'Short meanings of terms in CSS, JavaScript, performance, UX research, and more.' } },
   { to: '/sumber', title: { id: 'Sumber', en: 'Resources' }, count: counts.sources, text: { id: 'Tautan ke library komponen, efek, inspirasi, ikon, font, dan alat bantu.', en: 'Links to component libraries, effects, inspiration, icons, fonts, and tools.' } },
   { to: '/prompt', title: { id: 'Prompt AI', en: 'AI prompts' }, text: { id: 'Template prompt untuk membuat, meninjau, dan memperbaiki antarmuka.', en: 'Prompt templates for building, reviewing, and fixing interfaces.' } },
