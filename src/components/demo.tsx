@@ -1,5 +1,6 @@
 'use client'
 import { Component, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
+import { ToggleGroup, ToggleGroupItem } from './ui/toggle-group'
 import { useInView } from 'motion/react'
 import { Monitor, Smartphone, Square, Tablet } from 'lucide-react'
 import { cn } from '@/lib/cn'
@@ -89,21 +90,13 @@ export function DevicePicker({ value, onChange }: { value: DeviceId; onChange: (
   const t = useT()
   const lang = useLang()
   return (
-    <div role="group" aria-label={t('Ukuran perangkat', 'Device size')} className="flex rounded-full bg-muted p-0.5">
+    <ToggleGroup type="single" variant="outline" size="sm" value={value} onValueChange={(id) => id && onChange(id as DeviceId)} aria-label={t('Ukuran perangkat', 'Device size')}>
       {devices.map(({ id, label, Icon }) => (
-        <button
-          key={id}
-          type="button"
-          title={label[lang]}
-          aria-label={label[lang]}
-          aria-pressed={value === id}
-          onClick={() => onChange(id)}
-          className={cn('grid size-8 place-items-center rounded-full', value === id ? 'bg-background text-link' : 'text-muted-foreground')}
-        >
-          <Icon className="size-4" />
-        </button>
+        <ToggleGroupItem key={id} value={id} title={label[lang]} aria-label={label[lang]} className="data-[state=on]:text-link">
+          <Icon />
+        </ToggleGroupItem>
       ))}
-    </div>
+    </ToggleGroup>
   )
 }
 

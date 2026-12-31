@@ -3,6 +3,7 @@ import { useMemo } from 'react'
 import { Page } from '@/components/page'
 import { SoundRow } from '@/components/sound-list'
 import { Chip, SearchField } from '@/components/ui'
+import { Slider } from '@/components/ui/slider'
 import { useLang, useT } from '@/lib/i18n'
 import { soundGroups, soundGroupsEn, sounds } from '@/lib/sounds'
 import { useFilters } from '@/lib/use-filters'
@@ -30,12 +31,12 @@ export function Sounds() {
           { key: 'nada', label: t('Nada', 'Pitch'), value: pitch },
           { key: 'panjang', label: t('Panjang', 'Length'), value: stretch },
         ].map(({ key, label, value }) => (
-          <label key={key} className="text-sm">
+          <div key={key} className="text-sm">
             <span className="flex justify-between">
               {label} <span className="text-muted-foreground tabular-nums">{value}%</span>
             </span>
-            <input type="range" min={50} max={200} step={10} value={value} onChange={(e) => filters.set(key, e.target.value === '100' ? '' : e.target.value)} className="mt-1 w-full accent-primary" />
-          </label>
+            <Slider aria-label={label} min={50} max={200} step={10} value={[Number(value)]} onValueChange={([next]) => filters.set(key, next === 100 ? '' : String(next))} className="mt-2 py-1.5" />
+          </div>
         ))}
       </div>
       <div className="mt-4 flex flex-wrap gap-1.5" role="group" aria-label={t('Jenis suara', 'Sound type')}>

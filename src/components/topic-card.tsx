@@ -8,13 +8,14 @@ import type { Topic } from '@/lib/topic'
 import { LazyDemo } from './demo'
 import { Link } from './link'
 import { BookmarkButton } from './ui'
+import { Card } from './ui/card'
 
 export function TopicCard({ topic, summary, note, className }: { topic: Topic; summary?: string; note?: string; className?: string }) {
   const t = useT()
   const lang = useLang()
   const title = topicTitle(topic, lang)
   return (
-    <article className={cn('flex min-w-0 flex-col overflow-hidden rounded-2xl border bg-card transition-colors hover:border-input', className)}>
+    <Card role="article" className={cn('min-w-0 gap-0 overflow-hidden py-0 transition-colors hover:border-input', className)}>
       {topic.hasDemo ? (
         <LazyDemo topic={topic} className="h-76 border-b bg-background" />
       ) : (
@@ -52,6 +53,6 @@ export function TopicCard({ topic, summary, note, className }: { topic: Topic; s
           <ArrowUpRight />
         </Link>
       </div>
-    </article>
+    </Card>
   )
 }

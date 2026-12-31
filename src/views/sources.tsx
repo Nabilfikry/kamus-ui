@@ -3,7 +3,7 @@ import { useDeferredValue, useMemo } from 'react'
 import { ExternalLink } from 'lucide-react'
 import { Page } from '@/components/page'
 import { Link } from '@/components/link'
-import { BookmarkButton, Button, Chip, SearchField, Select } from '@/components/ui'
+import { BookmarkButton, Button, Chip, SearchField, Picker } from '@/components/ui'
 import linkData from '@/generated/links.json'
 import registries from '@/content/registries.json'
 import { useLang, useT } from '@/lib/i18n'
@@ -88,20 +88,18 @@ function SourceList({ filters }: { filters: Filters }) {
         ))}
       </div>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Select aria-label="Framework" value={stack} onChange={(e) => filters.set('stack', e.target.value)}>
-          <option value="">{t('Semua framework', 'All frameworks')}</option>
-          {stacks.map((s) => (
-            <option key={s}>{s}</option>
-          ))}
-        </Select>
-        <Select aria-label={t('Akses', 'Access')} value={access} onChange={(e) => filters.set('akses', e.target.value)}>
-          <option value="">{t('Semua akses', 'Any access')}</option>
-          {Object.entries(accessLabels).map(([id, label]) => (
-            <option key={id} value={id}>
-              {label[lang]}
-            </option>
-          ))}
-        </Select>
+        <Picker
+          aria-label="Framework"
+          value={stack}
+          onChange={(v) => filters.set('stack', v)}
+          options={[{ value: '', label: t('Semua framework', 'All frameworks') }, ...stacks.map((s) => ({ value: s, label: s }))]}
+        />
+        <Picker
+          aria-label={t('Akses', 'Access')}
+          value={access}
+          onChange={(v) => filters.set('akses', v)}
+          options={[{ value: '', label: t('Semua akses', 'Any access') }, ...Object.entries(accessLabels).map(([id, label]) => ({ value: id, label: label[lang] }))]}
+        />
       </div>
       <div className="mt-6 flex h-8 items-center gap-2 text-sm text-muted-foreground">
         <p aria-live="polite">{results.length} {t('sumber', 'resources')}</p>
