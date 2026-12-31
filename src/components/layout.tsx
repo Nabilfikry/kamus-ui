@@ -82,6 +82,7 @@ function MobileMenu() {
         <Dialog.Overlay className="fixed inset-0 z-50 bg-black/65" />
         <Dialog.Content
           aria-describedby={undefined}
+          data-scroll
           className="fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] overflow-y-auto overscroll-contain border-r bg-background p-4 outline-none"
         >
           <div className="mb-4 flex items-center justify-between">
@@ -95,7 +96,7 @@ function MobileMenu() {
           </div>
           <nav aria-label={t('Halaman', 'Pages')} className="mb-6 grid gap-1">
             {nav.map((n) => (
-              <NavLink key={n.to} to={n.to} onClick={() => setOpen(false)} className="rounded-lg px-2.5 py-2 font-medium hover:bg-muted">
+              <NavLink key={n.to} to={n.to} onClick={() => setOpen(false)} className={(isActive) => cn('rounded-lg px-2.5 py-2 font-medium', isActive ? 'bg-primary text-primary-foreground' : 'hover:bg-muted')}>
                 {n.label[lang]}
               </NavLink>
             ))}
@@ -176,8 +177,8 @@ export function Layout({ children }: { children: ReactNode }) {
                 to={n.to}
                 className={(isActive) =>
                   cn(
-                    'rounded-full px-3 py-1.5 text-sm font-medium transition-colors hover:text-foreground',
-                    isActive ? 'bg-muted text-foreground' : 'text-muted-foreground',
+                    'rounded-full px-3 py-1.5 text-sm font-medium transition-colors',
+                    isActive ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:bg-muted hover:text-foreground',
                   )
                 }
               >

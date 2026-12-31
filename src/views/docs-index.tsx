@@ -1,4 +1,3 @@
-import { DocsShell } from '@/components/docs-shell'
 import { Link } from '@/components/link'
 import { content } from '@/lib/content'
 import { translate, type Lang } from '@/lib/lang'
@@ -20,7 +19,7 @@ function DocsIndex({ lang }: { lang: Lang }) {
   const t = translate(lang)
   const { details } = content(lang)
   return (
-    <DocsShell>
+    <>
       <div className="max-w-3xl py-10">
         <h1 className="text-3xl font-semibold tracking-tight">{t('Dokumentasi', 'Docs')}</h1>
         <p className="mt-2 text-muted-foreground">
@@ -49,6 +48,6 @@ function DocsIndex({ lang }: { lang: Lang }) {
           </section>
         ))}
       </div>
-    </DocsShell>
+    </>
   )
 }

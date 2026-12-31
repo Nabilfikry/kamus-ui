@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ChevronRight } from 'lucide-react'
 import { useParams } from 'next/navigation'
 import { cn } from '@/lib/cn'
@@ -15,9 +15,31 @@ export function TopicNav({ base = '/docs' }: Props) {
   const [filter, setFilter] = useState('')
   const current = findTopic(useParams<{ slug?: string }>().slug)
   const q = filter.trim().toLowerCase()
+  const nav = useRef<HTMLElement>(null)
+  // Kategori yang sudah dibuka dibiarkan terbuka, supaya daftar di bawahnya tidak melompat saat berpindah topik.
+  const [opened, setOpened] = useState<ReadonlySet<string>>(() => new Set(current ? [current.category] : []))
+  const toggle = (id: string, open: boolean) =>
+    setOpened((set) => {
+      if (set.has(id) === open) return set
+      const next = new Set(set)
+      if (open) next.add(id)
+      else next.delete(id)
+      return next
+    })
+  useEffect(() => {
+    if (current) toggle(current.category, true)
+  }, [current])
+  // Saat pertama dipasang (buka tautan langsung atau menu HP), topik yang aktif digulirkan ke tengah.
+  useEffect(() => {
+    const box = nav.current?.closest<HTMLElement>('[data-scroll]')
+    const link = nav.current?.querySelector<HTMLElement>('[aria-current="page"]')
+    if (!box || !link) return
+    const offset = link.getBoundingClientRect().top - box.getBoundingClientRect().top
+    if (offset > box.clientHeight - link.offsetHeight) box.scrollTop += offset - box.clientHeight / 2
+  }, [])
 
   return (
-    <nav aria-label={t('Topik', 'Topics')}>
+    <nav ref={nav} aria-label={t('Topik', 'Topics')}>
       <input
         type="search"
         value={filter}
@@ -36,10 +58,11 @@ export function TopicNav({ base = '/docs' }: Props) {
               <div key={group.id}>
                 <p className="mb-1 px-2.5 text-xs text-muted-foreground">{group.label[lang]}</p>
                 {visible.map((category) => (
-                  // Kunci berisi status agar kategori terbuka sendiri saat disaring atau berpindah topik.
                   <details
-                    key={`${category.id}-${q !== ''}-${current?.category === category.id}`}
-                    open={q !== '' || current?.category === category.id}
+                    key={category.id}
+                    open={q !== '' || opened.has(category.id)}
+                    // Saat disaring semua kategori dibuka paksa; itu bukan pilihan pengguna.
+                    onToggle={(e) => q === '' && toggle(category.id, e.currentTarget.open)}
                     className="group/cat"
                   >
                     <summary className="flex cursor-pointer list-none items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-medium hover:bg-muted [&::-webkit-details-marker]:hidden">

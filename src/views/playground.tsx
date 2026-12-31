@@ -7,7 +7,6 @@ import { CodeBlock, CopyButton } from '@/components/code-block'
 import { defaultDevice, DevicePicker, DevicePreview, useDemo } from '@/components/demo'
 import { Link } from '@/components/link'
 import { PromptPanel } from '@/components/prompt-panel'
-import { TopicNav } from '@/components/topic-nav'
 import { Button, Chip, Select } from '@/components/ui'
 import { buttonClass } from '@/lib/button-class'
 import { defaultsOf, packagesOf, readValues, toSnippet, type Control, type Value } from '@/lib/controls'
@@ -28,10 +27,6 @@ export function Playground(props: Props) {
   const router = useRouter()
   const mounted = useMounted()
   return (
-    <div className="mx-auto max-w-[90rem] px-4 sm:px-6 lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-8">
-      <aside className="sticky top-14 hidden h-[calc(100dvh-3.5rem)] overflow-y-auto py-8 pr-2 lg:block">
-        <TopicNav base="/playground" />
-      </aside>
       <div className="min-w-0 pt-6 pb-20 lg:pt-8">
         <Select
           aria-label={t('Pilih topik', 'Choose a topic')}
@@ -62,7 +57,6 @@ export function Playground(props: Props) {
           {mounted ? <Workbench key={topic.slug} {...props} /> : <div className="h-dvh" />}
         </Suspense>
       </div>
-    </div>
   )
 }
 
