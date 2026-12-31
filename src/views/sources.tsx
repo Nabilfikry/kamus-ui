@@ -1,6 +1,7 @@
 'use client'
 import { useDeferredValue, useMemo } from 'react'
 import { ExternalLink } from 'lucide-react'
+import { Page } from '@/components/page'
 import { Link } from '@/components/link'
 import { BookmarkButton, Button, Chip, SearchField, Select } from '@/components/ui'
 import linkData from '@/generated/links.json'
@@ -32,14 +33,10 @@ export function Sources() {
   const filters = useFilters()
   const isRegistry = filters.get('tab') === 'registry'
   return (
-    <div className="mx-auto max-w-[90rem] px-4 pt-10 pb-24 sm:px-6">
-      <h1 className="text-3xl font-semibold tracking-tight">{t('Sumber', 'Resources')}</h1>
-      <p className="mt-2 max-w-2xl text-muted-foreground">
-        {t(
+    <Page title={t('Sumber', 'Resources')} description={<>{t(
           'Pintu ke library komponen, efek, inspirasi, dan alat bantu. Semua tautan membuka situs aslinya.',
           'Your way into component libraries, effects, inspiration, and tools. Every link opens the original site.',
-        )}
-      </p>
+        )}</>}>
       <div role="group" aria-label={t('Daftar', 'List')} className="mt-6 flex gap-1.5">
         <Chip active={!isRegistry} onClick={filters.clear}>
           {t('Pilihan', 'Curated')} ({sources.length})
@@ -52,7 +49,7 @@ export function Sources() {
         <SearchField value={filters.get('q')} onChange={(v) => filters.set('q', v)} label={t('Nama, framework, atau kegunaan…', 'Name, framework, or purpose…')} />
       </div>
       {isRegistry ? <RegistryList filters={filters} /> : <SourceList filters={filters} />}
-    </div>
+    </Page>
   )
 }
 

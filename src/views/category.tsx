@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Page } from '@/components/page'
 import { Link } from '@/components/link'
 import { TopicCard } from '@/components/topic-card'
 import { buttonClass } from '@/lib/button-class'
@@ -30,7 +31,7 @@ export const categoryRoute = (lang: Lang) => ({
     const t = translate(lang)
     const { details } = content(lang)
     return (
-      <div className="mx-auto max-w-[90rem] px-4 pt-10 pb-24 sm:px-6">
+      <Page title={label[lang]} description={<>{description[lang]} {topics.length} {t('topik.', 'topics.')}</>}>
         <JsonLd
           data={{
             '@graph': [
@@ -49,10 +50,6 @@ export const categoryRoute = (lang: Lang) => ({
             ],
           }}
         />
-        <h1 className="text-3xl font-semibold tracking-tight">{label[lang]}</h1>
-        <p className="mt-2 text-muted-foreground">
-          {description[lang]} {topics.length} {t('topik.', 'topics.')}
-        </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {topics.map((topic) => {
             const { summary } = details.get(topic.slug)!
@@ -71,7 +68,7 @@ export const categoryRoute = (lang: Lang) => ({
               ))}
           </div>
         </nav>
-      </div>
+      </Page>
     )
   },
 })

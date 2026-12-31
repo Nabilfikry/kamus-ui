@@ -1,5 +1,6 @@
 'use client'
 import { useDeferredValue, useMemo } from 'react'
+import { Page } from '@/components/page'
 import { TopicCard } from '@/components/topic-card'
 import { Button, Chip, SearchField, Select } from '@/components/ui'
 import { topicsByCategory } from '@/lib/registry'
@@ -31,9 +32,7 @@ export function Gallery() {
   const emptySaved = category === 'tersimpan' && saved.length === 0
 
   return (
-    <div className="mx-auto max-w-[90rem] px-4 pt-10 pb-24 sm:px-6">
-      <h1 className="text-3xl font-semibold tracking-tight">{t('Galeri', 'Gallery')}</h1>
-      <p className="mt-2 text-muted-foreground">{t('Lupa namanya? Pilih ciri-cirinya, lalu cocokkan dengan contoh yang bergerak.', 'Forgot the name? Pick its traits, then match them with a live example.')}</p>
+    <Page title={t('Galeri', 'Gallery')} description={<>{t('Lupa namanya? Pilih ciri-cirinya, lalu cocokkan dengan contoh yang bergerak.', 'Forgot the name? Pick its traits, then match them with a live example.')}</>}>
 
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <SearchField value={query} onChange={(v) => filters.set('q', v)} label={t('Saring topik…', 'Filter topics…')} />
@@ -97,6 +96,6 @@ export function Gallery() {
           </p>
         </div>
       )}
-    </div>
+    </Page>
   )
 }

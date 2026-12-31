@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import { Page } from '@/components/page'
 import { CopyButton } from '@/components/code-block'
 import { Link } from '@/components/link'
 import { Select } from '@/components/ui'
@@ -18,18 +19,14 @@ export function Prompts() {
   const filters = useFilters()
   const selected = templates.find((template) => template.title === filters.get('pilih')) ?? templates[0]
   return (
-    <div className="mx-auto max-w-6xl px-4 pt-10 pb-24 sm:px-6">
-      <h1 className="text-3xl font-semibold tracking-tight">{t('Prompt AI', 'AI prompts')}</h1>
-      <p className="mt-2 max-w-2xl text-muted-foreground">
-        {t(
+    <Page narrow title={t('Prompt AI', 'AI prompts')} description={<>{t(
           'Pilih tugasnya, isi bagian yang kosong, lalu salin ke asisten AI Anda. Untuk satu komponen atau efek, pakai tab Prompt AI di',
           'Pick a task, fill in the blanks, then copy it to your AI assistant. For a single component or effect, use the AI prompt tab on',
         )}{' '}
         <Link to="/docs" className="text-link underline underline-offset-4">
           {t('halaman topiknya', 'its topic page')}
         </Link>
-        .
-      </p>
+        .</>}>
       <div className="mt-8 grid gap-8 lg:grid-cols-[18rem_minmax(0,1fr)]">
         <Select
           aria-label={t('Pilih prompt', 'Choose a prompt')}
@@ -68,7 +65,7 @@ export function Prompts() {
         </div>
         <Editor key={selected.title} template={selected} />
       </div>
-    </div>
+    </Page>
   )
 }
 
