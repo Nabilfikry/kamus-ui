@@ -12,6 +12,25 @@ import type { createStage } from './scene'
 
 const sound = (id: string) => soundEnabled() && void playSound(id, 0.35).catch(() => {})
 
+/** Cadangan tanpa WebGL: tiga bola dari huruf yang sama, dihitung sekali. */
+const art = Array.from({ length: 18 }, (_, y) =>
+  Array.from({ length: 40 }, (_, x) => {
+    for (const [cx, cy, r] of [[11, 6, 6], [28, 7, 7], [19, 13, 5]]) {
+      const dx = (x - cx) / 1.7, dy = y - cy, d = Math.hypot(dx, dy) / r
+      if (d < 1) return ' .:-=+*oaZ#8%@'[Math.max(1, Math.round(13 * Math.max(0, Math.sqrt(1 - d * d) - (dx + dy) / (3 * r))))] ?? '@'
+    }
+    return ' '
+  }).join(''),
+).join('\n')
+
+function Fallback() {
+  return (
+    <pre aria-hidden className="absolute inset-x-0 bottom-6 mx-auto w-fit font-mono text-[0.625rem] leading-[1.1] text-link lg:right-[8%] lg:bottom-1/4 lg:left-auto lg:text-sm">
+      {art}
+    </pre>
+  )
+}
+
 /**
  * Komponen UI 3D dari huruf ASCII yang bisa didorong dan dilempar.
  * Hanya hiasan: semua topiknya juga ada di pencarian dan daftar kategori.
@@ -21,6 +40,7 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
   const label = useRef<HTMLDivElement>(null)
   const stage = useRef<ReturnType<typeof createStage>>(null)
   const [ready, setReady] = useState(false)
+  const [failed, setFailed] = useState(false)
   const [slug, setSlug] = useState<string | null>(null)
   // Nama terakhir tetap ditulis selama labelnya memudar.
   const [name, setName] = useState('')
@@ -36,10 +56,11 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
     let gone = false
     // Judul dan pencarian tampil dulu; Three.js menyusul saat browser senggang.
     const start = async () => {
-      const { createStage, monoFont } = await import('./scene')
-      await document.fonts.load(`600 16px ${monoFont()}`)
-      if (gone || !canvas.current) return
       try {
+        const { createStage, monoFont } = await import('./scene')
+        // Font yang gagal dimuat tidak boleh menggagalkan 3D; atlas hurufnya memakai monospace.
+        await document.fonts.load(`600 16px ${monoFont()}`).catch(() => {})
+        if (gone || !canvas.current) return
         stage.current = createStage(canvas.current, latest.current.theme, still, {
           onPoint: (next) => {
             setSlug(next)
@@ -56,8 +77,9 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
           onThrow: () => sound('lempar'),
         })
         setReady(true)
-      } catch {
-        // Tanpa WebGL, beranda tetap utuh tanpa hiasan ini.
+      } catch (error) {
+        console.warn('Hiasan 3D tidak bisa dijalankan', error)
+        if (!gone) setFailed(true)
       }
     }
     const idle = 'requestIdleCallback' in window ? requestIdleCallback(() => void start(), { timeout: 1200 }) : setTimeout(start, 200)
@@ -71,6 +93,22 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
   }, [still, lang])
 
   useEffect(() => stage.current?.setTheme(theme), [theme])
+
+  // HP bisa mencabut konteks WebGL saat memori menipis; tampilkan cadangan selama itu.
+  useEffect(() => {
+    const el = canvas.current!
+    const lost = (e: Event) => {
+      e.preventDefault()
+      setFailed(true)
+    }
+    const restored = () => setFailed(false)
+    el.addEventListener('webglcontextlost', lost)
+    el.addEventListener('webglcontextrestored', restored)
+    return () => {
+      el.removeEventListener('webglcontextlost', lost)
+      el.removeEventListener('webglcontextrestored', restored)
+    }
+  }, [])
 
   useEffect(() => {
     if (!ready) return
@@ -92,6 +130,7 @@ export function HeroStage({ paused, onPausedChange }: { paused: boolean; onPause
   return (
     <div className="absolute inset-0 overflow-hidden">
       <canvas ref={canvas} aria-hidden className={`size-full touch-pan-y transition-opacity duration-1000 ${ready ? 'opacity-100' : 'opacity-0'}`} />
+      {failed && <Fallback />}
       <div
         ref={label}
         aria-hidden
