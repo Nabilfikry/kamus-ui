@@ -1,5 +1,6 @@
 'use client'
 import { useMemo } from 'react'
+import { Page } from '@/components/page'
 import { SoundRow } from '@/components/sound-list'
 import { Chip, SearchField } from '@/components/ui'
 import { useLang, useT } from '@/lib/i18n'
@@ -19,14 +20,10 @@ export function Sounds() {
   const found = sounds.filter((s) => (!group || s.group === group) && words.every((w) => `${s.name[lang]} ${s.use[lang]} ${lang === 'en' ? soundGroupsEn[s.group] : s.group} ${s.prompt}`.toLowerCase().includes(w)))
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pt-10 pb-24 sm:px-6">
-      <h1 className="text-3xl font-semibold tracking-tight">{t('Efek suara', 'Sound effects')}</h1>
-      <p className="mt-2 max-w-2xl text-muted-foreground">
-        {t(
+    <Page narrow title={t('Efek suara', 'Sound effects')} description={<>{t(
           `${sounds.length} suara untuk klik, geser, ketik, dan status. Unduh filenya, atau salin prompt untuk generator audio dan kode Web Audio. Semua dibuat sendiri dan bebas dipakai.`,
           `${sounds.length} sounds for clicks, drags, typing, and status. Download the file, or copy a prompt for an audio generator and the Web Audio code. All made from scratch and free to use.`,
-        )}
-      </p>
+        )}</>}>
       <div className="mt-8 grid gap-x-8 gap-y-4 md:grid-cols-[minmax(0,1fr)_11rem_11rem] md:items-end">
         <SearchField value={query} onChange={(v) => filters.set('q', v)} label={t('Cari suara, misalnya berhasil atau geser', 'Search sounds, such as success or drag')} />
         {[
@@ -63,6 +60,6 @@ export function Sounds() {
           'Sound should only be an extra. Provide a way to mute it, and never convey important information through sound alone.',
         )}
       </p>
-    </div>
+    </Page>
   )
 }
