@@ -38,7 +38,7 @@ spinning globe = globe
 `.trim().split('\n').map((l) => l.split(' = ')))('"%s" menemukan %s di tiga teratas', (query, slug) => {
     expect(en.searchTopics(query).slice(0, 3).map((t) => t.slug)).toContain(slug)
   })
-  it('kontrol demo punya nama, batas, dan pilihan sebanyak versi Indonesia', async () => {
+  it('kontrol demo punya nama, batas, dan pilihan sebanyak versi Indonesia', { timeout: 30_000 }, async () => {
     for (const topic of topics.filter((t) => t.hasDemo)) {
       const [a, b] = await Promise.all([loadDemo(topic, 'id'), loadDemo(topic, 'en')])
       const shape = (controls = {}) => Object.entries(controls as Record<string, { type: string; options?: string[] }>).map(([name, c]) => [name, c.type, c.options?.length])

@@ -1,0 +1,2 @@
+# Parser demo memakai posisi karakter; akhir baris harus LF juga di Windows.
+* text=auto eol=lf
