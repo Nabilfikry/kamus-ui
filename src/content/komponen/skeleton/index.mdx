@@ -10,5 +10,24 @@ a11y: [Tandai wadahnya dengan aria-busy selama memuat., Sembunyikan kotak kerang
 libraries: [shadcn/ui, Tailwind CSS]
 related: [doherty-threshold, crossfade, marquee]
 refs: [{label: "NN/g: Skeleton Screens 101", url: "https://www.nngroup.com/articles/skeleton-screens/"}]
+en:
+  aliases: ["Skeleton Screen","Content Placeholder","Shimmer"]
+  summary: A gray outline that holds the place of content while its data loads.
+  keywords:
+    - loading
+    - gray boxes
+    - outline
+    - shimmering
+    - placeholder
+  use:
+    - The shape of the content is known in advance
+    - Loading takes about one to a few seconds
+  avoid:
+    - Loading under 300 milliseconds, because it only flickers
+    - Long processes that need a percentage
+  a11y:
+    - Mark the container with aria-busy while loading.
+    - Hide the skeleton boxes from screen readers.
+  body: The skeleton should be the same size as the real content so the page does not shift when the data arrives. The moving shine signals that work is still going on.
 ---
 Ukuran kerangka harus sama dengan konten aslinya supaya halaman tidak bergeser saat data tiba. Kilau yang bergerak memberi tanda bahwa proses masih berjalan.

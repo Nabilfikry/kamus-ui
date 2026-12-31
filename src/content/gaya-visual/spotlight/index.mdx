@@ -10,5 +10,23 @@ a11y: [Hanya hiasan sehingga tidak perlu diumumkan.]
 libraries: [CSS, Aceternity UI, React Bits]
 related: [tilt-card, glassmorphism, ripple]
 refs: [{label: "MDN: radial-gradient()", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/radial-gradient"}]
+en:
+  aliases: ["Cursor Glow","Hover Spotlight","Flashlight Effect"]
+  summary: A soft light that follows the cursor across a card.
+  keywords:
+    - flashlight
+    - light follows cursor
+    - highlight
+    - lit up
+    - glow
+  use:
+    - Feature cards on dark pages
+    - A subtle hint that an area is interactive
+  avoid:
+    - Light backgrounds, because the glow nearly disappears
+    - Being the only hover sign
+  a11y:
+    - Purely decorative, so it does not need to be announced.
+  body: The cursor position is stored as CSS variables and used as the center of a `radial-gradient`. Because only variables change, React does not need to render again.
 ---
 Posisi kursor disimpan sebagai variabel CSS, lalu dipakai sebagai titik tengah `radial-gradient`. Karena hanya variabel yang berubah, React tidak perlu merender ulang.

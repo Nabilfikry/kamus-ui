@@ -46,8 +46,8 @@ Di bawahnya ada cara kerja, kapan dipakai dan dihindari, aksesibilitas, serta ta
 
 | Bagian | Jumlah | Kegunaan |
 |---|---|---|
-| Topik | 529 | Penjelasan komponen, animasi, 3D, chart, layout, gaya visual, dan prinsip UX. 524 di antaranya punya demo dan kode |
-| Playground | 492 | Mengubah nilai demo. Kode dan alamat halamannya ikut berubah, jadi hasilnya bisa dibagikan |
+| Topik | 547 | Penjelasan komponen, animasi, 3D, chart, layout, gaya visual, dan prinsip UX. 532 di antaranya punya demo dan kode |
+| Playground | 500 | Mengubah nilai demo. Kode dan alamat halamannya ikut berubah, jadi hasilnya bisa dibagikan |
 | Istilah | 1.092 | Arti singkat istilah CSS, JavaScript, performa, riset UX, tipografi, dan lainnya |
 | Sumber | 591 | Library, inspirasi, ikon, font, dan alat bantu, ditambah 614 registry shadcn |
 | Efek suara | 52 | Suara untuk klik, geser, dan notifikasi. Bisa diunduh, atau disalin sebagai prompt dan kode |

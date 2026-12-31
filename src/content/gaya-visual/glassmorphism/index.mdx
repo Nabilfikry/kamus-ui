@@ -10,6 +10,29 @@ a11y: [Ukur kontras teks pada bagian latar yang paling terang., Sediakan warna s
 libraries: [CSS, Tailwind CSS]
 related: [neumorphism, spotlight, color-contrast]
 refs: [{label: "MDN: backdrop-filter", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"}]
+en:
+  aliases: ["Frosted Glass","Glass UI","Backdrop Blur"]
+  summary: A see-through surface like frosted glass with a faint view of the background.
+  keywords:
+    - glass effect card
+    - transparent
+    - frosted
+    - blur
+    - see-through
+    - ios
+  use:
+    - Bars or panels floating over an image
+    - Keeping the background context in view
+  avoid:
+    - Plain backgrounds, because the effect cannot be seen
+    - Small text over a busy background
+  a11y:
+    - Measure text contrast on the brightest part of the background.
+    - Provide a solid color when the user reduces transparency.
+  body: |-
+    `backdrop-filter: blur()` blurs whatever is behind the element. The semi-transparent color on top keeps text readable, and a thin border defines the shape of the glass.
+
+    The effect is fairly heavy for the GPU. Limit how many you use and how large they are, especially on phones.
 ---
 `backdrop-filter: blur()` mengaburkan apa pun yang ada di belakang elemen. Warna semi-transparan di atasnya menjaga teks tetap terbaca, dan garis tepi tipis mempertegas bentuk kacanya.
 

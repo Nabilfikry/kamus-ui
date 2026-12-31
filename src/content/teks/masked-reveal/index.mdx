@@ -8,5 +8,18 @@ use: ["Judul portofolio dan editorial"]
 avoid: ["Teks dengan tinggi baris terlalu rapat sehingga ekor huruf terpotong"]
 a11y: ["Kalimat utuh diberikan lewat aria-label."]
 libraries: ["GSAP SplitText", "Motion"]
+en:
+  aliases: ["Line Mask","Text Mask Reveal","Clip Reveal","Overflow Reveal"]
+  summary: Lines of text that rise from behind an invisible edge.
+  keywords:
+    - text appears from below a line
+    - agency site heading
+  use:
+    - Portfolio and editorial headings
+  avoid:
+    - Text with line height so tight that descenders are cut
+  a11y:
+    - The full sentence is given with aria-label.
+  body: Each line has a wrapper with overflow hidden. Only the content moves, so the text seems to come out of a slot.
 ---
 Setiap baris punya pembungkus dengan overflow hidden. Yang bergerak hanya isinya, sehingga teks tampak keluar dari sebuah celah.

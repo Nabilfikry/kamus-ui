@@ -9,6 +9,27 @@ a11y: [MotionConfig bisa mengikuti pengaturan reduced motion secara otomatis.]
 libraries: []
 related: [shape-morphing, spring, gsap]
 refs: [{label: Dokumentasi Motion, url: "https://motion.dev/docs/react"}]
+en:
+  aliases: ["Framer Motion","motion/react"]
+  summary: An animation library for React and JavaScript with a declarative API, springs, and layout animation.
+  keywords:
+    - react animation
+    - framer
+    - spring
+    - layout
+    - gesture
+  use:
+    - Component animation in React apps
+    - Layout and shared element animation
+  avoid:
+    - Simple hover effects that CSS can handle
+    - Long, tightly controlled timelines
+  a11y:
+    - MotionConfig can follow the reduced motion setting automatically.
+  body: |-
+    It used to be called Framer Motion. Replace a normal element with `motion.div`, then write its final state in the `animate` prop. Motion handles the transition, even when an animation is interrupted midway.
+
+    Most demos on this site use Motion. Install it with `npm i motion` and import from `motion/react`.
 ---
 Dulu bernama Framer Motion. Ganti elemen biasa dengan `motion.div`, lalu tuliskan keadaan akhirnya di prop `animate`. Motion mengurus peralihannya, termasuk ketika animasi dipotong di tengah jalan.
 

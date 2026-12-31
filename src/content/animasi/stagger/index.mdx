@@ -10,5 +10,23 @@ a11y: [Konten harus tetap ada di halaman walau animasinya dimatikan.]
 libraries: [Motion, GSAP]
 related: [scroll-reveal, spring, crossfade]
 refs: [{label: "Motion: stagger", url: "https://motion.dev/docs/stagger"}]
+en:
+  aliases: ["Staggered Animation","Cascade","Sequence"]
+  summary: Several elements move with a small delay between them, so they appear in sequence.
+  keywords:
+    - appear one by one
+    - taking turns
+    - sequential
+    - list
+    - delay
+  use:
+    - Short lists that have just appeared
+    - Guiding the reading order
+  avoid:
+    - Long lists, because the last item takes too long
+    - Content that is reopened often
+  a11y:
+    - Content is still on the page when animation is off.
+  body: Every item uses the same animation with a different `delay`, which is its position times the gap. A gap of 30 to 80 milliseconds feels fluid. Above 150 milliseconds, users start to feel they are waiting.
 ---
 Setiap item memakai animasi yang sama dengan `delay` berbeda, yaitu urutannya dikali jeda. Jeda 30 sampai 80 milidetik terasa mengalir. Di atas 150 milidetik, pengguna mulai merasa menunggu.

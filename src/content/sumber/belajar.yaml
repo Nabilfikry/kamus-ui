@@ -1,188 +1,304 @@
-- name: "A List Apart"
-  url: https://alistapart.com
-  stack: [Semua]
-  description: "Esai tentang desain dan standar web."
-- name: "AI UX Playground"
-  url: https://www.aiuxplayground.com
-  stack: [AI]
-  description: "Katalog pola antarmuka AI dengan demo."
-  access: [open-source, gratis]
-- name: "Angular"
-  url: https://angular.dev
-  stack: [Angular]
-  description: "Dokumentasi resmi Angular."
-- name: "Animations on the Web"
-  url: https://animations.dev
-  stack: [Motion]
-  description: "Kursus animasi antarmuka dari Emil Kowalski."
-  access: [gratis]
-- name: "Astro"
-  url: https://astro.build
-  stack: [Astro]
-  description: "Kerangka untuk situs berbasis konten."
-  access: [open-source, gratis]
-- name: "Can I use"
-  url: https://caniuse.com
-  stack: ["HTML & CSS", JavaScript]
-  description: "Dukungan browser untuk fitur web."
-- name: "CSS-Tricks"
-  url: https://css-tricks.com
-  stack: [CSS]
-  description: "Panduan dan rujukan CSS."
-  access: [gratis]
-- name: "Every Layout"
-  url: https://every-layout.dev
-  stack: [CSS]
-  description: "Tata letak luwes tanpa banyak breakpoint."
-  access: [gratis]
-- name: "Figma Learn"
-  url: https://help.figma.com
-  stack: [Figma]
-  description: "Panduan resmi Figma."
-  access: [berbayar]
-- name: "Flexbox Froggy"
-  url: https://flexboxfroggy.com
-  stack: [CSS]
-  description: "Permainan untuk belajar Flexbox."
-- name: "Frontend Mentor"
-  url: https://www.frontendmentor.io
-  stack: ["HTML & CSS", JavaScript]
-  description: "Latihan membuat antarmuka dari desain."
-  access: [gratis]
-- name: "Grid Garden"
-  url: https://cssgridgarden.com
-  stack: [CSS]
-  description: "Permainan untuk belajar CSS Grid."
-- name: "Growth.Design"
-  url: https://growth.design
-  stack: [UX]
-  description: "Studi kasus UX dalam bentuk komik."
-  access: [gratis]
-- name: "Inclusive Components"
-  url: https://inclusive-components.design
-  stack: [Aksesibilitas]
-  description: "Pembahasan komponen inklusif."
-- name: "Interaction Design Foundation"
-  url: https://ixdf.org
-  stack: [UX]
-  description: "Kursus dan ensiklopedia UX."
-  access: [gratis]
-- name: "JavaScript.info"
-  url: https://javascript.info
-  stack: [JavaScript]
-  description: "Tutorial JavaScript modern."
-  access: [open-source]
-- name: "Josh W. Comeau"
-  url: https://www.joshwcomeau.com
-  stack: [CSS, React]
-  description: "Penjelasan interaktif tentang CSS dan React."
-  access: [gratis]
-- name: "Laws of UX"
-  url: https://lawsofux.com
-  stack: [Prinsip]
-  description: "Kumpulan prinsip psikologi untuk desain."
-- name: "Material Motion"
-  url: https://m3.material.io/styles/motion
-  stack: [Motion]
-  description: "Panduan gerak dari Material Design."
-- name: "MDN Web Docs"
-  url: https://developer.mozilla.org
-  stack: ["HTML & CSS", JavaScript]
-  description: "Rujukan utama teknologi web."
-- name: "Modern CSS"
-  url: https://moderncss.dev
-  stack: [CSS]
-  description: "Solusi CSS modern untuk masalah lama."
-- name: "Next.js"
-  url: https://nextjs.org
-  stack: [React]
-  description: "Kerangka React untuk aplikasi penuh."
-  access: [open-source]
-- name: "Nielsen Norman Group"
-  url: https://www.nngroup.com
-  stack: [UX]
-  description: "Artikel dan riset pengalaman pengguna."
-- name: "React"
-  url: https://react.dev
-  stack: [React]
-  description: "Dokumentasi resmi React."
-- name: "Refactoring UI"
-  url: https://www.refactoringui.com
-  stack: [Desain]
-  description: "Taktik desain untuk developer."
-  access: [gratis, berbayar]
-- name: "roadmap.sh"
-  url: https://roadmap.sh
-  stack: [Semua]
-  description: "Peta belajar untuk frontend dan UX."
-  access: [berbayar]
-- name: "Shape of AI"
-  url: https://www.shapeof.ai
-  stack: [AI]
-  description: "Pola UX untuk produk berbasis AI."
-  access: [gratis]
-- name: "Smashing Magazine"
-  url: https://www.smashingmagazine.com
-  stack: [Semua]
-  description: "Artikel mendalam tentang desain dan frontend."
-  access: [gratis]
-- name: "SolidJS"
-  url: https://www.solidjs.com
-  stack: [Solid]
-  description: "Dokumentasi resmi Solid."
-  access: [open-source, gratis]
-- name: "State of CSS"
-  url: https://stateofcss.com
-  stack: [CSS]
-  description: "Survei tahunan fitur dan alat CSS."
-- name: "State of JavaScript"
-  url: https://stateofjs.com
-  stack: [JavaScript]
-  description: "Survei tahunan ekosistem JavaScript."
-- name: "Svelte"
-  url: https://svelte.dev
-  stack: [Svelte]
-  description: "Dokumentasi dan tutorial Svelte."
-  access: [open-source, gratis]
-- name: "Tailwind CSS"
-  url: https://tailwindcss.com
-  stack: [Tailwind CSS]
-  description: "Kerangka CSS berbasis utilitas."
-- name: "The A11Y Project"
-  url: https://www.a11yproject.com
-  stack: [Aksesibilitas]
-  description: "Panduan dan daftar periksa aksesibilitas."
-- name: "TypeScript Handbook"
-  url: https://www.typescriptlang.org/docs/handbook/intro.html
-  stack: [TypeScript]
-  description: "Panduan resmi TypeScript."
-  access: [open-source]
-- name: "UX Collective"
-  url: https://uxdesign.cc
-  stack: [UX]
-  description: "Tulisan desainer dari berbagai negara."
-- name: "UX Myths"
-  url: https://uxmyths.com
-  stack: [UX]
-  description: "Meluruskan anggapan keliru tentang UX."
-- name: "Vue.js"
-  url: https://vuejs.org
-  stack: [Vue]
-  description: "Dokumentasi resmi Vue."
-  access: [open-source]
-- name: "WAI-ARIA APG"
-  url: https://www.w3.org/WAI/ARIA/apg
-  stack: [Aksesibilitas]
-  description: "Pola keyboard dan ARIA untuk komponen."
-- name: "web.dev"
-  url: https://web.dev
-  stack: ["HTML & CSS", JavaScript]
-  description: "Panduan web modern dan performa dari Google."
-- name: "web.dev Baseline"
-  url: https://web.dev/baseline
-  stack: ["HTML & CSS", JavaScript]
-  description: "Penanda fitur web yang aman dipakai lintas browser."
-- name: "WebAIM"
-  url: https://webaim.org
-  stack: [Aksesibilitas]
-  description: "Panduan dan alat aksesibilitas web."
+items:
+  - name: A List Apart
+    url: https://alistapart.com
+    stack:
+      - Semua
+    description: Esai tentang desain dan standar web.
+    descriptionEn: Essays about design and web standards.
+  - name: AI UX Playground
+    url: https://www.aiuxplayground.com
+    stack:
+      - AI
+    description: Katalog pola antarmuka AI dengan demo.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: A catalog of AI interface patterns with demos.
+  - name: Angular
+    url: https://angular.dev
+    stack:
+      - Angular
+    description: Dokumentasi resmi Angular.
+    descriptionEn: The official Angular documentation.
+  - name: Animations on the Web
+    url: https://animations.dev
+    stack:
+      - Motion
+    description: Kursus animasi antarmuka dari Emil Kowalski.
+    access:
+      - gratis
+    descriptionEn: An interface animation course by Emil Kowalski.
+  - name: Astro
+    url: https://astro.build
+    stack:
+      - Astro
+    description: Kerangka untuk situs berbasis konten.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: A framework for content-driven sites.
+  - name: Can I use
+    url: https://caniuse.com
+    stack:
+      - HTML & CSS
+      - JavaScript
+    description: Dukungan browser untuk fitur web.
+    descriptionEn: Browser support for web features.
+  - name: CSS-Tricks
+    url: https://css-tricks.com
+    stack:
+      - CSS
+    description: Panduan dan rujukan CSS.
+    access:
+      - gratis
+    descriptionEn: CSS guides and references.
+  - name: Every Layout
+    url: https://every-layout.dev
+    stack:
+      - CSS
+    description: Tata letak luwes tanpa banyak breakpoint.
+    access:
+      - gratis
+    descriptionEn: Flexible layouts without many breakpoints.
+  - name: Figma Learn
+    url: https://help.figma.com
+    stack:
+      - Figma
+    description: Panduan resmi Figma.
+    access:
+      - berbayar
+    descriptionEn: The official Figma guides.
+  - name: Flexbox Froggy
+    url: https://flexboxfroggy.com
+    stack:
+      - CSS
+    description: Permainan untuk belajar Flexbox.
+    descriptionEn: A game for learning Flexbox.
+  - name: Frontend Mentor
+    url: https://www.frontendmentor.io
+    stack:
+      - HTML & CSS
+      - JavaScript
+    description: Latihan membuat antarmuka dari desain.
+    access:
+      - gratis
+    descriptionEn: Practice building interfaces from designs.
+  - name: Grid Garden
+    url: https://cssgridgarden.com
+    stack:
+      - CSS
+    description: Permainan untuk belajar CSS Grid.
+    descriptionEn: A game for learning CSS Grid.
+  - name: Growth.Design
+    url: https://growth.design
+    stack:
+      - UX
+    description: Studi kasus UX dalam bentuk komik.
+    access:
+      - gratis
+    descriptionEn: UX case studies in comic form.
+  - name: Inclusive Components
+    url: https://inclusive-components.design
+    stack:
+      - Aksesibilitas
+    description: Pembahasan komponen inklusif.
+    descriptionEn: Discussions of inclusive components.
+  - name: Interaction Design Foundation
+    url: https://ixdf.org
+    stack:
+      - UX
+    description: Kursus dan ensiklopedia UX.
+    access:
+      - gratis
+    descriptionEn: UX courses and an encyclopedia.
+  - name: JavaScript.info
+    url: https://javascript.info
+    stack:
+      - JavaScript
+    description: Tutorial JavaScript modern.
+    access:
+      - open-source
+    descriptionEn: A modern JavaScript tutorial.
+  - name: Josh W. Comeau
+    url: https://www.joshwcomeau.com
+    stack:
+      - CSS
+      - React
+    description: Penjelasan interaktif tentang CSS dan React.
+    access:
+      - gratis
+    descriptionEn: Interactive explanations of CSS and React.
+  - name: Laws of UX
+    url: https://lawsofux.com
+    stack:
+      - Prinsip
+    description: Kumpulan prinsip psikologi untuk desain.
+    descriptionEn: A collection of psychology principles for design.
+  - name: Material Motion
+    url: https://m3.material.io/styles/motion
+    stack:
+      - Motion
+    description: Panduan gerak dari Material Design.
+    descriptionEn: Motion guidelines from Material Design.
+  - name: MDN Web Docs
+    url: https://developer.mozilla.org
+    stack:
+      - HTML & CSS
+      - JavaScript
+    description: Rujukan utama teknologi web.
+    descriptionEn: The main reference for web technology.
+  - name: Modern CSS
+    url: https://moderncss.dev
+    stack:
+      - CSS
+    description: Solusi CSS modern untuk masalah lama.
+    descriptionEn: Modern CSS solutions to old problems.
+  - name: Next.js
+    url: https://nextjs.org
+    stack:
+      - React
+    description: Kerangka React untuk aplikasi penuh.
+    access:
+      - open-source
+    descriptionEn: A React framework for full applications.
+  - name: Nielsen Norman Group
+    url: https://www.nngroup.com
+    stack:
+      - UX
+    description: Artikel dan riset pengalaman pengguna.
+    descriptionEn: User experience articles and research.
+  - name: React
+    url: https://react.dev
+    stack:
+      - React
+    description: Dokumentasi resmi React.
+    descriptionEn: The official React documentation.
+  - name: Refactoring UI
+    url: https://www.refactoringui.com
+    stack:
+      - Desain
+    description: Taktik desain untuk developer.
+    access:
+      - gratis
+      - berbayar
+    descriptionEn: Design tactics for developers.
+  - name: roadmap.sh
+    url: https://roadmap.sh
+    stack:
+      - Semua
+    description: Peta belajar untuk frontend dan UX.
+    access:
+      - berbayar
+    descriptionEn: Learning roadmaps for frontend and UX.
+  - name: Shape of AI
+    url: https://www.shapeof.ai
+    stack:
+      - AI
+    description: Pola UX untuk produk berbasis AI.
+    access:
+      - gratis
+    descriptionEn: UX patterns for AI-based products.
+  - name: Smashing Magazine
+    url: https://www.smashingmagazine.com
+    stack:
+      - Semua
+    description: Artikel mendalam tentang desain dan frontend.
+    access:
+      - gratis
+    descriptionEn: In-depth articles about design and frontend.
+  - name: SolidJS
+    url: https://www.solidjs.com
+    stack:
+      - Solid
+    description: Dokumentasi resmi Solid.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: The official Solid documentation.
+  - name: State of CSS
+    url: https://stateofcss.com
+    stack:
+      - CSS
+    description: Survei tahunan fitur dan alat CSS.
+    descriptionEn: A yearly survey of CSS features and tools.
+  - name: State of JavaScript
+    url: https://stateofjs.com
+    stack:
+      - JavaScript
+    description: Survei tahunan ekosistem JavaScript.
+    descriptionEn: A yearly survey of the JavaScript ecosystem.
+  - name: Svelte
+    url: https://svelte.dev
+    stack:
+      - Svelte
+    description: Dokumentasi dan tutorial Svelte.
+    access:
+      - open-source
+      - gratis
+    descriptionEn: Svelte documentation and tutorials.
+  - name: Tailwind CSS
+    url: https://tailwindcss.com
+    stack:
+      - Tailwind CSS
+    description: Kerangka CSS berbasis utilitas.
+    descriptionEn: A utility-first CSS framework.
+  - name: The A11Y Project
+    url: https://www.a11yproject.com
+    stack:
+      - Aksesibilitas
+    description: Panduan dan daftar periksa aksesibilitas.
+    descriptionEn: Accessibility guides and a checklist.
+  - name: TypeScript Handbook
+    url: https://www.typescriptlang.org/docs/handbook/intro.html
+    stack:
+      - TypeScript
+    description: Panduan resmi TypeScript.
+    access:
+      - open-source
+    descriptionEn: The official TypeScript guide.
+  - name: UX Collective
+    url: https://uxdesign.cc
+    stack:
+      - UX
+    description: Tulisan desainer dari berbagai negara.
+    descriptionEn: Writing by designers from many countries.
+  - name: UX Myths
+    url: https://uxmyths.com
+    stack:
+      - UX
+    description: Meluruskan anggapan keliru tentang UX.
+    descriptionEn: Corrects common misconceptions about UX.
+  - name: Vue.js
+    url: https://vuejs.org
+    stack:
+      - Vue
+    description: Dokumentasi resmi Vue.
+    access:
+      - open-source
+    descriptionEn: The official Vue documentation.
+  - name: WAI-ARIA APG
+    url: https://www.w3.org/WAI/ARIA/apg
+    stack:
+      - Aksesibilitas
+    description: Pola keyboard dan ARIA untuk komponen.
+    descriptionEn: Keyboard and ARIA patterns for components.
+  - name: web.dev
+    url: https://web.dev
+    stack:
+      - HTML & CSS
+      - JavaScript
+    description: Panduan web modern dan performa dari Google.
+    descriptionEn: Modern web and performance guides from Google.
+  - name: web.dev Baseline
+    url: https://web.dev/baseline
+    stack:
+      - HTML & CSS
+      - JavaScript
+    description: Penanda fitur web yang aman dipakai lintas browser.
+    descriptionEn: Marks which web features are safe to use across browsers.
+  - name: WebAIM
+    url: https://webaim.org
+    stack:
+      - Aksesibilitas
+    description: Panduan dan alat aksesibilitas web.
+    descriptionEn: Web accessibility guides and tools.

@@ -8,5 +8,26 @@ use: ["Menjelaskan masalah atau keadaan yang perlu diketahui sebelum melanjutkan
 avoid: ["Kabar singkat setelah tindakan berhasil, pakai toast", "Lebih dari satu pesan bertumpuk"]
 a11y: ["Pakai role=\"alert\" hanya untuk pesan yang muncul tiba-tiba.", "Jangan membedakan jenis pesan lewat warna saja."]
 refs: [{"label": "WAI-ARIA APG: Alert", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/alert/"}]
+en:
+  aliases: ["Inline Message","Callout","Notice"]
+  summary: An important message that stays inside the page.
+  keywords:
+    - warning
+    - notice
+    - message box
+    - info
+    - success
+    - error
+    - color
+  use:
+    - Explaining a problem or state people should know before continuing
+    - Messages that must stay visible
+  avoid:
+    - Short news after a successful action, use a toast
+    - More than one message stacked up
+  a11y:
+    - Use role="alert" only for messages that appear suddenly.
+    - Do not tell message types apart by color alone.
+  body: The icon and title give the type of message, while the body explains the next step. Color only supports them, so the message stays clear in black and white.
 ---
 Ikon dan judul memberi tahu jenis pesannya, sedangkan isi menjelaskan langkah berikutnya. Warna hanya memperkuat, jadi pesan tetap jelas dalam hitam putih.

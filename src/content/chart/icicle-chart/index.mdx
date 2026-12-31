@@ -8,5 +8,21 @@ use: ["Waktu proses kode", "Struktur folder"]
 avoid: ["Hierarki sangat dalam di layar sempit"]
 a11y: ["Lebar selalu berarti jumlah.", "Nama terpotong tersedia lengkap saat difokus."]
 libraries: ["D3", "Nivo"]
+en:
+  aliases: ["Flame Graph","Partition Chart","Flame Chart"]
+  summary: A hierarchy drawn as stacked rows of boxes.
+  keywords:
+    - flame graph
+    - performance profile
+    - boxes stacked downward
+  use:
+    - Code execution time
+    - Folder structures
+  avoid:
+    - Very deep hierarchies on narrow screens
+  a11y:
+    - Width always means amount.
+    - Truncated names are shown in full on focus.
+  body: The flame graph in performance tools uses the same form. A wide box means it takes a long time, so that is where to start looking.
 ---
 Flame graph di alat performa memakai bentuk yang sama. Kotak yang lebar berarti memakan waktu lama, jadi di sanalah pemeriksaan dimulai.

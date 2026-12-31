@@ -9,5 +9,20 @@ use: ["Neon, api, dan luar angkasa"]
 avoid: ["Semua benda dibuat menyala"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["Three.js", "pmndrs/postprocessing", "React Three Fiber"]
+en:
+  aliases: ["Post-processing","Glow Effect","Unreal Bloom","Depth of Field","Effect Composer"]
+  summary: Bright light that spills over its surroundings, as in a camera.
+  keywords:
+    - post-processing effect
+    - light spill
+    - glowing neon
+  use:
+    - Neon, fire, and outer space
+  avoid:
+    - Making every object glow
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: Parts brighter than a threshold are copied, blurred at several sizes, then added back. Effects like this run after the scene has been rendered.
 ---
 Bagian yang lebih terang dari ambang disalin, dikaburkan dalam beberapa ukuran, lalu ditambahkan kembali. Efek semacam ini dijalankan setelah adegan selesai dirender.

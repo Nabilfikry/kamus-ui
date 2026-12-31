@@ -9,5 +9,24 @@ avoid: ["Angka yang harus tepat, pakai isian angka", "Rentang yang sangat lebar"
 a11y: ["Panah mengubah nilai.", "Tampilkan nilainya sebagai teks.", "Kenop minimal 24 px."]
 libraries: ["Radix UI", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Slider", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/"}]
+en:
+  aliases: ["Range Input","Range Slider","Track Bar"]
+  summary: A handle dragged to choose a value within a range.
+  keywords:
+    - drag a value
+    - volume
+    - price range
+    - two handles
+  use:
+    - Approximate values such as volume
+    - Price ranges with two ends
+  avoid:
+    - Numbers that must be exact, use a number field
+    - Very wide ranges
+  a11y:
+    - Arrow keys change the value.
+    - Show the value as text.
+    - Handles are at least 24 px.
+  body: Two handles set a lower and an upper limit that cannot cross. The value is shown live so users do not have to guess.
 ---
 Dua kenop membentuk batas bawah dan atas yang tidak boleh saling melewati. Nilainya ditampilkan langsung supaya pengguna tidak menebak.

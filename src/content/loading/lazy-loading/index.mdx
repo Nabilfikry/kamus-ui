@@ -9,5 +9,18 @@ avoid: ["Gambar utama di layar pertama, karena memperlambat LCP"]
 a11y: ["Tempat gambar sudah disediakan supaya halaman tidak bergeser."]
 libraries: ["HTML loading", "Intersection Observer"]
 refs: [{"label": "MDN: Lazy loading", "url": "https://developer.mozilla.org/docs/Web/Performance/Guides/Lazy_loading"}]
+en:
+  aliases: ["Deferred Loading","Load on Scroll","loading=lazy"]
+  summary: Images download only when they are about to be seen.
+  keywords:
+    - image appears on scroll
+    - load later
+  use:
+    - Images below the first screen
+  avoid:
+    - The main image on the first screen, because it slows LCP
+  a11y:
+    - Space for the image is reserved so the page does not shift.
+  body: The loading lazy attribute on an img element is enough in most cases. The counter in this example shows how many images have not been needed yet.
 ---
 Atribut loading lazy pada elemen img sudah cukup untuk kebanyakan kasus. Penghitung di contoh ini menunjukkan berapa gambar yang belum perlu diunduh.

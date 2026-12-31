@@ -9,5 +9,23 @@ use: ["Umpan sosial dan galeri", "Isi yang dinikmati tanpa tujuan pasti"]
 avoid: ["Mencari sesuatu yang spesifik", "Halaman dengan footer penting"]
 a11y: ["Sediakan tombol muat lagi.", "Umumkan isi baru.", "Posisi gulir dipulihkan saat kembali."]
 libraries: ["TanStack Query", "TanStack Virtual"]
+en:
+  aliases: ["Endless Scroll","Lazy List","Load More"]
+  summary: More content loads automatically near the end of a list.
+  keywords:
+    - endless scrolling
+    - automatic loading
+    - social feed
+  use:
+    - Social feeds and galleries
+    - Content enjoyed without a fixed goal
+  avoid:
+    - Looking for something specific
+    - Pages with an important footer
+  a11y:
+    - Provide a load more button.
+    - Announce new content.
+    - The scroll position is restored on return.
+  body: An IntersectionObserver watches an empty element at the end of the list. Content loads before the user gets there, so there is no noticeable pause.
 ---
 IntersectionObserver mengamati elemen kosong di akhir daftar. Isi dimuat sebelum pengguna sampai di sana, sehingga jeda tidak terasa.

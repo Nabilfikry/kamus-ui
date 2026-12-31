@@ -10,6 +10,26 @@ a11y: [Kontras penanda minimal 3 banding 1 terhadap sekitarnya., Jangan sampai p
 libraries: [CSS]
 related: [color-contrast, reduced-motion, tooltip]
 refs: [{label: "MDN: :focus-visible", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-visible"}]
+en:
+  aliases: ["Focus Ring","Focus Indicator"]
+  summary: An outline showing which element is active when using a keyboard.
+  keywords:
+    - keyboard
+    - tab
+    - focus ring
+    - outline
+    - keyboard navigation
+  use:
+    - Every element that can be pressed or filled in
+  avoid:
+    - Removing the outline without a replacement
+  a11y:
+    - The indicator has at least 3 to 1 contrast with its surroundings.
+    - Do not let a sticky header cover it.
+  body: |-
+    `:focus` also applies when a button is clicked with a mouse, which tempts many people to remove it. `:focus-visible` only applies when the browser decides the indicator is needed, mainly during keyboard use.
+
+    Click inside the demo, then press Tab to watch the indicator move.
 ---
 `:focus` aktif juga saat tombol diklik dengan mouse, sehingga banyak orang tergoda menghapusnya. `:focus-visible` hanya aktif ketika browser menilai penandanya dibutuhkan, terutama saat memakai keyboard.
 

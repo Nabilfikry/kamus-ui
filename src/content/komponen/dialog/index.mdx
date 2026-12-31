@@ -10,6 +10,29 @@ a11y: [Fokus pindah ke dalam dialog dan tertahan di sana., Esc menutup dialog la
 libraries: [Radix UI, Base UI, shadcn/ui]
 related: [drawer, shape-morphing, toast]
 refs: [{label: WAI-ARIA Dialog Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"}, {label: "MDN: elemen dialog", url: "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"}]
+en:
+  aliases: ["Modal","Popup"]
+  summary: A window above the page that needs full attention before users can continue.
+  keywords:
+    - window
+    - confirmation
+    - appears in the middle
+    - overlay
+    - dark screen
+  use:
+    - Confirming an action that is hard to undo
+    - Short forms related to the current page
+  avoid:
+    - Information that needs no decision
+    - Long flows that would work better as a page
+  a11y:
+    - Focus moves into the dialog and stays there.
+    - Esc closes the dialog and focus returns to its trigger.
+    - The dialog must have a title that screen readers can read.
+  body: |-
+    While the dialog is open, the page behind it is inactive. The dark layer signals that the context has moved for a moment.
+
+    Name the button after its action. "Delete project" is clearer than "Yes", because people often read only the buttons.
 ---
 Saat dialog terbuka, halaman di belakangnya menjadi tidak aktif. Lapisan gelap memberi tanda bahwa konteksnya berpindah sementara.
 

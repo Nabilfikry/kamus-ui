@@ -7,5 +7,22 @@ tags: ["otomatis", "data", "bergerak"]
 use: ["Acara dengan waktu pasti", "Batas waktu yang nyata"]
 avoid: ["Tekanan palsu yang mengulang setiap kunjungan"]
 a11y: ["Jangan umumkan setiap detik ke pembaca layar.", "Sediakan tanggal lengkapnya."]
+en:
+  aliases: ["Timer","Countdown Clock"]
+  summary: A count down to a specific time.
+  keywords:
+    - count down
+    - time left
+    - launch
+    - promotion
+  use:
+    - Events with a definite time
+    - Real deadlines
+  avoid:
+    - False pressure that restarts on every visit
+  a11y:
+    - Do not announce every second to screen readers.
+    - Provide the full date.
+  body: The time is calculated from the difference between now and the target, not by subtracting one each second. That stays accurate even if the tab was inactive.
 ---
 Waktu dihitung dari selisih jam sekarang dan target, bukan dengan mengurangi angka tiap detik. Cara ini tetap tepat meski tab sempat tidak aktif.

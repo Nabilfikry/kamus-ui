@@ -10,6 +10,28 @@ a11y: [Perlakukan sebagai dialog dengan fokus yang tertahan di dalam., Sediakan 
 libraries: [Radix UI, Vaul, shadcn/ui]
 related: [dialog, slide-transition, fitts-law]
 refs: [{label: "Vaul: drawer untuk React", url: "https://github.com/emilkowalski/vaul"}]
+en:
+  aliases: ["Sheet","Side Panel","Bottom Sheet","Off-canvas"]
+  summary: A panel that slides in from the edge of the screen with a menu, filters, or details.
+  keywords:
+    - drawer
+    - side panel
+    - slide up from the bottom
+    - mobile menu
+    - filters
+  use:
+    - Menus and filters on small screens
+    - Viewing details without leaving a list
+  avoid:
+    - Important decisions that need full attention
+    - Main navigation on wide screens
+  a11y:
+    - Treat it as a dialog with focus kept inside.
+    - Provide a close button besides the drag gesture.
+  body: |-
+    A drawer is a dialog attached to one side of the screen. On phones the bottom is most comfortable because it is close to the thumb.
+
+    This demo uses Motion's `drag`. The panel closes when it is pulled far enough or fast enough, so it follows the user's intent.
 ---
 Drawer adalah dialog yang menempel di salah satu sisi layar. Di ponsel, sisi bawah paling nyaman karena dekat dengan ibu jari.
 

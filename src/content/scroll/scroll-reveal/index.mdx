@@ -10,6 +10,26 @@ a11y: [Pastikan konten tetap terbaca bila JavaScript atau animasi mati.]
 libraries: [Motion, GSAP ScrollTrigger, Intersection Observer]
 related: [stagger, parallax, reduced-motion]
 refs: [{label: "MDN: Intersection Observer API", url: "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API"}]
+en:
+  aliases: ["Reveal on Scroll","Fade In on Scroll","In-view Animation"]
+  summary: An element that animates in when it enters the visible part of the screen.
+  keywords:
+    - appears on scroll
+    - scroll
+    - enters the screen
+    - fades in
+  use:
+    - Promotional pages with few sections
+    - Giving rhythm to a long story
+  avoid:
+    - Every single section of a page
+    - Content people want to find quickly
+  a11y:
+    - Make sure content is readable when JavaScript or animation is off.
+  body: |-
+    `whileInView` uses Intersection Observer, so the browser reports when an element is visible. The `amount` option sets how much of the element must show before the animation starts.
+
+    Turn on `once` on a real page so the animation does not repeat every time the user scrolls back.
 ---
 `whileInView` memakai Intersection Observer, jadi browser yang memberi tahu ketika elemen terlihat. Opsi `amount` menentukan seberapa banyak bagian elemen yang harus tampak sebelum animasi dimulai.
 

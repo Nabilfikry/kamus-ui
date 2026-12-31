@@ -9,5 +9,19 @@ avoid: ["Data puluhan titik, pakai scatter plot"]
 a11y: ["Skala warna diberi keterangan."]
 libraries: ["D3", "Observable Plot"]
 refs: [{"label": "From Data to Viz: 2D density", "url": "https://www.data-to-viz.com/graph/density2d.html"}]
+en:
+  aliases: ["Hexagonal Binning","2D Histogram","2D Density Plot"]
+  summary: Large numbers of points grouped into hexagons.
+  keywords:
+    - hexagons
+    - honeycomb
+    - too many points
+  use:
+    - Thousands of overlapping points
+  avoid:
+    - Dozens of points, use a scatter plot
+  a11y:
+    - The color scale is explained.
+  body: Hexagons fill a plane without gaps and are closer to a circle than squares are, so patterns look more natural.
 ---
 Segi enam menutup bidang tanpa celah dan bentuknya lebih mendekati lingkaran daripada kotak, sehingga polanya tampak lebih alami.

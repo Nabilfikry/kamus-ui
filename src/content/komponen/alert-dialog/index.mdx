@@ -9,5 +9,24 @@ avoid: ["Tindakan yang mudah diurungkan, pakai tombol urungkan", "Sekadar member
 a11y: ["Fokus awal ada di tombol batal.", "Klik di luar tidak menutup dialog.", "Tombol menyebut akibatnya, bukan \"Ya\" atau \"OK\"."]
 libraries: ["Radix UI", "shadcn/ui", "Base UI"]
 refs: [{"label": "WAI-ARIA APG: Alert Dialog", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/alertdialog/"}]
+en:
+  aliases: ["Confirmation Dialog","Confirm Modal"]
+  summary: A dialog that asks for a decision before a risky action runs.
+  keywords:
+    - confirm delete
+    - are you sure
+    - warning dialog
+    - cancel
+  use:
+    - Actions that cannot be undone
+    - Leaving unsaved work
+  avoid:
+    - Actions that are easy to undo, use an undo button
+    - Only giving information
+  a11y:
+    - Focus starts on the cancel button.
+    - Clicking outside does not close the dialog.
+    - Buttons name the consequence, not "Yes" or "OK".
+  body: Unlike a normal dialog, an alert dialog holds the user until a decision is made. That makes it disruptive, so use it only when the consequence is truly permanent.
 ---
 Berbeda dari dialog biasa, alert dialog menahan pengguna sampai ada keputusan. Karena itu ia mengganggu, dan sebaiknya hanya dipakai ketika akibatnya benar-benar permanen.

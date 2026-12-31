@@ -10,5 +10,19 @@ a11y: ["Isi tetap bisa digulir dengan keyboard."]
 libraries: ["Embla Carousel"]
 related: ["carousel", "scroll-snap"]
 refs: [{"label": "MDN: ::scroll-marker", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/::scroll-marker"}]
+en:
+  aliases: ["Scroll Marker Carousel"]
+  summary: A carousel with browser-generated dots and no JavaScript.
+  keywords:
+    - carousel without javascript
+    - automatic dots
+    - scroll snap
+  use:
+    - A simple, light gallery
+  avoid:
+    - Autoplay or complex controls are needed
+  a11y:
+    - Content stays scrollable by keyboard.
+  body: "`scroll-snap` makes slides stop in place, and `::scroll-marker` creates the dots. Browsers without support show no dots, but the slides still scroll."
 ---
 `scroll-snap` membuat slide berhenti pas, dan `::scroll-marker` membuat titik navigasinya. Di browser yang belum mendukung, titiknya tidak muncul tetapi slide tetap bisa digeser.

@@ -10,6 +10,28 @@ a11y: [Umumkan langkah saat ini kepada pembaca layar., Ganti dengan crossfade pa
 libraries: [Motion, View Transitions API]
 related: [crossfade, drawer, reduced-motion]
 refs: [{label: "Motion: AnimatePresence", url: "https://motion.dev/docs/react-animate-presence"}]
+en:
+  aliases: ["Push Transition","Page Slide","Directional Transition"]
+  summary: A new view pushes the old one aside in the forward or backward direction.
+  keywords:
+    - slide pages
+    - next and back
+    - steps
+    - wizard
+    - change page
+  use:
+    - Multi-step forms
+    - Hierarchical navigation in mobile apps
+  avoid:
+    - Moving between equal pages
+    - Very tall content
+  a11y:
+    - Announce the current step to screen readers.
+    - Use a crossfade instead under reduced motion.
+  body: |-
+    The direction tells users where they are in the flow. Going forward brings new content from the right, going back from the left.
+
+    The direction is passed through the `custom` prop so the leaving element also uses the latest direction, not the one from when it first appeared.
 ---
 Arah gerak memberi tahu posisi pengguna dalam alur. Maju berarti konten baru datang dari kanan, mundur berarti dari kiri.
 

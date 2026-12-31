@@ -10,5 +10,24 @@ a11y: [Harus muncul juga saat elemen difokus lewat keyboard., Tetap beri aria-la
 libraries: [Radix UI, Base UI, Floating UI]
 related: [floating-dock, focus-visible, dialog]
 refs: [{label: WAI-ARIA Tooltip Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/"}]
+en:
+  aliases: ["Infotip","Hint"]
+  summary: A small label that appears on hover or focus to explain what something does.
+  keywords:
+    - hint
+    - icon description
+    - appears on hover
+    - text balloon
+  use:
+    - Icon buttons without a label
+    - Showing a keyboard shortcut
+  avoid:
+    - Important information people must read
+    - Content that needs clicking inside it
+  a11y:
+    - It must also appear when the element gets keyboard focus.
+    - Still give icon buttons an aria-label.
+    - Touch screens have no hover, so do not rely on tooltips.
+  body: A tooltip waits briefly before appearing so it does not flicker when the cursor passes by. Once one is open, its neighbors appear instantly because the user is clearly looking for information.
 ---
 Tooltip menunggu sebentar sebelum muncul agar tidak berkedip saat kursor hanya lewat. Setelah satu tooltip terbuka, tooltip di sebelahnya muncul seketika karena pengguna jelas sedang mencari informasi.

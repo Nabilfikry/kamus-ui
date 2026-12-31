@@ -9,5 +9,22 @@ avoid: ["Nomor telepon atau kode, karena bukan jumlah", "Rentang sangat besar"]
 a11y: ["Tombol punya nama yang jelas.", "Nilai bisa diketik langsung."]
 libraries: ["React Aria", "Base UI"]
 refs: [{"label": "WAI-ARIA APG: Spinbutton", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/"}]
+en:
+  aliases: ["Stepper Input","Quantity Selector","Spinbutton","Counter"]
+  summary: A number field with plus and minus buttons.
+  keywords:
+    - increase and decrease
+    - item quantity
+    - plus minus
+  use:
+    - Quantities that change in small steps
+    - Numbers that rarely move far from the default
+  avoid:
+    - Phone numbers or codes, because they are not amounts
+    - Very large ranges
+  a11y:
+    - Buttons have clear names.
+    - The value can be typed directly.
+  body: The changing digits slide up or down with the direction of the change. Buttons are disabled at the limits so users understand why.
 ---
 Angka yang berganti digeser naik atau turun sesuai arah perubahannya. Tombol dinonaktifkan di batas supaya pengguna tahu alasannya.

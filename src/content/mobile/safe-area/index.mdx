@@ -8,5 +8,21 @@ use: ["Aplikasi web layar penuh", "Bilah yang menempel di tepi layar"]
 avoid: ["Memberi jarak di semua sisi tanpa melihat kebutuhan"]
 a11y: ["Tombol tidak bertumpuk dengan area gestur sistem."]
 refs: [{"label": "MDN: env()", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/env"}]
+en:
+  aliases: ["Safe Area Insets","Notch","Edge-to-edge"]
+  summary: Room that keeps content clear of the notch, corners, and gesture bar.
+  keywords:
+    - screen notch
+    - rounded corners
+    - iphone bottom bar
+    - viewport-fit
+  use:
+    - Fullscreen web apps
+    - Bars attached to the screen edge
+  avoid:
+    - Adding space on every side without checking the need
+  a11y:
+    - Buttons do not overlap the system gesture area.
+  body: The background may fill the whole screen, but content follows env(safe-area-inset-*). Those values are only set when the viewport meta tag uses viewport-fit=cover.
 ---
 Latar boleh mengisi seluruh layar, tetapi isi mengikuti env(safe-area-inset-*). Nilainya baru terisi bila meta viewport memakai viewport-fit=cover.

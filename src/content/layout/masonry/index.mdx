@@ -10,6 +10,27 @@ a11y: [Pada CSS columns urutan tab berjalan ke bawah per kolom.]
 libraries: [CSS Columns, Masonry.js]
 related: [bento-grid, skeleton, container-queries]
 refs: [{label: "MDN: CSS multi-column layout", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Multicol_layout"}]
+en:
+  aliases: ["Pinterest Layout","Waterfall Layout"]
+  summary: Columns of cards with different heights that fill the gaps like brickwork.
+  keywords:
+    - pinterest
+    - photo gallery
+    - different heights
+    - photo columns
+    - bricks
+  use:
+    - Photo galleries with mixed ratios
+    - Collections of notes or quotes
+  avoid:
+    - Left-to-right order matters
+    - Data that needs comparing
+  a11y:
+    - With CSS columns, tab order runs down each column.
+  body: |-
+    The simplest way is CSS `columns`. Add `break-inside: avoid` so cards are not cut across columns.
+
+    The trade-off is that the second item sits below the first, not beside it. If order matters, distribute items to the columns with JavaScript.
 ---
 Cara paling sederhana adalah CSS `columns`. Tambahkan `break-inside: avoid` supaya kartu tidak terpotong ke kolom berikutnya.
 

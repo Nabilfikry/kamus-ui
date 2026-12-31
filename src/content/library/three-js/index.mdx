@@ -9,6 +9,28 @@ a11y: [Kanvas tidak terbaca pembaca layar sehingga sediakan deskripsi teks.]
 libraries: []
 related: [tilt-card, parallax, gsap]
 refs: [{label: Dokumentasi Three.js, url: "https://threejs.org/docs/"}, {label: React Three Fiber, url: "https://r3f.docs.pmnd.rs/"}]
+en:
+  aliases: ["ThreeJS","React Three Fiber"]
+  summary: A library for showing three-dimensional graphics in the browser.
+  keywords:
+    - 3d
+    - webgl
+    - webgpu
+    - model
+    - three-dimensional
+    - camera
+  use:
+    - 3D product viewers
+    - Visualizations and interactive experiences
+  avoid:
+    - Simple tilt effects that CSS 3D can handle
+    - Pages that must be very light
+  a11y:
+    - Screen readers cannot read the canvas, so provide a text description.
+  body: |-
+    It rests on three things: a `Scene` as the space, a `Camera` as the point of view, and a `Renderer` that draws it to a canvas. Objects are made of geometry and material.
+
+    For React, React Three Fiber lets you write a scene as components. Load it lazily because it is large.
 ---
 Dasarnya ada tiga: `Scene` sebagai ruang, `Camera` sebagai sudut pandang, dan `Renderer` yang menggambarnya ke kanvas. Benda disusun dari geometri dan material.
 

@@ -9,5 +9,20 @@ avoid: ["Perbedaan ukuran yang tipis"]
 a11y: ["Nilai ketiga disebut saat difokus.", "Sediakan legenda ukuran."]
 libraries: ["Recharts", "D3"]
 refs: [{"label": "From Data to Viz: Bubble", "url": "https://www.data-to-viz.com/graph/bubble.html"}]
+en:
+  aliases: ["Bubble Plot"]
+  summary: A scatter plot that uses circle size for a third value.
+  keywords:
+    - bubbles
+    - three values
+    - big and small circles
+  use:
+    - Three measures at once with dozens of points
+  avoid:
+    - Slight differences in size
+  a11y:
+    - The third value is given on focus.
+    - Include a size legend.
+  body: The circle's area should match the value, not its radius. That is why the radius is calculated with a square root.
 ---
 Yang harus sebanding dengan nilai adalah luas lingkaran, bukan jari-jarinya. Karena itu jari-jari dihitung dengan akar kuadrat.

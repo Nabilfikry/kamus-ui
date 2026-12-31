@@ -8,5 +8,22 @@ use: ["Mengatur prioritas atau urutan menu", "Daftar yang urutannya milik penggu
 avoid: ["Daftar panjang yang butuh banyak gulir", "Urutan yang bisa dihitung otomatis"]
 a11y: ["Sediakan tombol naik dan turun.", "Umumkan posisi baru."]
 libraries: ["Motion", "dnd kit"]
+en:
+  aliases: ["Drag and Drop List","Reorder List","Draggable List"]
+  summary: A list whose order changes by dragging its rows.
+  keywords:
+    - change order
+    - drag rows
+    - set priorities
+  use:
+    - Setting priorities or menu order
+    - Lists whose order belongs to the user
+  avoid:
+    - Long lists that need a lot of scrolling
+    - An order that can be calculated
+  a11y:
+    - Provide up and down buttons.
+    - Announce the new position.
+  body: Motion's Reorder component works out when a row passes its neighbor, then animates the rest into place.
 ---
 Komponen Reorder dari Motion menghitung kapan sebuah baris melewati tetangganya, lalu menganimasikan sisanya ke posisi baru.

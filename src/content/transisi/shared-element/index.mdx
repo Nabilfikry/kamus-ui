@@ -10,6 +10,26 @@ a11y: [Kembalikan fokus ke item asal setelah detail ditutup.]
 libraries: [Motion, View Transitions API]
 related: [shape-morphing, tabs, crossfade]
 refs: [{label: "MDN: View Transition API", url: "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API"}]
+en:
+  aliases: ["Hero Animation","Magic Move","Matched Geometry"]
+  summary: The same element moves from one view to the next so the context is not lost.
+  keywords:
+    - image enlarges
+    - thumbnail to detail
+    - element moves
+    - card to detail
+  use:
+    - A list leading to details
+    - A photo gallery leading to a full view
+  avoid:
+    - The target view does not contain the same element
+    - The path crosses the whole screen
+  a11y:
+    - Return focus to the original item after the detail closes.
+  body: |-
+    Two elements share the same `layoutId`, one in the list and one in the detail. When one disappears and the other appears, Motion animates the difference in position and size.
+
+    The View Transitions API offers a similar result directly from the browser with the CSS property `view-transition-name`.
 ---
 Dua elemen diberi `layoutId` yang sama, satu di daftar dan satu di detail. Ketika yang satu hilang dan yang lain muncul, Motion menganimasikan selisih posisi dan ukurannya.
 

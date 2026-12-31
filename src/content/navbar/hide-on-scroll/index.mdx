@@ -9,5 +9,21 @@ use: ["Bacaan panjang di layar kecil", "Situs yang butuh ruang untuk isi"]
 avoid: ["Tindakan penting yang harus selalu terlihat"]
 a11y: ["Tampilkan kembali ketika isinya mendapat fokus keyboard.", "Kurangi gerakan bila diminta."]
 libraries: ["Headroom.js", "Aceternity UI", "Motion"]
+en:
+  aliases: ["Headroom","Auto-hiding Header","Scroll-aware Navbar","Smart Header"]
+  summary: A navbar that hides when scrolling down and returns when scrolling up.
+  keywords:
+    - navbar disappears
+    - appears on scroll up
+    - hidden
+  use:
+    - Long reading on small screens
+    - Sites that need room for content
+  avoid:
+    - Important actions that must always be visible
+  a11y:
+    - Show it again when its content gets keyboard focus.
+    - Reduce movement on request.
+  body: The scroll direction comes from the difference between the current and previous position. A small threshold keeps the navbar from flickering with unsteady fingers.
 ---
 Arah gulir didapat dari selisih posisi sekarang dan sebelumnya. Ambang kecil mencegah navbar berkedip karena gerakan jari yang tidak stabil.
