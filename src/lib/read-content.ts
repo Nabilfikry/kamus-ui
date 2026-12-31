@@ -7,12 +7,14 @@ import {
   categoryIds,
   fields,
   sourceKinds,
+  trendStatuses,
   type ExternalLinks,
   type Source,
   type Term,
   type Topic,
   type TopicDetail,
   type TopicText,
+  type Trend,
 } from './topic.ts'
 
 export const slugify = (name: string) =>
@@ -147,6 +149,17 @@ export function readContent(root: string, lang: Lang = 'id') {
     if (text) text.known = [...new Set(entries.map((link) => link.label))].filter((name) => name !== text.slug && !text.aliases.includes(name))
   }
 
+  const trends: Trend[] = existsSync(join(root, 'tren.yaml')) ? (parse(readFileSync(join(root, 'tren.yaml'), 'utf8')) ?? []) : []
+  for (const trend of trends) {
+    if (!trend.name || !trend.summary || !trend.summaryEn) problems.push(`tren.yaml: "${trend.name}" tidak lengkap`)
+    if (!trendStatuses.some((s) => s.id === trend.status)) problems.push(`tren.yaml: status "${trend.status}" tidak dikenal`)
+    for (const slug of trend.topics ?? []) if (!details.has(slug)) problems.push(`tren.yaml: topik "${slug}" tidak ditemukan`)
+  }
+
   if (problems.length) throw new Error(`Isi bermasalah:\n- ${problems.join('\n- ')}`)
-  return { topics, texts, terms: [...terms.values()], sources: [...sources.values()], links, details, counts: { terms: terms.size, sources: sources.size } }
+  return {
+    topics, texts, terms: [...terms.values()], sources: [...sources.values()], links, details, counts: { terms: terms.size, sources: sources.size },
+    trends,
+    trendsUpdated: existsSync(join(root, 'tren-diperbarui.yaml')) ? String(parse(readFileSync(join(root, 'tren-diperbarui.yaml'), 'utf8'))?.date ?? '') : '',
+  }
 }
