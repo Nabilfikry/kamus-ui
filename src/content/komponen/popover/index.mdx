@@ -8,5 +8,22 @@ use: ["Pengaturan singkat tanpa meninggalkan halaman", "Penjelasan yang memuat t
 avoid: ["Teks satu baris, pakai tooltip", "Tugas panjang, pakai dialog atau halaman"]
 a11y: ["Fokus masuk ke panel saat dibuka.", "Esc menutup dan fokus kembali ke tombol."]
 libraries: ["Radix UI", "Floating UI", "shadcn/ui"]
+en:
+  aliases: ["Popup","Flyout","Popper"]
+  summary: A small panel attached to a button that can hold controls.
+  keywords:
+    - floating panel
+    - small settings box
+    - attached to a button
+  use:
+    - Quick settings without leaving the page
+    - Explanations that include a link
+  avoid:
+    - One line of text, use a tooltip
+    - Long tasks, use a dialog or page
+  a11y:
+    - Focus moves into the panel when it opens.
+    - Esc closes it and focus returns to the button.
+  body: HTML's popover attribute already handles the top layer, outside clicks, and Esc. CSS anchor positioning then attaches it to the button. This example uses Radix so the position is consistent in every browser.
 ---
 Atribut popover bawaan HTML sudah menangani lapisan teratas, klik di luar, dan Esc. CSS anchor positioning kemudian menempelkannya ke tombol. Contoh ini memakai Radix agar posisinya konsisten di semua browser.

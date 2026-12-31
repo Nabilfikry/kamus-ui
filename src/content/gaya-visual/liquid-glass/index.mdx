@@ -8,5 +8,20 @@ use: ["Kontrol yang mengambang di atas gambar"]
 avoid: ["Lapisan isi dan teks panjang"]
 a11y: ["Sediakan latar pekat bila pengguna memilih transparansi dikurangi."]
 libraries: ["SVG filter", "CSS"]
+en:
+  aliases: ["Refraction UI","iOS 26 Style","Lens Glass"]
+  summary: Thick clear glass that bends the background along its edges.
+  keywords:
+    - liquid glass
+    - refraction
+    - lens
+    - new apple style
+  use:
+    - Controls floating over an image
+  avoid:
+    - Content layers and long text
+  a11y:
+    - Provide a solid background when the user chooses reduced transparency.
+  body: A displacement map inside an SVG filter bends the background pixels at the edges, like thick glass. Safari and Firefox do not yet support SVG filters in backdrop-filter, so there the effect becomes a normal blur.
 ---
 Peta geser di dalam filter SVG membelokkan piksel latar di tepi, seperti kaca tebal. Safari dan Firefox belum mendukung filter SVG pada backdrop-filter, jadi di sana efeknya menjadi blur biasa.

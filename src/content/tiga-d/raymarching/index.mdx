@@ -9,5 +9,21 @@ use: ["Bentuk yang melebur dan fraktal"]
 avoid: ["Model rumit dari desainer"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["Three.js", "GLSL", "WebGPU"]
+en:
+  aliases: ["Signed Distance Field","SDF","Fractal","Shader Art","Smooth Union"]
+  summary: 3D shapes drawn from a distance formula, without triangles.
+  keywords:
+    - shape formula
+    - merging balls
+    - fractal
+    - shader art
+  use:
+    - Merging shapes and fractals
+  avoid:
+    - Complex models from a designer
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: For each pixel, a ray moves forward by the safe distance to the nearest surface and repeats until it touches. A smooth minimum formula makes two shapes melt together.
 ---
 Untuk setiap piksel, sebuah sinar maju sejauh jarak aman ke permukaan terdekat, lalu diulang sampai menyentuh. Rumus smooth minimum membuat dua bentuk melebur.

@@ -9,6 +9,23 @@ a11y: []
 libraries: []
 related: ["optimistic-ui", "infinite-scroll"]
 refs: [{"label": "Dokumentasi TanStack Query", "url": "https://tanstack.com/query/latest"}]
+en:
+  aliases: ["React Query"]
+  summary: "Server state management: caching, refetching, and loading states."
+  keywords:
+    - data fetching
+    - api cache
+    - fetch
+  use:
+    - API data shared by many components
+    - Optimistic updates
+  avoid:
+    - Static data fetched once at build time
+  a11y: []
+  body: |-
+    Every request has a key. Components with the same key share the result, and old data stays visible while new data loads.
+
+    Install it with `npm i @tanstack/react-query`.
 ---
 Setiap permintaan punya kunci. Komponen dengan kunci sama berbagi hasil, dan data lama tetap tampil selagi yang baru diambil.
 

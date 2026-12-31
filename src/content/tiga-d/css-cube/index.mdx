@@ -8,5 +8,20 @@ use: ["Isi HTML yang bisa diklik di setiap sisi"]
 avoid: ["Bentuk melengkung atau cahaya realistis"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["CSS", "Motion"]
+en:
+  aliases: ["CSS 3D Transform","Cube Rotation","preserve-3d"]
+  summary: A cube made only from six HTML elements and CSS.
+  keywords:
+    - css cube
+    - rotating box
+    - html dice
+  use:
+    - HTML content that can be clicked on each face
+  avoid:
+    - Curved shapes or realistic light
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: Each face is rotated, then pushed out by half the cube's width. The parent uses transform-style preserve-3d so all faces share the same space.
 ---
 Setiap sisi diputar lalu didorong keluar sejauh setengah lebar kubus. Induknya memakai transform-style preserve-3d supaya semua sisi berada di ruang yang sama.

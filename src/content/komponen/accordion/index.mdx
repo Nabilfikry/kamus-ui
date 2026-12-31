@@ -10,6 +10,30 @@ a11y: [Pemicu harus berupa tombol di dalam heading., Status terbuka diumumkan le
 libraries: [Radix UI, Base UI, shadcn/ui]
 related: [tabs, dialog, hicks-law]
 refs: [{label: WAI-ARIA Accordion Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"}]
+en:
+  aliases: ["Collapse","Expander","Disclosure Group"]
+  summary: A list of headings that open and close to show their content one at a time.
+  keywords:
+    - fold
+    - open and close
+    - faq
+    - questions and answers
+    - panel
+    - hide content
+  use:
+    - FAQ or settings pages with long content
+    - Users only need one or two of many sections
+  avoid:
+    - Users need to compare several sections
+    - The content is short and fits on the page
+  a11y:
+    - The trigger must be a button inside a heading.
+    - The open state is announced with aria-expanded.
+    - Enter and Space open or close a panel.
+  body: |-
+    Each heading is a button that shows or hides one panel. `single` mode allows only one open panel, while `multiple` lets several stay open together.
+
+    The height of a panel is not known in advance, so Radix measures it and provides a `--radix-accordion-content-height` variable for animating the height.
 ---
 Setiap judul adalah tombol yang mengatur tampil tidaknya satu panel. Mode `single` hanya mengizinkan satu panel terbuka, sedangkan `multiple` membiarkan beberapa panel terbuka bersamaan.
 

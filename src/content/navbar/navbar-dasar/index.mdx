@@ -9,5 +9,23 @@ use: ["Situs dengan tiga sampai tujuh halaman utama"]
 avoid: ["Aplikasi dengan puluhan halaman, pakai sidebar"]
 a11y: ["Bungkus dengan nav dan beri nama.", "Halaman aktif memakai aria-current.", "Tombol menu memakai aria-expanded."]
 libraries: ["shadcn/ui", "Flowbite", "Tailwind Plus"]
+en:
+  aliases: ["Navigation Bar","Header","Top Navigation","Responsive Navbar"]
+  summary: The main navigation bar at the top of a page, which turns into a menu on narrow screens.
+  keywords:
+    - top menu
+    - site header
+    - logo on the left
+    - hamburger
+    - three lines
+  use:
+    - Sites with three to seven main pages
+  avoid:
+    - Apps with dozens of pages, use a sidebar
+  a11y:
+    - Wrap it in a nav with a name.
+    - The active page uses aria-current.
+    - The menu button uses aria-expanded.
+  body: Links are hidden when there is not enough room and move into a menu. This example uses a container query, so what decides is the navbar's width, not the screen's.
 ---
 Tautan disembunyikan ketika ruangnya tidak cukup dan dipindah ke menu. Contoh ini memakai container query, jadi yang menentukan adalah lebar navbar, bukan lebar layar.

@@ -8,5 +8,22 @@ use: ["Dokumentasi teknis", "Contoh perintah terminal"]
 avoid: ["Satu nama fungsi di tengah kalimat, pakai inline code"]
 a11y: ["Area kode yang bisa digulir perlu bisa difokus.", "Umumkan ketika kode berhasil disalin."]
 libraries: ["Shiki", "Prism", "shadcn/ui"]
+en:
+  aliases: ["Snippet","Code Snippet","Syntax Highlighter"]
+  summary: A piece of code with syntax colors and a copy button.
+  keywords:
+    - program code
+    - copy code
+    - language tabs
+    - highlight
+  use:
+    - Technical documentation
+    - Example terminal commands
+  avoid:
+    - A single function name inside a sentence, use inline code
+  a11y:
+    - A scrollable code area needs to be focusable.
+    - Announce when the code has been copied.
+  body: Colors help identify parts of the code, but the copy button is what gets used most. If the content is fixed, highlight it at build time so the browser does not load a parser.
 ---
 Warna membantu mengenali bagian kode, tetapi tombol salin adalah yang paling sering dipakai. Lakukan pewarnaan saat build bila isinya tetap, supaya browser tidak memuat parser.

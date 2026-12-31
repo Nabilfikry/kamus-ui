@@ -9,5 +9,18 @@ avoid: ["Kartu yang isinya memang berbeda"]
 a11y: ["Tidak memengaruhi urutan baca."]
 libraries: ["CSS Grid"]
 refs: [{"label": "MDN: Subgrid", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Subgrid"}]
+en:
+  aliases: ["Nested Grid Alignment","CSS Subgrid"]
+  summary: Content in several cards lines up because it shares the parent's grid.
+  keywords:
+    - card titles do not line up
+    - rows aligned across cards
+  use:
+    - Price cards and product lists
+  avoid:
+    - Cards whose content really differs
+  a11y:
+    - Does not affect the reading order.
+  body: Without subgrid, each card works out its own title height. With subgrid, card rows follow the parent's rows so everything lines up.
 ---
 Tanpa subgrid, tinggi judul setiap kartu dihitung sendiri. Dengan subgrid, baris kartu mengikuti baris induknya sehingga semuanya rata.

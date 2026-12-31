@@ -8,5 +8,22 @@ use: ["Pratinjau profil atau artikel", "Menghemat perpindahan halaman"]
 avoid: ["Informasi yang wajib dibaca", "Layar sentuh tanpa cara lain"]
 a11y: ["Isinya hanya tambahan, karena tidak terjangkau di layar sentuh.", "Beri jeda agar tidak muncul tanpa sengaja."]
 libraries: ["Radix UI", "shadcn/ui", "Aceternity UI"]
+en:
+  aliases: ["Link Preview","Preview Card","Profile Card"]
+  summary: A preview that appears when the cursor rests on a link.
+  keywords:
+    - link preview
+    - profile on hover
+    - floating card
+  use:
+    - Previews of profiles or articles
+    - Saving a page visit
+  avoid:
+    - Information that must be read
+    - Touch screens without another way in
+  a11y:
+    - Its content is only extra, because touch users cannot reach it.
+    - Add a delay so it does not appear by accident.
+  body: The opening delay stops the card from appearing when the cursor just passes by. The closing delay gives the cursor time to cross from the link to the card.
 ---
 Jeda buka mencegah kartu muncul ketika kursor hanya lewat. Jeda tutup memberi waktu kursor menyeberang dari tautan ke kartunya.

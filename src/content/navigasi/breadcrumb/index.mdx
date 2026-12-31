@@ -9,5 +9,23 @@ avoid: ["Situs datar", "Riwayat klik pengguna"]
 a11y: ["Bungkus nav dengan nama \"Jejak\".", "Halaman terakhir memakai aria-current=\"page\"."]
 libraries: ["shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Breadcrumb", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/"}]
+en:
+  aliases: ["Breadcrumb Trail","Path Navigation"]
+  summary: A trail showing where a page sits in the site structure.
+  keywords:
+    - page trail
+    - home arrow
+    - location
+    - path
+  use:
+    - Sites with three or more levels
+    - Shops with nested categories
+  avoid:
+    - Flat sites
+    - A user's click history
+  a11y:
+    - Wrap it in a nav named "Breadcrumb".
+    - The last page uses aria-current="page".
+  body: Middle levels collapse into three dots when the trail is too long. The first level and the direct parent matter most and stay visible.
 ---
 Tingkat tengah diringkas menjadi titik tiga bila terlalu panjang. Yang paling penting tetap terlihat adalah tingkat pertama dan induk langsungnya.

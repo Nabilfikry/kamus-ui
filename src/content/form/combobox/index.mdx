@@ -9,5 +9,23 @@ avoid: ["Kurang dari sepuluh pilihan", "Pengguna tidak tahu apa yang bisa diketi
 a11y: ["aria-activedescendant menunjuk pilihan aktif tanpa memindahkan fokus.", "Umumkan jumlah hasil."]
 libraries: ["cmdk", "Ariakit", "Headless UI"]
 refs: [{"label": "WAI-ARIA APG: Combobox", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/"}]
+en:
+  aliases: ["Autocomplete","Typeahead","Autosuggest","Searchable Select"]
+  summary: An input you can type in to filter a list of options.
+  keywords:
+    - type to search
+    - autocomplete
+    - suggestions
+    - many options
+  use:
+    - Dozens to thousands of options
+    - Users know the name they want
+  avoid:
+    - Fewer than ten options
+    - Users do not know what they can type
+  a11y:
+    - aria-activedescendant points to the active option without moving focus.
+    - Announce the number of results.
+  body: Focus stays in the input while the arrow keys move the highlight. The matching part of each word is bold so the reason for a result is clear.
 ---
 Fokus tetap di isian sementara panah menggeser pilihan yang disorot. Potongan kata yang cocok ditebalkan supaya alasan hasilnya jelas.

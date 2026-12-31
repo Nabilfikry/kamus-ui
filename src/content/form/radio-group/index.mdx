@@ -9,5 +9,22 @@ avoid: ["Lebih dari tujuh pilihan, pakai select", "Boleh memilih lebih dari satu
 a11y: ["Panah berpindah pilihan dalam satu perhentian Tab.", "Kelompok punya nama lewat legend."]
 libraries: ["Radix UI", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Radio Group", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/radio/"}]
+en:
+  aliases: ["Radio Button","Option Button"]
+  summary: A set of options from which only one can be chosen.
+  keywords:
+    - choose one
+    - round button
+    - single option
+  use:
+    - Two to five options that need comparing
+    - Options that should all be visible
+  avoid:
+    - More than seven options, use a select
+    - More than one choice is allowed
+  a11y:
+    - Arrow keys move between options within one Tab stop.
+    - The group is named by its legend.
+  body: Native radio buttons already handle arrow keys and form values. If you do not need a custom shape, accent-color is enough to set their color.
 ---
 Radio bawaan browser sudah menangani panah dan nilai form. Warnanya cukup diatur dengan accent-color bila tidak butuh bentuk khusus.

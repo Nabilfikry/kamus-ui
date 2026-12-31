@@ -1,144 +1,361 @@
-- name: "Design System"
-  aliases: ["Sistem Desain"]
-  definition: "Kumpulan komponen, aturan, dan keputusan yang dipakai bersama."
-- name: "Component Library"
-  aliases: ["Pustaka Komponen"]
-  definition: "Kumpulan komponen siap pakai dalam kode atau desain."
-- name: "Pattern Library"
-  aliases: ["Pustaka Pola"]
-  definition: "Kumpulan solusi untuk masalah desain yang sering muncul."
-- name: "Style Guide"
-  aliases: ["Panduan Gaya"]
-  definition: "Aturan warna, huruf, logo, dan bahasa."
-- name: "Brand Guidelines"
-  aliases: ["Panduan Merek"]
-  definition: "Aturan supaya merek tampil seragam di semua tempat."
-- name: "Design Language"
-  aliases: ["Bahasa Desain"]
-  definition: "Ciri visual dan perilaku yang membuat produk terasa satu keluarga."
-- name: "Atomic Design"
-  aliases: ["Desain Atomik"]
-  definition: "Menyusun antarmuka dari atom, molekul, organisme, template, lalu halaman."
-- name: "Design Token"
-  aliases: ["Token Desain"]
-  definition: "Nilai desain bernama, misalnya warna dan jarak, yang dipakai desain dan kode."
-- name: "Primitive Token"
-  aliases: ["Global Token"]
-  definition: "Token dasar berisi nilai mentah, misalnya biru-600."
-- name: "Semantic Token"
-  aliases: ["Alias Token"]
-  definition: "Token yang dinamai menurut fungsi, misalnya warna-latar."
-- name: "Component Token"
-  aliases: ["Token Komponen"]
-  definition: "Token khusus untuk satu komponen."
-- name: "Theming"
-  aliases: ["Tema"]
-  definition: "Mengganti nilai token untuk mengubah tampilan seluruh produk."
-- name: "White Label"
-  aliases: ["Multi-brand"]
-  definition: "Satu produk yang bisa tampil dengan banyak merek."
-- name: "Spacing Scale"
-  aliases: ["Skala Jarak"]
-  definition: "Daftar jarak yang boleh dipakai, misalnya 4, 8, 12, dan 16."
-- name: "8-point Grid"
-  aliases: ["4-point Grid"]
-  definition: "Semua ukuran dan jarak memakai kelipatan 8 atau 4."
-- name: "Elevation"
-  aliases: ["Ketinggian"]
-  definition: "Kesan lapisan depan dan belakang lewat bayangan atau warna."
-- name: "Motion Token"
-  aliases: ["Token Gerak"]
-  definition: "Durasi dan easing bernama untuk semua animasi."
-- name: "Variant"
-  aliases: ["Varian"]
-  definition: "Versi lain dari satu komponen, misalnya tombol utama dan sekunder."
-- name: "Component State"
-  aliases: ["Default", "Hover", "Disabled"]
-  definition: "Keadaan komponen yang harus dirancang semuanya."
-- name: "Component Anatomy"
-  aliases: ["Anatomi Komponen"]
-  definition: "Nama setiap bagian dari komponen."
-- name: "Slot Component"
-  aliases: ["Area Isi"]
-  definition: "Tempat di komponen yang bisa diisi bebas."
-- name: "Base Component"
-  aliases: ["Primitive Component"]
-  definition: "Komponen paling dasar yang menyusun komponen lain."
-- name: "Composition"
-  aliases: ["Komposisi Komponen"]
-  definition: "Menyusun hal besar dari bagian kecil, bukan dari banyak pilihan."
-- name: "Design Debt"
-  aliases: ["Utang Desain"]
-  definition: "Ketidakrapian desain yang menumpuk seiring waktu."
-- name: "Governance"
-  aliases: ["Tata Kelola"]
-  definition: "Aturan tentang siapa yang boleh mengubah design system."
-- name: "Contribution Model"
-  aliases: ["Model Kontribusi"]
-  definition: "Cara tim lain menambah atau memperbaiki komponen."
-- name: "Deprecation"
-  aliases: ["Penghentian Bertahap"]
-  definition: "Menandai komponen lama supaya tidak dipakai lagi."
-- name: "Adoption"
-  aliases: ["Tingkat Pemakaian"]
-  definition: "Seberapa banyak tim memakai design system."
-- name: "Single Source of Truth"
-  aliases: ["Sumber Kebenaran Tunggal"]
-  definition: "Satu tempat yang selalu dianggap benar."
-- name: "Design Handoff"
-  aliases: ["Serah Terima Desain"]
-  definition: "Menyerahkan rancangan dan keterangannya kepada developer."
-- name: "Redline"
-  aliases: ["Spesifikasi Ukuran"]
-  definition: "Keterangan jarak dan ukuran di atas rancangan."
-- name: "Design Ops"
-  aliases: ["DesignOps"]
-  definition: "Mengurus alat, proses, dan kerja sama tim desain."
-- name: "Figma Frame"
-  aliases: ["Artboard"]
-  definition: "Wadah untuk satu layar atau bagian di Figma."
-- name: "Auto Layout"
-  aliases: ["Tata Letak Otomatis"]
-  definition: "Fitur Figma yang mengatur jarak dan ukuran seperti flexbox."
-- name: "Constraints Figma"
-  aliases: ["Resize Rules"]
-  definition: "Aturan posisi benda ketika frame berubah ukuran."
-- name: "Figma Component"
-  aliases: ["Main Component"]
-  definition: "Benda induk yang perubahannya mengikuti ke semua salinannya."
-- name: "Instance"
-  aliases: ["Salinan Komponen"]
-  definition: "Pemakaian komponen yang tetap terhubung dengan induknya."
-- name: "Component Properties"
-  aliases: ["Properti Figma"]
-  definition: "Pilihan yang bisa diubah pada salinan, misalnya teks dan ikon."
-- name: "Figma Variables"
-  aliases: ["Variabel"]
-  definition: "Nilai yang bisa berganti menurut mode, misalnya terang dan gelap."
-- name: "Figma Styles"
-  aliases: ["Gaya Tersimpan"]
-  definition: "Warna, teks, dan efek yang disimpan untuk dipakai ulang."
-- name: "Team Library"
-  aliases: ["Library Bersama"]
-  definition: "Komponen yang dibagikan ke berkas lain."
-- name: "Dev Mode"
-  aliases: ["Mode Developer"]
-  definition: "Tampilan Figma untuk memeriksa ukuran dan kode."
-- name: "Code Connect"
-  aliases: ["Penghubung Kode"]
-  definition: "Menghubungkan komponen Figma dengan kode aslinya."
-- name: "Nine-slice"
-  aliases: ["9-slice Scaling"]
-  definition: "Membagi gambar menjadi sembilan bagian supaya sudutnya tidak ikut melar."
-- name: "Boolean Operation"
-  aliases: ["Union", "Subtract"]
-  definition: "Menggabungkan atau memotong bentuk."
-- name: "Vector Network"
-  aliases: ["Pen Tool"]
-  definition: "Garis dan titik yang membentuk gambar vektor."
-- name: "Layer Mask"
-  aliases: ["Topeng Lapisan"]
-  definition: "Bentuk yang menyembunyikan bagian lapisan lain."
-- name: "UI Kit"
-  aliases: ["Paket Antarmuka"]
-  definition: "Kumpulan komponen desain siap pakai."
+items:
+  - name: Design System
+    aliases:
+      - Sistem Desain
+    definition: Kumpulan komponen, aturan, dan keputusan yang dipakai bersama.
+    en:
+      definition: A set of components, rules, and decisions that are used together.
+      aliases: []
+  - name: Component Library
+    aliases:
+      - Pustaka Komponen
+    definition: Kumpulan komponen siap pakai dalam kode atau desain.
+    en:
+      definition: A collection of ready-made components in code or design.
+      aliases: []
+  - name: Pattern Library
+    aliases:
+      - Pustaka Pola
+    definition: Kumpulan solusi untuk masalah desain yang sering muncul.
+    en:
+      definition: A collection of solutions to design problems that come up often.
+      aliases: []
+  - name: Style Guide
+    aliases:
+      - Panduan Gaya
+    definition: Aturan warna, huruf, logo, dan bahasa.
+    en:
+      definition: Rules for color, type, logo, and language.
+      aliases: []
+  - name: Brand Guidelines
+    aliases:
+      - Panduan Merek
+    definition: Aturan supaya merek tampil seragam di semua tempat.
+    en:
+      definition: Rules that make a brand look the same everywhere.
+      aliases: []
+  - name: Design Language
+    aliases:
+      - Bahasa Desain
+    definition: Ciri visual dan perilaku yang membuat produk terasa satu keluarga.
+    en:
+      definition: The visual and behavioral traits that make products feel like one family.
+      aliases: []
+  - name: Atomic Design
+    aliases:
+      - Desain Atomik
+    definition: Menyusun antarmuka dari atom, molekul, organisme, template, lalu halaman.
+    en:
+      definition: Building an interface from atoms, molecules, organisms, templates, and then pages.
+      aliases: []
+  - name: Design Token
+    aliases:
+      - Token Desain
+    definition: Nilai desain bernama, misalnya warna dan jarak, yang dipakai desain dan kode.
+    en:
+      definition: A named design value, such as a color or a space, used in both design and code.
+      aliases: []
+  - name: Primitive Token
+    aliases:
+      - Global Token
+    definition: Token dasar berisi nilai mentah, misalnya biru-600.
+    en:
+      definition: A base token with a raw value, such as blue-600.
+      aliases:
+        - Global Token
+  - name: Semantic Token
+    aliases:
+      - Alias Token
+    definition: Token yang dinamai menurut fungsi, misalnya warna-latar.
+    en:
+      definition: A token named by its purpose, such as background-color.
+      aliases:
+        - Alias Token
+  - name: Component Token
+    aliases:
+      - Token Komponen
+    definition: Token khusus untuk satu komponen.
+    en:
+      definition: A token used by one component only.
+      aliases: []
+  - name: Theming
+    aliases:
+      - Tema
+    definition: Mengganti nilai token untuk mengubah tampilan seluruh produk.
+    en:
+      definition: Changing token values to change the look of a whole product.
+      aliases:
+        - Theme
+  - name: White Label
+    aliases:
+      - Multi-brand
+    definition: Satu produk yang bisa tampil dengan banyak merek.
+    en:
+      definition: One product that can appear under many brands.
+      aliases:
+        - Multi-brand
+  - name: Spacing Scale
+    aliases:
+      - Skala Jarak
+    definition: Daftar jarak yang boleh dipakai, misalnya 4, 8, 12, dan 16.
+    en:
+      definition: The list of spaces that may be used, such as 4, 8, 12, and 16.
+      aliases: []
+  - name: 8-point Grid
+    aliases:
+      - 4-point Grid
+    definition: Semua ukuran dan jarak memakai kelipatan 8 atau 4.
+    en:
+      definition: All sizes and spaces use multiples of 8 or 4.
+      aliases:
+        - 4-point Grid
+  - name: Elevation
+    aliases:
+      - Ketinggian
+    definition: Kesan lapisan depan dan belakang lewat bayangan atau warna.
+    en:
+      definition: The sense of front and back layers through shadow or color.
+      aliases: []
+  - name: Motion Token
+    aliases:
+      - Token Gerak
+    definition: Durasi dan easing bernama untuk semua animasi.
+    en:
+      definition: A named duration or easing for all animations.
+      aliases: []
+  - name: Variant
+    aliases:
+      - Varian
+    definition: Versi lain dari satu komponen, misalnya tombol utama dan sekunder.
+    en:
+      definition: Another version of one component, such as a primary and a secondary button.
+      aliases: []
+  - name: Component State
+    aliases:
+      - Default
+      - Hover
+      - Disabled
+    definition: Keadaan komponen yang harus dirancang semuanya.
+    en:
+      definition: The states of a component that all have to be designed.
+      aliases:
+        - Default
+        - Hover
+        - Disabled
+  - name: Component Anatomy
+    aliases:
+      - Anatomi Komponen
+    definition: Nama setiap bagian dari komponen.
+    en:
+      definition: The name of each part of a component.
+      aliases: []
+  - name: Slot Component
+    aliases:
+      - Area Isi
+    definition: Tempat di komponen yang bisa diisi bebas.
+    en:
+      definition: A place in a component that can be filled freely.
+      aliases:
+        - Content Area
+  - name: Base Component
+    aliases:
+      - Primitive Component
+    definition: Komponen paling dasar yang menyusun komponen lain.
+    en:
+      definition: The most basic components that make up the others.
+      aliases:
+        - Primitive Component
+  - name: Composition
+    aliases:
+      - Komposisi Komponen
+    definition: Menyusun hal besar dari bagian kecil, bukan dari banyak pilihan.
+    en:
+      definition: Building big things from small parts instead of from many options.
+      aliases: []
+  - name: Design Debt
+    aliases:
+      - Utang Desain
+    definition: Ketidakrapian desain yang menumpuk seiring waktu.
+    en:
+      definition: Design inconsistencies that pile up over time.
+      aliases: []
+  - name: Governance
+    aliases:
+      - Tata Kelola
+    definition: Aturan tentang siapa yang boleh mengubah design system.
+    en:
+      definition: Rules about who may change the design system.
+      aliases: []
+  - name: Contribution Model
+    aliases:
+      - Model Kontribusi
+    definition: Cara tim lain menambah atau memperbaiki komponen.
+    en:
+      definition: How other teams add or improve components.
+      aliases: []
+  - name: Deprecation
+    aliases:
+      - Penghentian Bertahap
+    definition: Menandai komponen lama supaya tidak dipakai lagi.
+    en:
+      definition: Marking an old component so it is no longer used.
+      aliases: []
+  - name: Adoption
+    aliases:
+      - Tingkat Pemakaian
+    definition: Seberapa banyak tim memakai design system.
+    en:
+      definition: How widely teams use the design system.
+      aliases: []
+  - name: Single Source of Truth
+    aliases:
+      - Sumber Kebenaran Tunggal
+    definition: Satu tempat yang selalu dianggap benar.
+    en:
+      definition: One place that is always considered correct.
+      aliases:
+        - SSOT
+  - name: Design Handoff
+    aliases:
+      - Serah Terima Desain
+    definition: Menyerahkan rancangan dan keterangannya kepada developer.
+    en:
+      definition: Passing a design and its notes to developers.
+      aliases: []
+  - name: Redline
+    aliases:
+      - Spesifikasi Ukuran
+    definition: Keterangan jarak dan ukuran di atas rancangan.
+    en:
+      definition: Notes about spacing and size on top of a design.
+      aliases: []
+  - name: Design Ops
+    aliases:
+      - DesignOps
+    definition: Mengurus alat, proses, dan kerja sama tim desain.
+    en:
+      definition: Taking care of a design team's tools, process, and collaboration.
+      aliases:
+        - DesignOps
+  - name: Figma Frame
+    aliases:
+      - Artboard
+    definition: Wadah untuk satu layar atau bagian di Figma.
+    en:
+      definition: A container for one screen or section in Figma.
+      aliases:
+        - Artboard
+  - name: Auto Layout
+    aliases:
+      - Tata Letak Otomatis
+    definition: Fitur Figma yang mengatur jarak dan ukuran seperti flexbox.
+    en:
+      definition: A Figma feature that manages spacing and size like flexbox.
+      aliases: []
+  - name: Constraints Figma
+    aliases:
+      - Resize Rules
+    definition: Aturan posisi benda ketika frame berubah ukuran.
+    en:
+      definition: Rules for an object's position when its frame changes size.
+      aliases:
+        - Resize Rules
+  - name: Figma Component
+    aliases:
+      - Main Component
+    definition: Benda induk yang perubahannya mengikuti ke semua salinannya.
+    en:
+      definition: A main object whose changes carry over to all its copies.
+      aliases:
+        - Main Component
+  - name: Instance
+    aliases:
+      - Salinan Komponen
+    definition: Pemakaian komponen yang tetap terhubung dengan induknya.
+    en:
+      definition: A use of a component that stays connected to its main component.
+      aliases: []
+  - name: Component Properties
+    aliases:
+      - Properti Figma
+    definition: Pilihan yang bisa diubah pada salinan, misalnya teks dan ikon.
+    en:
+      definition: Options that can be changed on a copy, such as text and icon.
+      aliases:
+        - Figma Properties
+  - name: Figma Variables
+    aliases:
+      - Variabel
+    definition: Nilai yang bisa berganti menurut mode, misalnya terang dan gelap.
+    en:
+      definition: Values that can change by mode, such as light and dark.
+      aliases: []
+  - name: Figma Styles
+    aliases:
+      - Gaya Tersimpan
+    definition: Warna, teks, dan efek yang disimpan untuk dipakai ulang.
+    en:
+      definition: Colors, text, and effects saved for reuse.
+      aliases: []
+  - name: Team Library
+    aliases:
+      - Library Bersama
+    definition: Komponen yang dibagikan ke berkas lain.
+    en:
+      definition: Components shared with other files.
+      aliases:
+        - Shared Library
+  - name: Dev Mode
+    aliases:
+      - Mode Developer
+    definition: Tampilan Figma untuk memeriksa ukuran dan kode.
+    en:
+      definition: A Figma view for inspecting sizes and code.
+      aliases: []
+  - name: Code Connect
+    aliases:
+      - Penghubung Kode
+    definition: Menghubungkan komponen Figma dengan kode aslinya.
+    en:
+      definition: Connects Figma components with their real code.
+      aliases: []
+  - name: Nine-slice
+    aliases:
+      - 9-slice Scaling
+    definition: Membagi gambar menjadi sembilan bagian supaya sudutnya tidak ikut melar.
+    en:
+      definition: Splitting an image into nine parts so its corners do not stretch.
+      aliases:
+        - 9-slice Scaling
+  - name: Boolean Operation
+    aliases:
+      - Union
+      - Subtract
+    definition: Menggabungkan atau memotong bentuk.
+    en:
+      definition: Combining or cutting shapes.
+      aliases:
+        - Union
+        - Subtract
+  - name: Vector Network
+    aliases:
+      - Pen Tool
+    definition: Garis dan titik yang membentuk gambar vektor.
+    en:
+      definition: The lines and points that form a vector image.
+      aliases:
+        - Pen Tool
+  - name: Layer Mask
+    aliases:
+      - Topeng Lapisan
+    definition: Bentuk yang menyembunyikan bagian lapisan lain.
+    en:
+      definition: A shape that hides part of another layer.
+      aliases: []
+  - name: UI Kit
+    aliases:
+      - Paket Antarmuka
+    definition: Kumpulan komponen desain siap pakai.
+    en:
+      definition: A set of ready-made design components.
+      aliases: []

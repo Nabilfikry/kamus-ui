@@ -8,5 +8,19 @@ use: ["Mengurutkan, menyaring, dan mengubah ukuran"]
 avoid: ["Ratusan elemen sekaligus"]
 a11y: ["Fokus tetap pada elemen yang sama setelah pindah."]
 libraries: ["Motion", "GSAP Flip", "AutoAnimate"]
+en:
+  aliases: ["Layout Animation","First Last Invert Play","Magic Move","AutoAnimate","Isotope"]
+  summary: A light technique for animating layout changes.
+  keywords:
+    - smooth reordering
+    - boxes swapping places
+    - sort animation
+  use:
+    - Sorting, filtering, and resizing
+  avoid:
+    - Hundreds of elements at once
+  a11y:
+    - Focus stays on the same element after it moves.
+  body: Record the starting position, apply the new layout, shift back to the start, then release. Only transform is animated, so the browser does not recalculate the layout on every frame.
 ---
 Catat posisi awal, terapkan tata letak baru, geser balik ke posisi awal, lalu lepaskan. Yang dianimasikan hanya transform, jadi browser tidak perlu menghitung ulang tata letak setiap frame.

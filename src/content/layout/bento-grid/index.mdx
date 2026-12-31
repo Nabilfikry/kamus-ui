@@ -10,6 +10,27 @@ a11y: [Urutan di kode harus tetap masuk akal saat dibaca berurutan.]
 libraries: [CSS Grid, Tailwind CSS, Magic UI]
 related: [masonry, visual-hierarchy, container-queries]
 refs: [{label: "MDN: CSS grid layout", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout"}]
+en:
+  aliases: ["Bento Box","Modular Grid"]
+  summary: Boxes of different sizes packed together like a bento box.
+  keywords:
+    - boxes
+    - cards of different sizes
+    - apple
+    - features
+    - card arrangement
+  use:
+    - Summing up several features on one screen
+    - Dashboards with one main metric
+  avoid:
+    - Everything is equally important
+    - The content is only text, so box size means nothing
+  a11y:
+    - The order in code still makes sense when read in sequence.
+  body: |-
+    It is based on CSS Grid with equal columns. More important boxes get a larger `col-span` or `row-span`.
+
+    Box size is a message. The largest box is read as the most important, so set your priorities before arranging the grid.
 ---
 Dasarnya CSS Grid dengan kolom sama lebar. Kotak yang lebih penting diberi `col-span` atau `row-span` lebih besar.
 

@@ -9,6 +9,22 @@ a11y: []
 libraries: []
 related: ["tanstack-query"]
 refs: [{"label": "Dokumentasi Zustand", "url": "https://zustand.docs.pmnd.rs"}]
+en:
+  summary: Small global state for React without providers or boilerplate.
+  keywords:
+    - global state
+    - store
+    - redux alternative
+  use:
+    - Client state shared by many components
+  avoid:
+    - Server data, use a data library
+    - State used by a single component
+  a11y: []
+  body: |-
+    Create a store with `create`, then pick what you need with a selector to keep re-renders low.
+
+    Install it with `npm i zustand`.
 ---
 Buat store dengan `create`, lalu ambil bagian yang dibutuhkan lewat selector agar render ulang tetap sedikit.
 

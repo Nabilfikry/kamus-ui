@@ -7,5 +7,22 @@ tags: ["geser", "form", "berputar"]
 use: ["Aplikasi audio dan video", "Memilih sudut"]
 avoid: ["Form biasa, karena sulit diatur tepat"]
 a11y: ["role=\"slider\" dan panah keyboard.", "Nilai ditampilkan sebagai angka."]
+en:
+  aliases: ["Dial","Rotary Knob","Radial Slider","Angle Picker"]
+  summary: A dial for setting a value, as on musical equipment.
+  keywords:
+    - rotary
+    - volume knob
+    - angle in degrees
+    - round dial
+  use:
+    - Audio and video apps
+    - Choosing an angle
+  avoid:
+    - Ordinary forms, because it is hard to set precisely
+  a11y:
+    - role="slider" and arrow keys.
+    - The value is shown as a number.
+  body: The angle is calculated with atan2 from the center to the pointer. Its range is limited to 270 degrees so the lowest and highest values do not meet.
 ---
 Sudut dihitung dengan atan2 dari pusat ke pointer. Rentangnya dibatasi 270 derajat supaya nilai terkecil dan terbesar tidak bertemu.

@@ -1,111 +1,277 @@
-- name: "Microcopy"
-  aliases: ["UX Writing"]
-  definition: "Teks kecil di antarmuka, misalnya label tombol dan pesan galat."
-- name: "Voice and Tone"
-  aliases: ["Gaya Bahasa"]
-  definition: "Kepribadian tulisan yang tetap, dengan nada yang menyesuaikan keadaan."
-- name: "Plain Language"
-  aliases: ["Bahasa Sederhana"]
-  definition: "Tulisan yang langsung dipahami saat pertama dibaca."
-- name: "Content Strategy"
-  aliases: ["Strategi Konten"]
-  definition: "Rencana membuat, mengatur, dan merawat isi."
-- name: "Inverted Pyramid"
-  aliases: ["Piramida Terbalik"]
-  definition: "Menulis hal terpenting lebih dulu, lalu rinciannya."
-- name: "Content-first Design"
-  aliases: ["Isi Dulu"]
-  definition: "Merancang setelah isinya tersedia."
-- name: "Localization"
-  aliases: ["l10n"]
-  definition: "Menyesuaikan produk dengan bahasa dan budaya setempat."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Localization"
-- name: "Internationalization"
-  aliases: ["i18n"]
-  definition: "Menyiapkan produk supaya mudah diterjemahkan."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/Internationalization"
-- name: "Above the Fold"
-  aliases: ["Layar Pertama"]
-  definition: "Bagian halaman yang terlihat sebelum digulir."
-- name: "Call to Action"
-  aliases: ["CTA"]
-  definition: "Ajakan untuk melakukan tindakan utama."
-- name: "Value Proposition"
-  aliases: ["Nilai Utama"]
-  definition: "Alasan singkat mengapa orang harus memilih produk."
-- name: "Landing Page"
-  aliases: ["Halaman Arahan"]
-  definition: "Halaman dengan satu tujuan, biasanya dari iklan atau tautan."
-- name: "Conversion Rate"
-  aliases: ["CRO"]
-  definition: "Persentase pengunjung yang melakukan tindakan yang diharapkan."
-- name: "Bounce Rate"
-  aliases: ["Rasio Pentalan"]
-  definition: "Persentase kunjungan yang pergi tanpa berinteraksi."
-- name: "Click-through Rate"
-  aliases: ["CTR"]
-  definition: "Persentase orang yang mengeklik setelah melihat."
-- name: "Retention"
-  aliases: ["Retensi"]
-  definition: "Persentase pengguna yang kembali setelah waktu tertentu."
-- name: "Churn"
-  aliases: ["Tingkat Berhenti"]
-  definition: "Persentase pelanggan yang berhenti."
-- name: "Conversion Funnel"
-  aliases: ["Corong Konversi"]
-  definition: "Tahapan menuju pembelian atau pendaftaran, dan berapa orang yang tersisa di setiap tahap."
-- name: "North Star Metric"
-  aliases: ["Ukuran Utama"]
-  definition: "Satu angka yang paling mewakili nilai bagi pengguna."
-- name: "OKR dan KPI"
-  aliases: ["Target Kinerja"]
-  definition: "OKR adalah tujuan beserta hasil kunci, KPI adalah ukuran yang dipantau rutin."
-- name: "Minimum Viable Product"
-  aliases: ["MVP"]
-  definition: "Versi terkecil yang sudah bisa memberi pelajaran dari pengguna."
-- name: "Product-market Fit"
-  aliases: ["PMF"]
-  definition: "Produk memenuhi kebutuhan pasar dengan kuat."
-- name: "Aha Moment"
-  aliases: ["Aktivasi"]
-  definition: "Saat pengguna pertama kali merasakan manfaat produk."
-- name: "Product-led Growth"
-  aliases: ["PLG"]
-  definition: "Pertumbuhan yang didorong oleh pemakaian produk itu sendiri."
-- name: "Freemium"
-  aliases: ["Gratis Terbatas"]
-  definition: "Versi dasar gratis dengan fitur lanjutan berbayar."
-- name: "Paywall"
-  aliases: ["Dinding Berbayar"]
-  definition: "Pembatas yang meminta pembayaran untuk melanjutkan."
-- name: "Backlog"
-  aliases: ["Daftar Pekerjaan"]
-  definition: "Daftar hal yang akan dikerjakan, diurutkan menurut prioritas."
-- name: "Roadmap"
-  aliases: ["Peta Jalan"]
-  definition: "Rencana arah produk dalam beberapa waktu ke depan."
-- name: "RICE dan MoSCoW"
-  aliases: ["Penentuan Prioritas"]
-  definition: "Cara menilai mana yang dikerjakan lebih dulu."
-- name: "Agile"
-  aliases: ["Scrum", "Kanban"]
-  definition: "Cara kerja bertahap dengan masukan yang sering."
-- name: "Sprint"
-  aliases: ["Iterasi Kerja"]
-  definition: "Periode kerja singkat, biasanya satu atau dua minggu."
-- name: "Definition of Done"
-  aliases: ["DoD"]
-  definition: "Syarat bersama supaya pekerjaan dianggap tuntas."
-- name: "SEO"
-  aliases: ["Search Engine Optimization"]
-  definition: "Membuat halaman mudah ditemukan mesin pencari."
-  url: "https://developer.mozilla.org/en-US/docs/Glossary/SEO"
-- name: "Generative Engine Optimization"
-  aliases: ["GEO", "AEO"]
-  definition: "Membuat isi mudah dikutip oleh mesin jawaban AI."
-- name: "Dogfooding"
-  aliases: ["Pakai Produk Sendiri"]
-  definition: "Tim memakai produknya sendiri sehari-hari."
-- name: "Vibe Coding"
-  aliases: ["Prompt to App"]
-  definition: "Membuat aplikasi dengan menjelaskan keinginan kepada AI."
+items:
+  - name: Microcopy
+    aliases:
+      - UX Writing
+    definition: Teks kecil di antarmuka, misalnya label tombol dan pesan galat.
+    en:
+      definition: Small text in an interface, such as button labels and error messages.
+      aliases:
+        - UX Writing
+  - name: Voice and Tone
+    aliases:
+      - Gaya Bahasa
+    definition: Kepribadian tulisan yang tetap, dengan nada yang menyesuaikan keadaan.
+    en:
+      definition: A steady personality in writing, with a tone that adapts to the situation.
+      aliases: []
+  - name: Plain Language
+    aliases:
+      - Bahasa Sederhana
+    definition: Tulisan yang langsung dipahami saat pertama dibaca.
+    en:
+      definition: Writing that is understood the first time it is read.
+      aliases: []
+  - name: Content Strategy
+    aliases:
+      - Strategi Konten
+    definition: Rencana membuat, mengatur, dan merawat isi.
+    en:
+      definition: A plan for creating, organizing, and maintaining content.
+      aliases: []
+  - name: Inverted Pyramid
+    aliases:
+      - Piramida Terbalik
+    definition: Menulis hal terpenting lebih dulu, lalu rinciannya.
+    en:
+      definition: Writing the most important thing first, then the details.
+      aliases: []
+  - name: Content-first Design
+    aliases:
+      - Isi Dulu
+    definition: Merancang setelah isinya tersedia.
+    en:
+      definition: Designing after the content is available.
+      aliases: []
+  - name: Localization
+    aliases:
+      - l10n
+    definition: Menyesuaikan produk dengan bahasa dan budaya setempat.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Localization
+    en:
+      definition: Adapting a product to the local language and culture.
+      aliases:
+        - l10n
+  - name: Internationalization
+    aliases:
+      - i18n
+    definition: Menyiapkan produk supaya mudah diterjemahkan.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/Internationalization
+    en:
+      definition: Preparing a product so it is easy to translate.
+      aliases:
+        - i18n
+  - name: Above the Fold
+    aliases:
+      - Layar Pertama
+    definition: Bagian halaman yang terlihat sebelum digulir.
+    en:
+      definition: The part of a page visible before scrolling.
+      aliases:
+        - First Screen
+  - name: Call to Action
+    aliases:
+      - CTA
+    definition: Ajakan untuk melakukan tindakan utama.
+    en:
+      definition: An invitation to take the main action.
+      aliases:
+        - CTA
+  - name: Value Proposition
+    aliases:
+      - Nilai Utama
+    definition: Alasan singkat mengapa orang harus memilih produk.
+    en:
+      definition: A short reason why people should choose a product.
+      aliases: []
+  - name: Landing Page
+    aliases:
+      - Halaman Arahan
+    definition: Halaman dengan satu tujuan, biasanya dari iklan atau tautan.
+    en:
+      definition: A page with one goal, usually reached from an ad or a link.
+      aliases: []
+  - name: Conversion Rate
+    aliases:
+      - CRO
+    definition: Persentase pengunjung yang melakukan tindakan yang diharapkan.
+    en:
+      definition: The percentage of visitors who take the desired action.
+      aliases:
+        - CRO
+  - name: Bounce Rate
+    aliases:
+      - Rasio Pentalan
+    definition: Persentase kunjungan yang pergi tanpa berinteraksi.
+    en:
+      definition: The percentage of visits that leave without interacting.
+      aliases: []
+  - name: Click-through Rate
+    aliases:
+      - CTR
+    definition: Persentase orang yang mengeklik setelah melihat.
+    en:
+      definition: The percentage of people who click after seeing something.
+      aliases:
+        - CTR
+  - name: Retention
+    aliases:
+      - Retensi
+    definition: Persentase pengguna yang kembali setelah waktu tertentu.
+    en:
+      definition: The percentage of users who return after a certain time.
+      aliases: []
+  - name: Churn
+    aliases:
+      - Tingkat Berhenti
+    definition: Persentase pelanggan yang berhenti.
+    en:
+      definition: The percentage of customers who stop.
+      aliases: []
+  - name: Conversion Funnel
+    aliases:
+      - Corong Konversi
+    definition: Tahapan menuju pembelian atau pendaftaran, dan berapa orang yang tersisa di setiap tahap.
+    en:
+      definition: The stages toward a purchase or sign-up, and how many people remain at each stage.
+      aliases: []
+  - name: North Star Metric
+    aliases:
+      - Ukuran Utama
+    definition: Satu angka yang paling mewakili nilai bagi pengguna.
+    en:
+      definition: The one number that best represents value for users.
+      aliases: []
+  - name: OKR dan KPI
+    aliases:
+      - Target Kinerja
+    definition: OKR adalah tujuan beserta hasil kunci, KPI adalah ukuran yang dipantau rutin.
+    en:
+      definition: OKRs are goals with their key results, KPIs are measures tracked regularly.
+      aliases: []
+  - name: Minimum Viable Product
+    aliases:
+      - MVP
+    definition: Versi terkecil yang sudah bisa memberi pelajaran dari pengguna.
+    en:
+      definition: The smallest version that can already teach you something from users.
+      aliases:
+        - MVP
+  - name: Product-market Fit
+    aliases:
+      - PMF
+    definition: Produk memenuhi kebutuhan pasar dengan kuat.
+    en:
+      definition: The product strongly meets the needs of its market.
+      aliases:
+        - PMF
+  - name: Aha Moment
+    aliases:
+      - Aktivasi
+    definition: Saat pengguna pertama kali merasakan manfaat produk.
+    en:
+      definition: The moment a user first feels a product's benefit.
+      aliases:
+        - Activation
+  - name: Product-led Growth
+    aliases:
+      - PLG
+    definition: Pertumbuhan yang didorong oleh pemakaian produk itu sendiri.
+    en:
+      definition: Growth driven by use of the product itself.
+      aliases:
+        - PLG
+  - name: Freemium
+    aliases:
+      - Gratis Terbatas
+    definition: Versi dasar gratis dengan fitur lanjutan berbayar.
+    en:
+      definition: A free basic version with paid advanced features.
+      aliases: []
+  - name: Paywall
+    aliases:
+      - Dinding Berbayar
+    definition: Pembatas yang meminta pembayaran untuk melanjutkan.
+    en:
+      definition: A barrier that asks for payment to continue.
+      aliases: []
+  - name: Backlog
+    aliases:
+      - Daftar Pekerjaan
+    definition: Daftar hal yang akan dikerjakan, diurutkan menurut prioritas.
+    en:
+      definition: A list of things to be done, ordered by priority.
+      aliases: []
+  - name: Roadmap
+    aliases:
+      - Peta Jalan
+    definition: Rencana arah produk dalam beberapa waktu ke depan.
+    en:
+      definition: A plan for a product's direction over the coming period.
+      aliases: []
+  - name: RICE dan MoSCoW
+    aliases:
+      - Penentuan Prioritas
+    definition: Cara menilai mana yang dikerjakan lebih dulu.
+    en:
+      definition: Ways to judge what should be done first.
+      aliases:
+        - Prioritization
+  - name: Agile
+    aliases:
+      - Scrum
+      - Kanban
+    definition: Cara kerja bertahap dengan masukan yang sering.
+    en:
+      definition: Working in stages with frequent feedback.
+      aliases:
+        - Scrum
+        - Kanban
+  - name: Sprint
+    aliases:
+      - Iterasi Kerja
+    definition: Periode kerja singkat, biasanya satu atau dua minggu.
+    en:
+      definition: A short period of work, usually one or two weeks.
+      aliases: []
+  - name: Definition of Done
+    aliases:
+      - DoD
+    definition: Syarat bersama supaya pekerjaan dianggap tuntas.
+    en:
+      definition: Shared conditions for calling work complete.
+      aliases:
+        - DoD
+  - name: SEO
+    aliases:
+      - Search Engine Optimization
+    definition: Membuat halaman mudah ditemukan mesin pencari.
+    url: https://developer.mozilla.org/en-US/docs/Glossary/SEO
+    en:
+      definition: Making pages easy for search engines to find.
+      aliases:
+        - Search Engine Optimization
+  - name: Generative Engine Optimization
+    aliases:
+      - GEO
+      - AEO
+    definition: Membuat isi mudah dikutip oleh mesin jawaban AI.
+    en:
+      definition: Making content easy for AI answer engines to quote.
+      aliases:
+        - GEO
+        - AEO
+  - name: Dogfooding
+    aliases:
+      - Pakai Produk Sendiri
+    definition: Tim memakai produknya sendiri sehari-hari.
+    en:
+      definition: A team uses its own product every day.
+      aliases: []
+  - name: Vibe Coding
+    aliases:
+      - Prompt to App
+    definition: Membuat aplikasi dengan menjelaskan keinginan kepada AI.
+    en:
+      definition: Making an app by describing what you want to an AI.
+      aliases:
+        - Prompt to App

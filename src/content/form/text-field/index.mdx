@@ -8,5 +8,24 @@ use: ["Nama, email, atau jawaban singkat", "Isian yang formatnya bebas"]
 avoid: ["Jawaban panjang, pakai textarea", "Pilihan yang sudah diketahui"]
 a11y: ["Label selalu terlihat.", "Pesan error dihubungkan dengan aria-describedby.", "Teks minimal 16 px di HP agar iOS tidak memperbesar halaman."]
 libraries: ["shadcn/ui", "React Aria"]
+en:
+  aliases: ["Input","Text Input","Text Box","Form Field"]
+  summary: A single-line text input with a label, help text, and an error message.
+  keywords:
+    - input field
+    - label
+    - placeholder
+    - error message
+  use:
+    - Names, email addresses, or short answers
+    - Fields with a free format
+  avoid:
+    - Long answers, use a textarea
+    - Options that are already known
+  a11y:
+    - The label is always visible.
+    - The error message is linked with aria-describedby.
+    - Text is at least 16 px on phones so iOS does not zoom in.
+  body: A placeholder disappears as soon as the user types, so it cannot replace a label. Errors appear after the user leaves the field, not on the first letter.
 ---
 Placeholder hilang saat pengguna mengetik, jadi tidak bisa menggantikan label. Error muncul setelah pengguna meninggalkan isian, bukan pada huruf pertama.

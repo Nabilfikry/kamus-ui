@@ -10,6 +10,27 @@ a11y: [Tombol panah berpindah antartab., Setiap panel terhubung ke tabnya lewat 
 libraries: [Radix UI, Motion, shadcn/ui]
 related: [accordion, shared-element, crossfade]
 refs: [{label: WAI-ARIA Tabs Pattern, url: "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"}]
+en:
+  aliases: ["Tab Bar","Segmented Control"]
+  summary: A row of labels for switching between panels in the same place.
+  keywords:
+    - switch panels
+    - sections
+    - moving underline
+    - active indicator
+  use:
+    - Two to six equal sections
+    - Users often switch back and forth
+  avoid:
+    - Steps that must be done in order
+    - Panels that need comparing side by side
+  a11y:
+    - Arrow keys move between tabs.
+    - Each panel is linked to its tab with aria-labelledby.
+  body: |-
+    The indicator behind the label uses `layoutId`. Motion treats two elements with the same id as one element that moved, then animates its position and size.
+
+    The moving indicator helps the eye follow the change, especially when labels have different widths.
 ---
 Indikator di belakang label memakai `layoutId`. Motion mengenali dua elemen dengan id yang sama sebagai satu elemen yang berpindah, lalu menganimasikan posisi dan ukurannya.
 

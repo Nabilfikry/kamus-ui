@@ -9,5 +9,23 @@ avoid: ["Form yang perlu dikirim dulu, pakai checkbox", "Tindakan sekali jalan"]
 a11y: ["Label tidak berubah saat status berubah.", "role=\"switch\" dengan aria-checked."]
 libraries: ["Radix UI", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Switch", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/switch/"}]
+en:
+  aliases: ["Toggle Switch","Lightswitch"]
+  summary: An on and off switch that takes effect at once.
+  keywords:
+    - toggle
+    - slide button
+    - enable
+    - on off
+  use:
+    - Settings that apply immediately
+    - Yes or no choices
+  avoid:
+    - Forms that must be submitted first, use a checkbox
+    - One-time actions
+  a11y:
+    - The label does not change when the state changes.
+    - role="switch" with aria-checked.
+  body: The handle is animated with a spring through a layout change. The off state uses a gray with enough contrast that it does not look disabled.
 ---
 Kenopnya dianimasikan dengan spring lewat perubahan layout. Keadaan mati memakai abu-abu yang cukup kontras supaya tidak tampak seperti nonaktif.

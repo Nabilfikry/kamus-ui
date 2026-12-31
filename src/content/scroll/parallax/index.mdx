@@ -10,6 +10,27 @@ a11y: [Termasuk pemicu pusing yang umum sehingga wajib mati pada reduced motion.
 libraries: [Motion, GSAP ScrollTrigger, CSS scroll-driven animations]
 related: [scroll-reveal, reduced-motion, tilt-card]
 refs: [{label: "Motion: scroll animations", url: "https://motion.dev/docs/react-scroll-animations"}]
+en:
+  aliases: ["Parallax Scrolling","Depth Scroll"]
+  summary: Front and back layers move at different speeds on scroll, which creates depth.
+  keywords:
+    - scrolling
+    - scroll
+    - depth
+    - slow background
+    - layers
+  use:
+    - Story or campaign pages
+    - Adding depth to an opening image
+  avoid:
+    - Work pages and documentation
+    - Long text that must be read
+  a11y:
+    - It is a common cause of dizziness, so it must be off under reduced motion.
+  body: |-
+    The scroll position becomes a shift of each layer. Distant layers almost follow the screen and look slow, while near layers move normally.
+
+    `useTransform` updates `transform` directly on the element without rendering the React component again.
 ---
 Posisi gulir diubah menjadi pergeseran lapisan. Lapisan jauh hampir mengikuti layar sehingga tampak lambat, sedangkan lapisan dekat bergerak normal.
 

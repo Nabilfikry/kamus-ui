@@ -8,5 +8,21 @@ use: ["Tugas rumit yang prosesnya perlu diperiksa"]
 avoid: ["Pertanyaan sederhana"]
 a11y: ["Tombol memakai aria-expanded.", "Isi panel tidak memotong jawaban utama."]
 libraries: ["AI Elements", "assistant-ui"]
+en:
+  aliases: ["Chain of Thought UI","Thinking Panel","Collapsible Reasoning"]
+  summary: A summary of the AI's thinking steps that opens and closes.
+  keywords:
+    - thinking process
+    - ai steps
+    - expand and collapse
+    - transparency
+  use:
+    - Complex tasks whose process needs checking
+  avoid:
+    - Simple questions
+  a11y:
+    - The button uses aria-expanded.
+    - The panel does not interrupt the main answer.
+  body: The panel stays open while work is under way, then collapses into one line. Its contents help with checking but do not guarantee that the answer is right.
 ---
 Panel terbuka selama proses berlangsung, lalu bisa diringkas menjadi satu baris. Isinya membantu pemeriksaan, tetapi tidak menjamin jawabannya benar.

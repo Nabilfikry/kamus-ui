@@ -9,5 +9,19 @@ avoid: ["Tata letak yang posisinya harus pasti"]
 a11y: ["Urutan tampilan sama dengan urutan HTML."]
 libraries: ["CSS Grid"]
 refs: [{"label": "MDN: repeat()", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/repeat"}]
+en:
+  aliases: ["Responsive Grid","RAM Grid","Repeat Auto Minmax"]
+  summary: A grid whose number of columns adapts by itself without media queries.
+  keywords:
+    - automatic columns
+    - responsive grid
+    - auto fill
+  use:
+    - Lists of uniform cards
+  avoid:
+    - Layouts that need exact positions
+  a11y:
+    - The visual order matches the HTML order.
+  body: The browser fits in as many columns as it can without going below the minimum width. auto-fit stretches the existing cards, while auto-fill leaves empty columns.
 ---
 Browser memasukkan kolom sebanyak mungkin asalkan tidak lebih sempit dari batas. auto-fit melebarkan kartu yang ada, sedangkan auto-fill menyisakan kolom kosong.

@@ -10,5 +10,19 @@ a11y: ["Matikan gerakan bila pengguna memintanya."]
 libraries: ["Motion"]
 related: ["fade-through", "toast"]
 refs: [{"label": "MDN: @starting-style", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@starting-style"}]
+en:
+  aliases: ["@starting-style","Entry Transition"]
+  summary: Animate an element as it first appears, using only @starting-style.
+  keywords:
+    - smooth appear
+    - enter animation
+    - no javascript
+  use:
+    - Newly added cards, toasts, or dialogs
+  avoid:
+    - Complex animation sequences
+  a11y:
+    - Turn motion off when the user asks.
+  body: "`@starting-style` sets the state before an element first renders, then a normal transition takes it to the final state. Tailwind exposes it as the `starting:` variant."
 ---
 `@starting-style` menentukan keadaan sebelum elemen tampil pertama kali, lalu transisi biasa membawanya ke keadaan akhir. Di Tailwind tersedia sebagai varian `starting:`.

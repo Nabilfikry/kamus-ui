@@ -10,6 +10,29 @@ a11y: [Pindahkan fokus ke isi baru setelah terbuka., Matikan perubahan ukuran bi
 libraries: [Motion, GSAP Flip, View Transitions API]
 related: [shared-element, dialog, spring]
 refs: [{label: "Motion: layout animations", url: "https://motion.dev/docs/react-layout-animations"}]
+en:
+  aliases: ["Morph","Container Transform","Shape Shifting"]
+  summary: One element smoothly changes shape and size into another.
+  keywords:
+    - button turns into a dialog
+    - changes shape
+    - expands
+    - grows
+    - transform
+    - morphing
+  use:
+    - Buttons that open a small form
+    - Cards that expand into details
+  avoid:
+    - Two unrelated elements
+    - Actions repeated dozens of times a day
+  a11y:
+    - Move focus to the new content once open.
+    - Turn off the resizing when the user prefers reduced motion.
+  body: |-
+    Animating `width` and `height` forces the browser to recalculate the layout on every frame. Motion's `layout` prop measures the start and end positions, then plays the change with `transform`, which is lighter.
+
+    The inner content uses `layout="position"` so text only moves and does not stretch. The technique behind it is called FLIP, short for First, Last, Invert, Play.
 ---
 Mengubah `width` dan `height` memaksa browser menghitung ulang tata letak di setiap frame. Prop `layout` milik Motion mengukur posisi awal dan akhir, lalu memainkan perubahannya dengan `transform` sehingga lebih ringan.
 

@@ -10,5 +10,23 @@ a11y: [Tidak berpengaruh di layar sentuh dan keyboard., Batasi jarak geraknya ag
 libraries: [Motion, GSAP]
 related: [tilt-card, spring, fitts-law]
 refs: [{label: "Motion: useSpring", url: "https://motion.dev/docs/react-use-spring"}]
+en:
+  aliases: ["Magnetic Hover","Cursor Attraction"]
+  summary: A button pulled slightly toward the cursor when it comes near.
+  keywords:
+    - magnet
+    - follows the cursor
+    - attracted
+    - moving button
+  use:
+    - One main call to action on a promotional page
+    - Portfolios that should feel alive
+  avoid:
+    - Buttons close together
+    - Forms and work apps
+  a11y:
+    - It has no effect with touch or a keyboard.
+    - Limit the distance so the target does not run from the cursor.
+  body: The cursor's distance from the center of the area is multiplied by the pull strength, then passed to a spring. The catch area is larger than the button, so the pull is felt before the cursor touches it.
 ---
 Jarak kursor dari titik tengah area dikalikan dengan kekuatan tarikan, lalu diteruskan ke pegas. Area penangkapnya lebih besar daripada tombol sehingga tarikan terasa sebelum kursor menyentuhnya.

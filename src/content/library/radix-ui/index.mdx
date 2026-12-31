@@ -9,6 +9,26 @@ a11y: [Mengikuti pola WAI-ARIA untuk sebagian besar komponennya.]
 libraries: []
 related: [shadcn-ui, dialog, accordion]
 refs: [{label: Dokumentasi Radix Primitives, url: "https://www.radix-ui.com/primitives/docs/overview/introduction"}]
+en:
+  aliases: ["Radix Primitives"]
+  summary: Unstyled React components that already handle keyboard, focus, and ARIA.
+  keywords:
+    - headless
+    - no styling
+    - unstyled
+    - accessible
+    - primitives
+  use:
+    - Building a design system with your own look
+    - Complex components such as dialogs and menus
+  avoid:
+    - You need a finished look without writing CSS
+  a11y:
+    - Follows WAI-ARIA patterns for most of its components.
+  body: |-
+    Each component is split into small parts, such as `Dialog.Trigger` and `Dialog.Content`. You style each part while its behavior is taken care of.
+
+    States such as open and closed are available as a `data-state` attribute, so you can use them directly in CSS.
 ---
 Setiap komponen dipecah menjadi bagian kecil, misalnya `Dialog.Trigger` dan `Dialog.Content`. Kamu memberi gaya pada tiap bagian, sementara perilakunya sudah diurus.
 

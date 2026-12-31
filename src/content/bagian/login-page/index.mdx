@@ -9,5 +9,20 @@ use: ["Aplikasi yang membutuhkan akun"]
 avoid: ["Meminta masuk sebelum orang melihat isinya"]
 a11y: ["Kolom memakai autocomplete.", "Sandi bisa ditampilkan."]
 libraries: ["shadcn/ui", "Clerk", "Better Auth"]
+en:
+  aliases: ["Sign In Page","Auth Page","Sign Up Page","Split Login"]
+  summary: A sign-in or sign-up page with the form on one side.
+  keywords:
+    - sign-in page
+    - create account
+    - forgot password
+  use:
+    - Apps that need an account
+  avoid:
+    - Asking people to sign in before they see anything
+  a11y:
+    - Fields use autocomplete.
+    - The password can be shown.
+  body: Let password managers fill in the fields and never block pasting. A failure message should not reveal whether the email is registered.
 ---
 Izinkan pengelola sandi mengisi kolom dan jangan melarang menempel. Pesan gagal sebaiknya tidak memberi tahu apakah email terdaftar.

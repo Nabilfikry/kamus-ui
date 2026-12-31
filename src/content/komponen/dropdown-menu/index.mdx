@@ -9,5 +9,22 @@ avoid: ["Memilih nilai form, pakai select", "Hanya satu atau dua tindakan"]
 a11y: ["Panah berpindah pilihan dan Esc menutup.", "Fokus kembali ke tombol pemicu."]
 libraries: ["Radix UI", "shadcn/ui", "Headless UI"]
 refs: [{"label": "WAI-ARIA APG: Menu Button", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/"}]
+en:
+  aliases: ["Action Menu","Kebab Menu","Overflow Menu"]
+  summary: A list of actions that opens from a button.
+  keywords:
+    - three-dot menu
+    - action menu
+    - more options
+  use:
+    - Extra actions for one object
+    - Saving space in a toolbar
+  avoid:
+    - Choosing a form value, use a select
+    - Only one or two actions
+  a11y:
+    - Arrow keys move between options and Esc closes.
+    - Focus returns to the trigger.
+  body: The menu is rendered outside its container so overflow does not cut it off, then positioned relative to the button and flipped when there is no room.
 ---
 Menu dirender di luar wadahnya supaya tidak terpotong overflow, lalu diposisikan relatif terhadap tombol dan dibalik bila ruangnya habis.

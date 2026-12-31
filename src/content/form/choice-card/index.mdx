@@ -8,5 +8,21 @@ use: ["Pilihan yang butuh penjelasan atau harga", "Dua sampai empat pilihan"]
 avoid: ["Pilihan singkat tanpa penjelasan"]
 a11y: ["Tetap memakai radio di dalamnya.", "Penanda terpilih tidak hanya berupa warna."]
 libraries: ["shadcn/ui", "Radix UI"]
+en:
+  aliases: ["Radio Card","Selectable Card","Option Card"]
+  summary: An option shown as a card with a title and an explanation.
+  keywords:
+    - choose a plan
+    - option card
+    - subscription
+  use:
+    - Options that need an explanation or a price
+    - Two to four options
+  avoid:
+    - Short options that need no explanation
+  a11y:
+    - It still uses a radio inside.
+    - The selected mark is more than a color.
+  body: The whole card is a label, so a click anywhere selects it. The :has() selector styles the card based on the radio inside.
 ---
 Seluruh kartu adalah label, jadi klik di mana pun memilihnya. Selector :has() memberi gaya pada kartu berdasarkan radio di dalamnya.

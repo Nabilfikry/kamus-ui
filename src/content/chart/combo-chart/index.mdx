@@ -8,5 +8,20 @@ use: ["Realisasi dibanding target dengan satuan yang sama"]
 avoid: ["Dua satuan berbeda pada dua sumbu, karena mudah menyesatkan"]
 a11y: ["Batang dan garis dibedakan bentuknya.", "Legenda tersedia."]
 libraries: ["Recharts", "Apache ECharts"]
+en:
+  aliases: ["Bar and Line Chart","Mixed Chart","Composed Chart"]
+  summary: Bars and a line in one chart on the same axis.
+  keywords:
+    - bars and line together
+    - target
+    - actual
+  use:
+    - Actual versus target in the same unit
+  avoid:
+    - Two different units on two axes, because it easily misleads
+  a11y:
+    - Bars and the line differ in shape.
+    - A legend is available.
+  body: Use a single axis. Two axes with different scales can suggest a relationship that is not there.
 ---
 Pakai satu sumbu saja. Dua sumbu dengan skala berbeda bisa menciptakan hubungan yang sebenarnya tidak ada.

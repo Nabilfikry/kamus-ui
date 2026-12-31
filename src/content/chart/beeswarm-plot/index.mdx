@@ -8,5 +8,19 @@ use: ["Puluhan sampai ratusan data yang ingin terlihat satu per satu"]
 avoid: ["Ribuan data, pakai histogram"]
 a11y: ["Setiap titik punya keterangan."]
 libraries: ["D3", "Observable Plot"]
+en:
+  aliases: ["Strip Plot","Jitter Plot","Swarm Plot"]
+  summary: Dots arranged along one axis so that they do not overlap.
+  keywords:
+    - swarm of bees
+    - rows of dots
+    - one dot per person
+  use:
+    - Dozens to hundreds of values you want to see one by one
+  avoid:
+    - Thousands of values, use a histogram
+  a11y:
+    - Every dot has a description.
+  body: A force simulation pulls each dot to its value, then pushes colliding dots up or down. The width of the swarm shows how dense it is.
 ---
 Simulasi gaya menarik titik ke nilainya, lalu mendorong yang bertabrakan ke atas atau ke bawah. Lebar kerumunan menunjukkan kepadatannya.

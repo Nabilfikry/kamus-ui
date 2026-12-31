@@ -9,5 +9,23 @@ avoid: ["Hanya dua tingkat, pakai daftar berkelompok", "Layar sempit dengan bany
 a11y: ["Panah kanan membuka dan panah kiri menutup cabang.", "Tingkat disebut lewat aria-level atau elemen bertingkat."]
 libraries: ["Magic UI", "React Aria"]
 refs: [{"label": "WAI-ARIA APG: Tree View", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/"}]
+en:
+  aliases: ["File Tree","Hierarchical List","Folder Tree"]
+  summary: A nested list whose branches open and close.
+  keywords:
+    - folder structure
+    - file tree
+    - nested
+    - levels
+  use:
+    - File structures or nested categories
+    - Users need to see where they are in a hierarchy
+  avoid:
+    - Only two levels, use a grouped list
+    - Narrow screens with many levels
+  a11y:
+    - Right arrow opens a branch and left arrow closes it.
+    - Levels are given with aria-level or nested elements.
+  body: The component calls itself for every folder. HTML's details element already provides opening, closing, and basic keyboard support.
 ---
 Komponen memanggil dirinya sendiri untuk setiap folder. Elemen details bawaan HTML sudah memberi perilaku buka tutup dan dukungan keyboard dasar.

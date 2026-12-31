@@ -10,5 +10,17 @@ avoid: ["Browser lama tanpa rencana cadangan"]
 a11y: ["Bungkus dengan supports dan prefers-reduced-motion."]
 libraries: ["CSS"]
 refs: [{"label": "MDN: Scroll-driven animations", "url": "https://developer.mozilla.org/docs/Web/CSS/CSS_scroll-driven_animations"}]
+en:
+  aliases: ["animation-timeline","View Timeline","Scroll Timeline","view()"]
+  summary: Animation that follows scrolling with CSS only.
+  keywords:
+    - scroll animation without javascript
+  use:
+    - Simple reveal and progress effects
+  avoid:
+    - Old browsers without a fallback plan
+  a11y:
+    - Wrap it in supports and prefers-reduced-motion.
+  body: animation-timeline view ties keyframes to an element's position on the screen. The browser runs it outside the main thread, so it stays smooth when JavaScript is busy.
 ---
 animation-timeline view mengikat keyframes ke posisi elemen di layar. Browser menjalankannya di luar thread utama, jadi tetap lancar ketika JavaScript sibuk.

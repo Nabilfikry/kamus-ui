@@ -8,5 +8,20 @@ use: ["Umpan dan galeri tanpa tujuan tertentu"]
 avoid: ["Hasil pencarian yang ingin dicapai lagi", "Halaman dengan footer penting"]
 a11y: ["Sediakan tombol muat lagi.", "Umumkan jumlah data baru."]
 libraries: ["TanStack Query", "react-intersection-observer"]
+en:
+  aliases: ["Infinite Scroll","Load More on Scroll","Endless List"]
+  summary: More data loads by itself near the end of a list.
+  keywords:
+    - keep scrolling for more
+    - never ends
+  use:
+    - Feeds and galleries without a specific goal
+  avoid:
+    - Search results people want to return to
+    - Pages with an important footer
+  a11y:
+    - Provide a load more button.
+    - Announce how many new items arrived.
+  body: A marker at the end of the list is watched with Intersection Observer. Loading starts before the marker is really visible so it feels seamless.
 ---
 Elemen penanda di akhir daftar diamati dengan Intersection Observer. Pemuatan dimulai sebelum penanda benar-benar terlihat supaya terasa tanpa jeda.

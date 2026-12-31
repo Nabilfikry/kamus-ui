@@ -9,5 +9,19 @@ avoid: ["Pembayaran dan tindakan yang tidak bisa dibatalkan"]
 a11y: ["Kegagalan diumumkan dan isinya tidak hilang."]
 libraries: ["React useOptimistic", "TanStack Query", "SWR"]
 refs: [{"label": "React: useOptimistic", "url": "https://react.dev/reference/react/useOptimistic"}]
+en:
+  aliases: ["Optimistic Update","Instant Feedback","Latency Compensation"]
+  summary: The result is shown right away, before the server replies.
+  keywords:
+    - shows instantly
+    - feels fast
+    - send later
+  use:
+    - Likes, comments, and messages that almost always succeed
+  avoid:
+    - Payments and actions that cannot be undone
+  a11y:
+    - Failures are announced and the content is not lost.
+  body: A new item appears dimmed while it is being sent. If it fails, it is marked and can be sent again.
 ---
 Item baru tampil redup selama dikirim. Bila gagal, item diberi tanda dan bisa dikirim ulang.

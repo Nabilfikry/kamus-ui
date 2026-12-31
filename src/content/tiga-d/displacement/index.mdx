@@ -9,5 +9,20 @@ use: ["Asisten AI dan hiasan pembuka"]
 avoid: ["Benda yang bentuknya harus tetap"]
 a11y: ["Adegan punya keterangan teks.", "Gerak otomatis berhenti pada gerak minimal."]
 libraries: ["Three.js", "React Three Fiber", "drei"]
+en:
+  aliases: ["Distorted Sphere","Blob 3D","Vertex Displacement","Noise Sphere","Wobble"]
+  summary: A sphere whose surface ripples like living liquid.
+  keywords:
+    - wavy ball
+    - 3D blob
+    - liquid
+  use:
+    - AI assistants and opening decoration
+  avoid:
+    - Objects whose shape must stay fixed
+  a11y:
+    - The scene has a text description.
+    - Automatic movement stops under reduced motion.
+  body: A vertex shader pushes each point in or out according to noise. The surface direction is recalculated so light still falls correctly.
 ---
 Vertex shader mendorong setiap titik keluar atau masuk menurut noise. Arah permukaannya dihitung ulang supaya cahaya tetap jatuh dengan benar.

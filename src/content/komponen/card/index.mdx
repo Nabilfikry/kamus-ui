@@ -8,5 +8,23 @@ use: ["Kumpulan hal sejenis dengan isi berbeda", "Isi yang bisa dibuka lebih lan
 avoid: ["Membungkus setiap bagian halaman", "Data yang perlu dibandingkan per kolom, pakai tabel"]
 a11y: ["Satu tautan utama yang areanya diperluas ke seluruh kartu.", "Judul kartu memakai heading."]
 libraries: ["shadcn/ui", "Material UI"]
+en:
+  aliases: ["Tile","Panel","Content Card"]
+  summary: A container for one topic and its actions.
+  keywords:
+    - content box
+    - container
+    - product card
+    - frame
+  use:
+    - A set of similar things with different content
+    - Content that can be opened for more
+  avoid:
+    - Wrapping every part of a page
+    - Data that needs comparing by column, use a table
+  a11y:
+    - One main link whose area covers the whole card.
+    - The card title is a heading.
+  body: A card groups things with a clear edge. The link in the title uses a pseudo-element as large as the card, so the whole card is clickable without wrapping everything in one link.
 ---
 Kartu mengelompokkan lewat batas yang jelas. Tautan di judul memakai pseudo-element selebar kartu, jadi seluruh kartu bisa diklik tanpa membungkus semua isi dalam satu tautan.

@@ -10,6 +10,28 @@ a11y: [Umumkan status memuat dan selesai lewat aria-live.]
 libraries: []
 related: [skeleton, toast, ripple]
 refs: [{label: "Laws of UX: Doherty Threshold", url: "https://lawsofux.com/doherty-threshold/"}]
+en:
+  aliases: ["Ambang Doherty"]
+  summary: Users stay focused when a system responds in under 400 milliseconds.
+  keywords:
+    - fast
+    - response
+    - 400ms
+    - slow
+    - feedback
+    - loading
+    - lag
+  use:
+    - Setting a speed target for interactions
+    - Deciding when a loading indicator is needed
+  avoid:
+    - Showing a spinner for something that finishes instantly
+  a11y:
+    - Announce loading and finished states with aria-live.
+  body: |-
+    If the real process takes longer, reply with feedback first. A button that changes state at once makes the same wait feel shorter.
+
+    Try a delay of 1000 milliseconds with and without immediate feedback.
 ---
 Kalau proses aslinya lebih lama, balas dulu dengan umpan balik. Tombol yang langsung berubah status membuat jeda yang sama terasa lebih singkat.
 

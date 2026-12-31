@@ -9,5 +9,22 @@ avoid: ["Kurang dari lima pilihan, pakai radio", "Puluhan pilihan, pakai combobo
 a11y: ["Mengetik huruf melompat ke pilihan.", "Select bawaan paling nyaman di HP."]
 libraries: ["Radix UI", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Listbox", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/listbox/"}]
+en:
+  aliases: ["Dropdown","Picker","Listbox","Native Select"]
+  summary: A drop-down list for choosing one value.
+  keywords:
+    - option list
+    - choose a state
+    - form dropdown
+  use:
+    - Five to fifteen familiar options
+    - Limited form space
+  avoid:
+    - Fewer than five options, use radio buttons
+    - Dozens of options, use a combobox
+  a11y:
+    - Typing a letter jumps to an option.
+    - The native select is the most comfortable on phones.
+  body: A custom select gives you control over its look but loses the phone's native picker. Use the native one if the options are only text.
 ---
 Select buatan sendiri memberi kendali tampilan, tetapi kehilangan pemilih bawaan HP. Pakai versi bawaan bila isi pilihannya hanya teks.

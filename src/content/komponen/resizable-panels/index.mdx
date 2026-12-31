@@ -9,5 +9,22 @@ avoid: ["Halaman bacaan", "Layar HP"]
 a11y: ["Pemisah memakai role=\"separator\" dan bisa digeser dengan panah."]
 libraries: ["react-resizable-panels", "shadcn/ui"]
 refs: [{"label": "WAI-ARIA APG: Window Splitter", "url": "https://www.w3.org/WAI/ARIA/apg/patterns/windowsplitter/"}]
+en:
+  aliases: ["Split View","Split Pane","Resizable","Window Splitter"]
+  summary: Two panels whose size is set by dragging the divider.
+  keywords:
+    - draggable divider
+    - split screen
+    - left and right panels
+    - change width
+  use:
+    - Editors, email, and work tools
+    - Content whose space needs differ per person
+  avoid:
+    - Reading pages
+    - Phone screens
+  a11y:
+    - The divider uses role="separator" and can be moved with arrow keys.
+  body: Pointer capture keeps the movement going even when the cursor leaves the thin line. A minimum size stops a panel from disappearing by accident.
 ---
 Pointer capture menjaga gerakan tetap terbaca meski kursor keluar dari garis tipis. Batas minimum mencegah panel menghilang tanpa sengaja.
